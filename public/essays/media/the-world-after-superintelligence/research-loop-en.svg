@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="350" viewBox="0 0 560 350" role="img" aria-labelledby="title desc" lang="en">
+  <title id="title">Discovery feeds the next study</title>
+  <desc id="desc">Start from existing knowledge, test hypotheses, verify the results and share what worked and what failed.</desc>
+  <style>
+    text{font-family:system-ui,'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;fill:#193530}
+    .title{font-size:25px;font-weight:750}.label{font-size:20px;font-weight:700}.detail{font-size:16px;fill:#345750}
+    .edge{fill:none;stroke:#286e61;stroke-width:2.5;marker-end:url(#arrow)}
+  </style>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#286e61"/></marker></defs>
+  <rect width="560" height="350" rx="18" fill="#edf5f1"/>
+  <text x="28" y="48" class="title">Discovery feeds the next study</text>
+  <g fill="#fff" stroke="#a9c8bd">
+    <rect x="28" y="75" width="220" height="85" rx="10"/><rect x="312" y="75" width="220" height="85" rx="10"/>
+    <rect x="312" y="214" width="220" height="85" rx="10"/><rect x="28" y="214" width="220" height="85" rx="10"/>
+  </g>
+  <path d="M259 117H300M422 172V201M300 256H260" class="edge"/>
+  <path d="M138 202V172" class="edge" stroke-dasharray="5 4"/>
+  <text x="48" y="109" class="label">Prior knowledge</text><text x="48" y="139" class="detail">Theory, tools, results</text>
+  <text x="332" y="109" class="label">Parallel search</text><text x="332" y="139" class="detail">Test multiple ideas</text>
+  <text x="332" y="248" class="label">Verification</text><text x="332" y="278" class="detail">Check what worked</text>
+  <text x="48" y="248" class="label">Sharing</text><text x="48" y="278" class="detail">Results and lessons</text>
+  <text x="28" y="329" class="detail">Dashed arrow: possible transfer to later studies</text>
+</svg>
