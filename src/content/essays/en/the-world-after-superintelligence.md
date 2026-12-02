@@ -3,6 +3,8 @@ title: "The World After Superintelligence Will Be Far Stranger Than We Imagine"
 date: 2026-11-27
 description: "A software engineer reflects on how AI recombines knowledge across disciplines, and why a world shaped by superintelligence may defy our forecasts."
 tags: ["AI", "superintelligence", "scientific discovery", "technology"]
+ogImage: "/og/essays/the-world-after-superintelligence.png"
+ogImageAlt: "A pastel grid unfolds into a loose fan of curved, overlapping paths"
 draft: false
 ---
 
@@ -84,9 +86,28 @@ The harnesses, verification tools, shared memory, collaboration between agents, 
 
 Anthropic’s [account of migrating its customer-facing Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust) offered an interesting example. In April, the Rust version passed about 98% of its tests, yet it matched the Python version on only about a quarter of the production inputs they compared. The two numbers measure different things, but passing the test suite clearly did not guarantee parity in production. Agents tested hypotheses and proposed fixes. Engineers reviewed the fixes, which were checked again against live traffic. Lessons from that process became rules and tests for the next agents.
 
-<figure>
-  <img src="/essays/media/the-world-after-superintelligence/research-loop-en.svg" width="560" height="350" loading="lazy" decoding="async" alt="Start with existing knowledge, test several hypotheses in parallel, verify what worked, and share results and lessons from failures through rules and tests for later research." />
-  <figcaption><strong>Figure 1. How a discovery becomes material for the next piece of research.</strong> A conceptual diagram. The verification and sharing steps draw on <a href="https://www.anthropic.com/research/migrating-api-to-rust#verification-loops">Anthropic’s Rust migration</a>. Large-scale parallelism and transfer across fields are hypotheses in this essay.</figcaption>
+<figure class="essay-plate not-prose essay-plate--research" id="research-loop-figure" aria-labelledby="research-loop-figure-title">
+  <figcaption class="essay-plate__caption">
+    <span class="essay-plate__number">Figure 1</span>
+    <strong class="essay-plate__title" id="research-loop-figure-title">How a discovery feeds the next study</strong>
+  </figcaption>
+  <div class="essay-research-loop">
+    <svg class="essay-research-loop__lines" viewBox="0 0 400 240" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <defs><marker id="research-loop-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M1 1 L8 5 L1 9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></marker></defs>
+      <path class="essay-research-loop__edge" d="M178 46 H222" marker-end="url(#research-loop-arrow)" />
+      <path class="essay-research-loop__edge" d="M315 93 V146" marker-end="url(#research-loop-arrow)" />
+      <path class="essay-research-loop__edge" d="M222 194 H178" marker-end="url(#research-loop-arrow)" />
+      <path class="essay-research-loop__edge essay-research-loop__edge--return" d="M85 146 V93" marker-end="url(#research-loop-arrow)" />
+    </svg>
+    <ol class="essay-research-loop__nodes" role="list">
+      <li><strong>Prior knowledge</strong><span>Theory, tools, earlier results</span></li>
+      <li><strong>Parallel search</strong><span>Test multiple hypotheses</span></li>
+      <li><strong>Verification</strong><span>Check what actually worked</span></li>
+      <li><strong>Sharing</strong><span>Record results and lessons from failure</span></li>
+    </ol>
+  </div>
+  <p class="essay-plate__takeaway"><span aria-hidden="true">↶ </span>Shared rules and tests become starting material for later research.</p>
+  <p class="essay-plate__sources">A conceptual diagram. The verification and sharing steps draw on <a href="https://www.anthropic.com/research/migrating-api-to-rust#verification-loops">Anthropic’s Rust migration</a>. Large-scale parallelism and transfer across fields (dashed return) are hypotheses in this essay.</p>
 </figure>
 
 Running more agents in parallel does not always lead to better results. In [METR’s experiments](https://metr.org/blog/2026-11-20-q4-2026-capability-update/#j-swarm-experiments), five agents working together did better on a NanoGPT task than the best of five agents working independently. They got immediate scores and could combine their improvements. On some tasks where agents had to invent their own measures of progress, collaboration made things worse.
@@ -155,9 +176,39 @@ But this raises another question.
 
 How many of the things we currently regard as physical bottlenecks are actually imposed by the laws of nature, and how many are consequences of the particular technological paths we have chosen?
 
-<figure>
-  <img src="/essays/media/the-world-after-superintelligence/magnet-paths-en.svg" width="560" height="510" loading="lazy" decoding="async" alt="China’s shares of global production in 2024 were 60% for mining magnet rare earths, 91% for refining them, and 94% for sintered permanent magnets. Electric motors can generate torque with rare-earth permanent magnets or a rotor whose magnetic field is produced by an electric current." />
-  <figcaption><strong>Figure 2. Changing the design changes the resources it depends on.</strong> Each bar uses global production at that stage as its denominator (<a href="https://www.iea.org/reports/rare-earth-elements/executive-summary">IEA</a>). Renault has <a href="https://www.renaultgroup.com/en/magazine/energy-and-powertrains/all-about-electric-motors-with-no-rare-earths/">used an electrically excited motor in production cars</a>. That does not establish equivalent performance or cost in robots.</figcaption>
+<figure class="essay-plate not-prose essay-plate--motor" id="motor-paths-figure" aria-labelledby="motor-paths-figure-title">
+  <figcaption class="essay-plate__caption">
+    <span class="essay-plate__number">Figure 2</span>
+    <strong class="essay-plate__title" id="motor-paths-figure-title">Changing the design changes the resources it depends on</strong>
+  </figcaption>
+  <div class="essay-motor-paths__supply">
+    <p class="essay-motor-paths__heading">China’s share of production at each stage</p>
+    <p class="essay-plate__detail">2024 · IEA</p>
+    <ul class="essay-motor-paths__bars" role="list">
+      <li class="essay-motor-paths__bar-row">
+        <strong>Magnet rare-earth mining</strong><span class="essay-motor-paths__value">60%</span>
+        <div class="essay-motor-paths__bar" aria-hidden="true"><span style="--share: 60%"></span></div>
+      </li>
+      <li class="essay-motor-paths__bar-row">
+        <strong>Magnet rare-earth refining</strong><span class="essay-motor-paths__value">91%</span>
+        <div class="essay-motor-paths__bar" aria-hidden="true"><span style="--share: 91%"></span></div>
+      </li>
+      <li class="essay-motor-paths__bar-row">
+        <strong>Sintered permanent magnets</strong><span class="essay-motor-paths__value">94%</span>
+        <div class="essay-motor-paths__bar" aria-hidden="true"><span style="--share: 94%"></span></div>
+      </li>
+    </ul>
+    <div class="essay-motor-paths__scale" aria-hidden="true"><span>0%</span><span>World production</span><span>100%</span></div>
+  </div>
+  <div class="essay-motor-paths__compare">
+    <p class="essay-motor-paths__heading">Two ways to produce motor torque</p>
+    <dl class="essay-motor-paths__designs">
+      <div><dt>Rare-earth permanent magnets</dt><dd>Magnets create the magnetic field.</dd></div>
+      <div><dt>Electrically excited rotor</dt><dd>Current in the rotor windings creates the magnetic field.</dd></div>
+    </dl>
+    <p class="essay-plate__takeaway">These are alternative ways to generate torque, not a demonstration of equal performance or cost in robots.</p>
+  </div>
+  <p class="essay-plate__sources">2024 figures from the <a href="https://www.iea.org/reports/rare-earth-elements/executive-summary">IEA</a>; the denominator is world production at each stage. Renault <a href="https://www.renaultgroup.com/en/magazine/energy-and-powertrains/all-about-electric-motors-with-no-rare-earths/">used an electrically excited motor in production cars</a>.</p>
 </figure>
 
 Mass-producing humanoid robots requires considerable quantities of metal and sophisticated actuators. Those requirements, however, follow from the decision to build humanoid robots in the first place. They are not necessarily requirements for performing useful work in the physical world.

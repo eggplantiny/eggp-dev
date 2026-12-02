@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="627" viewBox="0 0 1200 627">
+  <defs>
+    <linearGradient id="paper" x2="0.87" y2="1"><stop stop-color="#fcf9f2"/><stop offset="1" stop-color="#efe7e1"/></linearGradient>
+    <linearGradient id="peach" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#f4caba"/><stop offset="1" stop-color="#dfa491"/></linearGradient>
+    <linearGradient id="lavender" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#ded8ed"/><stop offset="1" stop-color="#aea2c8"/></linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#d2e2e6"/><stop offset="1" stop-color="#a7c2ce"/></linearGradient>
+    <linearGradient id="sage" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#dbe4d2"/><stop offset="1" stop-color="#adbfab"/></linearGradient>
+    <radialGradient id="contact"><stop stop-color="#67656e" stop-opacity=".19"/><stop offset="1" stop-color="#67656e" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="627" fill="url(#paper)"/>
+
+  <ellipse cx="598" cy="485" rx="378" ry="45" fill="url(#contact)"/>
+  <g fill="none" stroke="#5b4946" stroke-opacity=".16">
+    <ellipse cx="477" cy="313" rx="199" ry="112" transform="rotate(-29 477 313)"/>
+    <ellipse cx="725" cy="313" rx="199" ry="112" transform="rotate(29 725 313)"/>
+  </g>
+  <ellipse cx="470" cy="300" rx="192" ry="111" transform="rotate(-29 470 300)"
+    fill="none" stroke="url(#lavender)" stroke-width="49"/>
+  <ellipse cx="729" cy="326" rx="192" ry="111" transform="rotate(29 729 326)"
+    fill="none" stroke="url(#peach)" stroke-width="49"/>
+  <clipPath id="over"><rect x="480" y="143" width="188" height="144"/></clipPath>
+  <g clip-path="url(#over)">
+    <ellipse cx="470" cy="300" rx="192" ry="111" transform="rotate(-29 470 300)"
+      fill="none" stroke="url(#lavender)" stroke-width="49"/>
+  </g>
+  <circle cx="334" cy="335" r="6" fill="#fbf7ee"/>
+  <circle cx="865" cy="365" r="6" fill="#fbf7ee"/>
+  <circle cx="600" cy="314" r="4" fill="#a89893" opacity=".58"/>
+</svg>

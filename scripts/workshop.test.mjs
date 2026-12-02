@@ -185,6 +185,10 @@ test("landing links, fragments, and preview image resolve in the built site", as
     for (const match of html.matchAll(/<a\b[^>]*href="([^"]+)"/g)) {
       const url = new URL(match[1], `https://eggp.dev${route}`);
       if (url.origin !== "https://eggp.dev") continue;
+      if (url.pathname.endsWith(".xml")) {
+        assert.ok((await stat(path.join(output, url.pathname))).isFile());
+        continue;
+      }
       const target = await readPage(url.pathname);
       if (url.hash)
         assert.ok(
@@ -316,5 +320,175 @@ test("all localized landing pages are discoverable in the sitemap", async () => 
     "/en/fiction/",
   ]) {
     assert.ok(sitemap.includes(`<loc>https://eggp.dev${route}</loc>`));
+  }
+});
+
+test("essay RSS is discoverable, locale-specific, and links to live essay routes", async () => {
+  for (const [locale, listing, html] of [
+    ["ko", "/", home],
+    ["en", "/en/", englishHome],
+  ]) {
+    const feed = `/rss/${locale}.xml`;
+    assert.ok(html.includes(`type="application/rss+xml"`));
+    assert.ok(html.includes(`href="https://eggp.dev${feed}"`));
+    assert.ok(html.includes(`href="${feed}"`));
+    const xml = await readFile(path.join(output, feed), "utf8");
+    assert.ok(xml.includes(`<language>${locale}</language>`));
+    assert.ok(xml.includes(`<link>https://eggp.dev${listing}</link>`));
+    assert.ok(
+      xml.includes(`<atom:link href="https://eggp.dev${feed}" rel="self"`),
+    );
+    const items = [...xml.matchAll(/<item>(.*?)<\/item>/g)].map(
+      (entry) => entry[1],
+    );
+    assert.ok(items.length >= 4);
+    let lastDate = Infinity;
+    for (const item of items) {
+      const itemLink = new URL(item.match(/<link>([^<]+)<\/link>/)?.[1]);
+      assert.equal(itemLink.origin, "https://eggp.dev");
+      assert.ok(itemLink.pathname.startsWith(`/essays/${locale}/`));
+      assert.ok(await readPage(itemLink.pathname));
+      const date = Date.parse(item.match(/<pubDate>([^<]+)<\/pubDate>/)?.[1]);
+      assert.ok(date <= lastDate, "newest essay comes first");
+      lastDate = date;
+    }
+  }
+});
+
+test("essay snippets exclude boilerplate and sharing loads the matching custom PNG", async () => {
+  const slugs = [
+    "compiling-a-novel",
+    "superintelligence-in-my-hands",
+    "the-world-after-superintelligence",
+    "why-the-us-struggles-to-slow-ai",
+  ];
+  for (const slug of slugs) {
+    const coverPath = `/og/essays/${slug}.png`;
+    const coverUrl = `https://eggp.dev${coverPath}`;
+    const png = await readFile(path.join(output, coverPath));
+    assert.equal(png.toString("hex", 0, 8), "89504e470d0a1a0a");
+    assert.equal(png.readUInt32BE(16), 1200);
+    assert.equal(png.readUInt32BE(20), 627);
+    for (const locale of ["ko", "en"]) {
+      const html = await readPage(`essays/${locale}/${slug}`);
+      assert.match(html, /<div[^>]*site-header__inner[^>]*data-nosnippet/);
+      assert.match(html, /<div[^>]*site-footer__inner[^>]*data-nosnippet/);
+      assert.ok(html.includes(`property="og:image" content="${coverUrl}"`));
+      assert.ok(html.includes(`name="twitter:image" content="${coverUrl}"`));
+      assert.ok(
+        html.includes('name="twitter:card" content="summary_large_image"'),
+      );
+      if (slug === "why-the-us-struggles-to-slow-ai") {
+        const description = html.match(
+          /name="description" content="([^"]+)"/,
+        )?.[1];
+        assert.ok(
+          description?.includes(
+            locale === "ko" ? "AI 투자와 부채" : "AI investment, debt",
+          ),
+        );
+      }
+    }
+  }
+});
+
+test("the bilingual policy essay has readable, named HTML figures", async () => {
+  for (const lang of ["ko", "en"]) {
+    const html = await readPage(
+      `essays/${lang}/why-the-us-struggles-to-slow-ai`,
+    );
+    for (const name of ["investment", "flywheels"]) {
+      const plate = html.match(
+        new RegExp(`<figure[^>]*essay-plate--${name}[^>]*>[\\s\\S]+?</figure>`),
+      )?.[0];
+      assert.ok(plate, `missing ${lang} ${name} plate`);
+      const label = plate.match(/aria-labelledby="([^"]+)"/)?.[1];
+      assert.ok(label && plate.includes(`id="${label}"`));
+      assert.match(plate, /<figcaption\b/);
+      assert.doesNotMatch(plate, /<img\b/);
+      if (name === "investment") {
+        for (const uri of [
+          "home.treasury.gov/news/press-releases/sb0676/",
+          "bankofengland.co.uk/financial-stability-report/2026/november-2026",
+          "bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+        ]) {
+          assert.ok(plate.includes(uri), `missing figure source: ${uri}`);
+        }
+        assert.match(plate, /30%/);
+      } else {
+        assert.match(plate, /essay-plate__loop--hypothesis/);
+        assert.match(plate, /essay-plate__alternative/);
+        assert.match(
+          plate,
+          /class="essay-plate__wheel essay-plate__wheel--tech"/,
+        );
+        assert.match(
+          plate,
+          /class="essay-plate__wheel essay-plate__wheel--policy"/,
+        );
+        assert.equal(
+          (plate.match(/marker-end="url\(#flywheel-arrow-tech\)"/g) ?? [])
+            .length,
+          3,
+        );
+        assert.match(plate, /href="#technical-flywheel"/);
+
+        assert.match(plate, lang === "ko" ? /가설/ : /hypothes[ie]s/i);
+      }
+    }
+    assert.doesNotMatch(html, /brakes-(ko|en)[^"]*\.svg/);
+  }
+});
+
+test("remaining essay visuals keep labels, data, and the original MEL evidence", async () => {
+  const original =
+    "/essays/media/superintelligence-in-my-hands/mel-dependency-graph-original.png";
+  const screenshot = await readFile(path.join(output, original));
+  assert.deepEqual(
+    screenshot,
+    await readFile("src/content/essays/ko/mel-dependency-graph.png"),
+  );
+
+  for (const lang of ["ko", "en"]) {
+    const get = (slug) => readPage(`essays/${lang}/${slug}`);
+    const policy = await get("why-the-us-struggles-to-slow-ai");
+    assert.match(policy, /<table\b/);
+    for (const id of ["brakes-figure", "plans-table", "three-clocks"]) {
+      assert.ok(policy.includes(`id="${id}"`), `missing ${id}`);
+    }
+    assert.match(policy, /scope="row"/);
+    assert.match(policy, /scope="col"/);
+    assert.match(policy, /essay-brake-track/);
+    assert.match(policy, /essay-clocks/);
+
+    for (const plan of ["A", "B", "C", "D", "S"]) {
+      assert.ok(policy.includes(`Plan ${plan}`));
+    }
+    const future = await get("the-world-after-superintelligence");
+    const research = future.match(
+      /<figure\b[^>]*id="research-loop-figure"[^>]*>[\s\S]+?<\/figure>/,
+    )?.[0];
+    assert.ok(research);
+    assert.match(research, /essay-research-loop__edge--return/);
+    assert.match(research, /migrating-api-to-rust#verification-loops/);
+    const motors = future.match(
+      /<figure\b[^>]*id="motor-paths-figure"[^>]*>[\s\S]+?<\/figure>/,
+    )?.[0];
+    assert.ok(motors);
+    for (const value of [60, 91, 94])
+      assert.match(motors, new RegExp(`>${value}%<`));
+    assert.match(motors, /www\.iea\.org\/reports\/rare-earth-elements/);
+    assert.match(motors, /renaultgroup\.com/);
+    assert.doesNotMatch(
+      future,
+      /(?:magnet-paths|research-loop)-(?:ko|en)\.svg/,
+    );
+
+    const hands = await get("superintelligence-in-my-hands");
+    assert.match(hands, /id="mel-graph-figure"/);
+    assert.ok(hands.includes(`src="${original}"`));
+    assert.ok(hands.includes(`href="${original}"`));
+    const workshop = await get("compiling-a-novel");
+    assert.doesNotMatch(workshop, /class="essay-plate/);
   }
 });

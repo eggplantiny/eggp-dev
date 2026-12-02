@@ -1,6 +1,8 @@
 export type Locale = "ko" | "en";
 export type Section = "essays" | "projects" | "fiction";
 
+export const essayFeedPaths = { ko: "/rss/ko.xml", en: "/rss/en.xml" } as const;
+
 export const sectionPaths = {
   ko: { essays: "/", projects: "/projects/", fiction: "/30months/" },
   en: { essays: "/en/", projects: "/en/projects/", fiction: "/en/fiction/" },

@@ -1,0 +1,350 @@
+/* Editorial figures share the article's paper, type and reading width. */
+.essay-plate {
+  --plate-ink: var(--text);
+  --plate-muted: var(--text-muted);
+  --plate-rule: var(--border);
+  --plate-lavender: #695587;
+  --plate-lavender-wash: #ece7f2;
+  --plate-peach: #82503e;
+  --plate-peach-wash: #f3e4db;
+  margin: clamp(2rem, 5vw, 3.25rem) 0;
+  padding-block: 1.05rem 1rem;
+  border-block: 1px solid var(--plate-rule);
+  color: var(--plate-ink);
+  font: 400 1rem / 1.55 var(--font-sans);
+  overflow-wrap: anywhere;
+}
+
+:lang(ko) .essay-plate {
+  word-break: keep-all;
+}
+
+[data-theme="dark"] .essay-plate {
+  --plate-lavender: #c7b7e3;
+  --plate-lavender-wash: #2e2837;
+  --plate-peach: #efb9a5;
+  --plate-peach-wash: #382b27;
+}
+
+.essay-plate :where(p, dl, dd, ol) {
+  margin: 0;
+}
+
+.essay-plate__caption {
+  display: grid;
+  gap: 0.15rem;
+  margin-bottom: 1.15rem;
+}
+
+.essay-plate__number {
+  color: var(--plate-muted);
+  font: 500 0.75rem / 1.4 var(--font-mono);
+}
+
+.essay-plate__title {
+  font: 600 clamp(1.35rem, 4vw, 1.65rem) / 1.2 var(--font-serif);
+}
+
+.essay-plate__share {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.essay-plate__share-label,
+.essay-plate__loop-title,
+.essay-plate__metric dt,
+.essay-plate__branches dt {
+  font-weight: 600;
+}
+
+.essay-plate__share-value {
+  display: block;
+  color: var(--plate-lavender);
+  font: 600 clamp(1.75rem, 6vw, 2.3rem) / 1.1 var(--font-serif);
+  font-variant-numeric: tabular-nums;
+}
+
+.essay-plate__bar {
+  overflow: hidden;
+  height: 0.55rem;
+  border-radius: 0.2rem;
+  background: var(--plate-lavender-wash);
+}
+
+.essay-plate__bar-fill {
+  display: block;
+  width: 30%;
+  height: 100%;
+  background: var(--plate-lavender);
+}
+
+.essay-plate__detail,
+.essay-plate__metric dd,
+.essay-plate__branches dd,
+.essay-plate__return,
+.essay-plate__sources {
+  color: var(--plate-muted);
+  font-size: 0.875rem;
+}
+
+.essay-plate__figures {
+  margin-top: 1rem;
+}
+
+.essay-plate__metric {
+  padding-block: 0.7rem;
+  border-top: 1px solid var(--plate-rule);
+}
+
+.essay-plate__metric-value {
+  display: block;
+  color: var(--plate-ink);
+  font: 600 1.4rem / 1.2 var(--font-serif);
+  font-variant-numeric: tabular-nums;
+}
+
+.essay-plate__takeaway,
+.essay-plate__sources {
+  display: block;
+  margin-top: 0.65rem;
+}
+
+.essay-plate__takeaway {
+  font-size: 0.9375rem;
+}
+
+.essay-plate__sources a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+
+/* The labels remain HTML; SVG only carries direction and topology. */
+.essay-plate__wheels {
+  display: grid;
+  gap: 1.2rem;
+}
+
+.essay-plate__loop {
+  min-width: 0;
+}
+
+.essay-plate__loop + .essay-plate__loop {
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--plate-rule);
+}
+
+.essay-plate__loop-title {
+  margin-bottom: 0.4rem;
+  color: var(--plate-lavender);
+}
+
+.essay-plate__loop--hypothesis .essay-plate__loop-title {
+  color: var(--plate-peach);
+}
+
+.essay-plate__wheel {
+  --orbit-ink: var(--plate-lavender);
+  --orbit-wash: var(--plate-lavender-wash);
+  position: relative;
+  width: min(100%, 24rem);
+  height: 226px;
+  margin-inline: auto;
+}
+
+.essay-plate__wheel--policy {
+  --orbit-ink: var(--plate-peach);
+  --orbit-wash: var(--plate-peach-wash);
+}
+
+.essay-plate__wheel-lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  color: var(--orbit-ink);
+  pointer-events: none;
+}
+
+.essay-plate__wheel-edge {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.essay-plate__wheel--policy .essay-plate__wheel-edge {
+  stroke-dasharray: 4 4;
+}
+
+.essay-plate__wheel-hub {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  translate: -50% -50%;
+  padding: 0.18rem 0.5rem;
+  border-radius: 99px;
+  background: var(--orbit-wash);
+  color: var(--orbit-ink);
+  font: 500 0.75rem / 1.4 var(--font-mono);
+  white-space: nowrap;
+}
+
+.essay-plate__steps {
+  padding: 0;
+  list-style: none;
+}
+
+.essay-plate__step {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  min-height: 3rem;
+  width: 41%;
+  padding: 0.35rem 0.35rem;
+  translate: -50% -50%;
+  border: 1px solid var(--plate-rule);
+  border-radius: 0.4rem;
+  background: var(--orbit-wash);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.essay-plate__step:nth-child(1) {
+  top: 16.8%;
+  left: 50%;
+}
+
+.essay-plate__step:nth-child(2) {
+  top: 66.8%;
+  left: 75%;
+}
+
+.essay-plate__step:nth-child(3) {
+  top: 66.8%;
+  left: 25%;
+}
+
+.essay-plate__branch-label {
+  margin-bottom: 0.35rem;
+  color: var(--plate-peach);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.essay-plate__feedback {
+  display: block;
+  width: fit-content;
+  margin-bottom: 0.35rem;
+  color: var(--plate-peach);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+
+@media (min-width: 46rem) {
+  .essay-plate__wheels {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .essay-plate__loop + .essay-plate__loop {
+    padding-top: 0;
+    padding-inline-start: 1rem;
+    border-top: 0;
+    border-inline-start: 1px solid var(--plate-rule);
+  }
+}
+
+.essay-plate__return {
+  margin-top: 0.5rem;
+  padding-top: 0.35rem;
+  border-top: 1px solid var(--plate-lavender);
+}
+
+.essay-plate__loop--hypothesis .essay-plate__return {
+  border-top: 1px dashed var(--plate-peach);
+}
+
+.essay-plate__branches {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem 1rem;
+  margin-top: 0.65rem;
+}
+
+.essay-plate__alternative {
+  margin-top: 0.75rem;
+  padding-inline-start: 0.65rem;
+  border-inline-start: 2px dashed var(--plate-peach);
+  font-size: 0.875rem;
+}
+
+@media (max-width: 26rem) {
+  .essay-plate__branches {
+    grid-template-columns: 1fr;
+  }
+}
+
+.essay-plate__section-title {
+  margin-top: 1.15rem;
+  font-weight: 600;
+}
+
+.essay-plate__section-title + .essay-plate__figures {
+  margin-top: 0.35rem;
+}
+
+.essay-plate__badge {
+  display: inline-block;
+  margin-inline-start: 0.3em;
+  padding-inline: 0.35em;
+  border: 1px solid currentColor;
+  border-radius: 0.2rem;
+  font-size: 0.75rem;
+  vertical-align: 0.075em;
+}
+
+.essay-plate--flywheels > .essay-plate__takeaway {
+  margin-top: 0.85rem;
+  padding-top: 0.55rem;
+  border-top: 1px dashed var(--plate-peach);
+}
+
+.essay-plate__graph-key {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.55rem;
+  margin-bottom: 0.7rem;
+  color: var(--plate-muted);
+  font-size: 0.875rem;
+}
+
+.essay-plate__graph-key code {
+  padding: 0.2rem 0.35rem;
+  border-radius: 0.25rem;
+  background: var(--plate-lavender-wash);
+  color: var(--plate-lavender);
+  font: 500 0.82rem / 1.5 var(--font-mono);
+}
+
+/* Frame the graph, not the application chrome. The full original is linked. */
+.essay-plate__screenshot-crop {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1330 / 680;
+  border-radius: 0.35rem;
+  background: #151122;
+}
+
+.essay-plate__screenshot-crop img {
+  position: absolute;
+  inset: -53.676% auto auto -30.075%;
+  width: 157.895%;
+  max-width: none;
+  height: auto;
+  border-radius: 0;
+}

@@ -1,7 +1,12 @@
 ---
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { copy, sectionAlternates, type Locale } from "../lib/i18n";
+import {
+  copy,
+  essayFeedPaths,
+  sectionAlternates,
+  type Locale,
+} from "../lib/i18n";
 import "../styles/workshop.css";
 
 interface Props {
@@ -43,6 +48,13 @@ const formatted = new Intl.DateTimeFormat(lang === "ko" ? "ko-KR" : "en-US", {
       <header class="collection-intro">
         <h1 id="essays-heading" lang="en">Essays</h1>
         <p>{t.intro}</p>
+        <a
+          class="essay-rss-link"
+          href={essayFeedPaths[lang]}
+          aria-label={lang === "ko"
+            ? "한국어 에세이 RSS"
+            : "English essays RSS"}>RSS</a
+        >
       </header>
 
       <ul class="writing-list">
@@ -100,3 +112,13 @@ const formatted = new Intl.DateTimeFormat(lang === "ko" ? "ko-KR" : "en-US", {
     </section>
   </main>
 </BaseLayout>
+
+<style>
+  .essay-rss-link {
+    color: var(--text-muted);
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+</style>

@@ -7,7 +7,8 @@ seoTitle: "Superintelligence in My Hands: AI, Expertise, and Human Judgment"
 seoDescription: "A frontend developer reflects on using AI to build a DSL compiler, write a paper, and confront the human judgment AI still cannot compress."
 tags: ["AI", "expertise", "LLM", "software engineering", "research"]
 keywords: ["AI essay", "human judgment", "expertise", "DSL compiler", "LLM", "research"]
-ogImageAlt: "Superintelligence in My Hands essay cover image"
+ogImage: "/og/essays/superintelligence-in-my-hands.png"
+ogImageAlt: "A peach crescent cradles a small lavender sphere above a pale blue field"
 draft: false
 ---
 
@@ -92,7 +93,20 @@ domain Score {
 
 `state` holds mutable values, `computed` are values derived automatically from state, and `action` is the only pathway to mutate state. When compiled, the runtime automatically generates a dependency graph like this:
 
-![MEL dependency graph — a DAG of 7 nodes and 8 edges. Actions (orange) mutate states (blue), and states feed computed values (purple).](./mel-dependency-graph.png)
+<figure class="essay-plate not-prose essay-plate--screenshot" id="mel-graph-figure" aria-labelledby="mel-graph-title">
+  <figcaption class="essay-plate__caption">
+    <span class="essay-plate__number">Figure 1</span>
+    <strong class="essay-plate__title" id="mel-graph-title">The MEL dependency graph</strong>
+  </figcaption>
+  <div class="essay-plate__graph-key" role="group" aria-label="From actions through state to computed values">
+    <code>action</code><span aria-hidden="true">→</span><code>state</code><span aria-hidden="true">→</span><code>computed</code>
+  </div>
+  <div class="essay-plate__screenshot-crop">
+    <img src="/essays/media/superintelligence-in-my-hands/mel-dependency-graph-original.png" width="2100" height="1320" loading="lazy" decoding="async" alt="Each scoring action changes its team’s score. Both scores feed three computed values: the total, whether the home team is leading, and whether the game is tied.">
+  </div>
+  <p class="essay-plate__takeaway">The actual MEL runtime view. This acyclic graph has seven nodes and eight edges. The crop keeps the dependencies in view and leaves out the interface controls.</p>
+  <p class="essay-plate__sources"><a href="/essays/media/superintelligence-in-my-hands/mel-dependency-graph-original.png">Open the full-size original <span aria-hidden="true">↗</span></a></p>
+</figure>
 
 Because this graph is acyclic, the outcome of any action is fully predictable before execution. An AI agent can read this graph and know — by computation, not inference — that calling `homeScore()` will increment `total` and set `isDraw` to `false`.
 

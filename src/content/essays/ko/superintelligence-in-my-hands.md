@@ -7,7 +7,8 @@ seoTitle: "내 손 안에 초지능: AI가 전문성을 압축할 때 인간에�
 seoDescription: "프론트엔드 개발자가 AI로 DSL 컴파일러와 논문 작업을 밀어붙이며, 전문성의 80%와 끝내 인간에게 남는 20%를 돌아보는 에세이."
 tags: ["AI", "전문성", "LLM", "소프트웨어 엔지니어링", "연구"]
 keywords: ["AI 에세이", "전문성", "인간 판단", "DSL 컴파일러", "LLM", "연구"]
-ogImageAlt: "내 손 안에 초지능 에세이 대표 이미지"
+ogImage: "/og/essays/superintelligence-in-my-hands.png"
+ogImageAlt: "옅은 푸른색 바탕 위에서 복숭아색 초승달이 작은 라벤더색 구를 받친 그림"
 draft: false
 ---
 
@@ -90,7 +91,20 @@ domain Score {
 
 `state`는 변할 수 있는 값, `computed`는 상태에서 자동으로 파생되는 값, `action`은 상태를 변경하는 유일한 경로다. 이것이 컴파일되면, 런타임은 아래와 같은 의존성 그래프를 자동으로 생성한다.
 
-![MEL 의존성 그래프 — 7개 노드와 8개 엣지로 이루어진 DAG. action(주황)이 state(파란)를 mutate하고, state가 computed(보라)를 feed한다.](./mel-dependency-graph.png)
+<figure class="essay-plate not-prose essay-plate--screenshot" id="mel-graph-figure" aria-labelledby="mel-graph-title">
+  <figcaption class="essay-plate__caption">
+    <span class="essay-plate__number">그림 1</span>
+    <strong class="essay-plate__title" id="mel-graph-title">MEL 의존성 그래프</strong>
+  </figcaption>
+  <div class="essay-plate__graph-key" role="group" aria-label="액션에서 상태를 거쳐 파생 값으로">
+    <code>action</code><span aria-hidden="true">→</span><code>state</code><span aria-hidden="true">→</span><code>computed</code>
+  </div>
+  <div class="essay-plate__screenshot-crop">
+    <img src="/essays/media/superintelligence-in-my-hands/mel-dependency-graph-original.png" width="2100" height="1320" loading="lazy" decoding="async" alt="득점 예제의 의존성 그래프. 홈·원정 득점 액션이 각각 홈·원정 점수를 바꾸고, 두 점수는 모두 총점·홈팀 리드 여부·무승부 여부에 연결된다.">
+  </div>
+  <p class="essay-plate__takeaway">MEL 런타임의 실제 화면. 7개 노드와 8개 연결로 이루어진 비순환 그래프다. 상단 조작부를 덜어내고 연결 관계만 보여준다.</p>
+  <p class="essay-plate__sources"><a href="/essays/media/superintelligence-in-my-hands/mel-dependency-graph-original.png">원본 화면 크게 보기 <span aria-hidden="true">↗</span></a></p>
+</figure>
 
 이 그래프가 비순환(acyclic)이기 때문에 어떤 action을 실행해도 시스템이 어떤 상태에 도달하는지 사전에 완전히 예측할 수 있다. AI 에이전트는 이 그래프를 읽고, "homeScore()를 실행하면 total이 올라가고 isDraw가 false가 된다"는 것을 추론이 아닌 계산으로 알 수 있다.
 

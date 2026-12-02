@@ -7,7 +7,8 @@ seoTitle: "소설을 컴파일하다: AI와 함께 쓰는 아카이브 소설 �
 seoDescription: "소설 연재에 컴파일러, 검증기, 릴리스 락을 도입한 실험. AI 협업 창작에서 기계가 잡는 것과 사람이 잡아야 하는 것을 가른 기록."
 tags: ["AI", "창작", "소설", "LLM", "컴파일러", "연재"]
 keywords: ["AI 소설", "AI 창작", "LLM 글쓰기", "제약 기반 창작", "아카이브 소설", "30개월"]
-ogImageAlt: "소설을 컴파일하다 에세이 대표 이미지"
+ogImage: "/og/essays/compiling-a-novel.png"
+ogImageAlt: "크림색, 복숭아색, 푸른색 종잇장이 계단처럼 정렬된 아카이브"
 draft: false
 ---
 

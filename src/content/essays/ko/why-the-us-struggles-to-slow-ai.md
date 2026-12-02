@@ -2,8 +2,11 @@
 title: "미국은 왜 AI 개발을 늦추기 어려운가"
 subtitle: "미·중 패권 경쟁 너머의 정치경제적 가속 압력"
 date: 2026-12-02
+seoDescription: "미·중 경쟁이 완화돼도 미국은 왜 AI 개발을 늦추기 어려울까? AI 투자와 부채, 대선 일정이 감속을 어렵게 만드는 경로를 살펴본다."
 description: "미·중 패권 경쟁 너머의 정치경제적 가속 압력"
 tags: ["AI", "AI 거버넌스", "정치경제", "제조업"]
+ogImage: "/og/essays/why-the-us-struggles-to-slow-ai.png"
+ogImageAlt: "따뜻한 종이 바탕에서 라벤더색과 복숭아색 고리 두 개가 겹쳐진 그림"
 draft: false
 ---
 
@@ -35,13 +38,23 @@ AI 2027과 AI 2040을 함께 읽다 보면 현재의 상황에 대해 묘한 기
 
 AI 2040은 지능 폭발을 앞둔 인류가 선택할 수 있는 몇 가지 전략을 제시한다.[2](#ref-2)
 
-| 전략 | 주요 내용 |
-| --- | --- |
-| Plan A | 국제적으로 검증 가능한 협정을 통해 AI 개발을 감속한다. |
-| Plan B | 경쟁국의 AI 개발을 적극적으로 방해하고, 확보한 기술적 우위를 안전성 연구에 활용한다. |
-| Plan C | 경쟁에서 패배하지 않는 범위 내에서 개발을 감속하고 안전성에 자원을 투입한다. |
-| Plan D | 충분한 감속 없이 프론티어 경쟁과 지능 폭발을 지속한다. |
-| Plan S | 충분한 안전성이 확보될 때까지 프론티어 역량 개발을 중단한다. |
+<figure class="essay-plate not-prose essay-plate--plans" id="plans-table" aria-labelledby="plans-table-title">
+  <figcaption class="essay-plate__caption">
+    <span class="essay-plate__number">전략 비교</span>
+    <strong class="essay-plate__title" id="plans-table-title">AI 2040의 다섯 가지 전략</strong>
+  </figcaption>
+  <table class="essay-plans__table" aria-labelledby="plans-table-title">
+    <thead><tr><th scope="col">전략</th><th scope="col">주요 내용</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><span class="essay-plans__name">Plan A</span></th><td>국제적으로 검증 가능한 협정을 통해 AI 개발을 감속한다.</td></tr>
+      <tr><th scope="row"><span class="essay-plans__name">Plan B</span></th><td>경쟁국의 AI 개발을 적극적으로 방해하고, 확보한 기술적 우위를 안전성 연구에 활용한다.</td></tr>
+      <tr><th scope="row"><span class="essay-plans__name">Plan C</span></th><td>경쟁에서 패배하지 않는 범위 내에서 개발을 감속하고 안전성에 자원을 투입한다.</td></tr>
+      <tr><th scope="row"><span class="essay-plans__name">Plan D</span></th><td>충분한 감속 없이 프론티어 경쟁과 지능 폭발을 지속한다.</td></tr>
+      <tr><th scope="row"><span class="essay-plans__name">Plan S</span></th><td>충분한 안전성이 확보될 때까지 프론티어 역량 개발을 중단한다.</td></tr>
+    </tbody>
+  </table>
+  <p class="essay-plate__sources">출처: <a href="https://ai-2040.com/print/scenario?altplans=1">AI 2040</a>.</p>
+</figure>
 
 이러한 경로들을 구분하는 중요한 기준은 각 주체가 안전성을 얼마나 강조하느냐가 아니다.
 
@@ -145,11 +158,49 @@ OpenAI 역시 자신들이 제안한 측정 방식이 경쟁적으로 유리하�
 
 안전성 확보를 위해 실제로 어느 정도의 비용을 감수할 수 있는지, 경쟁사가 같은 행동을 하지 않더라도 그 결정을 유지할 수 있는지, 그리고 자신들의 행동을 외부에서 검증할 수 있도록 허용하는지가 중요하다.
 
-<figure>
-
-![Anthropic은 차세대 사전학습을 연기했고 새 모델의 역량 연구 투입 유예 실험을 발표했다. OpenAI는 학습·평가 중단을 보고했고 공통 역량 한계를 제안했다.](../../../assets/essays/why-the-us-struggles-to-slow-ai/brakes-ko.svg)
-
-<figcaption><strong>그림 1.</strong> 두 회사는 개발 과정의 여러 지점에서 제동을 걸었다. 발표된 조치나 실험과 공통 기준 제안을 구분했다. <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">Anthropic</a>도 안전·보안 기준에 따른 학습·배포 제한을 제안했다. <a href="https://openai.com/index/people-must-remain-in-control-of-the-future/">OpenAI 발표</a>도 참고했다.</figcaption>
+<figure class="essay-plate not-prose essay-plate--brakes" id="brakes-figure" aria-labelledby="brakes-figure-title">
+  <figcaption class="essay-plate__caption">
+    <span class="essay-plate__number">그림 1</span>
+    <strong class="essay-plate__title" id="brakes-figure-title">어디에 브레이크를 거는가</strong>
+  </figcaption>
+  <ol class="essay-brake-track" role="list">
+    <li class="essay-brake-track__stage">
+      <span class="essay-brake-track__index" aria-hidden="true">01</span>
+      <p class="essay-brake-track__name">학습·평가</p>
+      <ul class="essay-brake-track__actions" role="list">
+        <li class="essay-brake-track__action">
+          <div class="essay-brake-track__action-label"><strong>Anthropic</strong><span class="essay-brake-track__badge essay-brake-track__badge--announced">발표 조치</span></div>
+          <p>차세대 모델의 사전학습 한 건을 6주 이상 연기. 소규모 내부 연구개발은 계속.</p>
+        </li>
+        <li class="essay-brake-track__action">
+          <div class="essay-brake-track__action-label"><strong>OpenAI</strong><span class="essay-brake-track__badge essay-brake-track__badge--announced">시행 보고</span></div>
+          <p>9월에 가장 강력한 모델의 학습·평가를 일시 중단했다고 보고.</p>
+        </li>
+      </ul>
+    </li>
+    <li class="essay-brake-track__stage">
+      <span class="essay-brake-track__index" aria-hidden="true">02</span>
+      <p class="essay-brake-track__name">역량 연구에 투입</p>
+      <ul class="essay-brake-track__actions" role="list">
+        <li class="essay-brake-track__action">
+          <div class="essay-brake-track__action-label"><strong>Anthropic</strong><span class="essay-brake-track__badge essay-brake-track__badge--trial">실험</span></div>
+          <p>새 프론티어 모델을 후속 모델의 역량 연구에 쓰기 전 14일 유예.</p>
+        </li>
+      </ul>
+    </li>
+    <li class="essay-brake-track__stage">
+      <span class="essay-brake-track__index" aria-hidden="true">03</span>
+      <p class="essay-brake-track__name">다음 역량 단계로 이동</p>
+      <ul class="essay-brake-track__actions" role="list">
+        <li class="essay-brake-track__action">
+          <div class="essay-brake-track__action-label"><strong>OpenAI</strong><span class="essay-brake-track__badge essay-brake-track__badge--proposal">제안</span></div>
+          <p>공통 역량 상한을 두고 다음 단계로 넘어가기 전에 안전성을 입증.</p>
+        </li>
+      </ul>
+    </li>
+  </ol>
+  <p class="essay-plate__takeaway">각 단계의 조치는 효과의 크기를 비교한 것이 아니다. 시행을 보고한 조치, 실험, 공통 기준 제안은 서로 구분된다.</p>
+  <p class="essay-plate__sources">출처: <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">Anthropic</a>, <a href="https://openai.com/index/people-must-remain-in-control-of-the-future/">OpenAI</a>. Anthropic도 안전·보안 기준에 따른 학습·배포 제한을 제안했다.</p>
 </figure>
 
 ## 개별 기업의 선택과 전체 시스템의 선택
@@ -196,11 +247,30 @@ OpenAI 역시 자신들이 제안한 측정 방식이 경쟁적으로 유리하�
 
 재무부의 11월 2일 추산에 따르면 2026년 1~3분기 미국 GDP 성장분의 약 30%가 대형 언어모델 등장 전 추세를 웃돈 소프트웨어·컴퓨터 및 하드웨어·데이터센터 투자에서 발생했다. 동시에 이러한 투자가 자본에 대한 수요를 증가시키고 금리를 높여 연방정부의 부채 부담을 악화시킬 가능성도 언급하고 있다.[9](#ref-9)
 
-<figure>
-
-![미 재무부 추산으로 2026년 1~3분기 미국 GDP 증가분 중 약 30%는 대형 언어모델 이전 추세를 웃돈 관련 투자에서 나왔다. 영란은행은 2026년 하이퍼스케일러 채권 발행 3,050억 달러 초과, 잠재 금융 익스포저 4조 달러를 조금 넘는 수준으로 제시했다.](../../../assets/essays/why-the-us-struggles-to-slow-ai/investment-ko.svg)
-
-<figcaption><strong>그림 2.</strong> 투자가 성장에 기여한 정도와 금융계약의 규모. 약 30%는 11월 2일자 추산이며, GDP 전체나 실현된 AI 생산성의 비중이 아니다. <a href="https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026">11월 25일 BEA의 GDP 개정 발표</a>에는 이 기여율의 새 추산이 실리지 않았다. 연간 채권 발행 전망치와 잠재 익스포저는 범위가 달라 합산할 수 없다. <a href="https://home.treasury.gov/news/press-releases/sb0676/">미 재무부</a>, <a href="https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026">영란은행</a>.</figcaption>
+<figure class="essay-plate not-prose essay-plate--investment" id="investment-figure" aria-labelledby="investment-figure-title">
+  <figcaption class="essay-plate__caption">
+    <span class="essay-plate__number">그림 2</span>
+    <strong class="essay-plate__title" id="investment-figure-title">미래의 생산성에 걸린 돈</strong>
+  </figcaption>
+  <div class="essay-plate__share">
+    <p class="essay-plate__share-label">2026년 1~3분기 미국 GDP 증가분</p>
+    <strong class="essay-plate__share-value">약 30%</strong>
+    <div class="essay-plate__bar" aria-hidden="true"><span class="essay-plate__bar-fill"></span></div>
+    <p class="essay-plate__detail">대형 언어모델 등장 전 추세를 웃돈 소프트웨어·컴퓨터 및 하드웨어·데이터센터 투자의 기여율.</p>
+  </div>
+  <p class="essay-plate__section-title">하이퍼스케일러 금융 규모</p>
+  <dl class="essay-plate__figures">
+    <div class="essay-plate__metric">
+      <dt><span class="essay-plate__metric-label">2026년 채권 발행 전망</span> <strong class="essay-plate__metric-value">3,050억 달러 초과</strong></dt>
+      <dd>한 해에 새로 발행할 채권의 규모</dd>
+    </div>
+    <div class="essay-plate__metric">
+      <dt><span class="essay-plate__metric-label">잠재 금융 익스포저 추정</span> <strong class="essay-plate__metric-value">4조 달러 초과</strong></dt>
+      <dd>부채와 부외 계약상 의무를 포함한 잠재 규모</dd>
+    </div>
+  </dl>
+  <p class="essay-plate__takeaway">약 30%는 GDP 전체나 실현된 AI 생산성의 비중이 아니다. 채권 발행액과 잠재 익스포저도 정의가 달라 합산할 수 없다.</p>
+  <p class="essay-plate__sources">출처: <a href="https://home.treasury.gov/news/press-releases/sb0676/">미 재무부</a>(<time datetime="2026-11-02">2026년 11월 2일</time>), <a href="https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026">영란은행</a>(<time datetime="2026-11">2026년 11월</time>). <a href="https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026">11월 25일 BEA의 GDP 개정 발표</a>에는 기여율의 새 추산이 실리지 않았다.</p>
 </figure>
 
 아직 AI가 만들어낸 생산성의 증가보다 미래의 생산성 증가를 기대하며 집행하는 투자 자체가 경제성장에 상당 부분 기여하고 있는 것이다.
@@ -273,11 +343,27 @@ OpenAI 역시 자신들이 제안한 측정 방식이 경쟁적으로 유리하�
 
 초지능의 등장은 그 자체로 경제적 성과를 보장하지는 않는다. 그러나 기존의 경제성장 전망을 근본적으로 재검토하게 만드는 계기는 될 수 있다.
 
-> **세 개의 시계**
->
-> - **정치적으로 보여줄 성과:** 2028년 초는 내가 생각하는 시점이다. 투자에 근거가 있었다는 신호를 보여주는 데 반드시 경제 전체의 변화가 필요한 것은 아니다.
-> - **실물경제의 성과:** 공장이 실제로 가동되고, 생산량과 단위당 원가가 달라지는 시점이다.
-> - **재정의 성과:** 세수, 지출, 이자비용까지 반영해 적자나 부채 경로가 바뀌는 시점이다.
+<figure class="essay-plate not-prose essay-plate--clocks" id="three-clocks" aria-labelledby="three-clocks-title">
+  <figcaption class="essay-plate__caption">
+    <span class="essay-plate__number">필자의 구분</span>
+    <strong class="essay-plate__title" id="three-clocks-title">세 개의 시계</strong>
+  </figcaption>
+  <dl class="essay-clocks">
+    <div class="essay-clock">
+      <dt><svg class="essay-clock__face" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="15.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M20 10v1.5m0 17v1.5M10 20h1.5m17 0H30M20 14v6l4 3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="20" cy="20" r="1.25" fill="currentColor"/></svg><span>정치적으로 보여줄 성과</span></dt>
+      <dd>2028년 초는 내가 생각하는 시점이다. 투자에 근거가 있었다는 신호를 보여주는 데 반드시 경제 전체의 변화가 필요한 것은 아니다.</dd>
+    </div>
+    <div class="essay-clock">
+      <dt><svg class="essay-clock__face" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="15.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M20 10v1.5m0 17v1.5M10 20h1.5m17 0H30M20 14v6l4 3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="20" cy="20" r="1.25" fill="currentColor"/></svg><span>실물경제의 성과</span></dt>
+      <dd>공장이 실제로 가동되고, 생산량과 단위당 원가가 달라지는 시점이다.</dd>
+    </div>
+    <div class="essay-clock">
+      <dt><svg class="essay-clock__face" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="15.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M20 10v1.5m0 17v1.5M10 20h1.5m17 0H30M20 14v6l4 3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="20" cy="20" r="1.25" fill="currentColor"/></svg><span>재정의 성과</span></dt>
+      <dd>세수, 지출, 이자비용까지 반영해 적자나 부채 경로가 바뀌는 시점이다.</dd>
+    </div>
+  </dl>
+  <p class="essay-plate__sources">서로 다른 성과의 기준이다. 같은 일정에 놓인 세 단계라는 뜻은 아니다.</p>
+</figure>
 
 그렇다면 현 행정부에는 이러한 기술적 전환이 다음 행정부에서 일어나는 것보다 자신들의 경제정책을 평가받기 이전에 일어나는 것이 유리하다고 판단할 유인이 존재할 수 있다.
 
@@ -319,11 +405,56 @@ AI 2040에서는 별도의 정책 개입이 없을 경우 본격적인 지능 �
 
 ## 지능 폭발을 가속하는 또 하나의 플라이휠
 
-<figure>
-
-![기술 루프에서는 더 강한 AI가 연구를 가속한다. 정치경제 쪽에서는 투자와 정치적 약속이 성과 압력을 만들고 금융기관과 행정부가 다르게 반응할 수 있다. 행정부의 가속 유인은 가설이며, 기존 AI 보급과 프론티어 감속을 병행할 수도 있다.](../../../assets/essays/why-the-us-struggles-to-slow-ai/flywheels-ko.svg)
-
-<figcaption><strong>그림 3.</strong> 두 플라이휠의 관계를 그린 필자의 개념도. 점선은 관측된 인과효과가 아니라 이 글이 제안하는 가설이다.</figcaption>
+<figure class="essay-plate not-prose essay-plate--flywheels" id="flywheels-figure" aria-labelledby="flywheels-figure-title">
+  <figcaption class="essay-plate__caption">
+    <span class="essay-plate__number">그림 3</span>
+    <strong class="essay-plate__title" id="flywheels-figure-title">두 개의 플라이휠</strong>
+  </figcaption>
+  <div class="essay-plate__wheels">
+    <div class="essay-plate__loop" id="technical-flywheel">
+      <p class="essay-plate__loop-title">기술 루프</p>
+      <div class="essay-plate__wheel essay-plate__wheel--tech">
+        <svg class="essay-plate__wheel-lines" viewBox="0 0 360 226" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <defs><marker id="flywheel-arrow-tech" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M1 1 L8 5 L1 9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></marker></defs>
+          <path class="essay-plate__wheel-edge" d="M252 43 C293 59 307 88 299 113" marker-end="url(#flywheel-arrow-tech)" />
+          <path class="essay-plate__wheel-edge" d="M262 183 C221 229 139 229 98 184" marker-end="url(#flywheel-arrow-tech)" />
+          <path class="essay-plate__wheel-edge" d="M60 113 C51 88 66 61 101 46" marker-end="url(#flywheel-arrow-tech)" />
+        </svg>
+        <span class="essay-plate__wheel-hub" aria-hidden="true">반복</span>
+        <ol class="essay-plate__steps" role="list">
+          <li class="essay-plate__step">더 강한 AI</li>
+          <li class="essay-plate__step">AI 연구 가속</li>
+          <li class="essay-plate__step">다음 세대 AI 개선</li>
+        </ol>
+      </div>
+      <p class="essay-plate__return">개선된 AI가 다음 연구를 다시 가속한다.</p>
+    </div>
+    <div class="essay-plate__loop essay-plate__loop--hypothesis">
+      <p class="essay-plate__loop-title">정치경제 루프 <span class="essay-plate__badge">가설</span></p>
+      <div class="essay-plate__wheel essay-plate__wheel--policy">
+        <svg class="essay-plate__wheel-lines" viewBox="0 0 360 226" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <defs><marker id="flywheel-arrow-policy" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M1 1 L8 5 L1 9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></marker></defs>
+          <path class="essay-plate__wheel-edge" d="M252 43 C293 59 307 88 299 113" marker-end="url(#flywheel-arrow-policy)" />
+          <path class="essay-plate__wheel-edge" d="M262 183 C221 229 139 229 98 184" marker-end="url(#flywheel-arrow-policy)" />
+          <path class="essay-plate__wheel-edge essay-plate__wheel-branch" d="M88 185 V216" marker-end="url(#flywheel-arrow-policy)" />
+        </svg>
+        <span class="essay-plate__wheel-hub" aria-hidden="true">가설적 경로</span>
+        <ol class="essay-plate__steps" role="list">
+          <li class="essay-plate__step">미래 생산성에 대한 기대</li>
+          <li class="essay-plate__step">투자·장기 계약·정치적 약속</li>
+          <li class="essay-plate__step">성과를 보여줘야 하는 압력</li>
+        </ol>
+      </div>
+      <p class="essay-plate__branch-label">성과 압력에서 갈라지는 두 반응</p>
+      <dl class="essay-plate__branches">
+        <div><dt>금융기관</dt><dd>추가 대출에 신중해질 수 있다.</dd></div>
+        <div><dt>행정부</dt><dd>성과를 앞당기려 AI 연구를 가속할 유인이 커질 수 있다.</dd></div>
+      </dl>
+      <p class="essay-plate__alternative"><strong>다른 경로:</strong> 기존 AI의 보급은 늘리되 더 강한 모델의 개발은 늦춘다.</p>
+    </div>
+  </div>
+  <p class="essay-plate__takeaway"><a class="essay-plate__feedback" href="#technical-flywheel"><span aria-hidden="true">↶</span> 기술 루프로 되먹임</a> 투자에서 생긴 성과 압력이 기술적 연구 루프를 더 빠르게 돌릴 수 있다는 것이 이 글의 가설이다.</p>
+  <p class="essay-plate__sources">필자의 개념도. 점선은 측정된 인과효과가 아니라 가설적 경로를 나타낸다.</p>
 </figure>
 
 나는 이전부터 AI의 발전에서 가장 중요하게 생각하는 것이 지능이 지능을 생산하는 피드백 루프라고 이야기해왔다.

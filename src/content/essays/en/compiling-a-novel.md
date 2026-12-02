@@ -7,7 +7,8 @@ seoTitle: "Compiling a Novel: An Experiment in AI-Assisted Archive Fiction"
 seoDescription: "What happened when a serialized novel got a compiler, validators, and release locks — and where AI-assisted fiction still comes down to human judgment."
 tags: ["AI", "writing", "fiction", "LLM", "compilers", "serialization"]
 keywords: ["AI fiction", "AI-assisted writing", "LLM writing", "constraint-based creation", "archive novel", "30 Months"]
-ogImageAlt: "Compiling a Novel essay cover image"
+ogImage: "/og/essays/compiling-a-novel.png"
+ogImageAlt: "Layers of cream, peach, and blue paper line up into a staggered archive"
 draft: false
 ---
 

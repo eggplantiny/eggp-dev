@@ -2,8 +2,11 @@
 title: "Why America May Find It Difficult to Slow Down AI Development"
 subtitle: "The Political Economy of AI Acceleration Beyond US–China Rivalry"
 date: 2026-12-02
+seoDescription: "Why might the U.S. keep accelerating AI even if rivalry with China eases? AI investment, debt, and the electoral clock may make slowing down harder."
 description: "The Political Economy of AI Acceleration Beyond US–China Rivalry"
 tags: ["AI", "AI Governance", "Political Economy", "Manufacturing"]
+ogImage: "/og/essays/why-the-us-struggles-to-slow-ai.png"
+ogImageAlt: "Two overlapping pastel loops, one lavender and one peach, on a warm paper background"
 draft: false
 ---
 
@@ -35,13 +38,23 @@ I recognize something of spring and early summer in [AI 2027](https://ai-2027.co
 
 AI 2040 presents several strategies that humanity might pursue in the years leading up to an intelligence explosion.[2](#ref-2)
 
-| Strategy | Core approach |
-| --- | --- |
-| Plan A | Slow AI development through an internationally verifiable agreement. |
-| Plan B | Actively impede competitors' AI development and use the resulting technological lead to invest in safety. |
-| Plan C | Slow development and allocate resources to safety without losing the technological race. |
-| Plan D | Continue frontier competition and allow an intelligence explosion to unfold without sufficient restraint. |
-| Plan S | Shut down frontier capabilities development until adequate safety can be established. |
+<figure class="essay-plate not-prose essay-plate--plans" id="plans-table" aria-labelledby="plans-table-title">
+  <figcaption class="essay-plate__caption">
+    <span class="essay-plate__number">Policy comparison</span>
+    <strong class="essay-plate__title" id="plans-table-title">Five paths in AI 2040</strong>
+  </figcaption>
+  <table class="essay-plans__table" aria-labelledby="plans-table-title">
+    <thead><tr><th scope="col">Strategy</th><th scope="col">Core approach</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><span class="essay-plans__name">Plan A</span></th><td>Slow AI development through an internationally verifiable agreement.</td></tr>
+      <tr><th scope="row"><span class="essay-plans__name">Plan B</span></th><td>Actively impede competitors&#x27; AI development and use the resulting technological lead to invest in safety.</td></tr>
+      <tr><th scope="row"><span class="essay-plans__name">Plan C</span></th><td>Slow development and allocate resources to safety without losing the technological race.</td></tr>
+      <tr><th scope="row"><span class="essay-plans__name">Plan D</span></th><td>Continue frontier competition and allow an intelligence explosion to unfold without sufficient restraint.</td></tr>
+      <tr><th scope="row"><span class="essay-plans__name">Plan S</span></th><td>Shut down frontier capabilities development until adequate safety can be established.</td></tr>
+    </tbody>
+  </table>
+  <p class="essay-plate__sources">Source: <a href="https://ai-2040.com/print/scenario?altplans=1">AI 2040</a>.</p>
+</figure>
 
 The important distinction between these strategies is not how strongly their proponents emphasize safety.
 
@@ -149,11 +162,49 @@ Ultimately, I am less interested in determining which company has more virtuous 
 
 What matters is how much competitive advantage each organization is willing to sacrifice for safety, whether it can maintain that commitment when its competitors do not reciprocate, and whether it permits independent verification of its actions.
 
-<figure>
-
-![Anthropic reported delaying one pretraining run and announced an experimental waiting period for capabilities research. OpenAI reported a pause and proposed a shared capability ceiling.](../../../assets/essays/why-the-us-struggles-to-slow-ai/brakes-en.svg)
-
-<figcaption><strong>Figure 1.</strong> The companies are applying or proposing brakes at different points in development. A reported pause or trial is distinct from a shared policy proposal. <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">Anthropic</a> also proposed conditioning training and deployment on safety and security requirements. See <a href="https://openai.com/index/people-must-remain-in-control-of-the-future/">OpenAI’s statement</a>.</figcaption>
+<figure class="essay-plate not-prose essay-plate--brakes" id="brakes-figure" aria-labelledby="brakes-figure-title">
+  <figcaption class="essay-plate__caption">
+    <span class="essay-plate__number">Figure 1</span>
+    <strong class="essay-plate__title" id="brakes-figure-title">Where the brakes apply</strong>
+  </figcaption>
+  <ol class="essay-brake-track" role="list">
+    <li class="essay-brake-track__stage">
+      <span class="essay-brake-track__index" aria-hidden="true">01</span>
+      <p class="essay-brake-track__name">Training &amp; evaluation</p>
+      <ul class="essay-brake-track__actions" role="list">
+        <li class="essay-brake-track__action">
+          <div class="essay-brake-track__action-label"><strong>Anthropic</strong><span class="essay-brake-track__badge essay-brake-track__badge--announced">Announced action</span></div>
+          <p>Delayed one next-generation pretraining run by at least six weeks. Smaller-scale R&amp;D continued.</p>
+        </li>
+        <li class="essay-brake-track__action">
+          <div class="essay-brake-track__action-label"><strong>OpenAI</strong><span class="essay-brake-track__badge essay-brake-track__badge--announced">Reported action</span></div>
+          <p>Said it temporarily paused training and evaluation of its most powerful models in September.</p>
+        </li>
+      </ul>
+    </li>
+    <li class="essay-brake-track__stage">
+      <span class="essay-brake-track__index" aria-hidden="true">02</span>
+      <p class="essay-brake-track__name">Use in capabilities R&amp;D</p>
+      <ul class="essay-brake-track__actions" role="list">
+        <li class="essay-brake-track__action">
+          <div class="essay-brake-track__action-label"><strong>Anthropic</strong><span class="essay-brake-track__badge essay-brake-track__badge--trial">Experiment</span></div>
+          <p>A 14-day wait before new frontier models can contribute to research on successor capabilities.</p>
+        </li>
+      </ul>
+    </li>
+    <li class="essay-brake-track__stage">
+      <span class="essay-brake-track__index" aria-hidden="true">03</span>
+      <p class="essay-brake-track__name">Advance to the next capability level</p>
+      <ul class="essay-brake-track__actions" role="list">
+        <li class="essay-brake-track__action">
+          <div class="essay-brake-track__action-label"><strong>OpenAI</strong><span class="essay-brake-track__badge essay-brake-track__badge--proposal">Proposal</span></div>
+          <p>Set a shared capability ceiling and require evidence of safety before advancing.</p>
+        </li>
+      </ul>
+    </li>
+  </ol>
+  <p class="essay-plate__takeaway">These stages locate the brakes, not their relative effects. A reported action or experiment is distinct from a proposed shared rule.</p>
+  <p class="essay-plate__sources">Sources: <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">Anthropic</a> and <a href="https://openai.com/index/people-must-remain-in-control-of-the-future/">OpenAI</a>. Anthropic also proposed conditioning training and deployment on safety and security requirements.</p>
 </figure>
 
 ## The Choices of Individual Firms and the Choice of the System
@@ -202,11 +253,30 @@ Even more interesting is an economic report published by the US Treasury on Nove
 
 The Treasury estimated that nearly 30 percent of US GDP growth in the first three quarters of 2026 came from investment in software, computers and hardware, and data centers above the pre-large-language-model trend. It also noted that AI investment may have increased demand for capital and contributed to higher borrowing costs, which could worsen the federal debt trajectory.[9](#ref-9)
 
-<figure>
-
-![The US Treasury estimated that above-trend investment accounted for nearly 30 percent of Q1 to Q3 2026 GDP growth. The Bank of England forecast more than $305 billion in annual hyperscaler bond issuance and estimated total potential exposure at just over $4 trillion.](../../../assets/essays/why-the-us-struggles-to-slow-ai/investment-en.svg)
-
-<figcaption><strong>Figure 2.</strong> Nearly 30% refers to the Treasury’s November 2 estimate of a contribution to GDP growth, not a share of GDP or of realized AI productivity. The <a href="https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026">November 25 BEA revision</a> did not update this attribution. Annual bond issuance and potential exposure cannot be added together. Sources: <a href="https://home.treasury.gov/news/press-releases/sb0676/">US Treasury</a> and <a href="https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026">Bank of England</a>.</figcaption>
+<figure class="essay-plate not-prose essay-plate--investment" id="investment-figure" aria-labelledby="investment-figure-title">
+  <figcaption class="essay-plate__caption">
+    <span class="essay-plate__number">Figure 2</span>
+    <strong class="essay-plate__title" id="investment-figure-title">Investing in future productivity</strong>
+  </figcaption>
+  <div class="essay-plate__share">
+    <p class="essay-plate__share-label">US GDP growth in Q1–Q3 2026</p>
+    <strong class="essay-plate__share-value">Nearly 30%</strong>
+    <div class="essay-plate__bar" aria-hidden="true"><span class="essay-plate__bar-fill"></span></div>
+    <p class="essay-plate__detail">Estimated share of growth attributable to investment in software, computers and hardware, and data centers above their pre-LLM trend.</p>
+  </div>
+  <p class="essay-plate__section-title">Hyperscaler financing</p>
+  <dl class="essay-plate__figures">
+    <div class="essay-plate__metric">
+      <dt><span class="essay-plate__metric-label">2026 bond issuance forecast</span> <strong class="essay-plate__metric-value">$305B+</strong></dt>
+      <dd>New bonds expected to be issued in one year</dd>
+    </div>
+    <div class="essay-plate__metric">
+      <dt><span class="essay-plate__metric-label">Estimated potential financial exposure</span> <strong class="essay-plate__metric-value">Just over $4T</strong></dt>
+      <dd>Includes debt and off-balance-sheet contractual commitments</dd>
+    </div>
+  </dl>
+  <p class="essay-plate__takeaway">Nearly 30% refers to GDP growth, not GDP itself or realized AI productivity. The issuance and exposure figures measure different things and cannot be added together.</p>
+  <p class="essay-plate__sources"><a href="https://home.treasury.gov/news/press-releases/sb0676/">US Treasury</a> (<time datetime="2026-11-02">November 2, 2026</time>) and <a href="https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026">Bank of England</a> (<time datetime="2026-11">November 2026</time>). The <a href="https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026">November 25 BEA revision</a> did not update this attribution.</p>
 </figure>
 
 In other words, investment undertaken in anticipation of future AI-driven productivity gains is already making a substantial contribution to economic growth.
@@ -281,11 +351,27 @@ Expectations regarding future economic growth could change substantially before 
 
 The emergence of superintelligence would not, by itself, guarantee economic success. But it could provide a reason to fundamentally reconsider existing projections of economic growth.
 
-> **Three clocks**
->
-> - **A result the administration can point to:** Early 2028 is my hypothesis. Credible evidence that the investment can pay off does not require the transformation of the whole economy.
-> - **Results in the physical economy:** Factories begin operating, output changes, and unit costs move.
-> - **Results for public finances:** Revenue, spending, and interest costs together change the path of deficits or debt.
+<figure class="essay-plate not-prose essay-plate--clocks" id="three-clocks" aria-labelledby="three-clocks-title">
+  <figcaption class="essay-plate__caption">
+    <span class="essay-plate__number">Author’s framework</span>
+    <strong class="essay-plate__title" id="three-clocks-title">Three clocks</strong>
+  </figcaption>
+  <dl class="essay-clocks">
+    <div class="essay-clock">
+      <dt><svg class="essay-clock__face" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="15.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M20 10v1.5m0 17v1.5M10 20h1.5m17 0H30M20 14v6l4 3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="20" cy="20" r="1.25" fill="currentColor"/></svg><span>A result the administration can point to</span></dt>
+      <dd>Early 2028 is my hypothesis. Credible evidence that the investment can pay off does not require the transformation of the whole economy.</dd>
+    </div>
+    <div class="essay-clock">
+      <dt><svg class="essay-clock__face" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="15.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M20 10v1.5m0 17v1.5M10 20h1.5m17 0H30M20 14v6l4 3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="20" cy="20" r="1.25" fill="currentColor"/></svg><span>Results in the physical economy</span></dt>
+      <dd>Factories begin operating, output changes, and unit costs move.</dd>
+    </div>
+    <div class="essay-clock">
+      <dt><svg class="essay-clock__face" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="15.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M20 10v1.5m0 17v1.5M10 20h1.5m17 0H30M20 14v6l4 3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="20" cy="20" r="1.25" fill="currentColor"/></svg><span>Results for public finances</span></dt>
+      <dd>Revenue, spending, and interest costs together change the path of deficits or debt.</dd>
+    </div>
+  </dl>
+  <p class="essay-plate__sources">These are different measures of success, not three steps on a shared timeline.</p>
+</figure>
 
 If so, the current administration may have an incentive to see that technological transition take place before its economic policies are evaluated by voters, rather than during the term of its successor.
 
@@ -333,11 +419,56 @@ We must reconsider how the actors in those circumstances would behave.
 
 ## Another Flywheel Behind the Intelligence Explosion
 
-<figure>
-
-![The technical research loop sits above a hypothetical political and economic loop. Pressure to show returns may make lenders more cautious and the administration more inclined to accelerate research. A separate path speeds deployment while slowing the frontier.](../../../assets/essays/why-the-us-struggles-to-slow-ai/flywheels-en.svg)
-
-<figcaption><strong>Figure 3.</strong> My conceptual map of two feedback loops. The dashed arrows represent hypotheses or alternative policy choices, not measured causal effects.</figcaption>
+<figure class="essay-plate not-prose essay-plate--flywheels" id="flywheels-figure" aria-labelledby="flywheels-figure-title">
+  <figcaption class="essay-plate__caption">
+    <span class="essay-plate__number">Figure 3</span>
+    <strong class="essay-plate__title" id="flywheels-figure-title">Two feedback loops</strong>
+  </figcaption>
+  <div class="essay-plate__wheels">
+    <div class="essay-plate__loop" id="technical-flywheel">
+      <p class="essay-plate__loop-title">Technical flywheel</p>
+      <div class="essay-plate__wheel essay-plate__wheel--tech">
+        <svg class="essay-plate__wheel-lines" viewBox="0 0 360 226" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <defs><marker id="flywheel-arrow-tech" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M1 1 L8 5 L1 9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></marker></defs>
+          <path class="essay-plate__wheel-edge" d="M252 43 C293 59 307 88 299 113" marker-end="url(#flywheel-arrow-tech)" />
+          <path class="essay-plate__wheel-edge" d="M262 183 C221 229 139 229 98 184" marker-end="url(#flywheel-arrow-tech)" />
+          <path class="essay-plate__wheel-edge" d="M60 113 C51 88 66 61 101 46" marker-end="url(#flywheel-arrow-tech)" />
+        </svg>
+        <span class="essay-plate__wheel-hub" aria-hidden="true">Feedback</span>
+        <ol class="essay-plate__steps" role="list">
+          <li class="essay-plate__step">Stronger AI</li>
+          <li class="essay-plate__step">Faster AI research</li>
+          <li class="essay-plate__step">Better successor models</li>
+        </ol>
+      </div>
+      <p class="essay-plate__return">The improved models accelerate the next round of research.</p>
+    </div>
+    <div class="essay-plate__loop essay-plate__loop--hypothesis">
+      <p class="essay-plate__loop-title">Political-economic flywheel <span class="essay-plate__badge">Hypothesis</span></p>
+      <div class="essay-plate__wheel essay-plate__wheel--policy">
+        <svg class="essay-plate__wheel-lines" viewBox="0 0 360 226" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <defs><marker id="flywheel-arrow-policy" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M1 1 L8 5 L1 9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></marker></defs>
+          <path class="essay-plate__wheel-edge" d="M252 43 C293 59 307 88 299 113" marker-end="url(#flywheel-arrow-policy)" />
+          <path class="essay-plate__wheel-edge" d="M262 183 C221 229 139 229 98 184" marker-end="url(#flywheel-arrow-policy)" />
+          <path class="essay-plate__wheel-edge essay-plate__wheel-branch" d="M88 185 V216" marker-end="url(#flywheel-arrow-policy)" />
+        </svg>
+        <span class="essay-plate__wheel-hub" aria-hidden="true">Hypothesis</span>
+        <ol class="essay-plate__steps" role="list">
+          <li class="essay-plate__step">Expected productivity</li>
+          <li class="essay-plate__step">Investment &amp; commitments</li>
+          <li class="essay-plate__step">Pressure to show returns</li>
+        </ol>
+      </div>
+      <p class="essay-plate__branch-label">Two responses to the pressure</p>
+      <dl class="essay-plate__branches">
+        <div><dt>Lenders</dt><dd>May become more cautious about extending credit.</dd></div>
+        <div><dt>Administration</dt><dd>May have a stronger incentive to speed up AI research to show results sooner.</dd></div>
+      </dl>
+      <p class="essay-plate__alternative"><strong>Another path:</strong> Deploy more of today’s AI while slowing the development of stronger models.</p>
+    </div>
+  </div>
+  <p class="essay-plate__takeaway"><a class="essay-plate__feedback" href="#technical-flywheel"><span aria-hidden="true">↶</span> Feedback into the technical loop</a> The hypothesis is that pressure to show returns on investment can make the technical loop run faster.</p>
+  <p class="essay-plate__sources">Author’s conceptual model. Dashed lines indicate hypothetical pathways, not measured causal effects.</p>
 </figure>
 
 I have previously argued that one of the most important mechanisms in AI development is the feedback loop through which intelligence produces more intelligence.

@@ -3,6 +3,8 @@ title: "초지능 이후의 세계는 우리가 상상하는 것보다 훨씬 �
 date: 2026-11-27
 description: "인공지능이 서로 다른 분야의 지식을 연결할 때, 초지능 이후의 세계가 우리가 예상하던 기술 발전 경로와 어떻게 달라질 수 있는지 살펴본다."
 tags: ["AI", "초지능", "과학적 발견", "기술"]
+ogImage: "/og/essays/the-world-after-superintelligence.png"
+ogImageAlt: "파스텔 격자에서 여러 겹의 곡선이 부채처럼 펼쳐지는 그림"
 draft: false
 ---
 
@@ -84,9 +86,28 @@ draft: false
 
 최근 Anthropic이 공개한 [고객용 Messages API의 Rust 전환 사례](https://www.anthropic.com/research/migrating-api-to-rust)에서도 이러한 변화가 드러났다. 4월에 Rust 버전은 자체 테스트의 약 98%를 통과했지만, 비교 대상이 된 운영 요청 중 Python과 동일하게 처리된 입력은 약 4분의 1이었다. 두 수치는 서로 다른 검사를 센 것이지만, 테스트 통과만으로 운영 환경에서의 일치를 보장할 수 없다는 점은 분명했다. 에이전트가 가설과 수정안을 시험하고, 사람이 검토한 변경을 운영 트래픽으로 다시 검증했다. 그 과정에서 얻은 교훈은 다음 에이전트를 위한 규칙과 테스트로 남겼다.
 
-<figure>
-  <img src="/essays/media/the-world-after-superintelligence/research-loop-ko.svg" width="560" height="350" loading="lazy" decoding="async" alt="기존 지식에서 출발해 여러 가설을 병렬로 시험하고, 맞는지 검증한 뒤, 결과와 실패에서 배운 점을 규칙과 테스트로 공유해 후속 연구에 사용하는 순환 모형." />
-  <figcaption><strong>그림 1. 발견이 다음 연구의 재료가 되는 과정.</strong> 필자의 개념도. 검증·공유 단계는 <a href="https://www.anthropic.com/research/migrating-api-to-rust#verification-loops">Anthropic의 Rust 전환 사례</a>를 참고했다. 분야를 넘는 전이와 대규모 병렬화는 이 글의 가설이다.</figcaption>
+<figure class="essay-plate not-prose essay-plate--research" id="research-loop-figure" aria-labelledby="research-loop-figure-title">
+  <figcaption class="essay-plate__caption">
+    <span class="essay-plate__number">그림 1</span>
+    <strong class="essay-plate__title" id="research-loop-figure-title">발견이 다음 연구의 재료가 되는 과정</strong>
+  </figcaption>
+  <div class="essay-research-loop">
+    <svg class="essay-research-loop__lines" viewBox="0 0 400 240" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <defs><marker id="research-loop-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M1 1 L8 5 L1 9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></marker></defs>
+      <path class="essay-research-loop__edge" d="M178 46 H222" marker-end="url(#research-loop-arrow)" />
+      <path class="essay-research-loop__edge" d="M315 93 V146" marker-end="url(#research-loop-arrow)" />
+      <path class="essay-research-loop__edge" d="M222 194 H178" marker-end="url(#research-loop-arrow)" />
+      <path class="essay-research-loop__edge essay-research-loop__edge--return" d="M85 146 V93" marker-end="url(#research-loop-arrow)" />
+    </svg>
+    <ol class="essay-research-loop__nodes" role="list">
+      <li><strong>기존 지식</strong><span>이론, 도구, 이전 결과</span></li>
+      <li><strong>병렬 탐색</strong><span>여러 가설을 시험</span></li>
+      <li><strong>검증</strong><span>실제로 통하는지 확인</span></li>
+      <li><strong>공유</strong><span>결과와 실패에서 배운 점을 기록</span></li>
+    </ol>
+  </div>
+  <p class="essay-plate__takeaway"><span aria-hidden="true">↶ </span>공유한 규칙과 테스트는 후속 연구의 출발점이 된다.</p>
+  <p class="essay-plate__sources">필자의 개념도. 검증·공유 단계는 <a href="https://www.anthropic.com/research/migrating-api-to-rust#verification-loops">Anthropic의 Rust 전환 사례</a>를 참고했다. 분야를 넘는 전이(점선으로 돌아오는 경로)와 대규모 병렬화는 이 글의 가설이다.</p>
 </figure>
 
 병렬로 실행한다고 해서 항상 더 나은 결과가 나오는 것은 아니다. [METR의 실험](https://metr.org/blog/2026-11-20-q4-2026-capability-update/#j-swarm-experiments)에서 에이전트 다섯이 협업한 팀은 점수가 즉시 나오고 서로의 개선안을 합칠 수 있는 NanoGPT 과제에서, 같은 수의 에이전트를 독립적으로 돌려 최고 결과를 고르는 방식보다 나았다. 반면 에이전트가 자체 지표를 만들어 성과를 판단해야 하는 일부 과제에서는 협업이 오히려 성능을 떨어뜨렸다.
@@ -155,9 +176,39 @@ draft: false
 
 지금 우리가 물리적 병목이라고 생각하는 것들은 정말 물리 법칙에서 비롯된 한계일까? 아니면 우리가 선택한 특정한 기술적 경로에서 발생하는 한계일까?
 
-<figure>
-  <img src="/essays/media/the-world-after-superintelligence/magnet-paths-ko.svg" width="560" height="510" loading="lazy" decoding="async" alt="2024년 단계별 세계 생산 중 중국 비중은 자석용 희토류 채굴 60%, 자석용 희토류 정련 91%, 소결 영구자석 생산 94%였다. 전기 모터의 회전력을 만드는 데는 희토류 영구자석과 회전자 권선에 전류를 흘리는 방식이라는 서로 다른 설계 경로가 있다." />
-  <figcaption><strong>그림 2. 설계가 달라지면 필요한 자원도 달라진다.</strong> 막대의 분모는 각 단계의 세계 생산량이다(<a href="https://www.iea.org/reports/rare-earth-elements/executive-summary">IEA</a>). 르노는 전류로 자기장을 만드는 모터를 <a href="https://www.renaultgroup.com/en/magazine/energy-and-powertrains/all-about-electric-motors-with-no-rare-earths/">양산차에 적용</a>했다. 이 방식이 로봇에서도 같은 성능이나 비용을 달성한다는 뜻은 아니다.</figcaption>
+<figure class="essay-plate not-prose essay-plate--motor" id="motor-paths-figure" aria-labelledby="motor-paths-figure-title">
+  <figcaption class="essay-plate__caption">
+    <span class="essay-plate__number">그림 2</span>
+    <strong class="essay-plate__title" id="motor-paths-figure-title">설계가 달라지면 필요한 자원도 달라진다</strong>
+  </figcaption>
+  <div class="essay-motor-paths__supply">
+    <p class="essay-motor-paths__heading">단계별 세계 생산에서 중국이 차지하는 비중</p>
+    <p class="essay-plate__detail">2024 · IEA</p>
+    <ul class="essay-motor-paths__bars" role="list">
+      <li class="essay-motor-paths__bar-row">
+        <strong>자석용 희토류 채굴</strong><span class="essay-motor-paths__value">60%</span>
+        <div class="essay-motor-paths__bar" aria-hidden="true"><span style="--share: 60%"></span></div>
+      </li>
+      <li class="essay-motor-paths__bar-row">
+        <strong>자석용 희토류 정련</strong><span class="essay-motor-paths__value">91%</span>
+        <div class="essay-motor-paths__bar" aria-hidden="true"><span style="--share: 91%"></span></div>
+      </li>
+      <li class="essay-motor-paths__bar-row">
+        <strong>소결 영구자석 생산</strong><span class="essay-motor-paths__value">94%</span>
+        <div class="essay-motor-paths__bar" aria-hidden="true"><span style="--share: 94%"></span></div>
+      </li>
+    </ul>
+    <div class="essay-motor-paths__scale" aria-hidden="true"><span>0%</span><span>세계 생산량</span><span>100%</span></div>
+  </div>
+  <div class="essay-motor-paths__compare">
+    <p class="essay-motor-paths__heading">같은 기능: 전기 모터의 회전력</p>
+    <dl class="essay-motor-paths__designs">
+      <div><dt>희토류 영구자석</dt><dd>영구자석으로 자기장을 만든다.</dd></div>
+      <div><dt>전류를 쓰는 회전자</dt><dd>회전자 권선에 전류를 흘려 자기장을 만든다.</dd></div>
+    </dl>
+    <p class="essay-plate__takeaway">회전력을 만드는 두 방식이다. 로봇에서도 같은 성능이나 비용을 달성한다는 뜻은 아니다.</p>
+  </div>
+  <p class="essay-plate__sources">2024년 <a href="https://www.iea.org/reports/rare-earth-elements/executive-summary">IEA</a> 자료. 막대의 분모는 각 단계의 세계 생산량이다. 르노는 전류로 자기장을 만드는 모터를 <a href="https://www.renaultgroup.com/en/magazine/energy-and-powertrains/all-about-electric-motors-with-no-rare-earths/">양산차에 적용</a>했다.</p>
 </figure>
 
 가령 휴머노이드 로봇을 대량으로 생산하기 위해서는 상당한 양의 금속과 복잡한 구동 장치가 필요하다.

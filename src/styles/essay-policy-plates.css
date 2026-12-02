@@ -1,0 +1,204 @@
+/* Strategy table: keep the native row/column semantics even on phones. */
+.essay-plans__table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  text-align: start;
+}
+
+.essay-plans__table :is(th, td) {
+  padding-block: 0.7rem;
+  border-bottom: 1px solid var(--plate-rule);
+  text-align: start;
+  vertical-align: top;
+}
+
+.essay-plans__table th:first-child {
+  width: 5rem;
+  padding-inline-end: 0.65rem;
+}
+
+.essay-plans__table thead th {
+  padding-top: 0;
+  color: var(--plate-muted);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.essay-plans__name {
+  display: inline-block;
+  padding: 0.15rem 0.35rem;
+  border-radius: 0.25rem;
+  background: var(--plate-lavender-wash);
+  color: var(--plate-lavender);
+  font: 600 0.75rem / 1.4 var(--font-mono);
+  white-space: nowrap;
+}
+
+/* The rule and numbered milestones locate the point of intervention;
+ * badges distinguish reported/announced actions, experiments and proposals. */
+.essay-brake-track,
+.essay-brake-track__actions {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.essay-brake-track__stage {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.85rem minmax(0, 1fr);
+  column-gap: 0.65rem;
+  padding-block: 0.4rem 1.05rem;
+}
+
+.essay-brake-track__stage:not(:last-child)::before {
+  position: absolute;
+  inset-block: 1.05rem -1.05rem;
+  inset-inline-start: 0.925rem;
+  border-inline-start: 1px solid var(--plate-lavender);
+  opacity: 0.5;
+  content: "";
+}
+
+.essay-brake-track__index {
+  z-index: 1;
+  display: grid;
+  grid-column: 1;
+  grid-row: 1;
+  width: 1.85rem;
+  aspect-ratio: 1;
+  place-items: center;
+  align-self: start;
+  border: 1px solid var(--plate-lavender);
+  border-radius: 50%;
+  background: var(--plate-lavender-wash);
+  color: var(--plate-lavender);
+  font: 600 0.75rem / 1 var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.essay-brake-track__name {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: center;
+  color: var(--plate-lavender);
+  font-weight: 700;
+}
+
+.essay-brake-track__actions {
+  display: grid;
+  grid-column: 2;
+  min-width: 0;
+  gap: 0.75rem;
+  padding-top: 0.35rem;
+}
+
+.essay-brake-track__action {
+  min-width: 0;
+  padding-inline-start: 0.65rem;
+  border-inline-start: 1px solid var(--plate-rule);
+}
+
+.essay-brake-track__action-label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.45rem;
+}
+
+.essay-brake-track__action p,
+.essay-clock dd {
+  color: var(--plate-muted);
+  font-size: 0.9rem;
+}
+
+.essay-brake-track__badge {
+  padding: 0.1rem 0.35rem;
+  border-radius: 0.25rem;
+  background: var(--plate-lavender-wash);
+  color: var(--plate-lavender);
+  font: 600 0.72rem / 1.3 var(--font-sans);
+}
+
+.essay-brake-track__badge--trial {
+  outline: 1px dashed var(--plate-lavender);
+  outline-offset: -1px;
+}
+
+.essay-brake-track__badge--proposal {
+  background: var(--plate-peach-wash);
+  color: var(--plate-peach);
+}
+
+.essay-clocks {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.essay-clock {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid var(--plate-rule);
+  border-radius: 0.4rem;
+}
+
+.essay-clock dt {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  padding-bottom: 0.3rem;
+  font-weight: 650;
+  line-height: 1.35;
+}
+
+.essay-clock__face {
+  flex: 0 0 2rem;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: var(--plate-lavender-wash);
+  color: var(--plate-lavender);
+}
+
+.essay-clock:first-child .essay-clock__face {
+  background: var(--plate-peach-wash);
+  color: var(--plate-peach);
+}
+
+@media (min-width: 44rem) {
+  .essay-plans__table th:first-child {
+    width: 6.5rem;
+  }
+
+  .essay-brake-track__stage {
+    grid-template-columns: 1.85rem minmax(9rem, 24%) minmax(0, 1fr);
+    gap: 0.65rem;
+  }
+
+  .essay-brake-track__name {
+    align-self: start;
+    padding-top: 0.1rem;
+  }
+
+  .essay-brake-track__actions {
+    grid-column: 3;
+    grid-row: 1;
+    padding-top: 0;
+  }
+
+  .essay-clocks {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .essay-clock {
+    grid-template-rows: auto 1fr;
+  }
+
+  .essay-clock dt {
+    min-height: 3rem;
+    align-items: start;
+  }
+}

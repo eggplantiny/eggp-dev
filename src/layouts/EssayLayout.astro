@@ -1,5 +1,8 @@
 ---
 import BaseLayout from "./BaseLayout.astro";
+import "../styles/essay-plates.css";
+import "../styles/essay-policy-plates.css";
+import "../styles/essay-future-plates.css";
 import { asLocale, sectionPaths } from "../lib/i18n";
 
 interface Props {
@@ -68,7 +71,8 @@ const formattedDate = new Intl.DateTimeFormat(dateLocale, {
 >
   <main class="page-shell essay-page" id="main-content">
     <a href={indexHref} class="essay-backlink"
-      >{lang === "ko" ? "← 글 목록" : "← All essays"}</a
+      ><span data-nosnippet>{lang === "ko" ? "← 글 목록" : "← All essays"}</span
+      ></a
     >
 
     <article class="essay-article">
@@ -88,7 +92,7 @@ const formattedDate = new Intl.DateTimeFormat(dateLocale, {
                     version.active && "is-active",
                   ]}
                 >
-                  {version.lang}
+                  <span data-nosnippet>{version.lang}</span>
                 </a>
               ))}
             </nav>
@@ -108,7 +112,9 @@ const formattedDate = new Intl.DateTimeFormat(dateLocale, {
 
     <footer class="essay-footer">
       <a href={indexHref} class="essay-backlink"
-        >{lang === "ko" ? "← 글 목록" : "← All essays"}</a
+        ><span data-nosnippet
+          >{lang === "ko" ? "← 글 목록" : "← All essays"}</span
+        ></a
       >
     </footer>
   </main>

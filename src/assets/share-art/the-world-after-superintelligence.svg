@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="627" viewBox="0 0 1200 627">
+  <defs>
+    <linearGradient id="paper" x2="0.87" y2="1"><stop stop-color="#fcf9f2"/><stop offset="1" stop-color="#e9ebe6"/></linearGradient>
+    <linearGradient id="peach" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#f4caba"/><stop offset="1" stop-color="#dfa491"/></linearGradient>
+    <linearGradient id="lavender" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#ded8ed"/><stop offset="1" stop-color="#aea2c8"/></linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#d2e2e6"/><stop offset="1" stop-color="#a7c2ce"/></linearGradient>
+    <linearGradient id="sage" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#dbe4d2"/><stop offset="1" stop-color="#adbfab"/></linearGradient>
+    <radialGradient id="contact"><stop stop-color="#67656e" stop-opacity=".19"/><stop offset="1" stop-color="#67656e" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="627" fill="url(#paper)"/>
+
+  <ellipse cx="610" cy="503" rx="336" ry="41" fill="url(#contact)"/>
+  <path d="M273 389 435 314 578 381 414 457Z" fill="#e2dfd3" fill-opacity=".64" stroke="#b4afa1" stroke-opacity=".48"/>
+  <g fill="none" stroke="#aaa496" stroke-opacity=".42">
+    <path d="m305 374 142 67m-111-82 143 67m-111-82 143 67m-111-81 143 67M308 405l161-75m-126 92 162-75m-126 92 162-76"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-width="25">
+    <path d="M405 392c91-36 82-95 179-104 109-10 147 70 260 29" stroke="url(#blue)"/>
+    <path d="M429 408c101-45 97-102 175-132 115-45 116-77 213-94" stroke="url(#lavender)"/>
+    <path d="M454 423c84-30 109-101 173-117 110-30 142 49 223 78" stroke="url(#peach)"/>
+    <path d="M478 435c61-25 101-100 171-94 70 6 84 69 128 100" stroke="url(#sage)"/>
+    <path d="M384 376c75-31 63-84 119-114 56-30 122-32 158-98" stroke="#e5cdd4"/>
+  </g>
+  <circle cx="844" cy="317" r="4" fill="#fbf7ee"/>
+  <circle cx="817" cy="182" r="4" fill="#fbf7ee"/>
+  <circle cx="777" cy="441" r="4" fill="#fbf7ee"/>
+</svg>
