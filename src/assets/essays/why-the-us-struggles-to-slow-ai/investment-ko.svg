@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="437" viewBox="0 0 560 437" role="img" aria-labelledby="title desc" xml:lang="ko">
+<title id="title">미래의 생산성에 걸린 돈</title>
+<desc id="desc">미 재무부의 GDP 증가 기여 추산과 영란은행의 하이퍼스케일러 금융 지표 두 가지를 각각 표시한다.</desc>
+<style>
+text{font-family:'Noto Sans KR','Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;fill:#193530}
+.title{font-size:30px;font-weight:800}.label{font-size:21px;font-weight:720}.small{font-size:18px;fill:#345750}.key{font-size:21px;fill:#236659;font-weight:800}.warmtext{font-size:19px;fill:#684617;font-weight:750}.big{font-size:32px;fill:#19564b;font-weight:800}.white{font-size:23px;fill:#fff;font-weight:800}
+.bg{fill:#edf5f1}.box{fill:#fff;stroke:#a5c8bd;stroke-width:1.4}.pale{fill:#dbece6}.solid{fill:#286e61}.warm{fill:#fff5e3;stroke:#bd9354;stroke-width:1.4}.rule{stroke:#a5c8bd;stroke-width:1.4}.edge{fill:none;stroke:#286e61;stroke-width:2.2;marker-end:url(#a)}.dash{fill:none;stroke:#986324;stroke-width:2.2;stroke-dasharray:6 5;marker-end:url(#b)}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#286e61"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#986324"/></marker></defs>
+<rect x="0" y="0" width="560" height="437" rx="18" class="bg"/>
+<text x="26" y="46" class="title" text-anchor="start">미래의 생산성에 걸린 돈</text>
+<text x="26" y="83" class="label" text-anchor="start">2026년 1~3분기 미국 GDP 증가분</text>
+<rect x="26" y="103" width="508" height="39" rx="0" class="pale"/>
+<rect x="26" y="103" width="152.4" height="39" rx="0" class="solid"/>
+<text x="102" y="130" class="white" text-anchor="middle">약 30%</text>
+<text x="26" y="172" class="small" text-anchor="start">대형 언어모델 등장 전 추세를 웃돈 투자 기여</text>
+<text x="26" y="196" class="small" text-anchor="start">소프트웨어·컴퓨터 및 하드웨어·데이터센터</text>
+<text x="26" y="220" class="small" text-anchor="start">미 재무부 추산 · 2026년 11월 2일</text>
+<path d="M26 238H534" class="rule"/>
+<text x="26" y="268" class="label" text-anchor="start">하이퍼스케일러 금융 규모 · 영란은행</text>
+<rect x="26" y="286" width="245" height="101" rx="10" class="box"/><text x="41" y="327" class="big" text-anchor="start">3,050억 달러+</text><text x="41" y="352" class="small" text-anchor="start">2026년 채권 발행 전망</text>
+<text x="41" y="375" class="small" text-anchor="start">한 해의 발행액</text>
+<rect x="289" y="286" width="245" height="101" rx="10" class="box"/><text x="304" y="327" class="big" text-anchor="start">4조 달러+</text><text x="304" y="352" class="small" text-anchor="start">잠재 금융 익스포저 추정</text>
+<text x="304" y="375" class="small" text-anchor="start">부채·부외 계약 포함</text>
+<text x="26" y="414" class="small" text-anchor="start">범위와 성격이 달라 합산할 수 없는 수치</text>
+</svg>

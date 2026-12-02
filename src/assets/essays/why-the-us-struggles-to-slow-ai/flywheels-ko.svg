@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="622" viewBox="0 0 560 622" role="img" aria-labelledby="title desc" xml:lang="ko">
+<title id="title">두 개의 플라이휠</title>
+<desc id="desc">위는 기술적 자기개선 루프다. 아래는 생산성 기대와 투자로 성과 압력이 생긴다는 가설이며, 금융기관과 행정부의 다른 반응 및 프론티어를 늦추면서 도입을 확대하는 대안이 있다.</desc>
+<style>
+text{font-family:'Noto Sans KR','Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;fill:#193530}
+.title{font-size:30px;font-weight:800}.label{font-size:21px;font-weight:720}.small{font-size:18px;fill:#345750}.key{font-size:21px;fill:#236659;font-weight:800}.warmtext{font-size:19px;fill:#684617;font-weight:750}.big{font-size:32px;fill:#19564b;font-weight:800}.white{font-size:23px;fill:#fff;font-weight:800}
+.bg{fill:#edf5f1}.box{fill:#fff;stroke:#a5c8bd;stroke-width:1.4}.pale{fill:#dbece6}.solid{fill:#286e61}.warm{fill:#fff5e3;stroke:#bd9354;stroke-width:1.4}.rule{stroke:#a5c8bd;stroke-width:1.4}.edge{fill:none;stroke:#286e61;stroke-width:2.2;marker-end:url(#a)}.dash{fill:none;stroke:#986324;stroke-width:2.2;stroke-dasharray:6 5;marker-end:url(#b)}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#286e61"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#986324"/></marker></defs>
+<rect x="0" y="0" width="560" height="622" rx="18" class="bg"/>
+<text x="26" y="46" class="title" text-anchor="start">두 개의 플라이휠</text>
+<text x="26" y="83" class="key" text-anchor="start">기술: 다음 세대 AI를 만드는 연구</text>
+<rect x="24" y="100" width="158" height="49" rx="10" class="box"/><text x="103" y="130" class="label" text-anchor="middle">더 강한 AI</text>
+<rect x="201" y="100" width="158" height="49" rx="10" class="box"/><text x="280" y="130" class="label" text-anchor="middle">AI 연구 가속</text>
+<rect x="378" y="100" width="158" height="49" rx="10" class="box"/><text x="457" y="130" class="label" text-anchor="middle">다음 세대 개선</text>
+<path d="M183 124H199" class="edge"/>
+<path d="M360 124H376" class="edge"/>
+<path d="M458 150V169H103V151" class="edge"/>
+<text x="26" y="214" class="warmtext" text-anchor="start">정치경제: 이미 한 투자의 성과를 보여줄 압력</text>
+<rect x="40" y="235" width="465" height="49" rx="10" class="box"/><text x="272" y="265" class="label" text-anchor="middle">미래 생산성에 대한 기대</text>
+<path d="M272 285V301" class="dash"/>
+<rect x="40" y="303" width="465" height="49" rx="10" class="box"/><text x="272" y="334" class="label" text-anchor="middle">투자·장기 계약·정치적 약속</text>
+<path d="M272 353V369" class="dash"/>
+<rect x="40" y="371" width="465" height="49" rx="10" class="warm"/><text x="272" y="402" class="label" text-anchor="middle">성과를 보여줘야 하는 압력</text>
+<path d="M248 421L140 451" class="dash"/>
+<path d="M297 421L401 451" class="dash"/>
+<rect x="27" y="453" width="226" height="68" rx="10" class="box"/><text x="140" y="480" class="label" text-anchor="middle">금융기관</text><text x="140" y="506" class="small" text-anchor="middle">새 대출에 더 신중</text>
+<rect x="287" y="453" width="226" height="68" rx="10" class="warm"/><text x="400" y="480" class="label" text-anchor="middle">행정부</text><text x="400" y="506" class="small" text-anchor="middle">성과를 앞당길 유인</text>
+<path d="M513 486H544V191H458V171" class="dash"/>
+<path d="M399 522V539" class="dash"/>
+<rect x="29" y="542" width="484" height="45" rx="10" class="box"/><text x="271" y="571" class="small" text-anchor="middle">다른 경로: 기존 AI 보급 + 프론티어 감속</text>
+<text x="28" y="608" class="small" text-anchor="start">점선: 이 글의 가설이거나 가능한 정책 경로</text>
+</svg>

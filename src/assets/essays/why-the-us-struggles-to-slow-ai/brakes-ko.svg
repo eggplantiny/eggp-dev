@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="426" viewBox="0 0 560 426" role="img" aria-labelledby="title desc" xml:lang="ko">
+<title id="title">어디에 브레이크를 거는가</title>
+<desc id="desc">Anthropic의 사전학습 연기와 연구 투입 유예 실험, OpenAI의 중단 보고와 공통 역량 상한 제안을 개발 과정에 대응시킨 개념도.</desc>
+<style>
+text{font-family:'Noto Sans KR','Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;fill:#193530}
+.title{font-size:30px;font-weight:800}.label{font-size:21px;font-weight:720}.small{font-size:18px;fill:#345750}.key{font-size:21px;fill:#236659;font-weight:800}.warmtext{font-size:19px;fill:#684617;font-weight:750}.big{font-size:32px;fill:#19564b;font-weight:800}.white{font-size:23px;fill:#fff;font-weight:800}
+.bg{fill:#edf5f1}.box{fill:#fff;stroke:#a5c8bd;stroke-width:1.4}.pale{fill:#dbece6}.solid{fill:#286e61}.warm{fill:#fff5e3;stroke:#bd9354;stroke-width:1.4}.rule{stroke:#a5c8bd;stroke-width:1.4}.edge{fill:none;stroke:#286e61;stroke-width:2.2;marker-end:url(#a)}.dash{fill:none;stroke:#986324;stroke-width:2.2;stroke-dasharray:6 5;marker-end:url(#b)}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#286e61"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#986324"/></marker></defs>
+<rect x="0" y="0" width="560" height="426" rx="18" class="bg"/>
+<text x="26" y="46" class="title" text-anchor="start">어디에 브레이크를 거는가</text>
+<text x="27" y="77" class="small" text-anchor="start">개발 과정과 회사가 발표한 조치</text>
+<rect x="24" y="96" width="158" height="53" rx="10" class="box"/><text x="103" y="129" class="label" text-anchor="middle">사전학습</text>
+<rect x="201" y="96" width="158" height="53" rx="10" class="box"/><text x="280" y="129" class="label" text-anchor="middle">새 모델 투입</text>
+<rect x="378" y="96" width="158" height="53" rx="10" class="box"/><text x="457" y="129" class="label" text-anchor="middle">다음 모델 개선</text>
+<path d="M183 122H199" class="edge"/>
+<path d="M360 122H376" class="edge"/>
+<text x="27" y="184" class="key" text-anchor="start">Anthropic</text>
+<rect x="24" y="198" width="249" height="65" rx="10" class="box"/><text x="38" y="225" class="small" text-anchor="start">사전학습 6주 이상 연기</text>
+<text x="38" y="247" class="small" text-anchor="start">한 건 · 소규모 R&amp;D는 지속</text>
+<rect x="287" y="198" width="249" height="65" rx="10" class="box"/><text x="302" y="225" class="small" text-anchor="start">역량 연구 투입 14일 유예</text>
+<text x="302" y="247" class="small" text-anchor="start">새 최전선 모델 대상 실험</text>
+<text x="27" y="300" class="key" text-anchor="start">OpenAI</text>
+<rect x="24" y="314" width="249" height="65" rx="10" class="box"/><text x="38" y="341" class="small" text-anchor="start">학습·평가 일시 중단</text>
+<text x="38" y="363" class="small" text-anchor="start">9월에 시행했다고 발표</text>
+<rect x="287" y="314" width="249" height="65" rx="10" class="warm"/><text x="302" y="341" class="warmtext" text-anchor="start">공통 역량 상한 제안</text><text x="302" y="363" class="small" text-anchor="start">기준을 넘기 전 안전 입증</text>
+<text x="27" y="405" class="small" text-anchor="start">색이 다른 항목은 시행된 조치가 아닌 공통 기준 제안</text>
+</svg>
