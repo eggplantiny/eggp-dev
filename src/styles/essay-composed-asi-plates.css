@@ -1,0 +1,371 @@
+/* Four editorial plates for the composed-intelligence essay.
+ * SVG carries topology and scale only. All reader-facing labels are HTML. */
+.asi-plate {
+  --asi-accent: var(--plate-lavender, #695587);
+  --asi-wash: var(--plate-lavender-wash, #ece7f2);
+  --asi-second: var(--plate-peach, #82503e);
+  --asi-second-wash: var(--plate-peach-wash, #f3e4db);
+}
+
+.asi-plate :where(ul, ol) {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.asi-rh__tracks,
+.asi-qwen__panels {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.asi-rh__track {
+  --asi-track: var(--asi-accent);
+  min-width: 0;
+}
+
+.asi-rh__track--open,
+.asi-qwen__panel--limit {
+  --asi-track: var(--asi-second);
+}
+
+.asi-rh__label,
+.asi-qwen__heading {
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--plate-rule);
+  color: var(--asi-track, var(--asi-accent));
+  font-weight: 700;
+}
+
+.asi-rh__events {
+  padding-top: 0.7rem !important;
+}
+
+.asi-rh__events li {
+  position: relative;
+  display: grid;
+  padding: 0 0 0.8rem 0.9rem;
+  border-inline-start: 1px solid var(--asi-track);
+}
+
+.asi-rh__events li:last-child {
+  padding-bottom: 0.15rem;
+  border-color: transparent;
+}
+
+.asi-rh__track--open .asi-rh__events li {
+  border-inline-start-style: dashed;
+}
+
+.asi-rh__track--open .asi-rh__events li:last-child {
+  border-color: var(--asi-track);
+}
+
+.asi-rh__events li::before {
+  position: absolute;
+  inset: 0.3rem auto auto -0.22rem;
+  width: 0.39rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--asi-track);
+  content: "";
+}
+
+.asi-rh__track--open .asi-rh__events li:last-child::before {
+  border: 1px solid var(--asi-track);
+  background: var(--background, transparent);
+}
+
+.asi-rh__events :is(time, .asi-rh__next) {
+  color: var(--asi-track);
+  font: 600 0.78rem / 1.4 var(--font-mono);
+}
+
+.asi-rh__events strong {
+  margin-block: 0.18rem;
+  font-size: 0.985rem;
+}
+
+.asi-rh__events p,
+.asi-elastic__steps p {
+  color: var(--plate-muted);
+  font-size: 0.9rem;
+}
+
+.asi-elastic__steps {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.05rem 0.7rem;
+}
+
+.asi-elastic__steps > li {
+  position: relative;
+  min-width: 0;
+  padding-block-end: 0.55rem;
+  border-bottom: 1px solid var(--plate-rule);
+}
+
+.asi-elastic__steps > li::before {
+  display: block;
+  margin-block-end: 0.3rem;
+  color: var(--plate-muted);
+  font: 600 0.75rem / 1 var(--font-mono);
+  counter-increment: asi-step;
+  content: "0" counter(asi-step);
+}
+
+.asi-elastic__steps {
+  counter-reset: asi-step;
+}
+
+.asi-elastic__scene {
+  display: block;
+  width: min(100%, 7.5rem);
+  height: auto;
+  margin: auto;
+}
+
+.asi-elastic__rays {
+  fill: none;
+  stroke: var(--asi-accent);
+  stroke-width: 1.2;
+}
+
+.asi-elastic__nodes {
+  fill: var(--asi-second-wash);
+  stroke: var(--asi-second);
+  stroke-width: 1.15;
+}
+
+.asi-elastic__archive {
+  fill: var(--asi-wash);
+}
+
+.asi-elastic__core {
+  fill: var(--asi-wash);
+  stroke: var(--asi-accent);
+  stroke-width: 2;
+}
+
+.asi-elastic__steps p {
+  margin-block-start: 0.2rem;
+}
+
+.asi-qwen__panel {
+  --asi-chart-label: 4.4rem;
+  --asi-chart-value: 3.55rem;
+  --asi-chart-gap: 0.45rem;
+  min-width: 0;
+}
+
+.asi-qwen__axis {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.12rem;
+  margin: 0.5rem calc(var(--asi-chart-value) + var(--asi-chart-gap)) 0.15rem
+    calc(var(--asi-chart-label) + var(--asi-chart-gap));
+  color: var(--plate-muted);
+  font: 500 0.69rem / 1.15 var(--font-mono);
+  white-space: nowrap;
+}
+
+.asi-qwen__rows > li {
+  display: grid;
+  grid-template-columns: var(--asi-chart-label) minmax(0, 1fr) var(--asi-chart-value);
+  align-items: center;
+  gap: var(--asi-chart-gap);
+  min-height: 1.8rem;
+  font-size: 0.84rem;
+}
+
+.asi-qwen__rows strong {
+  color: var(--asi-track, var(--asi-accent));
+  font: 650 0.86rem / 1.2 var(--font-mono);
+  text-align: end;
+}
+
+.asi-qwen__rail svg {
+  display: block;
+  overflow: visible;
+  width: 100%;
+  height: 1rem;
+  fill: none;
+  stroke: var(--plate-rule);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+
+.asi-qwen__rail path {
+  vector-effect: non-scaling-stroke;
+}
+
+.asi-qwen__rail .asi-qwen__dot {
+  stroke: var(--asi-track, var(--asi-accent));
+  stroke-width: 7;
+  stroke-linecap: round;
+}
+
+.asi-qwen__panel--limit .asi-qwen__dot {
+  stroke-width: 6;
+  stroke-linecap: square;
+}
+
+.asi-wheels__cycles {
+  display: grid;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.asi-wheels__cycle {
+  --asi-cycle-ink: var(--asi-accent);
+  --asi-cycle-wash: var(--asi-wash);
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 0.45rem;
+  min-width: 0;
+  text-align: center;
+}
+
+.asi-wheels__cycle:nth-child(2) {
+  --asi-cycle-ink: var(--asi-second);
+  --asi-cycle-wash: var(--asi-second-wash);
+}
+
+.asi-wheels__cycle:not(:last-child)::after {
+  position: absolute;
+  inset: auto auto -1.28rem 50%;
+  height: 1rem;
+  border-inline-start: 1px dashed var(--asi-second);
+  content: "";
+}
+
+.asi-wheels__loop {
+  position: relative;
+  display: grid;
+  width: 9.6rem;
+  aspect-ratio: 1;
+  place-items: center;
+}
+
+.asi-wheels__loop ol {
+  z-index: 1;
+  display: grid;
+  gap: 0.18rem;
+  max-width: 8rem;
+  padding-inline: 0.2rem;
+  font-size: 0.81rem;
+  font-weight: 600;
+}
+
+.asi-wheels__loop ol > li:not(:last-child)::after {
+  display: block;
+  color: var(--asi-cycle-ink);
+  font-size: 0.7rem;
+  line-height: 1;
+  content: "↓" / "";
+}
+
+.asi-wheels__ring {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: var(--asi-cycle-ink);
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.asi-wheels__wash {
+  fill: var(--asi-cycle-wash);
+  stroke: none;
+}
+
+.asi-wheels__legend {
+  margin-top: 0.9rem !important;
+  color: var(--plate-muted);
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+.asi-wheels__question {
+  margin-top: 0.6rem !important;
+  padding-block-start: 0.55rem;
+  border-block-start: 1px solid var(--plate-rule);
+  text-align: center;
+}
+
+.asi-wheels__question strong {
+  padding-inline-end: 0.35rem;
+  color: var(--asi-accent);
+}
+
+.asi-policy__table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 0.91rem;
+}
+
+.asi-policy__table :is(th, td) {
+  padding-block: 0.65rem;
+  border-bottom: 1px solid var(--plate-rule);
+  text-align: start;
+  vertical-align: top;
+}
+
+.asi-policy__table th:first-child {
+  width: 37%;
+  padding-inline-end: 0.65rem;
+}
+
+.asi-policy__table thead th {
+  color: var(--plate-muted);
+  font-size: 0.84rem;
+}
+
+.asi-policy__status {
+  display: block;
+  margin-block-end: 0.14rem;
+  color: var(--asi-accent);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.asi-policy__status--question {
+  color: var(--asi-second);
+}
+
+@media (min-width: 46rem) {
+  .asi-rh__tracks,
+  .asi-qwen__panels {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .asi-elastic__steps {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.8rem;
+  }
+
+  .asi-elastic__steps > li:not(:last-child)::after {
+    position: absolute;
+    inset: 3rem -0.7rem auto auto;
+    color: var(--asi-accent);
+    content: "→" / "";
+  }
+
+  .asi-wheels__cycles {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.4rem;
+  }
+
+  .asi-wheels__cycle:not(:last-child)::after {
+    inset: 4.75rem -0.75rem auto auto;
+    width: 1.1rem;
+    height: auto;
+    border-inline-start: 0;
+    border-block-start: 1px dashed var(--asi-second);
+  }
+}
