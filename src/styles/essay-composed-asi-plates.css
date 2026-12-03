@@ -92,65 +92,6 @@
   font-size: 0.9rem;
 }
 
-.asi-elastic__steps {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.05rem 0.7rem;
-}
-
-.asi-elastic__steps > li {
-  position: relative;
-  min-width: 0;
-  padding-block-end: 0.55rem;
-  border-bottom: 1px solid var(--plate-rule);
-}
-
-.asi-elastic__steps > li::before {
-  display: block;
-  margin-block-end: 0.3rem;
-  color: var(--plate-muted);
-  font: 600 0.75rem / 1 var(--font-mono);
-  counter-increment: asi-step;
-  content: "0" counter(asi-step);
-}
-
-.asi-elastic__steps {
-  counter-reset: asi-step;
-}
-
-.asi-elastic__scene {
-  display: block;
-  width: min(100%, 7.5rem);
-  height: auto;
-  margin: auto;
-}
-
-.asi-elastic__rays {
-  fill: none;
-  stroke: var(--asi-accent);
-  stroke-width: 1.2;
-}
-
-.asi-elastic__nodes {
-  fill: var(--asi-second-wash);
-  stroke: var(--asi-second);
-  stroke-width: 1.15;
-}
-
-.asi-elastic__archive {
-  fill: var(--asi-wash);
-}
-
-.asi-elastic__core {
-  fill: var(--asi-wash);
-  stroke: var(--asi-accent);
-  stroke-width: 2;
-}
-
-.asi-elastic__steps p {
-  margin-block-start: 0.2rem;
-}
-
 .asi-qwen__panel {
   --asi-chart-label: 4.4rem;
   --asi-chart-value: 3.55rem;
@@ -404,15 +345,4 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .asi-elastic__steps {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 0.8rem;
-  }
-
-  .asi-elastic__steps > li:not(:last-child)::after {
-    position: absolute;
-    inset: 3rem -0.7rem auto auto;
-    color: var(--asi-accent);
-    content: "→" / "";
-  }
 }
