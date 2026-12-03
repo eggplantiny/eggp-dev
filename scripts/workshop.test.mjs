@@ -492,3 +492,108 @@ test("remaining essay visuals keep labels, data, and the original MEL evidence",
     assert.doesNotMatch(workshop, /class="essay-plate/);
   }
 });
+
+test("every rendered essay has one title and complete localized discovery metadata", async () => {
+  const origin = "https://eggp.dev";
+  const languages = ["ko", "en"];
+  const sitemap = await readFile(path.join(output, "sitemap-0.xml"), "utf8");
+  const urls = (doc, tag) =>
+    [
+      ...doc.matchAll(
+        new RegExp(
+          "<" +
+            tag +
+            ">https://eggp\\.dev(/essays/(?:ko|en)/[^<]+/)</" +
+            tag +
+            ">",
+          "g",
+        ),
+      ),
+    ].map((match) => match[1]);
+  const routes = new Set(urls(sitemap, "loc"));
+  assert.ok(routes.size > 0);
+  const titles = new Set();
+  const descriptions = new Set();
+  for (const lang of languages) {
+    const feed = `/rss/${lang}.xml`;
+    const localized = new Set(
+      [...routes].filter((route) => route.startsWith(`/essays/${lang}/`)),
+    );
+    const rss = await readFile(path.join(output, feed), "utf8");
+    assert.deepEqual(new Set(urls(rss, "link")), localized);
+    const directory = path.join(output, "essays", lang);
+    const entries = await readdir(directory, {
+      recursive: true,
+      withFileTypes: true,
+    });
+    assert.deepEqual(
+      new Set(
+        entries
+          .filter((entry) => entry.isFile() && entry.name === "index.html")
+          .map(
+            (entry) =>
+              `/essays/${lang}/${path.relative(directory, entry.parentPath)}/`,
+          ),
+      ),
+      localized,
+    );
+    for (const route of localized) {
+      const html = await readPage(route);
+      const head = html.split("</head>")[0];
+      const pageTitle = head.match(/<title>([^<]+)<\/title>/)?.[1];
+      const description = head.match(
+        /<meta name="description" content="([^"]+)"/,
+      )?.[1];
+      const shareImage = head.match(
+        /<meta property="og:image" content="([^"]+)"/,
+      )?.[1];
+      assert.ok(pageTitle && !titles.has(pageTitle), route + " title");
+      assert.ok(
+        description && !descriptions.has(description),
+        route + " description",
+      );
+      titles.add(pageTitle);
+      descriptions.add(description);
+      assert.match(head, /name="robots" content="index, follow/);
+      assert.ok(head.includes(`rel="canonical" href="${origin}${route}"`));
+      assert.ok(head.includes(`type="application/rss+xml"`));
+      assert.ok(head.includes(`href="${origin}${feed}"`));
+      for (const alternate of languages) {
+        const target = route.replace(
+          `/essays/${lang}/`,
+          `/essays/${alternate}/`,
+        );
+        if (routes.has(target))
+          assert.ok(
+            head.includes(`hreflang="${alternate}" href="${origin}${target}"`),
+          );
+      }
+      assert.ok(
+        shareImage?.startsWith(origin + "/og/essays/"),
+        route + " share image",
+      );
+      assert.ok(
+        (await stat(path.join(output, new URL(shareImage).pathname))).isFile(),
+      );
+      assert.ok(head.includes(`name="twitter:image" content="${shareImage}"`));
+      assert.ok(
+        head.includes('name="twitter:card" content="summary_large_image"'),
+      );
+      const article = JSON.parse(
+        head.match(
+          /<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/,
+        )?.[1],
+      );
+      assert.equal(article["@type"], "Article");
+      assert.equal(article.author["@type"], "Person");
+      assert.equal(article.url, origin + route);
+      assert.equal(article.inLanguage, lang);
+      assert.ok(article.datePublished);
+      assert.equal((html.match(/<h1(?:\s|>)/g) ?? []).length, 1, route);
+      assert.match(
+        html,
+        /<article\b[^>]*>[\s\S]+<h1\b[^>]*>[\s\S]+<p\b[^>]*>[\s\S]+<\/article>/,
+      );
+    }
+  }
+});

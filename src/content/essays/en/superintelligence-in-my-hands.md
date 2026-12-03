@@ -14,11 +14,7 @@ draft: false
 
 > *This essay was originally written in Korean and translated into English with the help of AI.*
 
-# Superintelligence in My Hands
-
-## What remains irreducibly human when AI compresses expertise
-
----
+<span id="superintelligence-in-my-hands"></span><span id="what-remains-irreducibly-human-when-ai-compresses-expertise"></span>
 
 I'm a frontend developer in my eighth year. I've written countless lines of Vue, React, and TypeScript. No background in compiler theory. No master's degree, let alone a PhD.
 
@@ -50,7 +46,7 @@ Years of accumulated intuition crystallized on the track into one sentence:
 
 Logistics, fintech, healthcare — each domain looks like its own world, but they're really just occupying different coordinates in a larger semantic space. The axes of that space are universal primitives: state, transition, and constraint.
 
-This short sentence was the starting point of [Manifesto](https://github.com/manifesto-ai/core). Once you accept this thesis, certain things follow naturally. You need a language that can formally describe domain structures. For AI to reason over that language, it must be deterministic. For humans and AI to share the same world model, it must be a semantic interface readable by both.
+This short sentence was the starting point of [Manifesto](https://github.com/eggp-dev/manifesto-core). Once you accept this thesis, certain things follow naturally. You need a language that can formally describe domain structures. For AI to reason over that language, it must be deterministic. For humans and AI to share the same world model, it must be a semantic interface readable by both.
 
 I had the thesis. What I didn't have was the ability to turn it into a real system.
 
@@ -66,7 +62,7 @@ To turn the thesis into a system, I needed to step into at least three expert do
 
 So I used AI. Not as a coding assistant, but as **a way to borrow expert thinking patterns from each field**.
 
-The result was MEL (Manifesto Expression Language) — a state description language and its runtime, [Manifesto Core](https://github.com/manifesto-ai/core). It models domain state transitions as a directed acyclic graph (DAG) and is intentionally not Turing-complete. By restricting expressiveness, the system gains the ability to fully enumerate the state space and detect deadlocks before execution. It gives AI agents a world where "what happens if I take this action?" always has a deterministic answer.
+The result was MEL (Manifesto Expression Language) — a state description language and its runtime, [Manifesto Core](https://github.com/eggp-dev/manifesto-core). It models domain state transitions as a directed acyclic graph (DAG) and is intentionally not Turing-complete. By restricting expressiveness, the system gains the ability to fully enumerate the state space and detect deadlocks before execution. It gives AI agents a world where "what happens if I take this action?" always has a deterministic answer.
 
 Agent state, confidence signals, guarded actions, and hypothetical transitions are externalized as runtime structures, so the agent's internal state remains inspectable. Not a black box — a box you can open.
 

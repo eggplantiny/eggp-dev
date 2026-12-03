@@ -64,7 +64,7 @@ Of course, we do not know whether knowledge and intelligence can be cleanly sepa
 
 Return to the mountain goat. If it possesses some internal representation of the relationship between its body and the cliff, should that representation itself be considered knowledge?
 
-This connects to the question of world models that Yann LeCun has emphasized in [his work on autonomous machine intelligence](https://yann.lecun.com/).
+This connects to the question of world models that Yann LeCun has emphasized in [his work on autonomous machine intelligence](https://openreview.net/forum?id=BZ5a1r-kVsf).
 
 I agree that intelligence may require world models. But what interests me more is how much of a world model is necessary to solve a particular problem.
 
