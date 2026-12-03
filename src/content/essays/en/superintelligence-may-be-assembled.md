@@ -1,5 +1,6 @@
 ---
 title: "Superintelligence May Be Assembled, Not Born"
+subtitle: "Superintelligence may come from organizing the intelligence we already have, rather than training a bigger model."
 date: 2026-12-03
 description: "Superintelligence may emerge from a system that organizes existing intelligence, tools, verifiers, and specialized models rather than from a single larger model."
 seoDescription: "The Lean verification of the Riemann hypothesis, elastic intelligence, and on-demand specialization suggest a different way to think about superintelligence."
@@ -13,11 +14,11 @@ draft: false
 
 In recent weeks, frontier AI labs and policy researchers have published a series of proposals aimed at slowing the development of artificial intelligence.
 
-OpenAI's Chief Scientist, Jakub Pachocki, has proposed establishing common limits on model development using metrics such as pre-training perplexity.
+OpenAI's Chief Scientist, Jakub Pachocki, has proposed [common limits on model development](https://openai.com/index/perplexity-and-intelligence/) using metrics such as pre-training perplexity.
 
-On November 30, Anthropic's Dario Amodei announced an experiment under which newly trained models that advance the frontier would not be used for further capabilities research for 14 days after training. For legislation, he proposed a waiting period of 60 to 90 days.
+On November 30, Anthropic's Dario Amodei announced [an experiment in delaying research use](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) under which newly trained models that advance the frontier would not be used for further capabilities research for 14 days after training. For legislation, he proposed a waiting period of 60 to 90 days.
 
-The AI Futures Project has also proposed restricting the computational resources allocated to AI capabilities research itself.
+The AI Futures Project has also proposed [limiting the compute allocated to AI capabilities research](https://blog.aifutures.org/p/pacing-ai-via-compute-reallocation).
 
 Reading these proposals led me to a more fundamental question.
 
@@ -99,7 +100,7 @@ Human organizations already operate in this way. A CEO does not need to understa
 
 Intelligence does not need to solve every problem directly.
 
-In its June 2026 paper From AGI to ASI, Google DeepMind identified four possible pathways toward artificial superintelligence: scaling general intelligence, developing new AI paradigms, recursive self-improvement, and the emergence of superintelligence through large-scale multi-agent collectives.
+In its June 2026 paper [From AGI to ASI](https://deepmind.google/research/publications/239142/), Google DeepMind identified four possible pathways toward artificial superintelligence: scaling general intelligence, developing new AI paradigms, recursive self-improvement, and the emergence of superintelligence through large-scale multi-agent collectives.
 
 I am particularly interested in the last of these.
 
@@ -125,11 +126,11 @@ Programming has no universally recognized boundary that represents the limits of
 
 Mathematics was different.
 
-On November 20, 2026, mathematician Levent Alpöge announced that he and Claude had found a proof of the Riemann hypothesis. [Announcement](https://alpo.ge/remark.pdf)
+On November 20, 2026, mathematician Levent Alpöge [announced that he and Claude had found a proof](https://alpo.ge/remark.pdf) of the Riemann hypothesis.
 
-What he released was not a conventional mathematical paper, but a Lean library of approximately 17.37 million lines, including blank lines. [MIT counts and verification records](https://math.mit.edu/~drew/grh/)
+What he released was not a conventional mathematical paper, but a Lean library of [approximately 17.37 million lines](https://math.mit.edu/~drew/grh/), including blank lines.
 
-The following day, Lean FRO and the Mathlib Initiative reported that the formalized statement matched Mathlib's statement of the Riemann hypothesis and that Lean's kernel and independent checkers had accepted the proof. [Joint statement](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/)
+The following day, Lean FRO and the Mathlib Initiative reported in a [joint statement](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) that the formalized statement matched Mathlib's statement of the Riemann hypothesis and that Lean's kernel and independent checkers had accepted the proof.
 
 What struck me most was not simply that the formal proof had checked out.
 
@@ -137,7 +138,7 @@ Alpöge explained that he had guided Claude and established the direction of the
 
 Nevertheless, its formal correctness could be established before that human understanding was complete.
 
-On November 25, Luke Sernau, working with colleagues at Anthropic and with Claude, released two shorter rewrites of the original proof, covering the same five theorems: a readable edition of about 300,000 lines and a compact edition of about 76,000. These counts exclude blank lines and comments. [Repository](https://github.com/lsernau/grh-lean) · [Separate verification records](https://math.mit.edu/~drew/shortgrh/)
+On November 25, Luke Sernau, working with colleagues at Anthropic and with Claude, released [two shorter rewrites of the original proof](https://github.com/lsernau/grh-lean), covering the same five theorems. The [MIT verification records](https://math.mit.edu/~drew/shortgrh/) count about 300,000 lines in the readable edition and 76,000 in the compact one, excluding blank lines and comments.
 
 Within days, we witnessed mathematical knowledge being formally verified before its arguments were fully understood by its human collaborator, and subsequently being reorganized and compressed into more compact forms.
 
@@ -204,11 +205,11 @@ The ability to identify promising hypotheses is certainly valuable. But selectin
 
 A system that explores sufficiently diverse hypotheses, evaluates them reliably, selects useful results, and develops them further can also produce discoveries.
 
-Google DeepMind's FunSearch demonstrated an early version of this principle in 2023, combining a pre-trained language model with an automated evaluator and evolutionary search to produce new results in mathematics and algorithm design.
+Google DeepMind's [FunSearch](https://doi.org/10.1038/s41586-023-06924-6) demonstrated an early version of this principle in 2023, combining a pre-trained language model with an automated evaluator and evolutionary search to produce new results in mathematics and algorithm design.
 
 There is, of course, a competing explanation for the rapid progress in programming and mathematics.
 
-Both domains lend themselves to mechanically verifiable rewards, making them particularly suitable for reinforcement learning. Research such as DeepSeek-R1 has demonstrated that such environments can improve the reasoning capabilities of individual models themselves.
+Both domains lend themselves to mechanically verifiable rewards, making them particularly suitable for reinforcement learning. Research such as [DeepSeek-R1](https://arxiv.org/abs/2501.12948) has demonstrated that such environments can improve the reasoning capabilities of individual models themselves.
 
 It is difficult to establish how much recent progress came from better models and how much came from better systems. The two mechanisms may well have reinforced each other.
 
@@ -432,9 +433,9 @@ But the pathways through which such a loop can emerge may be considerably more d
 <figure class="essay-plate not-prose asi-plate asi-plate--wheels" id="asi-wheels" aria-labelledby="asi-wheels-title">
   <figcaption class="essay-plate__caption"><span class="essay-plate__number">Figure 4 · Author’s hypothesis</span><strong class="essay-plate__title" id="asi-wheels-title">Three self-reinforcing loops</strong></figcaption>
   <ul class="asi-wheels__cycles" role="list">
-    <li class="asi-wheels__cycle"><div class="asi-wheels__loop"><svg class="asi-wheels__ring" viewBox="0 0 160 160" aria-hidden="true" focusable="false"><circle class="asi-wheels__wash" cx="80" cy="80" r="69"></circle><path d="M81 11 A69 69 0 0 1 142 49 M148 65 A69 69 0 0 1 79 149 M62 147 A69 69 0 0 1 64 13"></path><path d="M134 45 L142 49 L144 40 M87 143 L79 149 L87 155 M57 20 L64 13 L54 10"></path></svg><ol role="list"><li>Solve a problem</li><li>Verify the result</li><li>Reuse the result</li></ol></div><strong>Reuse verified knowledge</strong></li>
-    <li class="asi-wheels__cycle"><div class="asi-wheels__loop"><svg class="asi-wheels__ring" viewBox="0 0 160 160" aria-hidden="true" focusable="false"><circle class="asi-wheels__wash" cx="80" cy="80" r="69"></circle><path d="M81 11 A69 69 0 0 1 142 49 M148 65 A69 69 0 0 1 79 149 M62 147 A69 69 0 0 1 64 13"></path><path d="M134 45 L142 49 L144 40 M87 143 L79 149 L87 155 M57 20 L64 13 L54 10"></path></svg><ol role="list"><li>Specialize</li><li>Test the result</li><li>Refine the method</li></ol></div><strong>Produce specialist models</strong></li>
-    <li class="asi-wheels__cycle"><div class="asi-wheels__loop"><svg class="asi-wheels__ring" viewBox="0 0 160 160" aria-hidden="true" focusable="false"><circle class="asi-wheels__wash" cx="80" cy="80" r="69"></circle><path d="M81 11 A69 69 0 0 1 142 49 M148 65 A69 69 0 0 1 79 149 M62 147 A69 69 0 0 1 64 13"></path><path d="M134 45 L142 49 L144 40 M87 143 L79 149 L87 155 M57 20 L64 13 L54 10"></path></svg><ol role="list"><li>Enter a new field</li><li>Build a verifier</li><li>Transfer findings</li></ol></div><strong>Expand verification</strong></li>
+    <li class="asi-wheels__cycle"><svg class="asi-wheels__ring" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="asi-wheels__wash" cx="50" cy="50" r="27"></circle><path d="M59.00 11.03 A40 40 0 0 1 88.45 61.03 M79.25 77.28 A40 40 0 0 1 21.23 77.79 M11.75 61.69 A40 40 0 0 1 40.32 11.19"></path><path d="M92.71 57.05 L88.45 61.03 L86.94 55.39 M22.54 83.47 L21.23 77.79 L26.86 79.30 M34.75 9.49 L40.32 11.19 L36.20 15.31"></path><circle class="asi-wheels__node" cx="50.00" cy="10.00" r="8.2"></circle><text x="50.00" y="10.00">1</text><circle class="asi-wheels__node" cx="84.64" cy="70.00" r="8.2"></circle><text x="84.64" y="70.00">2</text><circle class="asi-wheels__node" cx="15.36" cy="70.00" r="8.2"></circle><text x="15.36" y="70.00">3</text></svg><div class="asi-wheels__details"><strong class="asi-wheels__loop-title">Reuse verified knowledge</strong><ol class="asi-wheels__steps" role="list"><li><span class="asi-wheels__step-number" aria-hidden="true">1</span><span>Solve a problem</span></li><li><span class="asi-wheels__step-number" aria-hidden="true">2</span><span>Verify the result</span></li><li><span class="asi-wheels__step-number" aria-hidden="true">3</span><span>Reuse the result</span></li></ol></div></li>
+    <li class="asi-wheels__cycle"><svg class="asi-wheels__ring" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="asi-wheels__wash" cx="50" cy="50" r="27"></circle><path d="M59.00 11.03 A40 40 0 0 1 88.45 61.03 M79.25 77.28 A40 40 0 0 1 21.23 77.79 M11.75 61.69 A40 40 0 0 1 40.32 11.19"></path><path d="M92.71 57.05 L88.45 61.03 L86.94 55.39 M22.54 83.47 L21.23 77.79 L26.86 79.30 M34.75 9.49 L40.32 11.19 L36.20 15.31"></path><circle class="asi-wheels__node" cx="50.00" cy="10.00" r="8.2"></circle><text x="50.00" y="10.00">1</text><circle class="asi-wheels__node" cx="84.64" cy="70.00" r="8.2"></circle><text x="84.64" y="70.00">2</text><circle class="asi-wheels__node" cx="15.36" cy="70.00" r="8.2"></circle><text x="15.36" y="70.00">3</text></svg><div class="asi-wheels__details"><strong class="asi-wheels__loop-title">Produce specialist models</strong><ol class="asi-wheels__steps" role="list"><li><span class="asi-wheels__step-number" aria-hidden="true">1</span><span>Specialize</span></li><li><span class="asi-wheels__step-number" aria-hidden="true">2</span><span>Test the result</span></li><li><span class="asi-wheels__step-number" aria-hidden="true">3</span><span>Refine the method</span></li></ol></div></li>
+    <li class="asi-wheels__cycle"><svg class="asi-wheels__ring" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="asi-wheels__wash" cx="50" cy="50" r="27"></circle><path d="M59.00 11.03 A40 40 0 0 1 88.45 61.03 M79.25 77.28 A40 40 0 0 1 21.23 77.79 M11.75 61.69 A40 40 0 0 1 40.32 11.19"></path><path d="M92.71 57.05 L88.45 61.03 L86.94 55.39 M22.54 83.47 L21.23 77.79 L26.86 79.30 M34.75 9.49 L40.32 11.19 L36.20 15.31"></path><circle class="asi-wheels__node" cx="50.00" cy="10.00" r="8.2"></circle><text x="50.00" y="10.00">1</text><circle class="asi-wheels__node" cx="84.64" cy="70.00" r="8.2"></circle><text x="84.64" y="70.00">2</text><circle class="asi-wheels__node" cx="15.36" cy="70.00" r="8.2"></circle><text x="15.36" y="70.00">3</text></svg><div class="asi-wheels__details"><strong class="asi-wheels__loop-title">Expand verification</strong><ol class="asi-wheels__steps" role="list"><li><span class="asi-wheels__step-number" aria-hidden="true">1</span><span>Enter a new field</span></li><li><span class="asi-wheels__step-number" aria-hidden="true">2</span><span>Build a verifier</span></li><li><span class="asi-wheels__step-number" aria-hidden="true">3</span><span>Transfer findings</span></li></ol></div></li>
   </ul>
   <p class="asi-wheels__legend">Dashed links: hypothesized reinforcement between loops</p>
   <p class="asi-wheels__question"><strong>What to test</strong> Did the previous cycle cut the time or cost of the next improvement?</p>

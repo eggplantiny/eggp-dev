@@ -1,5 +1,6 @@
 ---
 title: "초지능은 탄생하는 것이 아니라 구성되는 것일 수 있다"
+subtitle: "더 큰 모델이 아니라, 이미 있는 지능을 조직하는 데서 초지능이 나타날 수 있다."
 date: 2026-12-03
 description: "초지능은 더 큰 모델 하나가 아니라, 이미 존재하는 지능이 도구와 검증기, 전문 모델을 조직한 시스템에서 나타날 수 있다."
 seoDescription: "리만 가설의 Lean 검증, 탄력적 지능, 전문 모델 생산을 통해 초지능이 개별 모델이 아닌 시스템에서 구성될 가능성을 살펴본다."
@@ -13,11 +14,11 @@ draft: false
 
 최근 프런티어 AI 연구소와 정책 연구자들이 인공지능의 발전 속도를 늦추기 위한 방안을 잇따라 발표하고 있다.
 
-OpenAI의 수석과학자 야쿠프 파호츠키는 사전학습 퍼플렉서티를 비롯한 지표를 기준으로 모델의 발전에 공통적인 제한을 설정할 것을 제안했다.
+OpenAI의 수석과학자 야쿠프 파호츠키는 [사전학습 퍼플렉서티를 비롯한 지표로 모델 발전에 공통 제한을 두자고](https://openai.com/index/perplexity-and-intelligence/) 제안했다.
 
-11월 30일, Anthropic의 다리오 아모데이는 역량의 최전선을 넓힌 새 모델을 학습 완료 후 14일 동안 후속 모델의 역량 향상 연구에 사용하지 않는 실험을 발표했다. 법제화에 대해서는 60~90일의 대기 기간을 제안했다.
+11월 30일, Anthropic의 다리오 아모데이는 [새 프런티어 모델의 연구 투입을 늦추는 방안](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)으로, 역량의 최전선을 넓힌 모델을 학습 완료 후 14일 동안 후속 모델의 역량 향상 연구에 사용하지 않는 실험을 발표했다. 법제화에 대해서는 60~90일의 대기 기간을 제안했다.
 
-AI Futures Project에서는 인공지능의 역량 향상 연구에 투입되는 컴퓨팅 자원 자체를 제한하는 방안도 제시했다.
+AI Futures Project에서는 [역량 향상 연구에 투입되는 컴퓨팅 자원을 제한하는 방안](https://blog.aifutures.org/p/pacing-ai-via-compute-reallocation)도 제시했다.
 
 이러한 보고서들을 읽으면서 한 가지 근본적인 의문이 들었다.
 
@@ -97,7 +98,7 @@ AI Futures Project에서는 인공지능의 역량 향상 연구에 투입되는
 
 인간 사회에서도 기업의 최고경영자가 모든 직원의 업무를 이해해야 조직을 운영할 수 있는 것은 아니다. 자신보다 뛰어난 전문성을 가진 사람에게 판단을 위임하고, 그 결과를 신뢰하고 통합할 수 있는 구조를 만들면 된다.
 
-2026년 6월 Google DeepMind가 발표한 From AGI to ASI에서는 일반지능에서 초지능으로 발전할 수 있는 네 가지 경로를 제시했다.
+2026년 6월 Google DeepMind가 발표한 [From AGI to ASI](https://deepmind.google/research/publications/239142/)에서는 일반지능에서 초지능으로 발전할 수 있는 네 가지 경로를 제시했다.
 
 개별 일반지능의 성능을 확대하는 경로, 새로운 인공지능 패러다임이 등장하는 경로, 재귀적 자기개선을 통한 경로, 그리고 대규모 다중 에이전트 집단에서 초지능이 발현되는 경로다.
 
@@ -125,11 +126,11 @@ AI Futures Project에서는 인공지능의 역량 향상 연구에 투입되는
 
 수학은 달랐다.
 
-2026년 11월 20일, 수학자 레벤트 알푀게(Levent Alpöge)는 Claude와 함께 리만 가설의 증명을 발견했다고 발표했다. [발표문](https://alpo.ge/remark.pdf)
+2026년 11월 20일, 수학자 레벤트 알푀게(Levent Alpöge)는 Claude와 함께 [리만 가설의 증명을 발견했다고 발표했다](https://alpo.ge/remark.pdf).
 
-그가 공개한 것은 일반적인 수학 논문이 아니라 약 1,737만 줄(빈 줄 포함)에 달하는 Lean 라이브러리였다. [MIT 집계와 검증 기록](https://math.mit.edu/~drew/grh/)
+그가 공개한 것은 일반적인 수학 논문이 아니라 [MIT 집계로 약 1,737만 줄](https://math.mit.edu/~drew/grh/)(빈 줄 포함)에 달하는 Lean 라이브러리였다.
 
-다음 날 Lean FRO와 Mathlib Initiative는 증명된 명제가 Mathlib에 실린 리만 가설과 일치하고, Lean 커널과 여러 독립 검사기가 증명을 받아들였다고 공동으로 밝혔다. [공동 확인문](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/)
+다음 날 Lean FRO와 Mathlib Initiative는 [공동 확인문](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/)에서 증명된 명제가 Mathlib에 실린 리만 가설과 일치하고, Lean 커널과 여러 독립 검사기가 증명을 받아들였다고 밝혔다.
 
 그런데 내가 이 사건에서 특히 주목한 것은 리만 가설의 증명 자체만은 아니었다.
 
@@ -137,7 +138,7 @@ AI Futures Project에서는 인공지능의 역량 향상 연구에 투입되는
 
 그럼에도 증명의 형식적 정확성은 인간의 완전한 이해에 앞서 확인될 수 있었다.
 
-11월 25일에는 루크 서노(Luke Sernau)가 Anthropic 동료들 및 Claude와 함께 원 증명을 재작성한 두 판을 공개했다. 같은 다섯 정리를 담은 읽기용 판은 약 30만 줄, 압축 판은 약 7만 6천 줄이었다. 두 수치는 빈 줄과 주석을 제외한 코드 줄 수다. [재작성 저장소](https://github.com/lsernau/grh-lean) · [별도 검증 기록](https://math.mit.edu/~drew/shortgrh/)
+11월 25일에는 루크 서노(Luke Sernau)가 Anthropic 동료들 및 Claude와 함께 [원 증명을 재작성한 두 판](https://github.com/lsernau/grh-lean)을 공개했다. [MIT의 별도 집계와 검증 기록](https://math.mit.edu/~drew/shortgrh/)에 따르면 같은 다섯 정리를 담은 읽기용 판은 약 30만 줄, 압축 판은 약 7만 6천 줄이었다. 두 수치는 빈 줄과 주석을 제외한 코드 줄 수다.
 
 새로운 수학적 지식이 발견되고, 인간이 그것을 충분히 이해하기 전에 기계적으로 검증되고, 다시 재구성되고 압축되는 과정이 불과 며칠 사이에 나타난 것이다.
 
@@ -204,11 +205,11 @@ AI Futures Project에서는 인공지능의 역량 향상 연구에 투입되는
 
 충분히 다양한 가설을 탐색하고, 검증하고, 유용한 결과를 선택하여 발전시키는 시스템 역시 새로운 발견을 만들어낼 수 있다.
 
-이미 2023년 Google DeepMind의 FunSearch는 사전학습된 언어모델과 자동 평가기를 결합한 진화적 탐색을 통해 수학과 알고리즘 분야에서 새로운 결과를 발견할 수 있음을 보여주었다.
+이미 2023년 Google DeepMind의 [FunSearch](https://doi.org/10.1038/s41586-023-06924-6)는 사전학습된 언어모델과 자동 평가기를 결합한 진화적 탐색을 통해 수학과 알고리즘 분야에서 새로운 결과를 발견할 수 있음을 보여주었다.
 
 물론 프로그래밍과 수학의 발전을 다른 방식으로 설명할 수도 있다.
 
-두 분야 모두 결과를 기계적으로 평가하기 쉬워 강화학습에 유리하다. DeepSeek-R1과 같은 연구는 검증 가능한 보상을 활용해 개별 모델 자체의 추론 능력을 발전시킬 수 있음을 보여주었다.
+두 분야 모두 결과를 기계적으로 평가하기 쉬워 강화학습에 유리하다. [DeepSeek-R1](https://arxiv.org/abs/2501.12948)과 같은 연구는 검증 가능한 보상을 활용해 개별 모델 자체의 추론 능력을 발전시킬 수 있음을 보여주었다.
 
 최근의 성과가 모델과 시스템의 발전 중 어느 쪽에 더 크게 기인했는지는 명확하지 않다. 두 가지가 서로를 강화했을 가능성도 충분하다.
 
@@ -307,7 +308,7 @@ AI Futures Project에서는 인공지능의 역량 향상 연구에 투입되는
 
 장기적으로는 하나의 문제를 해결하기 위해 필요한 전문 모델 자체를 생산하고, 사용하고, 폐기하는 형태로 발전할 가능성이 있다.
 
-최근 MIT 연구진이 공개한 Sparks of Weight-Space Programming이라는 연구는 이러한 생각을 하게 만든 사례 중 하나다.
+최근 MIT 연구진이 공개한 [Sparks of Weight-Space Programming](https://rikiyat.github.io/blog/weight-space-programming/)은 이러한 생각을 하게 만든 사례 중 하나다.
 
 연구진은 GPT-6 Astra를 활용하여 Qwen3.5-0.8B 모델의 가중치를 직접 분석하고 수정했다.
 
@@ -353,9 +354,9 @@ AI Futures Project에서는 인공지능의 역량 향상 연구에 투입되는
 
 이와는 조금 다른 접근도 존재한다.
 
-Sakana AI의 Text-to-LoRA와 Doc-to-LoRA는 하이퍼네트워크를 이용하여 주어진 작업이나 문서에 적합한 모델 어댑터를 생성한다.
+Sakana AI의 [Text-to-LoRA와 Doc-to-LoRA](https://sakana.ai/doc-to-lora/)는 하이퍼네트워크를 이용하여 주어진 작업이나 문서에 적합한 모델 어댑터를 생성한다.
 
-특히 흥미로운 점은 모델을 새로운 작업에 적응시키는 방법 자체를 미리 학습한다는 것이다. [Sakana AI의 연구 소개](https://sakana.ai/doc-to-lora/)
+특히 흥미로운 점은 모델을 새로운 작업에 적응시키는 방법 자체를 미리 학습한다는 것이다.
 
 매번 새로운 학습 과정을 수행하는 대신 이미 학습된 생성기를 통해 필요한 가중치 변경분을 만들어낼 수 있다.
 
@@ -432,9 +433,9 @@ Sakana AI의 Text-to-LoRA와 Doc-to-LoRA는 하이퍼네트워크를 이용하�
 <figure class="essay-plate not-prose asi-plate asi-plate--wheels" id="asi-wheels" aria-labelledby="asi-wheels-title">
   <figcaption class="essay-plate__caption"><span class="essay-plate__number">그림 4 · 저자 가설</span><strong class="essay-plate__title" id="asi-wheels-title">세 가지 자기강화 순환</strong></figcaption>
   <ul class="asi-wheels__cycles" role="list">
-    <li class="asi-wheels__cycle"><div class="asi-wheels__loop"><svg class="asi-wheels__ring" viewBox="0 0 160 160" aria-hidden="true" focusable="false"><circle class="asi-wheels__wash" cx="80" cy="80" r="69"></circle><path d="M81 11 A69 69 0 0 1 142 49 M148 65 A69 69 0 0 1 79 149 M62 147 A69 69 0 0 1 64 13"></path><path d="M134 45 L142 49 L144 40 M87 143 L79 149 L87 155 M57 20 L64 13 L54 10"></path></svg><ol role="list"><li>문제를 푼다</li><li>결과를 검증한다</li><li>다음 문제에 쓴다</li></ol></div><strong>검증된 지식 재사용</strong></li>
-    <li class="asi-wheels__cycle"><div class="asi-wheels__loop"><svg class="asi-wheels__ring" viewBox="0 0 160 160" aria-hidden="true" focusable="false"><circle class="asi-wheels__wash" cx="80" cy="80" r="69"></circle><path d="M81 11 A69 69 0 0 1 142 49 M148 65 A69 69 0 0 1 79 149 M62 147 A69 69 0 0 1 64 13"></path><path d="M134 45 L142 49 L144 40 M87 143 L79 149 L87 155 M57 20 L64 13 L54 10"></path></svg><ol role="list"><li>전문화한다</li><li>효과를 확인한다</li><li>만드는 법을 개선한다</li></ol></div><strong>전문 모델 생산</strong></li>
-    <li class="asi-wheels__cycle"><div class="asi-wheels__loop"><svg class="asi-wheels__ring" viewBox="0 0 160 160" aria-hidden="true" focusable="false"><circle class="asi-wheels__wash" cx="80" cy="80" r="69"></circle><path d="M81 11 A69 69 0 0 1 142 49 M148 65 A69 69 0 0 1 79 149 M62 147 A69 69 0 0 1 64 13"></path><path d="M134 45 L142 49 L144 40 M87 143 L79 149 L87 155 M57 20 L64 13 L54 10"></path></svg><ol role="list"><li>새 분야에 적용한다</li><li>검증 환경을 만든다</li><li>성과를 다른 분야에 쓴다</li></ol></div><strong>검증 환경 확장</strong></li>
+    <li class="asi-wheels__cycle"><svg class="asi-wheels__ring" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="asi-wheels__wash" cx="50" cy="50" r="27"></circle><path d="M59.00 11.03 A40 40 0 0 1 88.45 61.03 M79.25 77.28 A40 40 0 0 1 21.23 77.79 M11.75 61.69 A40 40 0 0 1 40.32 11.19"></path><path d="M92.71 57.05 L88.45 61.03 L86.94 55.39 M22.54 83.47 L21.23 77.79 L26.86 79.30 M34.75 9.49 L40.32 11.19 L36.20 15.31"></path><circle class="asi-wheels__node" cx="50.00" cy="10.00" r="8.2"></circle><text x="50.00" y="10.00">1</text><circle class="asi-wheels__node" cx="84.64" cy="70.00" r="8.2"></circle><text x="84.64" y="70.00">2</text><circle class="asi-wheels__node" cx="15.36" cy="70.00" r="8.2"></circle><text x="15.36" y="70.00">3</text></svg><div class="asi-wheels__details"><strong class="asi-wheels__loop-title">검증된 지식 재사용</strong><ol class="asi-wheels__steps" role="list"><li><span class="asi-wheels__step-number" aria-hidden="true">1</span><span>문제를 푼다</span></li><li><span class="asi-wheels__step-number" aria-hidden="true">2</span><span>결과를 검증한다</span></li><li><span class="asi-wheels__step-number" aria-hidden="true">3</span><span>다음 문제에 쓴다</span></li></ol></div></li>
+    <li class="asi-wheels__cycle"><svg class="asi-wheels__ring" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="asi-wheels__wash" cx="50" cy="50" r="27"></circle><path d="M59.00 11.03 A40 40 0 0 1 88.45 61.03 M79.25 77.28 A40 40 0 0 1 21.23 77.79 M11.75 61.69 A40 40 0 0 1 40.32 11.19"></path><path d="M92.71 57.05 L88.45 61.03 L86.94 55.39 M22.54 83.47 L21.23 77.79 L26.86 79.30 M34.75 9.49 L40.32 11.19 L36.20 15.31"></path><circle class="asi-wheels__node" cx="50.00" cy="10.00" r="8.2"></circle><text x="50.00" y="10.00">1</text><circle class="asi-wheels__node" cx="84.64" cy="70.00" r="8.2"></circle><text x="84.64" y="70.00">2</text><circle class="asi-wheels__node" cx="15.36" cy="70.00" r="8.2"></circle><text x="15.36" y="70.00">3</text></svg><div class="asi-wheels__details"><strong class="asi-wheels__loop-title">전문 모델 생산</strong><ol class="asi-wheels__steps" role="list"><li><span class="asi-wheels__step-number" aria-hidden="true">1</span><span>전문화한다</span></li><li><span class="asi-wheels__step-number" aria-hidden="true">2</span><span>효과를 확인한다</span></li><li><span class="asi-wheels__step-number" aria-hidden="true">3</span><span>만드는 법을 개선한다</span></li></ol></div></li>
+    <li class="asi-wheels__cycle"><svg class="asi-wheels__ring" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="asi-wheels__wash" cx="50" cy="50" r="27"></circle><path d="M59.00 11.03 A40 40 0 0 1 88.45 61.03 M79.25 77.28 A40 40 0 0 1 21.23 77.79 M11.75 61.69 A40 40 0 0 1 40.32 11.19"></path><path d="M92.71 57.05 L88.45 61.03 L86.94 55.39 M22.54 83.47 L21.23 77.79 L26.86 79.30 M34.75 9.49 L40.32 11.19 L36.20 15.31"></path><circle class="asi-wheels__node" cx="50.00" cy="10.00" r="8.2"></circle><text x="50.00" y="10.00">1</text><circle class="asi-wheels__node" cx="84.64" cy="70.00" r="8.2"></circle><text x="84.64" y="70.00">2</text><circle class="asi-wheels__node" cx="15.36" cy="70.00" r="8.2"></circle><text x="15.36" y="70.00">3</text></svg><div class="asi-wheels__details"><strong class="asi-wheels__loop-title">검증 환경 확장</strong><ol class="asi-wheels__steps" role="list"><li><span class="asi-wheels__step-number" aria-hidden="true">1</span><span>새 분야에 적용한다</span></li><li><span class="asi-wheels__step-number" aria-hidden="true">2</span><span>검증 환경을 만든다</span></li><li><span class="asi-wheels__step-number" aria-hidden="true">3</span><span>성과를 다른 분야에 쓴다</span></li></ol></div></li>
   </ul>
   <p class="asi-wheels__legend">점선: 서로의 개선을 가속할 수 있다는 가설</p>
   <p class="asi-wheels__question"><strong>확인할 것</strong> 이전 순환의 성과로 다음 개선에 드는 시간이나 비용이 줄었는가?</p>
