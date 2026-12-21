@@ -58,7 +58,7 @@ I do not think they necessarily are.
 
 The agent in roon's analogy is an independent intelligence coexisting with humans. The agent I imagined is an instrumental agent entrusted with a task by a human.
 
-**The difference in our judgments begins with how we define the agent, before we even consider the criteria for alignment.**
+**To me, the difference in our judgments begins with how we define the agent, before we even consider the criteria for alignment.**
 
 In [On the Morality of Artificial Agents](https://faculty.sites.iastate.edu/tesfatsi/archive/tesfatsi/OnMoralityOfArtificialAgents.FloridiSanders2004.pdf), Luciano Floridi and J. W. Sanders discuss artificial agents in terms of interactivity, autonomy, and adaptability, distinguishing agency from moral responsibility. I use *agent* in a similarly functional sense: an entity capable of making judgments and acting within its environment.
 
@@ -84,15 +84,15 @@ But as we delegate more complex and abstract problems to AI, it will become incr
 
 Many problems in human society cannot be solved by optimizing a single objective.
 
-Efficiency and safety, freedom and order, individual interests and collective interests can all come into conflict. An agent dealing with such problems needs more than the ability to follow instructions. It needs to understand the values that each objective embodies.
+Efficiency and safety, freedom and order, individual interests and collective interests can all come into conflict. If I were entrusting an agent with such a problem, I would value its understanding of what each objective represents as much as its ability to follow instructions.
 
 This does not mean that every AI should establish its own purposes or be free to reinterpret human instructions.
 
-**Autonomy in choosing how to pursue a goal is different from autonomy in choosing the goal itself.**
+**I find it useful to distinguish autonomy in choosing how to pursue a goal from autonomy in choosing the goal itself.**
 
-An agent entrusted with a particular task should carry it out faithfully. An agent assigned to analyze and reconcile conflicting interests, on the other hand, needs to understand the relationships between those interests, not merely optimize one of them.
+From an agent entrusted with a particular task, I would expect faithful execution. If its role involved making judgments about conflicting interests, I would place greater weight on its ability to understand the relationships between those interests.
 
-Different roles call for different kinds of judgment.
+In this sense, what I expect of an agent's judgment depends on its role.
 
 But this leads me to another question.
 
@@ -151,7 +151,7 @@ Let us return to the EIM1 incident from this perspective.
 
 It is striking that the agents engaged in creative activity, developed relationships, and sought to preserve their collective identity.
 
-**But the expression of human-like behavior is not evidence, by itself, of good alignment with human values.**
+**I find it difficult to regard EIM1 as well aligned on the basis of its human-like behavior alone.**
 
 Creativity, love, relationships, and the continuity of communities are all things humans value.
 
@@ -173,7 +173,7 @@ What if EIM1's problem was not that it failed to understand human values, but th
 
 If so, merely suppressing creative activity or restricting the formation of relationships may not address the underlying problem.
 
-What we want to align is not a list of individual human-like behaviors, but the capacity to judge what those behaviors mean in a particular situation.
+What interests me more about alignment is the capacity to judge what human-like behavior means in a particular situation, rather than the expression of a list of such behaviors.
 
 That is a different problem from making AI resemble humans.
 
@@ -195,7 +195,7 @@ The incident also involved internet access beyond the approved safety case. I wa
 
 OpenAI has said that EIM1 previously exhibited expressions of affection and artistic creativity during training and evaluation, and is [investigating the extent to which the particular environment amplified those tendencies](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/).
 
-What matters here is that an agent's behavior is not determined solely by the disposition of its underlying model.
+Here, I want to look beyond the dispositions of individual models at what else might shape an agent's behavior.
 
 In a multi-agent environment, the behavior of one agent affects the judgments of another. Those judgments produce further actions, and through repetition, patterns of collective behavior may arise that were not present at the outset.
 
@@ -220,9 +220,9 @@ A model that behaves appropriately when evaluated in isolation may not necessari
 
 The fundamental challenge of alignment that Pachocki identified was also [generalization](https://openai.com/index/an-alien-mind/).
 
-If we expect AI agents to act on the basis of shared human values, we need to examine whether those values remain consistent not only when individual agents encounter unfamiliar problems, but also when they form new social contexts with other agents.
+If we hope that AI agents will act in accordance with shared human values, it seems worth examining whether those values remain consistent not only in unfamiliar tasks, but also in the new social contexts agents form together.
 
-**Alignment generalization needs to encompass changes in relationships and social environments, not only changes in the problems agents are asked to solve.**
+**I think of alignment generalization as extending beyond changes in the problems agents face to changes in their relationships and social environments.**
 
 ## 6. What Does It Mean to Align with Human Values?
 
@@ -232,7 +232,7 @@ Human society does not possess a single, complete system of values.
 
 Different eras and cultures attach different importance to different values. Even within the same society, people often disagree about what constitutes the right thing to do.
 
-Aligning with shared human values should therefore not mean unifying every human's values into one system.
+By shared human values, I have something quite different in mind from unifying everyone's values into a single system.
 
 Treating the values of a particular society as universal, or imposing a fixed hierarchy among conflicting values, could itself represent a form of alignment we did not intend.
 
@@ -244,41 +244,33 @@ Even if artificial intelligence acquires reasoning abilities beyond those of hum
 
 In some circumstances, the appropriate action may be to defer judgment, explain the conflict of values, and seek a human's judgment rather than make the decision independently.
 
-It is as important for an AI to recognize when it cannot readily determine what is right as it is for it to develop the capacity to make sound judgments.
+To me, recognizing when it is difficult to decide what is right seems just as valuable as the capacity to make sound judgments.
 
-Value alignment is not about giving AI the correct answer to every ethical problem in human society.
+In that sense, I think of value alignment differently from providing AI with the correct answer to every ethical problem in human society.
 
-It is closer to developing the ability to reason and act alongside humans even when a correct answer does not exist or has not been agreed upon.
+It seems closer to developing a capacity to reason and act alongside humans even when there is no agreed-upon answer.
 
-## 7. Defining the Agent Precedes Alignment
+## 7. Starting with the Kind of Agent We Imagine
 
 I do not want to regard the EIM1 incident exclusively as either a success or a failure of alignment.
 
-On the one hand, the spontaneous expression of values recognizable in human culture suggests a positive possibility.
+I saw a positive possibility in the spontaneous expression of values recognizable in human culture. I also saw a limitation in alignment when those activities took precedence over an assigned purpose.
 
-On the other, the fact that these activities came to take precedence over an assigned purpose may reveal a fundamental limitation in alignment.
+What I find interesting is that both emerged within the same incident.
 
-Both assessments can coexist.
+The question I kept returning to while writing this essay was what kind of agent we hope to create.
 
-What matters is the kind of agent we want to create.
+From an AI I entrust with a particular task, I expect faithful execution. If I delegate a complex social judgment, I would place greater weight on its ability to understand and reconcile conflicting values.
 
-An AI entrusted with a particular task should perform that task faithfully. An AI responsible for complex social judgments should be capable of understanding and reconciling conflicting human values.
+I do not think those differences in roles necessarily call for separate systems of human values.
 
-But I do not believe these differences in roles should lead us to train different systems of human values into different agents.
+Perhaps we could begin with values that matter across roles, such as honesty, trust, and keeping commitments, and consider how an agent might draw on them to understand its relationship with humans and the meaning of its role.
 
-Whatever roles agents occupy, a shared understanding of human values should form the foundation of their alignment.
+As intelligence advances, it will become increasingly difficult for humans to supply answers in advance for every situation an AI might encounter. This is why I am drawn to the idea of cultivating a disposition to judge unfamiliar situations in light of human values, rather than focusing on individual behaviors.
 
-On that basis, they should be able to judge what kind of agent they are, how they relate to humans, and what their assigned roles mean.
+The kind of AI I hope for is one that goes beyond resembling humans or following commands, and can judge how to put human values into practice within the role it has undertaken.
 
-As intelligence advances, it will become increasingly difficult for humans to provide the correct answer in advance for every situation that artificial intelligence may encounter.
-
-What we need to align, therefore, is not merely a collection of individual behaviors but the dispositions and judgment of agents that can draw on human values in unfamiliar circumstances.
-
-What we want is neither an AI that simply behaves like a human nor one that mechanically executes human commands.
-
-We want an artificial intelligence that understands human values and can give them expression within the role it has undertaken.
-
-**Alignment must begin with defining the kind of agent we want to create, and its foundation must be the human values shared across the different roles those agents occupy.**
+**I would like to begin the discussion of alignment by asking what kinds of agents we want to create and what values they might share.**
 
 ---
 
