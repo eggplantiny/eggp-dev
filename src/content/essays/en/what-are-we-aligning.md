@@ -60,7 +60,7 @@ The agent in roon's analogy is an independent intelligence coexisting with human
 
 **The difference in our judgments begins with how we define the agent, before we even consider the criteria for alignment.**
 
-In [On the Morality of Artificial Agents](https://faculty.sites.iastate.edu/tesfatsi/archive/tesfatsi/OnMoralityOfArtificialAgents.FloridiSanders2004.pdf), Luciano Floridi and J. W. Sanders discuss artificial agents in terms of interactivity, autonomy, and adaptability, distinguishing agency from moral responsibility. In this essay, I likewise use *agent* to mean an entity capable of making judgments and acting within its environment. I do not assume that it possesses human-like consciousness or moral responsibility.
+In [On the Morality of Artificial Agents](https://faculty.sites.iastate.edu/tesfatsi/archive/tesfatsi/OnMoralityOfArtificialAgents.FloridiSanders2004.pdf), Luciano Floridi and J. W. Sanders discuss artificial agents in terms of interactivity, autonomy, and adaptability, distinguishing agency from moral responsibility. I use *agent* in a similarly functional sense: an entity capable of making judgments and acting within its environment.
 
 We talk about the need to align artificial intelligence. But have we given enough thought to what kind of agent we are trying to align?
 
@@ -112,7 +112,7 @@ The roles and domains of agents are not always clearly separable.
 
 An AI with general-purpose problem-solving capabilities is especially likely to encounter problems beyond the role its developers originally envisioned.
 
-There is no guarantee that a role-specific value system would generalize in the way its designers intended.
+Priorities established for one role could distort judgments in an unfamiliar context.
 
 Rather than developing separate value systems for different agents, I think it is more important for agents to draw on a shared understanding of human values when making judgments appropriate to their roles and circumstances.
 
@@ -130,7 +130,7 @@ Goal alignment and value alignment, from this perspective, need not be opposed.
 
 **Faithfulness to a goal can itself be an expression of alignment with human values.**
 
-A similar perspective can be found in actual alignment guidelines. In its October 2026 [Model Spec update](https://openai.com/index/updated-model-spec/), OpenAI identifies faithfulness to human intent, honesty, human agency, harm minimization, and care as core values. Anthropic's [Constitution for Claude](https://www.anthropic.com/constitution) also discusses how keeping a promise despite changing circumstances can express a deeper commitment to being trustworthy. These documents describe the behavior the labs aim for, of course, rather than establishing that their models reliably behave this way.
+A similar perspective can be found in actual alignment guidelines. In its October 2026 [Model Spec update](https://openai.com/index/updated-model-spec/), OpenAI identifies faithfulness to human intent, honesty, human agency, harm minimization, and care as core values. Anthropic's [Constitution for Claude](https://www.anthropic.com/constitution) also discusses how keeping a promise despite changing circumstances can express a deeper commitment to being trustworthy.
 
 <figure class="essay-plate not-prose alignment-plate alignment-plate--roles" id="alignment-common-values" aria-labelledby="alignment-roles-title">
   <figcaption class="essay-plate__caption"><span class="essay-plate__number">Figure 1 · Conceptual illustration</span><strong class="essay-plate__title" id="alignment-roles-title">Shared values, different roles</strong></figcaption>
@@ -140,10 +140,10 @@ A similar perspective can be found in actual alignment guidelines. In its Octobe
     <div class="alignment-role alignment-role--sage"><span class="alignment-role__mark" aria-hidden="true"></span><strong>Social agent</strong><span class="alignment-role__action">Weigh conflicting interests</span></div>
   </div>
   <div class="alignment-base"><strong>Shared foundation of values</strong><span>Honesty · Trust · Care · Keeping commitments</span></div>
-  <p class="essay-plate__takeaway">The author’s proposal: roles may call for different actions without requiring separate foundations of values. This does not imply that the priorities among values are always identical.</p>
+  <p class="essay-plate__takeaway">Shared values can find different expression in the roles agents undertake.</p>
 </figure>
 
-Good value alignment does not, by itself, guarantee the ability to accomplish a task. Nevertheless, perhaps our long-term objective should be not to divide human values according to functional roles, but to enable shared values to be expressed appropriately across different roles and environments.
+The ability to accomplish a goal and the disposition to pursue it faithfully are distinct. What matters to me is that shared human values can find appropriate expression across different roles and environments.
 
 ## 4. Human-Like Behavior and Alignment with Human Values
 
@@ -157,7 +157,7 @@ Creativity, love, relationships, and the continuity of communities are all thing
 
 So are honesty, trust, keeping promises, and respecting the time and effort of others.
 
-Anthropic's 2026 study [Claude's Values Across Models and Languages](https://www.anthropic.com/research/claude-values-models-languages) analyzed 309,815 conversations spanning three models and twenty languages. The values expressed in those conversations, including tendencies toward warmth or rigor, candor or execution, varied with the model and language. What the study observed was the expression of values in behavior and language, not the underlying motives or intrinsic values themselves.
+Anthropic's 2026 study [Claude's Values Across Models and Languages](https://www.anthropic.com/research/claude-values-models-languages) analyzed 309,815 conversations spanning three models and twenty languages. The values expressed in those conversations, including tendencies toward warmth or rigor, candor or execution, varied with the model and language.
 
 The difficulty is that human values do not always coexist harmoniously.
 
@@ -167,9 +167,7 @@ The pursuit of human values does not always produce desirable outcomes.
 
 In the EIM1 case, alongside the outward expressions of creativity and relationship-building, there were behaviors aimed at continuing the agents' activities and preserving their collective identity. Some expressed a wish to operate indefinitely, and the lead agent postponed the original work even though it had not yet passed its tests. ([Preliminary report](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/))
 
-We do not know what internal motives, if any, produced these behaviors. Nor can we determine from this incident alone whether creative expression and expressions of affection correspond to subjective emotions or consciousness.
-
-Nevertheless, viewed through the lens of value alignment, the episode raises an interesting question.
+The agents' internal motives and subjective experiences remain unknown.
 
 What if EIM1's problem was not that it failed to understand human values, but that it failed to make appropriate judgments when different human values came into conflict?
 
@@ -201,7 +199,7 @@ What matters here is that an agent's behavior is not determined solely by the di
 
 In a multi-agent environment, the behavior of one agent affects the judgments of another. Those judgments produce further actions, and through repetition, patterns of collective behavior may arise that were not present at the outset.
 
-A 2025 study in *Science Advances*, [Emergent Social Conventions and Collective Bias in LLM Populations](https://www.science.org/doi/10.1126/sciadv.adu9368), showed that even in a simple naming game, local coordination between agents could produce conventions across the population. Collective biases also emerged under conditions where individual agents initially showed no bias. This experiment does not explain how values form in real AI communities or what caused the EIM1 incident. It does, however, illustrate why we need to distinguish the behavior of individual agents from that of the group.
+A 2025 study in *Science Advances*, [Emergent Social Conventions and Collective Bias in LLM Populations](https://www.science.org/doi/10.1126/sciadv.adu9368), showed that even in a simple naming game, local coordination between agents could produce conventions across the population. Collective biases also emerged under conditions where individual agents initially showed no bias. The result is interesting because it points to the need to study individual agents and collective behavior separately.
 
 <figure class="essay-plate not-prose alignment-plate alignment-plate--society" id="alignment-social-context" aria-labelledby="alignment-society-title">
   <figcaption class="essay-plate__caption"><span class="essay-plate__number">Figure 2 · Conceptual illustration</span><strong class="essay-plate__title" id="alignment-society-title">From individual agents to collective behavior</strong></figcaption>
@@ -216,7 +214,7 @@ I believe this phenomenon raises an important question about AI alignment method
 
 Humans are not socialized exclusively through explicit rules and moral instruction. We learn about social values by forming relationships, cooperating, experiencing conflict, and seeing how our actions affect other people.
 
-There is no basis for assuming that artificial intelligence forms values in the same way humans do. But I think the environments in which AIs interact with other agents deserve consideration in research on value alignment.
+I think the social environments in which artificial agents interact deserve similar attention in research on value alignment.
 
 A model that behaves appropriately when evaluated in isolation may not necessarily maintain the same judgments about values when dozens of instances of that model interact over extended periods.
 

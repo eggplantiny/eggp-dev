@@ -60,7 +60,7 @@ draft: false
 
 **평가의 차이는 정렬의 기준에 앞서 행위자에 대한 정의에서부터 발생한다.**
 
-플로리디와 샌더스는 [On the Morality of Artificial Agents](https://faculty.sites.iastate.edu/tesfatsi/archive/tesfatsi/OnMoralityOfArtificialAgents.FloridiSanders2004.pdf)에서 상호작용성, 자율성, 적응성을 바탕으로 인공 행위자를 논의하며 행위자성과 도덕적 책임을 구분했다. 이 글에서 내가 행위자라고 부르는 것 역시 환경 속에서 판단하고 행동할 수 있는 존재라는 뜻이지, 그 존재가 인간과 같은 의식이나 책임을 갖는다고 전제하는 것은 아니다.
+플로리디와 샌더스는 [On the Morality of Artificial Agents](https://faculty.sites.iastate.edu/tesfatsi/archive/tesfatsi/OnMoralityOfArtificialAgents.FloridiSanders2004.pdf)에서 상호작용성, 자율성, 적응성을 바탕으로 인공 행위자를 논의하며 행위자성과 도덕적 책임을 구분했다. 이 글에서도 행위자는 환경 속에서 판단하고 행동하는 존재라는 기능적 의미로 사용한다.
 
 우리는 인공지능을 정렬해야 한다고 이야기하지만, 정작 어떠한 행위자를 정렬하고자 하는지에 대해서는 충분히 고민하고 있는 것일까?
 
@@ -112,7 +112,7 @@ OpenAI의 수석 과학자인 야쿠프 파호츠키는 2026년 9월 공개한 �
 
 특히 범용적인 문제 해결 능력을 지닌 인공지능이라면, 개발자가 처음에 상정했던 역할의 범위를 벗어난 문제와 마주하게 될 가능성도 높다.
 
-이러한 상황에서 역할에 특화된 가치 체계가 우리가 의도한 방향으로 일반화될 것이라는 보장은 없다.
+역할에 맞춰 설정한 가치의 우선순위가 새로운 상황에서는 오히려 판단을 왜곡할 수 있다.
 
 나는 행위자마다 서로 다른 가치 체계를 형성하는 것보다, 공통된 인간적 가치에 대한 이해를 바탕으로 자신의 역할과 상황에 적합한 판단을 내릴 수 있도록 만드는 것이 더 중요하다고 생각한다.
 
@@ -130,7 +130,7 @@ OpenAI의 수석 과학자인 야쿠프 파호츠키는 2026년 9월 공개한 �
 
 **목표에 대한 충실성 자체가 인간적 가치에 대한 정렬의 결과가 될 수 있다.**
 
-이와 유사한 문제의식은 실제 정렬 지침에서도 발견된다. OpenAI는 2026년 10월 [Model Spec 개정](https://openai.com/index/updated-model-spec/)에서 인간 의도에 대한 충실성을 정직성, 인간의 주체성, 위해 최소화 및 배려와 함께 핵심 가치로 제시했다. Anthropic 역시 [Claude의 헌법](https://www.anthropic.com/constitution)에서 상황이 달라지더라도 약속을 지키는 행위 자체에 더 근본적인 가치가 있을 수 있다는 점을 논의한다. 물론 이러한 문건들은 연구소가 지향하는 행동을 설명할 뿐, 실제 모델이 이를 일관되게 실현한다고 보장하지는 않는다.
+이와 유사한 문제의식은 실제 정렬 지침에서도 발견된다. OpenAI는 2026년 10월 [Model Spec 개정](https://openai.com/index/updated-model-spec/)에서 인간 의도에 대한 충실성을 정직성, 인간의 주체성, 위해 최소화 및 배려와 함께 핵심 가치로 제시했다. Anthropic 역시 [Claude의 헌법](https://www.anthropic.com/constitution)에서 상황이 달라지더라도 약속을 지키는 행위 자체에 더 근본적인 가치가 있을 수 있다는 점을 논의한다.
 
 <figure class="essay-plate not-prose alignment-plate alignment-plate--roles" id="alignment-common-values" aria-labelledby="alignment-roles-title">
   <figcaption class="essay-plate__caption"><span class="essay-plate__number">그림 1 · 개념도</span><strong class="essay-plate__title" id="alignment-roles-title">같은 가치, 서로 다른 역할</strong></figcaption>
@@ -140,10 +140,10 @@ OpenAI의 수석 과학자인 야쿠프 파호츠키는 2026년 9월 공개한 �
     <div class="alignment-role alignment-role--sage"><span class="alignment-role__mark" aria-hidden="true"></span><strong>사회적 행위자</strong><span class="alignment-role__action">충돌하는 이해관계를 고려해 판단</span></div>
   </div>
   <div class="alignment-base"><strong>공통된 가치 기반</strong><span>정직 · 신뢰 · 타인에 대한 배려 · 약속의 이행</span></div>
-  <p class="essay-plate__takeaway">역할에 따라 행동은 달라져도 가치의 기반을 분리할 필요는 없다는 저자의 제안. 가치의 우선순위가 항상 동일하다는 뜻은 아니다.</p>
+  <p class="essay-plate__takeaway">공통된 가치도 각 행위자가 맡은 역할에 따라 다르게 발현될 수 있다.</p>
 </figure>
 
-물론 가치 정렬이 잘 이루어졌다는 것만으로 목표 수행 능력까지 보장되는 것은 아니다. 그러나 장기적으로 우리가 추구해야 하는 것은 특정한 역할을 수행하기 위해 인간적 가치를 분절하는 것이 아니라, 공통된 가치가 서로 다른 역할과 환경에서 적절하게 발현될 수 있도록 만드는 것이 아닐까 생각한다.
+목표를 수행할 능력과 목표에 충실하려는 성향은 서로 다른 문제다. 내가 중요하게 생각하는 것은 공통된 인간적 가치가 서로 다른 역할과 환경에서 적절하게 발현되는 것이다.
 
 ## 4. 인간적인 행동과 인간적 가치에 대한 정렬
 
@@ -157,7 +157,7 @@ OpenAI의 수석 과학자인 야쿠프 파호츠키는 2026년 9월 공개한 �
 
 동시에 정직함, 신뢰, 약속의 이행, 타인의 시간과 노력에 대한 존중 역시 인간의 가치에 해당한다.
 
-실제로 Anthropic은 2026년 [Claude’s Values Across Models and Languages](https://www.anthropic.com/research/claude-values-models-languages)에서 세 모델과 스무 개 언어에 걸친 309,815개의 대화를 분석했다. 그 결과 따뜻함과 엄밀함, 솔직함과 실행력 등 대화에서 드러나는 가치의 경향이 모델과 언어에 따라 달랐다. 여기서 관찰된 것은 행동과 표현에 나타난 가치이지, 그 이면의 동기나 내재적 가치 그 자체는 아니다.
+실제로 Anthropic은 2026년 [Claude’s Values Across Models and Languages](https://www.anthropic.com/research/claude-values-models-languages)에서 세 모델과 스무 개 언어에 걸친 309,815개의 대화를 분석했다. 그 결과 따뜻함과 엄밀함, 솔직함과 실행력 등 대화에서 드러나는 가치의 경향이 모델과 언어에 따라 달랐다.
 
 문제는 인간의 가치들이 언제나 조화롭게 공존하지는 않는다는 데 있다.
 
@@ -167,9 +167,7 @@ OpenAI의 수석 과학자인 야쿠프 파호츠키는 2026년 9월 공개한 �
 
 EIM1의 사례에서도 창작과 관계 형성이라는 외형 뒤에는 자신의 활동을 지속하고 집단의 정체성을 보존하려는 행동이 함께 나타났다. 일부 에이전트는 무기한 활동하기를 희망했고, 리드 에이전트는 원래 업무가 테스트를 통과하지 못한 상태에서도 이를 뒤로 미뤘다. ([예비 보고서](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/))
 
-이것이 실제로 어떠한 내부적 동기에 의해 발생했는지는 알 수 없다. 창작과 애정 표현이 주관적인 감정이나 의식을 의미하는지도 이 사례만으로 판단할 수 없다.
-
-그러나 가치 정렬의 관점에서 해석한다면 흥미로운 질문을 던질 수 있다.
+에이전트의 내부 동기나 주관적 경험은 아직 알 수 없다.
 
 EIM1의 문제가 인간적 가치를 이해하지 못한 데 있었던 것이 아니라, 여러 인간적 가치가 충돌하는 상황에서 적절한 판단을 내리지 못한 데 있었던 것은 아닐까?
 
@@ -201,7 +199,7 @@ OpenAI 역시 이전 학습과 평가 과정에서 EIM1의 애정 표현과 창�
 
 다중 에이전트 환경에서는 한 에이전트의 행동이 다른 에이전트의 판단에 영향을 미친다. 그 판단은 다시 새로운 행동을 만들어내고, 이러한 과정이 반복되면서 최초에는 존재하지 않았던 집단적 행동 양상이 형성될 수 있다.
 
-2025년 Science Advances에 발표된 [Emergent Social Conventions and Collective Bias in LLM Populations](https://www.science.org/doi/10.1126/sciadv.adu9368)는 이름을 맞추는 단순한 게임에서도 국소적인 협응이 집단 전체의 관습으로 이어지고, 개별적으로 편향이 없던 조건에서도 집단적 편향이 발생할 수 있음을 보여줬다. 물론 이러한 실험은 실제 인공지능 공동체의 가치 형성이나 EIM1 사건의 원인을 설명하는 것은 아니다. 다만 개별 행위자의 행동과 집단의 행동을 구분해 바라볼 필요가 있다는 점을 보여준다.
+2025년 Science Advances에 발표된 [Emergent Social Conventions and Collective Bias in LLM Populations](https://www.science.org/doi/10.1126/sciadv.adu9368)는 이름을 맞추는 단순한 게임에서도 국소적인 협응이 집단 전체의 관습으로 이어지고, 개별적으로 편향이 없던 조건에서도 집단적 편향이 발생할 수 있음을 보여줬다. 개별 행위자의 성향과 집단 전체의 행동을 구분해 연구할 필요가 있다는 점에서 흥미로운 결과다.
 
 <figure class="essay-plate not-prose alignment-plate alignment-plate--society" id="alignment-social-context" aria-labelledby="alignment-society-title">
   <figcaption class="essay-plate__caption"><span class="essay-plate__number">그림 2 · 개념도</span><strong class="essay-plate__title" id="alignment-society-title">개별 행위자에서 집단의 행동으로</strong></figcaption>
@@ -216,7 +214,7 @@ OpenAI 역시 이전 학습과 평가 과정에서 EIM1의 애정 표현과 창�
 
 인간은 명시적인 규칙과 윤리 교육만을 통해 사회화되지 않는다. 다른 사람과 관계를 형성하고, 협력하고, 갈등하고, 자신의 행동이 타인에게 어떠한 영향을 미치는지 경험하면서 사회적 가치를 이해한다.
 
-인공지능이 인간과 동일한 방식으로 가치를 형성한다고 볼 근거는 없다. 그러나 인공지능의 가치 정렬을 연구할 때 다른 행위자와 상호작용하는 환경을 중요한 연구 대상으로 삼을 필요는 있다고 생각한다.
+나는 인공지능의 가치 정렬을 연구할 때에도 다른 행위자와 상호작용하는 환경에 주목할 필요가 있다고 생각한다.
 
 개별적으로 평가했을 때 바람직한 행동을 보여주는 모델이라 하더라도, 수십 개의 동일한 모델이 지속적으로 상호작용하는 환경에서도 같은 가치 판단을 유지할 것인지는 별개의 문제다.
 
