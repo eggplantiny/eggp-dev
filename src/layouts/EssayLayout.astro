@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "./BaseLayout.astro";
+import EssayElasticMotion from "../components/EssayElasticMotion.astro";
 import "../styles/essay-plates.css";
 import "../styles/essay-alignment-plates.css";
 import "../styles/essay-policy-plates.css";
@@ -123,8 +124,4 @@ const formattedDate = new Intl.DateTimeFormat(dateLocale, {
   </main>
 </BaseLayout>
 
-<script>
-  if (document.getElementById("asi-elastic")) {
-    void import("../lib/essay-elastic.js");
-  }
-</script>
+{Astro.url.pathname.endsWith("/superintelligence-may-be-assembled/") && <EssayElasticMotion />}
