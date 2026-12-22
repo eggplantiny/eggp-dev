@@ -348,3 +348,10 @@
   height: auto;
   border-radius: 0;
 }
+
+/* Narrative illustrations sit in the prose; diagram headings retain their reading alignment. */
+.essay-illustration > figcaption {
+  text-align: center;
+  max-inline-size: 58ch;
+  margin-inline: auto;
+}

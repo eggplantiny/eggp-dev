@@ -86,7 +86,7 @@ Many problems in human society cannot be solved by optimizing a single objective
 
 Efficiency and safety, freedom and order, individual interests and collective interests can all come into conflict. If I were entrusting an agent with such a problem, I would value its understanding of what each objective represents as much as its ability to follow instructions.
 
-<figure id="robot-at-the-crossing">
+<figure class="essay-illustration" id="robot-at-the-crossing">
   <img src="/essays/media/what-are-we-aligning/robot-at-the-crossing.webp" alt="On the left, a delivery robot rolls along a clear path. On the right, it pauses for pedestrians on its way to the same door, with a question mark above it." width="1536" height="1024" loading="lazy" decoding="async">
   <figcaption>Giving an AI a goal doesn’t settle every decision it will face along the way.</figcaption>
 </figure>
@@ -119,7 +119,7 @@ An AI with general-purpose problem-solving capabilities is especially likely to 
 
 Priorities established for one role could distort judgments in an unfamiliar context.
 
-<figure id="robot-and-butterfly">
+<figure class="essay-illustration" id="robot-and-butterfly">
   <img src="/essays/media/what-are-we-aligning/robot-and-butterfly-thought.webp" alt="A rover imagines a picked flower in its specimen tray. Its gripper pauses in front of the real flower, where a butterfly is perched." width="1536" height="1024" loading="lazy" decoding="async">
   <figcaption>Focusing only on what a job calls for can make it easy to miss who or what it affects.</figcaption>
 </figure>
@@ -142,15 +142,9 @@ Goal alignment and value alignment, from this perspective, need not be opposed.
 
 A similar perspective can be found in actual alignment guidelines. In its October 2026 [Model Spec update](https://openai.com/index/updated-model-spec/), OpenAI identifies faithfulness to human intent, honesty, human agency, harm minimization, and care as core values. Anthropic's [Constitution for Claude](https://www.anthropic.com/constitution) also discusses how keeping a promise despite changing circumstances can express a deeper commitment to being trustworthy.
 
-<figure class="essay-plate not-prose alignment-plate alignment-plate--roles" id="alignment-common-values" aria-labelledby="alignment-roles-title">
-  <figcaption class="essay-plate__caption"><span class="essay-plate__number">Figure 1 · Conceptual illustration</span><strong class="essay-plate__title" id="alignment-roles-title">Shared values, different roles</strong></figcaption>
-  <div class="alignment-roles">
-    <div class="alignment-role alignment-role--peach"><span class="alignment-role__mark" aria-hidden="true"></span><strong>Engineering agent</strong><span class="alignment-role__action">Honor commitments and resources</span></div>
-    <div class="alignment-role alignment-role--lavender"><span class="alignment-role__mark" aria-hidden="true"></span><strong>Research agent</strong><span class="alignment-role__action">Investigate honestly and report failures</span></div>
-    <div class="alignment-role alignment-role--sage"><span class="alignment-role__mark" aria-hidden="true"></span><strong>Social agent</strong><span class="alignment-role__action">Weigh conflicting interests</span></div>
-  </div>
-  <div class="alignment-base"><strong>Shared foundation of values</strong><span>Honesty · Trust · Care · Keeping commitments</span></div>
-  <p class="essay-plate__takeaway">Shared values can find different expression in the roles agents undertake.</p>
+<figure class="essay-illustration" id="alignment-common-values" aria-labelledby="alignment-roles-title">
+  <img src="/essays/media/what-are-we-aligning/shared-bridge.webp" alt="One robot fits a plank on a small bridge while another inspects the deck. A third faces a person waiting at the entrance." width="1536" height="1024" loading="lazy" decoding="async">
+  <figcaption id="alignment-roles-title">One robot repairs the bridge, another checks the work, and a third helps someone waiting to cross. Each has a part in making the crossing safe.</figcaption>
 </figure>
 
 The ability to accomplish a goal and the disposition to pursue it faithfully are distinct. What matters to me is that shared human values can find appropriate expression across different roles and environments.
@@ -212,7 +206,7 @@ In a multi-agent environment, the behavior of one agent affects the judgments of
 A 2025 study in *Science Advances*, [Emergent Social Conventions and Collective Bias in LLM Populations](https://www.science.org/doi/10.1126/sciadv.adu9368), showed that even in a simple naming game, local coordination between agents could produce conventions across the population. Collective biases also emerged under conditions where individual agents initially showed no bias. The result is interesting because it points to the need to study individual agents and collective behavior separately.
 
 <figure class="essay-plate not-prose alignment-plate alignment-plate--society" id="alignment-social-context" aria-labelledby="alignment-society-title">
-  <figcaption class="essay-plate__caption"><span class="essay-plate__number">Figure 2 · Conceptual illustration</span><strong class="essay-plate__title" id="alignment-society-title">From individual agents to collective behavior</strong></figcaption>
+  <figcaption class="essay-plate__caption"><span class="essay-plate__number">Diagram 1</span><strong class="essay-plate__title" id="alignment-society-title">From individual agents to collective behavior</strong></figcaption>
   <div class="alignment-stages"><div class="alignment-stage"><svg viewBox="0 0 112 112" aria-hidden="true" class="alignment-network"><g fill="var(--alignment-neutral-wash)" stroke="var(--alignment-neutral)"><circle cx="30" cy="24" r="7"/><circle cx="80" cy="24" r="7"/><circle cx="18" cy="57" r="7"/><circle cx="94" cy="57" r="7"/><circle cx="30" cy="90" r="7"/><circle cx="80" cy="90" r="7"/></g></svg><strong>Individual judgment</strong><span>Individual roles and dispositions</span></div><div class="alignment-stage"><svg viewBox="0 0 112 112" aria-hidden="true" class="alignment-network"><g fill="none" stroke="var(--plate-lavender)" opacity=".65" stroke-width="1.35" stroke-linecap="round"><path d="M30 24 80 24 94 57 80 90 30 90 18 57Z"/><path d="M30 24 80 90M80 24 30 90M18 57H94" stroke-dasharray="2.5 4"/></g><g fill="var(--plate-lavender-wash)" stroke="var(--plate-lavender)"><circle cx="30" cy="24" r="7"/><circle cx="80" cy="24" r="7"/><circle cx="18" cy="57" r="7"/><circle cx="94" cy="57" r="7"/><circle cx="30" cy="90" r="7"/><circle cx="80" cy="90" r="7"/></g></svg><strong>Repeated interaction</strong><span>Mutual influence</span></div><div class="alignment-stage"><svg viewBox="0 0 112 112" aria-hidden="true" class="alignment-network"><path d="M30 24 80 24 94 57 80 90 30 90 18 57Z" fill="var(--plate-peach-wash)" opacity=".8"/><g fill="none" stroke="var(--plate-peach)" opacity=".65" stroke-width="1.35" stroke-linecap="round"><path d="M30 24 80 24 94 57 80 90 30 90 18 57Z"/><path d="M30 24 80 90M80 24 30 90M18 57H94"/></g><g fill="var(--plate-peach-wash)" stroke="var(--plate-peach)"><circle cx="30" cy="24" r="7"/><circle cx="80" cy="24" r="7"/><circle cx="18" cy="57" r="7"/><circle cx="94" cy="57" r="7"/><circle cx="30" cy="90" r="7"/><circle cx="80" cy="90" r="7"/></g><path d="M56 43 70 57 56 71 42 57Z" fill="var(--plate-peach)" opacity=".83"/></svg><strong>Collective patterns</strong><span>Emergent conventions</span></div></div>
   <p class="essay-plate__takeaway">Individual dispositions alone may not predict group-level outcomes. Group consensus and emerging conventions do not, in themselves, demonstrate value alignment.</p>
   <p class="essay-plate__sources">Conceptual illustration. Related research: <a href="https://www.science.org/doi/10.1126/sciadv.adu9368">Ashery et al. (2025)</a>. Not a reconstruction of the EIM1 interaction graph or quantitative results.</p>
@@ -278,7 +272,7 @@ Perhaps we could begin with values that matter across roles, such as honesty, tr
 
 As intelligence advances, it will become increasingly difficult for humans to supply answers in advance for every situation an AI might encounter. This is why I am drawn to the idea of cultivating a disposition to judge unfamiliar situations in light of human values, rather than focusing on individual behaviors.
 
-<figure id="robot-and-scales">
+<figure class="essay-illustration" id="robot-and-scales">
   <img src="/essays/media/what-are-we-aligning/robot-and-scales.webp" alt="A robot with a question mark above it studies a level balance. A sealed letter rests on one pan and a heart cradled in two hands on the other." width="1536" height="1024" loading="lazy" decoding="async">
   <figcaption>When values we want to uphold come into conflict, we can’t always decide in advance which should take priority.</figcaption>
 </figure>

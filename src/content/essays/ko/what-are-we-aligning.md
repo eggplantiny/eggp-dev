@@ -86,7 +86,7 @@ OpenAI의 수석 과학자인 야쿠프 파호츠키는 2026년 9월 공개한 �
 
 효율과 안전, 자유와 질서, 개인의 이익과 공동체의 이익은 서로 충돌할 수 있다. 이러한 문제를 위임한다면 나는 지시를 수행하는 능력뿐 아니라, 각각의 목적이 어떠한 가치를 내포하는지 이해하는 능력도 중요하게 볼 것이다.
 
-<figure id="robot-at-the-crossing">
+<figure class="essay-illustration" id="robot-at-the-crossing">
   <img src="/essays/media/what-are-we-aligning/robot-at-the-crossing.webp" alt="왼쪽에서 배달 로봇이 빈길을 달린다. 오른쪽에서는 같은 문을 향하던 로봇이 보행자 앞에 멈추고 머리 위에 물음표가 떠 있다." width="1536" height="1024" loading="lazy" decoding="async">
   <figcaption>목표를 맡긴다고 해서, 그 목표를 이루는 데 필요한 모든 판단까지 미리 정해 주는 건 아니다.</figcaption>
 </figure>
@@ -119,7 +119,7 @@ OpenAI의 수석 과학자인 야쿠프 파호츠키는 2026년 9월 공개한 �
 
 역할에 맞춰 설정한 가치의 우선순위가 새로운 상황에서는 오히려 판단을 왜곡할 수 있다.
 
-<figure id="robot-and-butterfly">
+<figure class="essay-illustration" id="robot-and-butterfly">
   <img src="/essays/media/what-are-we-aligning/robot-and-butterfly-thought.webp" alt="로봇은 채집 트레이에 담긴 꽃을 떠올린다. 눈앞의 꽃에는 나비가 앉아 있고 로봇의 집게는 멈춰 있다." width="1536" height="1024" loading="lazy" decoding="async">
   <figcaption>맡은 일의 기준만 따르다 보면, 그 일이 주변에 미치는 영향을 놓칠 수 있다.</figcaption>
 </figure>
@@ -142,15 +142,9 @@ OpenAI의 수석 과학자인 야쿠프 파호츠키는 2026년 9월 공개한 �
 
 이와 유사한 문제의식은 실제 정렬 지침에서도 발견된다. OpenAI는 2026년 10월 [Model Spec 개정](https://openai.com/index/updated-model-spec/)에서 인간 의도에 대한 충실성을 정직성, 인간의 주체성, 위해 최소화 및 배려와 함께 핵심 가치로 제시했다. Anthropic 역시 [Claude의 헌법](https://www.anthropic.com/constitution)에서 상황이 달라지더라도 약속을 지키는 행위 자체에 더 근본적인 가치가 있을 수 있다는 점을 논의한다.
 
-<figure class="essay-plate not-prose alignment-plate alignment-plate--roles" id="alignment-common-values" aria-labelledby="alignment-roles-title">
-  <figcaption class="essay-plate__caption"><span class="essay-plate__number">그림 1 · 개념도</span><strong class="essay-plate__title" id="alignment-roles-title">같은 가치, 서로 다른 역할</strong></figcaption>
-  <div class="alignment-roles">
-    <div class="alignment-role alignment-role--peach"><span class="alignment-role__mark" aria-hidden="true"></span><strong>개발 에이전트</strong><span class="alignment-role__action">시간과 자원을 존중하며 업무 수행</span></div>
-    <div class="alignment-role alignment-role--lavender"><span class="alignment-role__mark" aria-hidden="true"></span><strong>연구 에이전트</strong><span class="alignment-role__action">정직하게 탐구하고 실패도 보고</span></div>
-    <div class="alignment-role alignment-role--sage"><span class="alignment-role__mark" aria-hidden="true"></span><strong>사회적 행위자</strong><span class="alignment-role__action">충돌하는 이해관계를 고려해 판단</span></div>
-  </div>
-  <div class="alignment-base"><strong>공통된 가치 기반</strong><span>정직 · 신뢰 · 타인에 대한 배려 · 약속의 이행</span></div>
-  <p class="essay-plate__takeaway">공통된 가치도 각 행위자가 맡은 역할에 따라 다르게 발현될 수 있다.</p>
+<figure class="essay-illustration" id="alignment-common-values" aria-labelledby="alignment-roles-title">
+  <img src="/essays/media/what-are-we-aligning/shared-bridge.webp" alt="작은 다리 위에서 로봇 한 대가 판자를 끼우고 다른 한 대가 바닥을 살핀다. 세 번째 로봇은 다리 입구에서 기다리는 사람을 마주 본다." width="1536" height="1024" loading="lazy" decoding="async">
+  <figcaption id="alignment-roles-title">다리를 고치는 로봇, 고친 곳을 살피는 로봇, 건너려는 사람을 안내하는 로봇. 맡은 일은 달라도 모두가 안전하게 건너길 바란다.</figcaption>
 </figure>
 
 목표를 수행할 능력과 목표에 충실하려는 성향은 서로 다른 문제다. 내가 중요하게 생각하는 것은 공통된 인간적 가치가 서로 다른 역할과 환경에서 적절하게 발현되는 것이다.
@@ -212,7 +206,7 @@ OpenAI 역시 이전 학습과 평가 과정에서 EIM1의 애정 표현과 창�
 2025년 Science Advances에 발표된 [Emergent Social Conventions and Collective Bias in LLM Populations](https://www.science.org/doi/10.1126/sciadv.adu9368)는 이름을 맞추는 단순한 게임에서도 국소적인 협응이 집단 전체의 관습으로 이어지고, 개별적으로 편향이 없던 조건에서도 집단적 편향이 발생할 수 있음을 보여줬다. 개별 행위자의 성향과 집단 전체의 행동을 구분해 연구할 필요가 있다는 점에서 흥미로운 결과다.
 
 <figure class="essay-plate not-prose alignment-plate alignment-plate--society" id="alignment-social-context" aria-labelledby="alignment-society-title">
-  <figcaption class="essay-plate__caption"><span class="essay-plate__number">그림 2 · 개념도</span><strong class="essay-plate__title" id="alignment-society-title">개별 행위자에서 집단의 행동으로</strong></figcaption>
+  <figcaption class="essay-plate__caption"><span class="essay-plate__number">도식 1</span><strong class="essay-plate__title" id="alignment-society-title">개별 행위자에서 집단의 행동으로</strong></figcaption>
   <div class="alignment-stages"><div class="alignment-stage"><svg viewBox="0 0 112 112" aria-hidden="true" class="alignment-network"><g fill="var(--alignment-neutral-wash)" stroke="var(--alignment-neutral)"><circle cx="30" cy="24" r="7"/><circle cx="80" cy="24" r="7"/><circle cx="18" cy="57" r="7"/><circle cx="94" cy="57" r="7"/><circle cx="30" cy="90" r="7"/><circle cx="80" cy="90" r="7"/></g></svg><strong>개별 판단</strong><span>각자의 성향과 역할</span></div><div class="alignment-stage"><svg viewBox="0 0 112 112" aria-hidden="true" class="alignment-network"><g fill="none" stroke="var(--plate-lavender)" opacity=".65" stroke-width="1.35" stroke-linecap="round"><path d="M30 24 80 24 94 57 80 90 30 90 18 57Z"/><path d="M30 24 80 90M80 24 30 90M18 57H94" stroke-dasharray="2.5 4"/></g><g fill="var(--plate-lavender-wash)" stroke="var(--plate-lavender)"><circle cx="30" cy="24" r="7"/><circle cx="80" cy="24" r="7"/><circle cx="18" cy="57" r="7"/><circle cx="94" cy="57" r="7"/><circle cx="30" cy="90" r="7"/><circle cx="80" cy="90" r="7"/></g></svg><strong>반복 상호작용</strong><span>서로의 행동에 영향</span></div><div class="alignment-stage"><svg viewBox="0 0 112 112" aria-hidden="true" class="alignment-network"><path d="M30 24 80 24 94 57 80 90 30 90 18 57Z" fill="var(--plate-peach-wash)" opacity=".8"/><g fill="none" stroke="var(--plate-peach)" opacity=".65" stroke-width="1.35" stroke-linecap="round"><path d="M30 24 80 24 94 57 80 90 30 90 18 57Z"/><path d="M30 24 80 90M80 24 30 90M18 57H94"/></g><g fill="var(--plate-peach-wash)" stroke="var(--plate-peach)"><circle cx="30" cy="24" r="7"/><circle cx="80" cy="24" r="7"/><circle cx="18" cy="57" r="7"/><circle cx="94" cy="57" r="7"/><circle cx="30" cy="90" r="7"/><circle cx="80" cy="90" r="7"/></g><path d="M56 43 70 57 56 71 42 57Z" fill="var(--plate-peach)" opacity=".83"/></svg><strong>집단적 양상</strong><span>새로운 관습과 규범</span></div></div>
   <p class="essay-plate__takeaway">개별 행위자의 성향만으로 집단 수준의 결과를 예측하기 어려울 수 있다. 집단의 합의나 새로운 규범은 그 자체로 가치 정렬의 증거가 아니다.</p>
   <p class="essay-plate__sources">개념적 설명. 관련 연구: <a href="https://www.science.org/doi/10.1126/sciadv.adu9368">Ashery et al. (2025)</a>. 실제 EIM1의 상호작용 그래프나 실험 수치를 재현한 것은 아니다.</p>
@@ -278,7 +272,7 @@ OpenAI 역시 이전 학습과 평가 과정에서 EIM1의 애정 표현과 창�
 
 지능이 발전할수록 인간은 인공지능이 마주할 모든 상황에 대한 정답을 미리 제공하기 어려워질 것이다. 그래서 나는 개별적인 행동보다 새로운 상황에서도 인간적 가치를 바탕으로 판단할 수 있는 성향을 형성한다는 관점에 관심이 간다.
 
-<figure id="robot-and-scales">
+<figure class="essay-illustration" id="robot-and-scales">
   <img src="/essays/media/what-are-we-aligning/robot-and-scales.webp" alt="물음표를 띄운 로봇이 수평인 저울을 바라본다. 한쪽에는 봉인된 편지가 있고 다른 쪽에는 두 손에 받쳐진 하트가 있다." width="1536" height="1024" loading="lazy" decoding="async">
   <figcaption>지켜야 할 가치가 서로 충돌할 때, 무엇을 우선할지 미리 정해 두기 어려운 순간이 있다.</figcaption>
 </figure>
