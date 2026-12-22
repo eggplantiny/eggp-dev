@@ -119,6 +119,11 @@ An AI with general-purpose problem-solving capabilities is especially likely to 
 
 Priorities established for one role could distort judgments in an unfamiliar context.
 
+<figure id="robot-and-butterfly">
+  <img src="/essays/media/what-are-we-aligning/robot-and-butterfly.webp" alt="A research rover pauses with its gripper open in front of a flower with a butterfly perched on it." width="1536" height="1024" loading="lazy" decoding="async">
+  <figcaption>Focusing only on what a job calls for can make it easy to miss who or what it affects.</figcaption>
+</figure>
+
 Rather than developing separate value systems for different agents, I think it is more important for agents to draw on a shared understanding of human values when making judgments appropriate to their roles and circumstances.
 
 Consider a software engineering agent that concentrates on solving the problem entrusted to it. It may do so simply because it was trained to prioritize problem-solving.
@@ -272,6 +277,11 @@ I do not think those differences in roles necessarily call for separate systems 
 Perhaps we could begin with values that matter across roles, such as honesty, trust, and keeping commitments, and consider how an agent might draw on them to understand its relationship with humans and the meaning of its role.
 
 As intelligence advances, it will become increasingly difficult for humans to supply answers in advance for every situation an AI might encounter. This is why I am drawn to the idea of cultivating a disposition to judge unfamiliar situations in light of human values, rather than focusing on individual behaviors.
+
+<figure id="robot-and-scales">
+  <img src="/essays/media/what-are-we-aligning/robot-and-scales.webp" alt="A robot with a question mark above it studies a level balance. A sealed letter rests on one pan and a heart cradled in two hands on the other." width="1536" height="1024" loading="lazy" decoding="async">
+  <figcaption>When values we want to uphold come into conflict, we can’t always decide in advance which should take priority.</figcaption>
+</figure>
 
 The kind of AI I hope for is one that goes beyond resembling humans or following commands, and can judge how to put human values into practice within the role it has undertaken.
 
