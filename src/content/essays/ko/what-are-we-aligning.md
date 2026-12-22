@@ -120,7 +120,7 @@ OpenAI의 수석 과학자인 야쿠프 파호츠키는 2026년 9월 공개한 �
 역할에 맞춰 설정한 가치의 우선순위가 새로운 상황에서는 오히려 판단을 왜곡할 수 있다.
 
 <figure id="robot-and-butterfly">
-  <img src="/essays/media/what-are-we-aligning/robot-and-butterfly.webp" alt="표본을 채집하는 로봇이 나비가 앉은 꽃 앞에서 집게를 벌린 채 멈춰 있다." width="1536" height="1024" loading="lazy" decoding="async">
+  <img src="/essays/media/what-are-we-aligning/robot-and-butterfly-thought.webp" alt="로봇은 채집 트레이에 담긴 꽃을 떠올린다. 눈앞의 꽃에는 나비가 앉아 있고 로봇의 집게는 멈춰 있다." width="1536" height="1024" loading="lazy" decoding="async">
   <figcaption>맡은 일의 기준만 따르다 보면, 그 일이 주변에 미치는 영향을 놓칠 수 있다.</figcaption>
 </figure>
 

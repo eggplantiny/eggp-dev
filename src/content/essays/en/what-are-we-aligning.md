@@ -120,7 +120,7 @@ An AI with general-purpose problem-solving capabilities is especially likely to 
 Priorities established for one role could distort judgments in an unfamiliar context.
 
 <figure id="robot-and-butterfly">
-  <img src="/essays/media/what-are-we-aligning/robot-and-butterfly.webp" alt="A research rover pauses with its gripper open in front of a flower with a butterfly perched on it." width="1536" height="1024" loading="lazy" decoding="async">
+  <img src="/essays/media/what-are-we-aligning/robot-and-butterfly-thought.webp" alt="A rover imagines a picked flower in its specimen tray. Its gripper pauses in front of the real flower, where a butterfly is perched." width="1536" height="1024" loading="lazy" decoding="async">
   <figcaption>Focusing only on what a job calls for can make it easy to miss who or what it affects.</figcaption>
 </figure>
 
