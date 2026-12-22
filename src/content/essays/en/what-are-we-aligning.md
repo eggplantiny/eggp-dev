@@ -86,6 +86,11 @@ Many problems in human society cannot be solved by optimizing a single objective
 
 Efficiency and safety, freedom and order, individual interests and collective interests can all come into conflict. If I were entrusting an agent with such a problem, I would value its understanding of what each objective represents as much as its ability to follow instructions.
 
+<figure id="robot-at-the-crossing">
+  <img src="/essays/media/what-are-we-aligning/robot-at-the-crossing.webp" alt="On the left, a delivery robot rolls along a clear path. On the right, it pauses for pedestrians on its way to the same door, with a question mark above it." width="1536" height="1024" loading="lazy" decoding="async">
+  <figcaption>Giving an AI a goal doesn’t settle every decision it will face along the way.</figcaption>
+</figure>
+
 This does not mean that every AI should establish its own purposes or be free to reinterpret human instructions.
 
 **I find it useful to distinguish autonomy in choosing how to pursue a goal from autonomy in choosing the goal itself.**
