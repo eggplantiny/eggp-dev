@@ -1,0 +1,1040 @@
+{
+  "schemaVersion": 1,
+  "part": 4,
+  "book": "I",
+  "period": "Day 15 - Day 24",
+  "range": {
+    "from": "0055",
+    "to": "0072"
+  },
+  "items": [
+    {
+      "kind": "record",
+      "id": "0055",
+      "type": "AN",
+      "source": "Emergency order · posted copy",
+      "time": "Day 15 06:00",
+      "provenance": "Collected Day 15 07:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Emergency Order: Assignment Restrictions for Safety-Sensitive Jobs\n\nThe following standards take effect as of 06:00 today.\n\n1. Male workers are prohibited from performing high-risk work alone.\n2. Assignments to passenger aviation, high-speed passenger rail and solo operation of large cranes are suspended.\n3. Work in power generation, water supply, oil refining, freight rail, communications repair and maintenance will continue under relaxed standards.\n4. The relaxed standards and the list of jobs covered will be issued separately by the responsible agencies.\n\nThis order remains in effect until lifted."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0056",
+      "type": "BR",
+      "source": "Public broadcaster · scheduled announcement",
+      "time": "Day 15 09:00",
+      "provenance": "Collected Day 15 09:05 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Time signal. Host alone in the studio)"
+        },
+        {
+          "b": "speech",
+          "who": "Host",
+          "text": "Here is the order restricting work assignments that took effect at six this morning. I'll just read the lists."
+        },
+        {
+          "b": "speech",
+          "who": "Host",
+          "text": "Suspended. Passenger aviation. High-speed passenger rail. Solo operation of large cranes."
+        },
+        {
+          "b": "speech",
+          "who": "Host",
+          "text": "Continuing. Power generation. Water supply. Oil refining. Freight rail. Communications repair. Maintenance."
+        },
+        {
+          "b": "speech",
+          "who": "Host",
+          "text": "If you work at one of the sites affected, please wait for notice from your own organization."
+        },
+        {
+          "b": "speech",
+          "who": "Host",
+          "text": "Essential infrastructure will be maintained. The next announcement is at twelve o'clock."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0057",
+      "type": "FR",
+      "source": "Essential worksite carpool · dashcam audio",
+      "time": "Day 16 05:28",
+      "provenance": "Collected Day 16 07:00 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0057-1.jpg",
+          "alt": "An old bus stop and the entrance road to an apartment complex, seen through the windshield of a car. A person in work clothes walks toward the car, carrying a small bag.",
+          "caption": "Apartment complex entrance, Northern Region · Day 16"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(A car with its engine running. On the radio, turned low, the notice suspending passenger transport repeats.)"
+        },
+        {
+          "b": "speech",
+          "who": "Carpool driver",
+          "text": "We leave at five thirty. Still missing one."
+        },
+        {
+          "b": "speech",
+          "who": "Passenger 1",
+          "text": "The one going to the water plant?"
+        },
+        {
+          "b": "speech",
+          "who": "Carpool driver",
+          "text": "No, gas. Is the water plant here?"
+        },
+        {
+          "b": "speech",
+          "who": "Passenger 1",
+          "text": "That's me."
+        },
+        {
+          "b": "cue",
+          "text": "(A back door opens and closes.)"
+        },
+        {
+          "b": "speech",
+          "who": "Passenger 2",
+          "text": "Sorry. I was waiting over where the bus comes."
+        },
+        {
+          "b": "speech",
+          "who": "Carpool driver",
+          "text": "As of today, it doesn't. Your phone number ends in four eight, right?"
+        },
+        {
+          "b": "speech",
+          "who": "Passenger 2",
+          "text": "Yes. Next time I'll come straight here."
+        },
+        {
+          "b": "speech",
+          "who": "Carpool driver",
+          "text": "If there's a next time, it's 5:25. Today it's gas first, then the water plant, then communications."
+        },
+        {
+          "b": "speech",
+          "who": "Passenger 1",
+          "text": "Could you let me off at the east gate of the water plant, not the main gate? From the main gate it's another ten minutes on foot."
+        },
+        {
+          "b": "speech",
+          "who": "Carpool driver",
+          "text": "East gate. Seat belts, please."
+        },
+        {
+          "b": "cue",
+          "text": "(Turn signal. The car pulls out. No announcement is heard from the bus stop.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0058",
+      "type": "FR",
+      "source": "Bus depot · recording with radio traffic",
+      "time": "Day 16 05:40",
+      "provenance": "Collected Day 16 18:00 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0058.jpg",
+          "alt": "A bus depot before dawn. In front of a single bus with its engine running, a hand holding an inspection hammer. Behind it, the other buses are parked in rows.",
+          "caption": "Bus depot inspection · Day 16"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Outdoor depot. One diesel engine idling)"
+        },
+        {
+          "b": "speech",
+          "who": "Driver",
+          "text": "3479, starting inspection."
+        },
+        {
+          "b": "cue",
+          "text": "(Tires being tapped. Six times, evenly)"
+        },
+        {
+          "b": "speech",
+          "who": "Radio",
+          "text": "All units, no service on any route today. After inspection, please park in your designated spot."
+        },
+        {
+          "b": "speech",
+          "who": "Driver",
+          "text": "3479, copy."
+        },
+        {
+          "b": "silence",
+          "sec": 8,
+          "note": "engine idling"
+        },
+        {
+          "b": "speech",
+          "who": "Driver",
+          "text": "(quietly) Leave the engine running. Just five minutes."
+        },
+        {
+          "b": "cue",
+          "text": "(Engine idling. Far off, a shutter coming down)"
+        },
+        {
+          "b": "speech",
+          "who": "Driver",
+          "text": "(quietly) So the others all got parked yesterday."
+        },
+        {
+          "b": "cue",
+          "text": "(Inside the bus. Hand straps knocking together)"
+        },
+        {
+          "b": "speech",
+          "who": "Driver",
+          "text": "Fuel, three quarters. Do I need to write that down? …I'll write it down."
+        },
+        {
+          "b": "cue",
+          "text": "(Writing on paper)"
+        },
+        {
+          "b": "speech",
+          "who": "Driver",
+          "text": "Lost and found, one umbrella. I'll take it to the office."
+        },
+        {
+          "b": "cue",
+          "text": "(The engine goes on idling, then stops. Air brakes release)"
+        },
+        {
+          "b": "speech",
+          "who": "Driver",
+          "text": "3479, parked. Where do you want the key?"
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Radio",
+          "text": "The key box in the office is fine."
+        },
+        {
+          "b": "speech",
+          "who": "Driver",
+          "text": "Understood."
+        },
+        {
+          "b": "cue",
+          "text": "(A door closes. Footsteps move away)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0059",
+      "type": "AN",
+      "source": "Public notice, suspension of passenger transport",
+      "time": "Day 16 10:00",
+      "provenance": "Collected Day 16 11:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Phased Suspension of Passenger Transport\n\n- City buses: Service on all routes is suspended as of today.\n- Intercity and express buses: Service will be suspended in stages after advance tickets have been refunded.\n- Rail: Passenger service is suspended. Freight service will continue.\n- Subway: Trains will run on a reduced schedule. Check the intervals posted at each station.\n- Essential commuter connections will be operated separately, by arrangement with worksites."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0060",
+      "type": "LG",
+      "source": "Transport depot · ledger of route closures",
+      "time": "Day 16 23:00",
+      "provenance": "Collected Day 17 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Confirmation of route closures",
+          "rows": "Total routes       42\nReturn confirmed   41\nNot returned       1\nNo. 102            05:52               Return confirmed\nNo. 205            05:47               Return confirmed\nNo. 318            06:10               Return confirmed · signature missing\nNo. 409            05:58               Return confirmed\nNo. 523            06:04               Return confirmed · no fuel record\nNo. 88-1           06:15               Return confirmed\nExpress 2          06:22               Return confirmed · 3 lost items handed in\nNo. 771            Not back at depot   No answer by radio (last try 07:20)",
+          "note": "Closure confirmed and signed for on 41 routes. Signature for No. 318 to be added later.\nDriver of No. 771 cannot be reached. Location of vehicle being checked."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0061",
+      "type": "AN",
+      "source": "Public notice, emergency work standards",
+      "time": "Day 17 09:00",
+      "provenance": "Collected Day 17 10:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Emergency Work Standards in Effect\n\nThe following standards apply at all worksites designated essential.\n\n1. High-risk work and work that cannot be done alone will be assigned to crews of 2.\n2. Continuous duty will not exceed 6 hours.\n3. Each work crew may be assigned 1 observer. Observers are not required to be qualified for the job.\n4. If signs appear during work, the work will not be stopped. It will be handed over immediately.\n5. Each handover will be entered in the ledger on the same day."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0062",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 17 18:40",
+      "provenance": "Collected Day 17 18:40 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0062.jpg",
+          "alt": "An empty bus stop. One umbrella on the bench. A timetable, half torn off.",
+          "caption": "Jungang-ro bus stop · Day 17"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Outdoors. Paper flapping in the wind)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) Jungang-ro stop. 18:40."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Timetable half torn off. Nobody waiting. One umbrella on the bench."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Marks on the glass from an old notice, back when there was a strike. That one gave an end date."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Traffic going by. Trucks, nine. Cars, three. Bicycles, five."
+        },
+        {
+          "b": "silence",
+          "sec": 6,
+          "note": "a vehicle passing"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "First time counting more bicycles than cars."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0063",
+      "type": "FR",
+      "source": "Water treatment plant, pump building · work recording",
+      "time": "Day 18 10:30",
+      "provenance": "Collected Day 19 11:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Inside the pump building. The echo of low-frequency machinery)"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Number 3 inlet valve, closing a half turn."
+        },
+        {
+          "b": "speech",
+          "who": "Crew member",
+          "text": "Number 3 inlet, closed a half turn."
+        },
+        {
+          "b": "cue",
+          "text": "(A valve wheel turning)"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Pressure check. 4.2."
+        },
+        {
+          "b": "speech",
+          "who": "Crew member",
+          "text": "4.2, confirmed."
+        },
+        {
+          "b": "speech",
+          "who": "Radio",
+          "text": "Control room. We have your reading on number 3."
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Same reading here."
+        },
+        {
+          "b": "silence",
+          "sec": 7,
+          "note": "machinery"
+        },
+        {
+          "b": "speech",
+          "who": "Observer",
+          "text": "Excuse me, can I ask something? Is it a rule, two people going around to the same valve?"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Yes."
+        },
+        {
+          "b": "speech",
+          "who": "Observer",
+          "text": "It's just that one of you turns it and the other one only watches."
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "If one goes down, there's still one to close the valve."
+        },
+        {
+          "b": "silence",
+          "sec": 9,
+          "note": "machinery; a valve wheel turning"
+        },
+        {
+          "b": "speech",
+          "who": "Crew member",
+          "text": "Number 4 inlet, closed a half turn."
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Number 4 inlet, closed a half turn, confirmed."
+        },
+        {
+          "b": "speech",
+          "who": "Radio",
+          "text": "Control room. Number 4 confirmed."
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Same here. Moving on to the booster building."
+        },
+        {
+          "b": "cue",
+          "text": "(Two sets of footsteps. An iron door opens and closes. A pump starts up)"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Booster pump 2, start-up confirmed."
+        },
+        {
+          "b": "speech",
+          "who": "Crew member",
+          "text": "Pump 2 running, confirmed. Vibration normal."
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Bearing temperature."
+        },
+        {
+          "b": "speech",
+          "who": "Crew member",
+          "text": "Forty-one degrees. Normal range."
+        },
+        {
+          "b": "silence",
+          "sec": 6,
+          "note": "pump running"
+        },
+        {
+          "b": "speech",
+          "who": "Observer",
+          "text": "If I learned something, could I help too?"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Right now watching is the job. Remember everything you see."
+        },
+        {
+          "b": "cue",
+          "text": "(Work sounds continue)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0064",
+      "type": "FR",
+      "source": "Transmission line, live-line work · field recording",
+      "time": "Day 19 14:00",
+      "provenance": "Collected Day 20 15:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Outdoors. Wind at a height. Hydraulics)"
+        },
+        {
+          "b": "speech",
+          "who": "Radio",
+          "text": "Yang Tae-sik's crew, come in. Confirming you're going up on the tower 723 section."
+        },
+        {
+          "b": "speech",
+          "who": "Worker 1",
+          "text": "Yes, going up. Two of us today, so it's tight in the bucket. If I'd put on weight we'd be in trouble."
+        },
+        {
+          "b": "speech",
+          "who": "Worker 2",
+          "text": "(laughs) You're the one who did, boss."
+        },
+        {
+          "b": "speech",
+          "who": "Worker 1",
+          "text": "So you squeeze over on the inside."
+        },
+        {
+          "b": "cue",
+          "text": "(The bucket going up. The wind gets louder)"
+        },
+        {
+          "b": "speech",
+          "who": "Worker 1",
+          "text": "Give me the hot stick. Left hand stays on the railing."
+        },
+        {
+          "b": "speech",
+          "who": "Worker 2",
+          "text": "Left hand, railing, yes."
+        },
+        {
+          "b": "speech",
+          "who": "Worker 2",
+          "text": "Two trainees coming next week, they say. Going on your crew, boss, from what I hear."
+        },
+        {
+          "b": "silence",
+          "sec": 11,
+          "note": "wind; hydraulics"
+        },
+        {
+          "b": "speech",
+          "who": "Worker 1",
+          "text": "Clamp's on. Check."
+        },
+        {
+          "b": "speech",
+          "who": "Worker 2",
+          "text": "Clamp, check."
+        },
+        {
+          "b": "speech",
+          "who": "Radio",
+          "text": "Yang Tae-sik's crew, 723 confirmed complete. Next section, 724."
+        },
+        {
+          "b": "speech",
+          "who": "Worker 1",
+          "text": "Copy. Coming down. You drink some water before you go back up. Nobody can stay up here long in one go."
+        },
+        {
+          "b": "speech",
+          "who": "Worker 2",
+          "text": "You too, boss."
+        },
+        {
+          "b": "speech",
+          "who": "Worker 1",
+          "text": "I'm the crew chief. I'm allowed."
+        },
+        {
+          "b": "speech",
+          "who": "Worker 2",
+          "text": "(laughs) Since when?"
+        },
+        {
+          "b": "cue",
+          "text": "(The bucket coming down. The wind dies away)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0065",
+      "type": "AN",
+      "source": "Cafeteria · operating notice",
+      "time": "Day 20 08:00",
+      "provenance": "Collected Day 20 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Free Cafeteria Service\n\n- Workers at essential worksites and family members living with them may eat free of charge.\n- Hours: 06:00–08:00 / 11:30–13:30 / 17:30–19:30\n- Please show an employee ID or a worker confirmation text.\n- A coworker may pick up meals for people on shift.\n- Some items may change without notice, depending on supply."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0066",
+      "type": "FR",
+      "source": "Worksite cafeteria · mealtime recording",
+      "time": "Day 20 12:20",
+      "provenance": "Collected Day 21 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Indoor cafeteria. Trays and spoons. A ladle at the serving counter)"
+        },
+        {
+          "b": "speech",
+          "who": "Server",
+          "text": "More soup?"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified",
+          "text": "No, I'm fine. Oh, wait. Yes, please."
+        },
+        {
+          "b": "cue",
+          "text": "(Ladle)"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified",
+          "text": "I'm taking one back for somebody on shift, too. Here's the text."
+        },
+        {
+          "b": "speech",
+          "who": "Server",
+          "text": "I'll give you the kind with a lid."
+        },
+        {
+          "b": "cue",
+          "text": "(Announcement chime)"
+        },
+        {
+          "b": "speech",
+          "who": "Announcement",
+          "text": "Serving ends in thirty minutes. Seats are still available."
+        },
+        {
+          "b": "silence",
+          "sec": 10,
+          "note": "trays; low conversation"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified",
+          "text": "Excuse me, is it all right if I sit here?"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified",
+          "text": "Go ahead. Where do you work?"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified",
+          "text": "The water plant."
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified",
+          "text": "Ah, water. We're gas."
+        },
+        {
+          "b": "silence",
+          "sec": 6,
+          "note": "trays"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified",
+          "text": "Your soup's getting cold. Eat."
+        },
+        {
+          "b": "cue",
+          "text": "(A child's voice. A tray being dragged)"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified (child)",
+          "text": "When's Daddy coming?"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified",
+          "text": "Daddy's on nights. He'll be home in the morning. Let's finish this and go home and get some sleep."
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified",
+          "text": "(passing by) This kimchi tastes like home."
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified",
+          "text": "Whose home?"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified",
+          "text": "Don't know. Somebody's."
+        },
+        {
+          "b": "cue",
+          "text": "(A tray being returned)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0067",
+      "type": "AN",
+      "source": "Qualification check, text message · copy of form",
+      "time": "Day 21 10:00",
+      "provenance": "Collected Day 21 10:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "[Qualification Check] Notice\n\nThe following qualifications in your name have been confirmed.\n\n- Certified Electrician (2007)\n- Class 1 Heavy Vehicle Driver's License (2004)\n\nPlease reply whether or not they are currently valid.\nIf the qualifications are yours, reply \"1\".\nIf they are not yours or do not apply, reply \"N/A\".\nThis check is not connected with any separate application."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0068",
+      "type": "PV",
+      "source": "Mobile phone, screen and audio recording · provided by recipient",
+      "time": "Day 21 21:40",
+      "provenance": "Collected Day 22 07:00 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0068.jpg",
+          "alt": "A mobile phone on a kitchen table, showing a text message. Glare from the light makes the message unreadable.",
+          "caption": "Record of qualification check text received · Day 21"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Screen recording starts. The recipient zooms in on the text message, then out again.)"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified (woman)",
+          "text": "That's my name, all right. Forklift, 2004."
+        },
+        {
+          "b": "cue",
+          "text": "(A drawer is opened and closed. Several plastic cards are laid on the table.)"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified (woman)",
+          "text": "Huh. It's still here."
+        },
+        {
+          "b": "cue",
+          "text": "(The picture goes back and forth between the front of a license and the text message. A finger points to the date on each to see whether they match.)"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified (woman)",
+          "text": "1 if it's yours, N/A if it's not. Doesn't explain anything else."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified (woman)",
+          "text": "Okay, sending a 1."
+        },
+        {
+          "b": "cue",
+          "text": "(One digit is entered and sent. An automatic reply arrives.)"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified (woman)",
+          "text": "\"Confirmed.\""
+        },
+        {
+          "b": "cue",
+          "text": "(The screen is pulled down twice. There is no further message.)"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified (woman)",
+          "text": "That's it, then."
+        },
+        {
+          "b": "cue",
+          "text": "(Screen recording ends.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0069",
+      "type": "FR",
+      "source": "Harbor pilot boat · boarding recording",
+      "time": "Day 22 06:10",
+      "provenance": "Collected Day 23 14:00 · C-2",
+      "preservation": "partial",
+      "damage": {
+        "duration": "00:47:10",
+        "recovered": "00:00–08:44"
+      },
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(On deck. Engine and wind. Waves slapping the hull)"
+        },
+        {
+          "b": "speech",
+          "who": "Radio",
+          "text": "Pilot Jung Ki-woong, the Hanju is ready for you, port side."
+        },
+        {
+          "b": "speech",
+          "who": "Pilot",
+          "text": "Copy. Let's look at the wind first. Northwest, 12 knots. Here we go."
+        },
+        {
+          "b": "speech",
+          "who": "Crew",
+          "text": "Ladder secured and checked."
+        },
+        {
+          "b": "speech",
+          "who": "Pilot",
+          "text": "Tide?"
+        },
+        {
+          "b": "speech",
+          "who": "Crew",
+          "text": "Tail end of the flood."
+        },
+        {
+          "b": "speech",
+          "who": "Pilot",
+          "text": "Where are the two tugs?"
+        },
+        {
+          "b": "speech",
+          "who": "Crew",
+          "text": "One at the bow, one at the stern. Standing by."
+        },
+        {
+          "b": "speech",
+          "who": "Pilot",
+          "text": "You can look at the ship later. Look at the wind and the water first."
+        },
+        {
+          "b": "silence",
+          "sec": 14,
+          "note": "engine; wind"
+        },
+        {
+          "b": "speech",
+          "who": "Crew",
+          "text": "Ladder going down."
+        },
+        {
+          "b": "speech",
+          "who": "Pilot",
+          "text": "One rung at a time. Right hand on before the left lets go."
+        },
+        {
+          "b": "speech",
+          "who": "Crew",
+          "text": "Right hand on before the left, yes."
+        },
+        {
+          "b": "speech",
+          "who": "Radio",
+          "text": "Hanju, prepare for pilot boarding. Port ladder, stand by."
+        },
+        {
+          "b": "speech",
+          "who": "Pilot",
+          "text": "Hanju, if you copy, one blast on the horn."
+        },
+        {
+          "b": "cue",
+          "text": "(Far off, one blast of a ship's horn)"
+        },
+        {
+          "b": "speech",
+          "who": "Pilot",
+          "text": "Coming alongside."
+        },
+        {
+          "b": "cut"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0070",
+      "type": "LG",
+      "source": "Waterworks office, shift handover ledger · weekly close",
+      "time": "Day 22 18:00",
+      "provenance": "Collected Day 22 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Shift handover ledger · weekly close",
+          "rows": "Period            16th–22nd\n16th              Handover on shift 1 (10:40)   Vacancies 2   Crews reassigned\n17th              Handover on shift 0           Vacancies 2\n18th              Handover on shift 1 (14:05)   Vacancies 3   Observers assigned 1\n19th              Handover on shift 1 (03:50)   Vacancies 1   Night\n20th              Handover on shift 0           Vacancies 2\n21st              Handover on shift 1 (11:20)   Vacancies 2\n22nd              Handover on shift 1 (07:35)   Vacancies 2   Closed for the day\nWeek total        Handovers 5 · vacancies 14\nRemaining staff   82\nCrews of 2        41 crews → 37 crews",
+          "note": "Handover times are from the radio log.\nIn the 03:50 case on the 19th, one-person monitoring for 27 minutes until relief arrived. Reported."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0071",
+      "type": "AN",
+      "source": "Notice of transfer to closed duty · copy forwarded by recipient",
+      "time": "Day 23 09:00",
+      "provenance": "Collected Day 23 09:00 · C-1",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "Notice of Transfer to Closed Duty\n\nTo: Jun-seo\nEffective date: Today\nType of duty: Remote work from place of residence (closed)\n\n1. Movement outside the designated residence is restricted.\n2. Supplies will be delivered to the door once per week.\n3. For equipment faults, remote support will be used first.\n4. Reports will be made at least once per day through the designated channel.\n\nThe date this will be lifted will be given in a separate notice."
+        },
+        {
+          "b": "para",
+          "text": "Forwarding note: Says it's only the commute that goes away. Says everything else stays the same."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0072",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 24 22:30",
+      "provenance": "Collected Day 24 22:30 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Indoors. Through the wall, the low sound of an equipment fan)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) Next room, 22:30. Fan. Keyboard. No voice."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Sorted today. One from the water plant. One from the cafeteria. Two ledger copies."
+        },
+        {
+          "b": "silence",
+          "sec": 7,
+          "note": "fan"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Dinner left at the door, still as it was."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Water's on."
+        },
+        {
+          "b": "cue",
+          "text": "(A tap being turned on and off.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Hall light on."
+        },
+        {
+          "b": "cue",
+          "text": "(The typing on the other side of the wall stops for a moment, then starts again.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Dinner, as it was."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends)"
+        }
+      ]
+    }
+  ]
+}

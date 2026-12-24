@@ -1,0 +1,1133 @@
+{
+  "schemaVersion": 1,
+  "part": 6,
+  "book": "I",
+  "period": "Day 20 - Day 38",
+  "range": {
+    "from": "0091",
+    "to": "0108"
+  },
+  "items": [
+    {
+      "kind": "record",
+      "id": "0091",
+      "type": "AN",
+      "source": "Regional Power Plant, Training Building · trainee recruitment notice, posted copy",
+      "time": "Day 20 09:00",
+      "provenance": "Collected Day 20 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Basic Industrial Training, Class 1: Trainees Wanted\n\nThe Regional Power Plant Training Building is accepting trainees for Class 1 of Basic Industrial Training.\n\n1. Eligibility: Women aged 20 or over. Work experience and field of study are not considered.\n2. Duration: 4 weeks, residential. The starting date will be given at registration. Weekend trips home are permitted.\n3. Provided: Lodging, meals, training allowance (amount set after placement), placement on completion.\n4. Registration: From 09:00 today at the Training Building office. Bring identification. Registration closes when all places are filled.\n5. Applicants will enter 1 emergency contact at registration. (State relationship.)\n\nInquiries: Training Building office."
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "tinybean81",
+        "B": "first_bus",
+        "C": "tofu_lover",
+        "D": "juno_4"
+      },
+      "kind": "record",
+      "id": "0092",
+      "type": "WA",
+      "source": "Community information board · saved copy",
+      "time": "Day 20 21:40",
+      "provenance": "Collected Day 21 07:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "21:40",
+          "who": "A",
+          "text": "I saw the training building notice and I'm thinking of signing up. It's 4 weeks and you live there, so what is everyone doing about home? My child is five"
+        },
+        {
+          "b": "post",
+          "ts": "21:47",
+          "who": "B",
+          "text": "Is your husband at home?",
+          "reply": true
+        },
+        {
+          "b": "post",
+          "ts": "21:49",
+          "who": "A",
+          "text": "Since last week, yes. His company switched to working from home",
+          "re": "B"
+        },
+        {
+          "b": "post",
+          "ts": "21:55",
+          "who": "B",
+          "text": "Then it works. That's what we decided to do too. I'm going to write out my mother's medicines and stick the list on the fridge before I go",
+          "re": "A"
+        },
+        {
+          "b": "post",
+          "ts": "22:08",
+          "who": "C",
+          "text": "Has anyone been in to register yet? Is the line long?"
+        },
+        {
+          "b": "post",
+          "ts": "22:31",
+          "who": "D",
+          "text": "About forty people when I was there today. All anyone talked about was bags. Nobody knows what we're supposed to pack",
+          "re": "C"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0093",
+      "type": "FR",
+      "source": "Home recording · left running",
+      "time": "Day 21 07:40",
+      "provenance": "Collected Month 19 · C-3",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Kitchen. Water running. A television on low in another room.)"
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "What time do I give the medicine?"
+        },
+        {
+          "b": "speech",
+          "who": "Wife",
+          "text": "Eight."
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "Eight-oh-what?"
+        },
+        {
+          "b": "speech",
+          "who": "Wife",
+          "text": "Just eight."
+        },
+        {
+          "b": "silence",
+          "sec": 3,
+          "note": "water running"
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "…Can't you write it down before you go?"
+        },
+        {
+          "b": "speech",
+          "who": "Wife",
+          "text": "It's on the fridge. I did it last night."
+        },
+        {
+          "b": "cue",
+          "text": "(A magnet being pulled off. Paper being unfolded.)"
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "Is this one morning or evening?"
+        },
+        {
+          "b": "speech",
+          "who": "Wife",
+          "text": "Start from the top. It goes by time. Evening's the bottom line."
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "What's the two-thirty?"
+        },
+        {
+          "b": "speech",
+          "who": "Wife",
+          "text": "Blood pressure. After food. You can't give it on an empty stomach."
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "And if the answer's no?"
+        },
+        {
+          "b": "speech",
+          "who": "Wife",
+          "text": "Give it anyway. A sip of water first."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Child",
+          "text": "(coming in) Mommy, did you pack your bag?"
+        },
+        {
+          "b": "speech",
+          "who": "Wife",
+          "text": "I did. I'm going tomorrow morning."
+        },
+        {
+          "b": "speech",
+          "who": "Child",
+          "text": "Am I going too?"
+        },
+        {
+          "b": "speech",
+          "who": "Wife",
+          "text": "You're staying with Daddy."
+        },
+        {
+          "b": "speech",
+          "who": "Child",
+          "text": "Daddy can't cook."
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "Daddy knows how to cook."
+        },
+        {
+          "b": "speech",
+          "who": "Child",
+          "text": "Ramyeon."
+        },
+        {
+          "b": "cue",
+          "text": "(Tap being turned off. A chair being pulled out.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0094",
+      "type": "AN",
+      "source": "Help with medicine and meals at home · notice distributed to trainees' households",
+      "time": "Day 22 10:00",
+      "provenance": "Collected Day 22 10:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Help with Medicine and Meals at Home\n\nFor distribution to trainees' households. The following applies at home for the duration of training.\n\n1. Medicine: Write the name, time and dose of each medicine on one sheet and post it where it is easily seen. The first priority is giving it at the same time each day.\n2. Meals: If swallowing is difficult, do not force it. Call the advice line.\n3. Emergencies: If there is any change in consciousness or breathing, call the emergency number first. Move the person only as instructed.\n4. The person giving care will not skip meals or sleep.\n\nAttached: Medicine schedule form, 1 copy.\nThe advice line is the same number as the Training Building office."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0095",
+      "type": "FR",
+      "source": "Home recording · left running",
+      "time": "Day 24 07:50",
+      "provenance": "Collected Month 19 · C-3",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Kitchen. Dishes being set down. A frying pan ticking as it cools.)"
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "Sit down. Eggs are ready."
+        },
+        {
+          "b": "speech",
+          "who": "Child",
+          "text": "The yolk broke."
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "It tastes better broken."
+        },
+        {
+          "b": "speech",
+          "who": "Child",
+          "text": "Mommy doesn't break them."
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "Daddy's a yolk breaker."
+        },
+        {
+          "b": "cue",
+          "text": "(A chair being pulled out. A spoon.)"
+        },
+        {
+          "b": "speech",
+          "who": "Child",
+          "text": "Daddy, are you home today too?"
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "Yep. Today too."
+        },
+        {
+          "b": "speech",
+          "who": "Child",
+          "text": "Tomorrow too?"
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "Tomorrow too."
+        },
+        {
+          "b": "speech",
+          "who": "Child",
+          "text": "(mouth full) Good."
+        },
+        {
+          "b": "silence",
+          "sec": 4,
+          "note": "spoon against a bowl"
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "When Grandma wakes up, somebody has to bring her a cup of water. That's you."
+        },
+        {
+          "b": "speech",
+          "who": "Child",
+          "text": "That's my job."
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "That's right. That's your job."
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Child",
+          "text": "Daddy, do you get in trouble if you don't go to work?"
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "No, no trouble. Work's taking a break."
+        },
+        {
+          "b": "speech",
+          "who": "Child",
+          "text": "My kindergarten's taking a break too."
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "So it is. We're both on a break."
+        },
+        {
+          "b": "cue",
+          "text": "(Refrigerator door opening. Paper brushing against something.)"
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "(quietly) Eight o'clock."
+        },
+        {
+          "b": "cue",
+          "text": "(Sounds of dishes continue.)"
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "weekend_farm",
+        "B": "two_sweet_potatoes",
+        "C": "mm_27"
+      },
+      "kind": "record",
+      "id": "0096",
+      "type": "WA",
+      "source": "Community information board · saved copy",
+      "time": "Day 24 22:10",
+      "provenance": "Collected Day 25 07:00 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0096.jpg",
+          "alt": "A brown medicine bottle and a measuring cup on a dining table. There is a little medicine in the bottom of the cup, and a folded instruction leaflet stands behind it.",
+          "caption": "Attached to board post · Day 24"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "22:10",
+          "who": "A",
+          "text": "How many mL of fever medicine do you give a five-year-old? The bottle goes by weight and we don't have a scale. I started on the leaflet and ended up turning it face down. Photo attached"
+        },
+        {
+          "b": "post",
+          "ts": "22:13",
+          "who": "B",
+          "text": "Go by the weight from last year's checkup. It won't be far off",
+          "reply": true
+        },
+        {
+          "b": "post",
+          "ts": "22:15",
+          "who": "A",
+          "text": "It was 18 kilos. So 7.5 is right?",
+          "re": "B"
+        },
+        {
+          "b": "post",
+          "ts": "22:18",
+          "who": "B",
+          "text": "That's right. There are lines on the cup. Half a line over is fine, so don't measure too closely. Feel the forehead thirty minutes after",
+          "re": "A"
+        },
+        {
+          "b": "post",
+          "ts": "22:47",
+          "who": "C",
+          "text": "How does everyone know all this?"
+        },
+        {
+          "b": "post",
+          "ts": "22:52",
+          "who": "B",
+          "text": "I learned it here too, last week",
+          "re": "C"
+        },
+        {
+          "b": "post",
+          "ts": "23:11",
+          "who": "A",
+          "text": "Gave 7.5. Asleep now. Thank you",
+          "re": "B"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0097",
+      "type": "LG",
+      "source": "Training Building weekly ledger · Week 1",
+      "time": "Day 28 18:00",
+      "provenance": "Collected Day 28 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Basic Industrial Training, Class 1 · weekly ledger",
+          "rows": "Enrolled               340\nIn training            289\nReturned home early     51",
+          "note": "Reason for return: family circumstances 51.\n12 inquiries about re-enrollment. Replies on hold.\nNumber of meals adjusted.\n2 buses assigned for weekend trips home."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0098",
+      "type": "FR",
+      "source": "Home recording · left running",
+      "time": "Day 29 14:20",
+      "provenance": "Collected Month 19 · C-3",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Kitchen. A kettle.)"
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "Mother, it's time for your medicine."
+        },
+        {
+          "b": "speech",
+          "who": "Wife's mother",
+          "text": "Is it that time already?"
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "It's the two-thirty one. Water first."
+        },
+        {
+          "b": "cue",
+          "text": "(A cup being set down.)"
+        },
+        {
+          "b": "speech",
+          "who": "Wife's mother",
+          "text": "All this trouble you're going to."
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "It's no trouble."
+        },
+        {
+          "b": "speech",
+          "who": "Wife's mother",
+          "text": "I feel bad, that's all."
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "Mother, that's the third time today you've said that."
+        },
+        {
+          "b": "speech",
+          "who": "Wife's mother",
+          "text": "(laughs) Is it?"
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "Yes. You said it twice this morning."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Wife's mother",
+          "text": "When did she say she'd be back, the little one's mother?"
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "Tomorrow evening. Then she goes in again the morning after."
+        },
+        {
+          "b": "speech",
+          "who": "Wife's mother",
+          "text": "Right. Tomorrow."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Wife's mother",
+          "text": "Have you had your lunch?"
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "I ate with the kid. I made ours while your porridge was on."
+        },
+        {
+          "b": "speech",
+          "who": "Wife's mother",
+          "text": "Never mind porridge. You two ought to be having rice."
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "It was rice. Ours was."
+        },
+        {
+          "b": "speech",
+          "who": "Wife's mother",
+          "text": "That's all right, then."
+        },
+        {
+          "b": "cue",
+          "text": "(The kettle. A cup being washed.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0099",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 30 08:40",
+      "provenance": "Collected Day 30 08:40 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0099.jpg",
+          "alt": "Outside the main gate of the training building. Three women with bags walk toward the building between two buses. At right, from behind, a man with a child on his shoulders.",
+          "caption": "Main gate, Regional Power Plant Training Building · Day 30"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Outdoors. Buses idling. Recording starts.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Training building, main gate. Eight-forty. Two buses."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Everyone getting off is a woman. Not many suitcases. Mostly shopping bags. Food containers knocking together."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "People seeing them off outside the gate. Six men, four children. Not allowed any farther than the gate, they say."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One child stops waving and gets up on a man's shoulders. To see better."
+        },
+        {
+          "b": "silence",
+          "sec": 6,
+          "note": "buses pulling out"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "They come out again in five days. Even so, everyone waves for a long time."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One photo. Backs only."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0100",
+      "type": "AN",
+      "source": "Regional Power Plant, Training Building · notice of course extension, posted copy",
+      "time": "Day 31 09:00",
+      "provenance": "Collected Day 31 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Extension of Training Course\n\nBasic Industrial Training, Class 1, is extended by 2 weeks.\n\n1. Lodging, meals and allowance will be provided on the same terms during the extension.\n2. Placement will proceed immediately on completion.\n3. Weekend trips home will operate as before.\n\nInquiries about the change of schedule: Training Building office."
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "pencap",
+        "B": "first_snow_day",
+        "C": "i_like_rainy_days",
+        "D": "acorn7"
+      },
+      "kind": "record",
+      "id": "0101",
+      "type": "WA",
+      "source": "Community information board · saved copy",
+      "time": "Day 32 23:00",
+      "provenance": "Collected Day 33 07:00 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0101.jpg",
+          "alt": "A sheet of lined notebook paper held to a refrigerator door by three magnets. The lines of handwriting are blurred and cannot be read. Beside it, a bear sticker.",
+          "caption": "Attached to board post · Day 32"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "23:00",
+          "who": "A",
+          "text": "Two weeks of working from home now. I couldn't tell where the days were going, so next to the schedule my wife put up before she left, I put up one of my own. The photo came out blurry, but I can't be bothered to take another, so here it is"
+        },
+        {
+          "b": "post",
+          "ts": "23:04",
+          "who": "B",
+          "text": "I can't read it. What did you write?",
+          "reply": true
+        },
+        {
+          "b": "post",
+          "ts": "23:07",
+          "who": "A",
+          "text": "Up at seven, medicine at eight, laundry at nine, playground at ten. If I leave out the playground, ten o'clock never ends",
+          "re": "B"
+        },
+        {
+          "b": "post",
+          "ts": "23:19",
+          "who": "C",
+          "text": "If you go to the playground during the day it's all dads. At first we didn't even say hello. Now I know all the kids' names"
+        },
+        {
+          "b": "post",
+          "ts": "23:26",
+          "who": "D",
+          "text": "Before going to sleep my kid asked if I'd be home tomorrow too, and I said yes. That made the kid happy. I don't know why it leaves me feeling strange"
+        },
+        {
+          "b": "post",
+          "ts": "23:44",
+          "who": "C",
+          "text": "I know that feeling",
+          "re": "D"
+        },
+        {
+          "b": "post",
+          "ts": "23:55",
+          "who": "B",
+          "text": "I hope everyone has a good day again tomorrow. Don't forget the eight o'clock medicine"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0102",
+      "type": "FR",
+      "source": "Home recording · left running",
+      "time": "Day 33 20:10",
+      "provenance": "Collected Month 19 · C-3",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Kitchen. The water stops partway through the dishes. A voice with a phone held against one shoulder.)"
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "Yeah. Dinner's done. Ate all of it."
+        },
+        {
+          "b": "silence",
+          "sec": 2
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "Yeah. By the schedule. Gave the two-thirty one, too."
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "Asleep. Only just went down. No nap today, so it was an early night."
+        },
+        {
+          "b": "silence",
+          "sec": 2
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "I've switched your mom to porridge. I think it's better than the thin stuff."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "No. No, it's not hard."
+        },
+        {
+          "b": "silence",
+          "sec": 2
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "Really. You get some sleep."
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "Oh, the registration counter texted. It's our turn, they said. This week."
+        },
+        {
+          "b": "silence",
+          "sec": 2
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "Don't know. I'll see how the day goes."
+        },
+        {
+          "b": "silence",
+          "sec": 2
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "Yeah. See you Saturday."
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "The kid asked to talk to you. Asleep now, though. You can hear it in person Saturday. It's about eggs."
+        },
+        {
+          "b": "cue",
+          "text": "(Phone being put down. The water again.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0103",
+      "type": "LG",
+      "source": "Training Building weekly ledger · Week 2",
+      "time": "Day 35 18:00",
+      "provenance": "Collected Day 35 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Basic Industrial Training, Class 1 · weekly ledger",
+          "rows": "In training                  245\nReturned home early           44\nReturned home, cumulative     95",
+          "note": "Reason for return: family circumstances 44.\n31 inquiries about re-enrollment, cumulative. Replies on hold.\nClass lists for extended course completed. Number of meals adjusted again.\nBuses for weekend trips home, 2 → 1."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0104",
+      "type": "AN",
+      "source": "Regional Power Plant, Training Building · notice of early return procedure, posted copy",
+      "time": "Day 36 09:00",
+      "provenance": "Collected Day 36 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Procedure for Early Return Home\n\nEffective today, the procedure for early return home is as follows.\n\n1. Trainees may return home the same day by reporting to the office. No proof of reason is required.\n2. Those who return home will be given priority for re-enrollment.\n3. A certificate of hours completed will also be issued to those who return home before completion.\n4. The reason for return will be entered as \"family circumstances\" in all cases."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0105",
+      "type": "FR",
+      "source": "Home recording · left running",
+      "time": "Day 36 16:40",
+      "provenance": "Collected Month 19 · C-3",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Kitchen. The living room television, faint through the wall.)"
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "(to self) Four-thirty. …Is there a four-thirty one?"
+        },
+        {
+          "b": "cue",
+          "text": "(Pages turning.)"
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "(to self) No. Next is six."
+        },
+        {
+          "b": "cue",
+          "text": "(A cup being washed. Tap being turned off.)"
+        },
+        {
+          "b": "silence",
+          "sec": 11,
+          "note": "television only"
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "(far off, quietly) You up? You can sleep some more."
+        },
+        {
+          "b": "silence",
+          "sec": 7
+        },
+        {
+          "b": "cue",
+          "text": "(Refrigerator opening and closing. A magnet falls to the floor and is put back.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0106",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 37 15:30",
+      "provenance": "Collected Day 37 15:30 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Outdoors. Children's voices. Recording starts.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Playground, apartment complex. Three-thirty."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Four adults. All men. Strollers, two. Bicycles, three."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One man is telling another about naps. Only sleeps thirty minutes, he says. The other man says it was the same for him."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Was going to write that weekday afternoons sound different now. Then noticed the children sound the same as before. Only the adults' voices are lower."
+        },
+        {
+          "b": "silence",
+          "sec": 5,
+          "note": "children's voices"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "At four they all get up as if they'd agreed on it. One looks at his watch and the rest look at theirs."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One stroller left. A man on the bench, getting a child to sleep. The face of someone who can't get up in case the child wakes."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "No photo taken."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0107",
+      "type": "FR",
+      "source": "Home recording · left running",
+      "time": "Day 38 11:20",
+      "provenance": "Collected Month 19 · C-3",
+      "preservation": "partial",
+      "damage": {
+        "duration": "04:51:02",
+        "recovered": "00:00–06:10"
+      },
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Kitchen. Television from the living room. A cartoon theme song.)"
+        },
+        {
+          "b": "speech",
+          "who": "Child",
+          "text": "(to self, far off) …this one goes here."
+        },
+        {
+          "b": "cue",
+          "text": "(Something small being set down.)"
+        },
+        {
+          "b": "speech",
+          "who": "Child",
+          "text": "(to self) Water, just halfway."
+        },
+        {
+          "b": "cue",
+          "text": "(Tap. On for a moment, then off.)"
+        },
+        {
+          "b": "cue",
+          "text": "(Footsteps coming closer. The recorder being handled. The sound swells and fades.)"
+        },
+        {
+          "b": "speech",
+          "who": "Child",
+          "text": "(close) This is Daddy's."
+        },
+        {
+          "b": "cue",
+          "text": "(The recorder being set down.)"
+        },
+        {
+          "b": "speech",
+          "who": "Child",
+          "text": "(to self, moving away) Grandma, water."
+        },
+        {
+          "b": "silence",
+          "sec": 214,
+          "note": "television"
+        },
+        {
+          "b": "cue",
+          "text": "(End of recovered section.)"
+        },
+        {
+          "b": "cut"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0108",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Month 19",
+      "provenance": "Collected Month 19 · C-4",
+      "attribution": {
+        "subject": "Graduate, Basic Industrial Training, Class 1",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: industrial workforce transition",
+        "testimonyTime": "Day 38 19:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "When you decided to enroll, what did you look at?"
+        },
+        {
+          "b": "speech",
+          "who": "Graduate",
+          "text": "What was there to look at? It worked, so I went. It worked at home."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "When you say it worked at home."
+        },
+        {
+          "b": "speech",
+          "who": "Graduate",
+          "text": "There was somebody to give the medicine, and there was somebody to feed the kid. If that works, you go. If it doesn't, you can't. It worked for me. Back then it did."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What was the training like?"
+        },
+        {
+          "b": "speech",
+          "who": "Graduate",
+          "text": "Even the names of the tools were new to me. But everybody in my room was new to it, so I wasn't embarrassed to ask."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Did you go home during the training?"
+        },
+        {
+          "b": "speech",
+          "who": "Graduate",
+          "text": "Every weekend. And every time, all I heard from the kid was Daddy. How Daddy breaks the eggs. How it's better that way."
+        },
+        {
+          "b": "silence",
+          "sec": 9
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "After you completed it, you went on working."
+        },
+        {
+          "b": "speech",
+          "who": "Graduate",
+          "text": "Yes."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Were you going by the same standard?"
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Graduate",
+          "text": "Back then my husband was at home, so I could go."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And after that?"
+        },
+        {
+          "b": "speech",
+          "who": "Graduate",
+          "text": "After that I just went."
+        }
+      ]
+    }
+  ]
+}

@@ -15,6 +15,8 @@ const melLanguage = {
 export default defineConfig({
   site: 'https://eggp.dev',
   output: 'static',
+  // Readers who trim an English part address still reach the contents.
+  redirects: { '/en/30months': '/en/fiction/' },
   adapter: vercel({ entrypointResolution: 'auto' }),
   integrations: [sitemap(), react()],
   image: {

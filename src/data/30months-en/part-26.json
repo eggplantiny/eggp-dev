@@ -1,0 +1,1139 @@
+{
+  "schemaVersion": 1,
+  "part": 26,
+  "book": "III",
+  "period": "Month 18 - Month 20",
+  "range": {
+    "from": "0413",
+    "to": "0430"
+  },
+  "items": [
+    {
+      "kind": "record",
+      "id": "0413",
+      "type": "AN",
+      "source": "Return of requisitioned and registered assets · posted copy",
+      "time": "Day 546 09:00",
+      "provenance": "Collected Day 546 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Return of Requisitioned and Registered Assets\n\nApplications for the return of private assets registered or taken into service during the emergency period will be accepted from today.\n\n1. Applications will be made in person at the return counter for the applicant's area.\n2. The original registration certificate or a copy will be presented. If there is no certificate, the intake number issued at registration may be given instead.\n3. The counter will locate the asset and reply with one of the following: return, substitute compensation, or a finding that return is not possible.\n4. Assets currently in operation will remain as they are until a reply is issued.\n5. Processing deadlines will be announced separately."
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "blank_space",
+        "B": "coco_6",
+        "C": "clear_skies"
+      },
+      "kind": "record",
+      "id": "0414",
+      "type": "WA",
+      "source": "Community board · saved copy",
+      "time": "Day 548 20:00",
+      "provenance": "Collected Day 549 07:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "20:00",
+          "who": "A",
+          "text": "I was going through a drawer and the vehicle registration turned up. The paper they gave us at the counter back then. It was laminated. My father did that. With paper, he said, whichever one lasts wins"
+        },
+        {
+          "b": "post",
+          "ts": "20:11",
+          "who": "B",
+          "text": "We don't know where ours is. We've moved house twice since then. I wrote the intake number in a notebook, but now I'm looking for the notebook too"
+        },
+        {
+          "b": "post",
+          "ts": "20:19",
+          "who": "C",
+          "text": "I still haven't taken mine out. What comes to mind first is the faces of the people who stood in line with me the day I got it"
+        },
+        {
+          "b": "post",
+          "ts": "20:24",
+          "who": "A",
+          "text": "Let's leave that be. Just the paper today",
+          "re": "C"
+        },
+        {
+          "b": "post",
+          "ts": "20:33",
+          "who": "C",
+          "text": "All right. Just the paper. Laminating it was a good thing to do",
+          "re": "A"
+        },
+        {
+          "b": "post",
+          "ts": "20:47",
+          "who": "B",
+          "text": "Found the notebook. The intake number is there. I'm going tomorrow. I had no idea it would take this long to find papers from the second house in the third house"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0415",
+      "type": "LG",
+      "source": "Return application intake ledger · first week, excerpt",
+      "time": "Day 551 10:00",
+      "provenance": "Collected Day 551 11:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Return applications received (first week)",
+          "rows": "Total received                214\nVehicles                      128\nEquipment                     61\nBuildings and land            25\nCertificate presented         171\nIntake number given instead   43",
+          "note": "Processing deadline box: no entry.\nMethod of reply: by phone or in person, as stated on application."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0416",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 554 11:00",
+      "provenance": "Collected Day 554 12:30 · C-2",
+      "attribution": {
+        "subject": "Return claimant (dispatch business · driver of registered vehicle)",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: asset return procedure",
+        "testimonyTime": "Day 554 11:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to start with the asset you applied for."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "One trailer. That kid was in the company's name. 4208. That number still comes right out."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And the company's other vehicles?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "There were six. Two of them are still out running routes, I hear. I went by the numbers, and those are kids I know. If it's running, what would I stop it for? Didn't apply. One was scrap already, back then. The rest, dunno. I don't know, so 4208's the only one I put in for."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Was there a reason you chose that one?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "That kid's twelve years old. Every time it went in for work, I went with it. I'd send the driver home and stay there myself and wait. Every estimate on that one, I've read it."
+        },
+        {
+          "b": "cue",
+          "text": "(An envelope being handled.)"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Here's the registration. The counter said hand it in, so I handed it in. That day, this was the paper that took my truck away. Now it's the paper that finds it for me, they say. It's the same paper."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What did they say at the counter?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "They'd look for it. Said the history's all in the ledger. A week, they told me, and then three days later I get a call."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "From the counter?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "No. That's the funny thing. It wasn't the counter, it was a pumping station. Pumping Station 3. Whoever looks after the machines there, calling me direct. The counter had passed the inquiry along. The drive unit off 4208 is sitting inside their Pump 2, I'm told. I got the date they took it apart, too, but I didn't write it down. The rolling end went there, and the hydraulic end went to maintenance stock."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Did that person say anything else?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Want to hear it, they said. So I said sure, let me hear it. Must have held the phone right up to the pump. And there's this hum, going around. I listened to that and I said, this one's bringing up water. That's fine, then."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "If a truck's standing still, it dies. Going around, that's living. I know where it's alive now, so that's that."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Did you file the papers for compensation?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "I did. If they pay, I'll take it. But it wasn't the money I wanted to know about, it was where the kid is. And now I know."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Did the counter tell you anything about the decision to dispose of it?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Who did it, you mean? Dunno. The counter doesn't know either. The name box in the ledger is blank, they said. So for me, it's a paper with no name on it that cut up a truck. But that's not my job. Finding names is for you people who keep the records. I just need to know where my trucks are."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And the truck you drive now?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "3172. This one's in my name, so there's none of that return business. My truck from start to finish. Already been out today, before light. Recovery route. I changed all four tires last time, so it's been quiet lately."
+        },
+        {
+          "b": "cue",
+          "text": "(A chair being dragged.)"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "We done? I've got an afternoon run. No pictures of me. The truck's right outside. Take one of the truck."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0417",
+      "type": "LG",
+      "source": "Registered vehicle history ledger · Trailer 4208, excerpt",
+      "time": "Day 554 15:00",
+      "provenance": "Collected Day 555 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Vehicle history (trailer · registration no. V-1183)",
+          "rows": "Day 41     Registered · company name → regional dispatch fleet\nDay 88     Assigned to southern route\nMonth 6    Recovery route only\nMonth 11   Disposal decision · dismantled · stripped for parts   Approved by:\nMonth 11   Drive assembly → Pumping Station 3, Pump 2 · hydraulic assembly → maintenance stock",
+          "note": "Signature box, disposal decision row: no entry.\nTransfer record for decision log: none.\nReply to inquiry: equipment staff, Pumping Station 3 → applicant, notified directly (counter record)."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0418",
+      "type": "AN",
+      "source": "Review of emergency qualifications, filing of claims · posted copy",
+      "time": "Day 557 09:00",
+      "provenance": "Collected Day 557 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Review of Emergency Qualifications: Filing of Claims\n\nClaims that a qualification recognized during the emergency period is invalid will be accepted from today.\n\n1. Claims will be filed in writing at the review intake counter for the claimant's area.\n2. Regardless of any claim filed, the current qualification remains in effect until the review is complete.\n3. Reviews will be conducted by hearing. Notice of hearing dates will be given in order of filing.\n4. The holder of the qualification will be notified of the claim and given an opportunity to submit supplementary documents."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0419",
+      "type": "FR",
+      "source": "○○ Petrochemical, Reactor 3 control room · continuous recording",
+      "time": "Day 559 22:10",
+      "provenance": "Collected Day 560 08:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Control room. Ventilation. A pen on paper.)"
+        },
+        {
+          "b": "speech",
+          "who": "Shift leader",
+          "text": "Look at this for me. Supplementary documents. It wants my work record from when I got qualified. What work record, back then? There wasn't even a sign-in sheet. You just showed up."
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "They won't take it without the attachment?"
+        },
+        {
+          "b": "speech",
+          "who": "Shift leader",
+          "text": "Don't know. There's a box, so something has to go in it. If you haven't got one, say you haven't got one."
+        },
+        {
+          "b": "cue",
+          "text": "(Pen. An instrument alarm, once, short. It stops.)"
+        },
+        {
+          "b": "speech",
+          "who": "Shift leader",
+          "text": "Hold on. Number 3."
+        },
+        {
+          "b": "cue",
+          "text": "(A chair. A handle being turned. Then right away the second handle.)"
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "The procedure says turn the first one and wait thirty seconds. Item 4. You just went straight to the second."
+        },
+        {
+          "b": "speech",
+          "who": "Shift leader",
+          "text": "I counted."
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "You didn't count."
+        },
+        {
+          "b": "speech",
+          "who": "Shift leader",
+          "text": "I counted by hand. When you turn the first one, there's something you feel in your hand. If it's there, you don't have to wait the thirty seconds. If it isn't, you wait."
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "What do you feel in your hand?"
+        },
+        {
+          "b": "speech",
+          "who": "Shift leader",
+          "text": "…Not in words. Do it and you'll know."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "I'll write it down. Item 4, counted by hand. I'll ask you again tomorrow."
+        },
+        {
+          "b": "cue",
+          "text": "(Notebook pages turning. Writing.)"
+        },
+        {
+          "b": "speech",
+          "who": "Shift leader",
+          "text": "Write it. It's good to write things down. I didn't write down one thing back then. So now I've got nothing to attach."
+        },
+        {
+          "b": "silence",
+          "sec": 8
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "There's no box on this form for the qualification. There's just one for the signature."
+        },
+        {
+          "b": "speech",
+          "who": "Shift leader",
+          "text": "The signature I can do. What I haven't got is a signature from whoever qualified me. That one was probably doing forms like this back then, too, twenty at a time."
+        },
+        {
+          "b": "cue",
+          "text": "(No instrument alarm. Ventilation continues.)"
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "What time should I put down for the second handle?"
+        },
+        {
+          "b": "speech",
+          "who": "Shift leader",
+          "text": "22:13. Get that one exact."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0420",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 563 14:00",
+      "provenance": "Collected Day 563 15:30 · C-2",
+      "attribution": {
+        "subject": "Clerk, review intake counter",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: review procedure",
+        "testimonyTime": "Day 563 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask about a day at the intake counter."
+        },
+        {
+          "b": "speech",
+          "who": "Intake clerk",
+          "text": "I open up at nine, I take the envelopes, I stamp them, I hand out the receipts. My hands are doing what they did for twenty-two years at the post office. It's the envelopes that are different."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How are they different?"
+        },
+        {
+          "b": "speech",
+          "who": "Intake clerk",
+          "text": "At the post office, the envelope says where it's going. Here I'm the one who writes where it's going. Review. That's the only difference."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What kind of people come in?"
+        },
+        {
+          "b": "speech",
+          "who": "Intake clerk",
+          "text": "Two kinds. The ones who come to keep a qualification, and the ones who come to question one. But standing at the counter, you can't tell them apart. They're all holding on tight to the envelope, and they're all a little worn out. You can't go by how thick it is, either."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Is there anything you check when you take one in?"
+        },
+        {
+          "b": "speech",
+          "who": "Intake clerk",
+          "text": "The signature box. If it isn't signed, I send it back. I don't look at anything else. Taking it in isn't judging it. It's stamping it. \"Received.\" That stamp's gotten awfully heavy lately. Because I know the paper's going to go and sit somewhere for months."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How many have there been so far?"
+        },
+        {
+          "b": "speech",
+          "who": "Intake clerk",
+          "text": "Thirty-seven. That's thirty-seven claims. The supplementary documents I count separately. Not one has gotten all the way through a hearing. They're backed up. So every receipt I give out, I say the same thing. It'll take a long time. And some people are actually relieved to hear it. The ones who are afraid of getting an answer right away. On both sides."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Is there a day that has stayed with you?"
+        },
+        {
+          "b": "silence",
+          "sec": 7
+        },
+        {
+          "b": "speech",
+          "who": "Intake clerk",
+          "text": "Two people who knew each other came in on the same day. One to keep, one to question. They ran into each other right here in front of the counter, and they said hello. How have you been. Is your kid getting big. And then they each handed in an envelope and they each went home. I put the same stamp on both of them. When I got off that day I didn't take the bus. I walked."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What is the counter next to yours?"
+        },
+        {
+          "b": "speech",
+          "who": "Intake clerk",
+          "text": "That went in last week. Roster maintenance. The first stage of reconstitution, they're calling it, but I don't do the stamping over there. It's the same people going back and forth, though. Mondays over there, Thursdays over here."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0421",
+      "type": "FR",
+      "source": "Relocation order damages, claims counter · continuous recording",
+      "time": "Day 566 10:40",
+      "provenance": "Collected Day 566 12:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Counter. The ticket machine. Papers being turned.)"
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "For the reason box, you can just put this. The wording's posted right here. The previous notice contained the phrase final settlement. Most people go with that."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "It had that phrase in it?"
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "Yes. It's on the notice form."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "I got that notice twice. It had the phrase in it both times."
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "Then it applies both times."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "There's only one box, though."
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "There's one box. It doesn't ask how many times."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "Then I'll put it in the margin. Two times. Can't I do that?"
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "They might not read the margin. Or they might."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "I'll put it down."
+        },
+        {
+          "b": "cue",
+          "text": "(Pen on paper.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "Once I turn this in, where's next?"
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "It goes to review. The notice comes by mail."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "The address the mail comes to is my third house. Where do I write that?"
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "Your current address, in the address box."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "Current address. Right. Do you know what goes into forty kilos? The kid's blanket is four kilos. The second time we moved, I took the blanket out. Which box does that go in?"
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "…There isn't a box for that."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "No. I know. I was only asking."
+        },
+        {
+          "b": "cue",
+          "text": "(A paper being handed across. A stamp.)"
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "That's been received. Number 112."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "If a third notice comes, write that it's the third. Not in the margin. In a box."
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "That isn't something I decide."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "I know. I'm saying it anyway."
+        },
+        {
+          "b": "cue",
+          "text": "(The ticket machine.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0422",
+      "type": "LG",
+      "source": "Relocation order damages, claims intake ledger · excerpt",
+      "time": "Day 566 17:00",
+      "provenance": "Collected Day 567 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Compensation claims received (relocation orders)",
+          "rows": "Total received              122\nStandard wording, reason    97\n  The previous notice contained the phrase \"final settlement\"\nOther reasons               25",
+          "note": "Standard wording is the text kept at the intake counter. Entered as directed by the counter.\nEntries in margin: 14. Whether to process: undecided.\nTransfer to review: scheduled after staff are assigned."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0423",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 573 15:40",
+      "provenance": "Collected Day 573 15:40 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0423.jpg",
+          "alt": "A long wooden bench in the hallway outside the counter. Slanting afternoon light covers half of it. There is no one there.",
+          "caption": "Hallway, return counter · Day 573"
+        },
+        {
+          "type": "image",
+          "src": "/30months/m/0423-2.jpg",
+          "alt": "Two hands opening a worn envelope again. Only the white edge of the folded paper shows, and no writing can be seen.",
+          "caption": "Waiting area, return counter · Day 573"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Indoors. Numbers being called in the distance.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) Hallway, return counter. 15:40. One long bench. Two photos."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "People holding envelopes, eleven. People looking at phones, three. Both, two."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Next seat. Envelope opened and closed, twice. Paper still in it. Photographed the hands only."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Number called. One person stands up. The next one over stands up too, then sits."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One person with a phone. On the screen, a text, death notice. Reads it, closes it, touches the envelope. Number called, stands up."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Same bench. One envelope, one phone."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Today's material. History ledger, one copy. Signature box empty. Folded separately."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "That's all."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0424",
+      "type": "LG",
+      "source": "Regional administrative staff assignment table · excerpt",
+      "time": "Day 577 09:00",
+      "provenance": "Collected Day 577 10:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Administrative staff assignments (excerpt)",
+          "rows": "Review support only             9\nEquipment administration only   14\nShared                          23",
+          "note": "The 23 shared staff are assigned to review support Mon and Tue, equipment administration Wed, Thu and Fri.\nSupport for roster maintenance (reconstitution, stage 1) will be drawn from the review support allotment.\nDelayed notices of hearing dates: overlap with shared staff's equipment workdays.\nRequests for additional staff: 2 pending."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0425",
+      "type": "AN",
+      "source": "Revision of regional supply area list · posted copy",
+      "time": "Day 581 09:00",
+      "provenance": "Collected Day 581 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Regional Supply Area List: Revised\n\nThe list of regional supply areas is revised as follows.\n\n1. Revised list (in order of priority): South-1 · Southeast-2 · Southwest-1 · Central-3 · East-1\n2. The area previously ranked 3rd is removed from the list. Its remaining volume will be taken over by adjoining areas.\n3. Areas previously ranked 4th or lower will each move up one place.\n4. The revised list applies beginning with next week's dispatches."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0426",
+      "type": "FR",
+      "source": "Emergency qualification review, hearing · recorded from the gallery",
+      "time": "Day 584 14:00",
+      "provenance": "Collected Day 585 10:00 · C-2",
+      "preservation": "partial",
+      "damage": {
+        "duration": "01:12:30",
+        "recovered": "22:10–40:05"
+      },
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recovered section begins. Indoors. Pages turning. Microphone noise.)"
+        },
+        {
+          "b": "speech",
+          "who": "Speaker 1",
+          "text": "…I know there was no screening when I was qualified. There was nobody to do the screening. I stood in that spot, and I know how many bolts I've tightened since. That I did write down."
+        },
+        {
+          "b": "speech",
+          "who": "Speaker 2",
+          "text": "This isn't about bolts. I was going through that same course. I'd gotten as far as a date for the practical, and it was canceled. I brought the notice. It says they'll contact me when there's a new date."
+        },
+        {
+          "b": "cue",
+          "text": "(A cough from the gallery.)"
+        },
+        {
+          "b": "speech",
+          "who": "Speaker 1",
+          "text": "…I don't know about that. They said they were short of people, so I went in."
+        },
+        {
+          "b": "speech",
+          "who": "Speaker 2",
+          "text": "I'm not asking for that person's work to be erased. Is my intake number still on file?"
+        },
+        {
+          "b": "speech",
+          "who": "Chair",
+          "text": "Is there a number on the notice you submitted?"
+        },
+        {
+          "b": "speech",
+          "who": "Speaker 2",
+          "text": "On the back."
+        },
+        {
+          "b": "cue",
+          "text": "(Pages turning.)"
+        },
+        {
+          "b": "speech",
+          "who": "Chair",
+          "text": "The record will show that neither side disputes the facts. You'll be notified of the next date once staffing has been confirmed."
+        },
+        {
+          "b": "cue",
+          "text": "(Several chairs being pushed back. Low voices in the gallery.)"
+        },
+        {
+          "b": "speech",
+          "who": "Gallery",
+          "text": "(in a low voice) What time is it? Daycare's letting out."
+        },
+        {
+          "b": "cue",
+          "text": "(A door opening and closing. End of recovered section.)"
+        },
+        {
+          "b": "cut"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0427",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 588 10:00",
+      "provenance": "Collected Day 588 11:20 · C-2",
+      "attribution": {
+        "subject": "Administrative clerk detailed to review support (equipment administration)",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: administrative operations",
+        "testimonyTime": "Day 588 10:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask about your days at the moment."
+        },
+        {
+          "b": "speech",
+          "who": "Administrative clerk",
+          "text": "Mondays and Tuesdays are hearing prep. Finding records, getting in touch with the parties, setting dates. From Wednesday I'm back at my own desk. Equipment paperwork. Parts requests, maintenance schedules, the overhaul ledger. I've got two desks. One computer."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Do the two jobs conflict?"
+        },
+        {
+          "b": "speech",
+          "who": "Administrative clerk",
+          "text": "The hours do. I'm digging for hearing records and an equipment request slides a day, or something's urgent with the equipment and a hearing date slides. Because it takes a person to write either one. Twenty-three of us, writing in two places."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What was cut off here, back then?"
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Administrative clerk",
+          "text": "I've never been asked that before. Everybody asks who decided. Nobody asks what was cut off."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Administrative clerk",
+          "text": "The hands that write. There were decisions, and no hands to write them down. The people who did the writing had all been sent off somewhere else. Like I am now."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Could the same thing happen now?"
+        },
+        {
+          "b": "speech",
+          "who": "Administrative clerk",
+          "text": "Last Tuesday I stuck a maintenance request in a drawer. The phone was ringing. I came in Wednesday and the drawer wouldn't close, and that's how I found it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Did you put the request through?"
+        },
+        {
+          "b": "speech",
+          "who": "Administrative clerk",
+          "text": "That one I did. Whether there are others, I don't know."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Do you look at the records from back then?"
+        },
+        {
+          "b": "speech",
+          "who": "Administrative clerk",
+          "text": "Every day. With the papers from back then, even the handwriting's different. It's rushed. They skipped boxes, signatures are missing, the dates are all filled in together at the end. At first I thought, how sloppy. Now I see that writing and the first thing I wonder is how many sheets a day that hand was doing."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The blank boxes are becoming a problem at the hearings."
+        },
+        {
+          "b": "speech",
+          "who": "Administrative clerk",
+          "text": "Yes. Wherever one signature got left out back then, twenty sheets get attached to it now. I'm the one who writes the twenty. And on Wednesday I write parts requests with the same hand."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0428",
+      "type": "FR",
+      "source": "Regional maintenance stockroom · continuous recording",
+      "time": "Day 591 09:30",
+      "provenance": "Collected Day 591 18:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Stockroom. Footsteps between the shelves. Cart wheels.)"
+        },
+        {
+          "b": "speech",
+          "who": "Stock clerk",
+          "text": "Two hydraulic pumps. Row D, right here. Check the tags before you take them."
+        },
+        {
+          "b": "speech",
+          "who": "Ha Jin-ju",
+          "text": "Okay."
+        },
+        {
+          "b": "cue",
+          "text": "(A tag being turned over.)"
+        },
+        {
+          "b": "speech",
+          "who": "Ha Jin-ju",
+          "text": "The tag's got the original vehicle number on it. 4208. Do I write that down?"
+        },
+        {
+          "b": "speech",
+          "who": "Stock clerk",
+          "text": "If there's a box for it, you write it. Has the checkout ledger got a box for original number?"
+        },
+        {
+          "b": "speech",
+          "who": "Ha Jin-ju",
+          "text": "It does. I'll fill it in."
+        },
+        {
+          "b": "cue",
+          "text": "(Writing.)"
+        },
+        {
+          "b": "speech",
+          "who": "Stock clerk",
+          "text": "Somebody was asking about that number just last week. The counter sent over an inquiry. Do we still have this pump?"
+        },
+        {
+          "b": "speech",
+          "who": "Ha Jin-ju",
+          "text": "Did you say we do?"
+        },
+        {
+          "b": "speech",
+          "who": "Stock clerk",
+          "text": "Sure I did. We did. It goes out today and then we don't."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Ha Jin-ju",
+          "text": "This is how it is now. One's got a blown seal, the other one's okay. I'll use the okay one first."
+        },
+        {
+          "b": "speech",
+          "who": "Stock clerk",
+          "text": "And the blown one?"
+        },
+        {
+          "b": "speech",
+          "who": "Ha Jin-ju",
+          "text": "I'll put in a new seal and use it. Seals we have."
+        },
+        {
+          "b": "speech",
+          "who": "Stock clerk",
+          "text": "It used to be, if the seal blew, they'd just swap out the whole pump."
+        },
+        {
+          "b": "speech",
+          "who": "Ha Jin-ju",
+          "text": "Now we just swap the seal."
+        },
+        {
+          "b": "cue",
+          "text": "(Loading onto the cart. A dull clank, twice.)"
+        },
+        {
+          "b": "speech",
+          "who": "Stock clerk",
+          "text": "Those are heavy. Want a hand?"
+        },
+        {
+          "b": "speech",
+          "who": "Ha Jin-ju",
+          "text": "I'm okay. The cart does the lifting."
+        },
+        {
+          "b": "cue",
+          "text": "(Cart wheels, moving away.)"
+        },
+        {
+          "b": "speech",
+          "who": "Stock clerk",
+          "text": "(to self) 4208. No longer in Row D."
+        },
+        {
+          "b": "cue",
+          "text": "(Writing.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0429",
+      "type": "LG",
+      "source": "Return processing results ledger · excerpt",
+      "time": "Day 592 17:00",
+      "provenance": "Collected Day 593 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Return processing results (cumulative)",
+          "rows": "Returned                  12\nSubstitute compensation   41\nLocation unknown          7\nIn process                154",
+          "note": "Remarks, location unknown row: none.\nOf the 41 cases of substitute compensation, 29 are assets stripped for parts. Location of original asset is given part by part.\nProcessing deadline box: no entry."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0430",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 599 18:40",
+      "provenance": "Collected Day 599 18:40 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Outdoors. Running water. Something turning, low.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) Pumping Station 3. 18:40. One photo."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Sound of turning from inside. Door closed. Machine not visible."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The ledger says Pump 2. Can't tell by the sound."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Copy of the history ledger. The fold runs through the signature box."
+        },
+        {
+          "b": "cue",
+          "text": "(Paper being unfolded.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Unfolded, still empty. Original not looked up yet."
+        },
+        {
+          "b": "silence",
+          "sec": 9,
+          "note": "running water"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "That's all."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends.)"
+        }
+      ]
+    }
+  ]
+}

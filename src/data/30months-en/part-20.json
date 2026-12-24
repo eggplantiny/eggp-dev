@@ -1,0 +1,872 @@
+{
+  "schemaVersion": 1,
+  "part": 20,
+  "book": "III",
+  "period": "Month 12 - Month 13",
+  "range": {
+    "from": "0320",
+    "to": "0337"
+  },
+  "items": [
+    {
+      "kind": "record",
+      "id": "0320",
+      "type": "AN",
+      "source": "Rolling overhaul · posted copy of public notice",
+      "time": "Day 361 09:00",
+      "provenance": "Collected Day 361 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Rolling Overhaul\n\nThe rolling overhaul begins today.\n\n1. Equipment will be shut down temporarily, one unit at a time, according to the attached timetable. Before shutdown, its load will be transferred to adjacent equipment.\n2. Each unit shut down will be opened and inspected. Measurements and confirmation of reassembly will be entered in the teardown inspection ledger.\n3. Handover of work between the outgoing and incoming shifts will take place in front of the ledger. Work will not be closed on a verbal handover alone.\n4. Reasons for stoppage found during inspection will be entered on the stopped equipment list. The list closes weekly.\n5. The timetable will be updated and posted every week."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0321",
+      "type": "LG",
+      "source": "Stopped equipment list · weekly close",
+      "time": "Day 364 18:00",
+      "provenance": "Collected Day 364 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Stopped equipment list (weekly)",
+          "rows": "No.   Type · unit      Location                   Stopped      Reason      Action\n01    Compressor C-4   Regional oxygen            8th 05:40    Bearing     Pending\n02    Pump P-11        Water treatment system 2   9th 06:10    Bearing     Pending\n03    Pump P-3         Circulation system         9th 21:35    Seal        Pending\n04    Inverter V-7     Drainage station           10th 14:00   Component   Pending\n05    Pump P-19        Water treatment system 1   11th 05:55   Bearing     Pending\n06    Controller K-2   Mine hoist                 11th 11:20   Component   Pending\n07    Compressor C-1   Industrial gas             11th 16:45   Seal        Pending",
+          "note": "Total 7 units. Reason column: bearing 3 · seal 2 · component 2.\nAction column not filled in further at closing."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0322",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 366 14:00",
+      "provenance": "Collected Day 366 16:00 · C-2",
+      "attribution": {
+        "subject": "Pump room maintenance, water treatment plant",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: equipment operations",
+        "testimonyTime": "Day 366 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to start with the order you follow when you open up a unit."
+        },
+        {
+          "b": "speech",
+          "who": "Kim Kyung-sook",
+          "text": "Can it be stopped? That's what you ask first. If it can, you open it up and look. If it can't, you stand here and listen, and you go by that."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Could it be stopped this week?"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Kyung-sook",
+          "text": "We transferred the load and stopped it. You transfer it, and the two on either side run in its place. So when you've got one open, you're listening to the other two at the same time. The open one's quiet, and if the two next to it are whining higher than usual, you can't leave it open long."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And once it's open?"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Kyung-sook",
+          "text": "Coupling cover comes off. Before you take it off, there's a line of paint across the top. Half on this side, half on that side. You go over it with your hand first, see if the two halves meet. By eye they look like they do. With your hand you catch the ridge."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And if you catch a ridge?"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Kyung-sook",
+          "text": "Write it down. How far it's off. Then open the bearing housing, check the color of the grease, rub some between your fingers. I've been doing that for twenty-two years. Nothing new there."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Kim Kyung-sook",
+          "text": "What comes next, that's new. A thing needs changing and you can't change it. You write \"materials pending\" in the ledger and you close it back up. The order for closing is the order for opening, backwards."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What happens to the ones you close back up?"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Kyung-sook",
+          "text": "We run them. We run them and we listen. If it sounds the same as yesterday, you let it go for today. If it's different, you stop it. That's why it all comes down to whether you can stop it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask about the person you work with."
+        },
+        {
+          "b": "speech",
+          "who": "Kim Kyung-sook",
+          "text": "I've got one. Four months now. Small hands, so the wrench gets held up short, and if you hold it short, your body goes along with it when you tighten. When I see that, I fix it. Hold it like that and it'll slip on you."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And after that?"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Kyung-sook",
+          "text": "After that… is when I'm not here. We haven't tried that yet. This week the two of us opened six. Three we closed up and just ran, two we changed, and one we couldn't get going. That's this week."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0323",
+      "type": "LG",
+      "source": "Teardown inspection ledger · weekly totals",
+      "time": "Day 368 18:00",
+      "provenance": "Collected Day 368 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Teardown inspection ledger (weekly totals)",
+          "rows": "Points opened          84\nMeasurements entered   84\nReassembly confirmed   71\nNo action taken        13",
+          "note": "Reason no action taken: materials pending 11 · no access 2.\nWhere materials are pending, release to be decided after check against last-stock ledger.\nThe 2 points with no access are equipment whose load cannot be transferred."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0324",
+      "type": "AN",
+      "source": "Load transfer and temporary reductions during maintenance · posted copy of public notice",
+      "time": "Day 370 09:00",
+      "provenance": "Collected Day 370 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Load Transfer and Temporary Reductions During Maintenance\n\nThe following will apply for the duration of the rolling overhaul.\n\n1. Loads to be transferred, by time of day, are listed on the attached sheet. Water pressure may fall during transfer.\n2. Every other commercial sign and streetlight will be turned off. Residential power is not restricted.\n3. Restart is guaranteed in the following order: water supply, medical, power grid.\n4. Low water pressure will be reported through the building management office. Repair crew visits will follow the order in which reports are received."
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "jar_with_no_lid",
+        "B": "paper_cup",
+        "C": "toto3"
+      },
+      "kind": "record",
+      "id": "0325",
+      "type": "WA",
+      "source": "Apartment residents' board · saved copy",
+      "time": "Day 372 21:00",
+      "provenance": "Collected Day 373 07:00 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0325.jpg",
+          "alt": "A water meter box with the lid open. Visible are the needle of the pressure gauge, a reference line drawn beside it in marker, and an instruction sticker on the inside of the lid. The numbers are out of focus and cannot be read.",
+          "caption": "Attached to board post · Day 372"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "21:00",
+          "who": "A",
+          "text": "I'm on the eleventh floor and the water slowed to a trickle while I was giving my kid a bath. Does anyone in the basement have water?"
+        },
+        {
+          "b": "post",
+          "ts": "21:06",
+          "who": "B",
+          "text": "The basement has it. Eleven is weak. I've just been to the management office and they said it's a transfer period. Here's a photo of the meter box. They said to wait if the needle is below the line",
+          "re": "A"
+        },
+        {
+          "b": "post",
+          "ts": "21:13",
+          "who": "C",
+          "text": "I leave for work at eleven, and I need to fill some containers before then. Does anyone know what time the repair crew is coming?"
+        },
+        {
+          "b": "post",
+          "ts": "21:19",
+          "who": "B",
+          "text": "They go in the order the reports came in, so they won't give a time. They said you can hear it when the machine room in the basement comes on, so listen for that",
+          "re": "C"
+        },
+        {
+          "b": "post",
+          "ts": "21:41",
+          "who": "A",
+          "text": "I heard it. The needle is coming up. I went ahead and put my kid to bed",
+          "re": "B"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0326",
+      "type": "LG",
+      "source": "Last-stock ledger",
+      "time": "Day 375 18:00",
+      "provenance": "Collected Day 375 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Last-stock ledger",
+          "rows": "Large mechanical seals        0\nLarge bearings                2\nGeneral-purpose controllers   1",
+          "note": "Condition for release: according to maintenance priority ledger.\nDeliveries expected: not set.\nSeal count of 0 includes reconditioned."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0327",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 377 14:00",
+      "provenance": "Collected Day 377 16:30 · C-2",
+      "attribution": {
+        "subject": "Mechanic from another corridor (visiting for transfer training)",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: equipment operations",
+        "testimonyTime": "Day 377 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I understand you came for the transfer training. What did you bring with you?"
+        },
+        {
+          "b": "speech",
+          "who": "Mechanic",
+          "text": "One sheet of paper. Start-up order for a compressor. It's what we used over there."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How did you arrive at that order?"
+        },
+        {
+          "b": "speech",
+          "who": "Mechanic",
+          "text": "The way we learned this was, we broke it three times."
+        },
+        {
+          "b": "speech",
+          "who": "Mechanic",
+          "text": "First time, figured we just got a bad one. Second time I took it apart myself. Opened it up and it'd gone in the same place inside as the first one, exactly. That's when we started getting it down on paper, and once we'd broken the third, the paper was right."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What did you do between the first and the second?"
+        },
+        {
+          "b": "speech",
+          "who": "Mechanic",
+          "text": "Changed the seal. Twice. We were going through that seal twice a month over there. Thought you change it and that's that. That it was the order, we didn't get that till we had the third one open."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "May I ask why it couldn't have been known beforehand?"
+        },
+        {
+          "b": "silence",
+          "sec": 8
+        },
+        {
+          "b": "speech",
+          "who": "Mechanic",
+          "text": "I think about that too, you know. Whether nobody ever saw it. Whether somebody knew and didn't say. Whether there was already nobody left to ask."
+        },
+        {
+          "b": "speech",
+          "who": "Mechanic",
+          "text": "Which of the three, still don't know. Comes out the same whichever, so. All three machines, it was the same place that went."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How do you look after that order now?"
+        },
+        {
+          "b": "speech",
+          "who": "Mechanic",
+          "text": "Paper's up on the wall by the machine. Anybody new, we have them read it out loud, once. Some of them read it twice. That's their business."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What will you be leaving with us here?"
+        },
+        {
+          "b": "speech",
+          "who": "Mechanic",
+          "text": "Copy of that paper, and a count of how many times we changed the seal. And I was in your pump room earlier, and it looks to me like you haven't broken one yet. So whoever knows is still here. Ask while they're here. Wanted to say that much before I go."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How are things there now?"
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Mechanic",
+          "text": "Ask me the next one."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask how you came to be here."
+        },
+        {
+          "b": "speech",
+          "who": "Mechanic",
+          "text": "Not going to talk about that. Just the paper, that's as far as I go."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0328",
+      "type": "FR",
+      "source": "Stopped machine room · continuous recording",
+      "time": "Day 379 10:20",
+      "provenance": "Collected Day 380 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Machine room. No sound of anything running.)"
+        },
+        {
+          "b": "silence",
+          "sec": 120,
+          "note": "water dripping from a pipe, evenly spaced"
+        },
+        {
+          "b": "silence",
+          "sec": 90
+        },
+        {
+          "b": "cue",
+          "text": "(A steel door opening. One set of footsteps.)"
+        },
+        {
+          "b": "speech",
+          "who": "Patrol",
+          "text": "(to self, quietly) Room 4. Nothing abnormal."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Patrol",
+          "text": "(to self) Nothing abnormal, sure. It's stopped. That's the abnormal part."
+        },
+        {
+          "b": "cue",
+          "text": "(A flashlight switch. A few footsteps. They stop.)"
+        },
+        {
+          "b": "speech",
+          "who": "Patrol",
+          "text": "(to self) The drip pan. That needs changing. It's going to eat into the floor."
+        },
+        {
+          "b": "cue",
+          "text": "(Writing in a notebook. The steel door closing.)"
+        },
+        {
+          "b": "silence",
+          "sec": 200,
+          "note": "water dripping"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0329",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 381 15:00",
+      "provenance": "Collected Day 381 15:00 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0329.jpg",
+          "alt": "A storage yard with rows of compressors under tarpaulins. A few of the cords tying down the edges have lifted. At the right of the front row, one pump casing with no tarpaulin over it.",
+          "caption": "Yard for laid-up equipment · Day 381"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Outdoors.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) Laid-up yard. 15:00."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Under tarps, fourteen. Not under tarps, three."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Reading labels. Compressor C-4. Regional oxygen. The name on the first line of the list, start of this month."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One of the three not under tarps. Pump casing. Feed pump, Unit 4. Below the label, a clear sleeve, one sheet of paper."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Reading it. Reassembly checklist. Six items. Five checked off. The sixth."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Fastening order: see previous crew chief's record."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "No document number next to it. No other paper in the sleeve."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Asked the yard keeper. That kind of record doesn't come here. It would be in the machine room. Asked the machine room. They don't have it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Looked through the preservation office index. Not there."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "They're short of tarps. More next week, they say. What's arriving and what exists. Started to write that, stopped."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One photo. All fourteen and the casing in the frame."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends)"
+        },
+        {
+          "b": "editorial",
+          "code": "REFERENCED-MISSING",
+          "basis": "Mentioned in: reassembly checklist · no original"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0330",
+      "type": "LG",
+      "source": "Feed pump failure investigation record · excerpt",
+      "time": "Day 384 18:00",
+      "provenance": "Collected Day 384 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Failure investigation record (excerpt)",
+          "rows": "Equipment             Feed pump, Unit 4 system\nType of failure       Damage to casing fastenings\nWhat happened         Abnormal vibration during restart after teardown inspection. Stopped.\nStatement, quoted     \"I heard the crew chief changed the order.\"\n                      \"I don't know how it was changed.\"\nFinding               Cause unclear. To prevent recurrence: review fastening procedure.\nAction                Casing moved to laid-up yard. Replacement pump on transfer operation."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0331",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 386 14:00",
+      "provenance": "Collected Day 386 16:00 · C-2",
+      "attribution": {
+        "subject": "Maintenance worker, took part in failure investigation",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: equipment operations",
+        "testimonyTime": "Day 386 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What records did you look at for the investigation?"
+        },
+        {
+          "b": "speech",
+          "who": "Maintenance worker",
+          "text": "The maintenance log, the handover ledger, and then the training video. You have to go through everything to fill in the box for what happened."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What did you see in the video?"
+        },
+        {
+          "b": "speech",
+          "who": "Maintenance worker",
+          "text": "There's a part about the order. With the hands pointing. But what they're pointing at is off the screen."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How many times did you watch it?"
+        },
+        {
+          "b": "speech",
+          "who": "Maintenance worker",
+          "text": "Twenty or so. By the end I had the sound off, so I'd only be watching the hands. The hands move three times. They point, they point, and then they do like they're turning something. I think those three are the order, but there's nothing to show what they're pointing at."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Did you know where the camera was?"
+        },
+        {
+          "b": "speech",
+          "who": "Maintenance worker",
+          "text": "By the door. It's the only outlet. I measured the angle from there and got it down to three candidates. Low on the pipes. I couldn't settle which of the three."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And the person who gave the statement?"
+        },
+        {
+          "b": "speech",
+          "who": "Maintenance worker",
+          "text": "The file just has the statement. The name's withheld. All they said was that they'd heard it. They don't know the actual order either."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Did you look for someone who knows the order?"
+        },
+        {
+          "b": "speech",
+          "who": "Maintenance worker",
+          "text": "If we'd found someone, the investigation would be over."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Maintenance worker",
+          "text": "On paper it is over. Cause unclear. Those two words. The casing went to the yard, and we had a replacement pump transferred in and that's what's running."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What is being done about preventing a recurrence?"
+        },
+        {
+          "b": "speech",
+          "who": "Maintenance worker",
+          "text": "We put monitoring on the replacement pump. Vibration, temperature. The fastening we did in the order in the manual. We don't know any other order."
+        },
+        {
+          "b": "speech",
+          "who": "Maintenance worker",
+          "text": "There's a statement in the file that the manual could be wrong, but the manual's the only thing we have to go back to. I didn't write that in the file. There wasn't a box for it."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0332",
+      "type": "LG",
+      "source": "Stopped equipment list · weekly close",
+      "time": "Day 388 18:00",
+      "provenance": "Collected Day 388 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Stopped equipment list (weekly)",
+          "rows": "No.   Type · unit          Location                   Stopped      Reason      Action\n01    Pump P-8             Water treatment system 1   29th 04:50   Bearing     Pending\n02    Pump P-14            Drainage station           29th 13:10   Seal        Pending\n03    Shaft assembly S-2   Mine hoist                 30th 07:30   Bearing     Beyond repair\n04    Pump P-21            Circulation system         30th 19:05   Bearing     Pending\n05    Controller K-5       Water treatment system 2   1st 10:40    Component   Pending\n06    Shaft assembly S-6   Industrial gas             1st 22:15    Bearing     Pending\n07    Pump P-2             Water supply booster       2nd 05:20    Seal        Beyond repair\n08    Shaft assembly S-9   Drainage station           2nd 15:00    Bearing     Pending\n09    Controller K-1       Circulation system         3rd 09:25    Component   Pending\n10    Pump P-17            Water treatment system 1   4th 06:00    Bearing     Beyond repair\n11    Pump P-5             Industrial gas             5th 03:45    Seal        Pending",
+          "note": "Total 11 units. Reason column: bearing 6 · seal 3 · component 2.\n3 units beyond repair moved to laid-up yard."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0333",
+      "type": "AN",
+      "source": "Equipment laid up · posted copy",
+      "time": "Day 390 09:00",
+      "provenance": "Collected Day 390 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Equipment Laid Up\n\nThe following equipment is laid up.\n\n1. Regional oxygen, 1 compressor — alternative supply: shared from adjacent corridor.\n2. Water treatment system 1, 2 pumps — alternative supply: increased output from system 2.\n3. Water supply booster, 1 pump — alternative supply: water to upper floors at set hours.\n4. Date of restart: to be announced separately."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0334",
+      "type": "LG",
+      "source": "Maintenance priority ledger",
+      "time": "Day 392 18:00",
+      "provenance": "Collected Day 392 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Maintenance priority ledger",
+          "rows": "Order of priority        Water supply > Medical > Power grid > Industry > Other\nLast stock released      Large bearing 1 → Water treatment system 1, P-19\n                         General-purpose controller 1 → Circulation system, K-1",
+          "note": "Remaining: large bearings 1 · seals 0 · controllers 0.\nRelease requests pending: 9. No blanks in reason column."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0335",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 394 14:00",
+      "provenance": "Collected Day 394 16:00 · C-2",
+      "attribution": {
+        "subject": "Power plant shift operator (lives in apartment building)",
+        "interviewer": "Collector",
+        "purpose": "Records collection: everyday life",
+        "testimonyTime": "Day 394 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "I would like to ask about the night the water pressure fell."
+        },
+        {
+          "b": "speech",
+          "who": "Lee Soo-yeon",
+          "text": "I was on nights that day. I go on at six and get off at two, and my mother's medicine is at 3:30. I got home and there was just a trickle coming out."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "What did you do?"
+        },
+        {
+          "b": "speech",
+          "who": "Lee Soo-yeon",
+          "text": "Well, I couldn't give her the medicine with nothing to drink. I had some barley tea already boiled, so I gave it to her with that. Then I left the tap open and waited for the sound from the basement."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "The sound from the basement?"
+        },
+        {
+          "b": "speech",
+          "who": "Lee Soo-yeon",
+          "text": "The pump in the machine room. When it comes on, you get the sound up through the floor. Listening for that is my job at the plant, so I hear it at home too. Everybody else says they watch the needle on the meter. With me the sound comes first."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "And while you were waiting?"
+        },
+        {
+          "b": "speech",
+          "who": "Lee Soo-yeon",
+          "text": "I looked at my notebook. The shift schedule's in the front, the medicine times are in the back. I went back and forth, working out the next day. If I'm on mornings, I have to ask next door to give my mother her morning medicine, so then what time do I go and ask. I wrote down things like that."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "I understand one of your neighbors came by that night."
+        },
+        {
+          "b": "speech",
+          "who": "Lee Soo-yeon",
+          "text": "From downstairs. Came up, didn't knock, just said it and went. Still not on. I know, I said. They keep water stored at their place, too."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "When did it restart?"
+        },
+        {
+          "b": "speech",
+          "who": "Lee Soo-yeon",
+          "text": "4:10. I heard it, and about two minutes later the water came back up. So I washed my mother's cup, washed mine, and went to sleep at five."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Lee Soo-yeon",
+          "text": "If there'd been somebody to ask, I'd have asked. There wasn't, so I just waited. I'm good at waiting. That's what a shift is."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0336",
+      "type": "LG",
+      "source": "Restart confirmation ledger · rolling overhaul, round 1",
+      "time": "Day 396 18:00",
+      "provenance": "Collected Day 396 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Restart confirmation ledger (rolling overhaul, round 1)",
+          "rows": "To be confirmed   9\nPassed restart    6\nPending           3",
+          "note": "Reason pending: materials.\nUnits that passed: transferred load returned. Units pending: transfer operation continues.\nRound 2 timetable posted separately."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0337",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 398 22:00",
+      "provenance": "Collected Day 398 22:00 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0337.jpg",
+          "alt": "A back street at night. Every other streetlight is lit, and the shops along the road have their shutters down. There is not a single car.",
+          "caption": "From the window · Day 398"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Indoors. A window opening.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) 22:00. Window."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Every other streetlight on. As the notice said."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Took out the first-year notebook. Opened it at three hundred sixty-some days ago. Read it. Closed it again."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Handwriting then, bigger than now. Sentences then, longer than now. Writing down only that."
+        },
+        {
+          "b": "silence",
+          "sec": 7
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Apartment building at the end of the alley. Pump sound from the basement. Three of four. One on transfer operation."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Shops with shutters down, six. Lit windows, not counting anymore."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One photo. From the window."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends)"
+        }
+      ]
+    }
+  ]
+}

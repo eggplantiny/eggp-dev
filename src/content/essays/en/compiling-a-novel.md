@@ -12,7 +12,7 @@ ogImageAlt: "Layers of cream, peach, and blue paper line up into a staggered arc
 draft: false
 ---
 
-> *This essay was originally written in Korean and translated into English with the help of AI. The novel it describes, [《30개월》 (30 Months)](/30months/), is currently serialized in Korean only.*
+> *This essay was originally written in Korean and translated into English with the help of AI. The novel it describes, [30 Months](/en/fiction/), can be read in English or [Korean](/30months/).*
 
 <span id="compiling-a-novel"></span><span id="before-i-let-an-ai-write-a-single-sentence-i-built-a-pipeline"></span>
 
@@ -93,4 +93,4 @@ The most important sentences in this novel are the unwritten ones. Six seconds n
 
 Four months ago I compiled state machines. Now I'm compiling silence.
 
-The serial is [here](/30months/) — in Korean, for now.
+The serial is [here](/en/fiction/).

@@ -1,0 +1,884 @@
+{
+  "schemaVersion": 1,
+  "part": 3,
+  "book": "I",
+  "period": "Day 10 - Day 20",
+  "range": {
+    "from": "0037",
+    "to": "0054"
+  },
+  "items": [
+    {
+      "kind": "record",
+      "id": "0037",
+      "type": "AN",
+      "source": "Regional funeral homes · information service",
+      "time": "Day 10 09:00",
+      "provenance": "Collected Day 10 10:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Please Confirm That We Have Space Before You Come\n\nThere are temporary delays in mortuary admissions at this time.\n\n- Before coming, please call the main number to confirm that there is space in the mortuary.\n- Visitors will be helped in order of registration, and there may be a wait.\n- Mourning rooms will be assigned in turn after mortuary admission.\n\nWe apologize for the inconvenience."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0038",
+      "type": "FR",
+      "source": "Regional funeral home, reception counter · field recording",
+      "time": "Day 10 22:10",
+      "provenance": "Collected Day 11 07:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(The counter shutter is open by one slat. A shallow gap for pushing papers through.)"
+        },
+        {
+          "b": "speech",
+          "who": "Reception",
+          "text": "Death certificate and release form, please."
+        },
+        {
+          "b": "speech",
+          "who": "Bereaved family",
+          "text": "At the hospital they said transport first. The car's waiting."
+        },
+        {
+          "b": "speech",
+          "who": "Reception",
+          "text": "We don't have space in the mortuary right now. If you leave a contact number, we'll call you in order."
+        },
+        {
+          "b": "speech",
+          "who": "Bereaved family",
+          "text": "And where is a person supposed to stay until then?"
+        },
+        {
+          "b": "speech",
+          "who": "Reception",
+          "text": "You'd have to talk to the hospital again."
+        },
+        {
+          "b": "speech",
+          "who": "Bereaved family",
+          "text": "It was the hospital that told us to come here."
+        },
+        {
+          "b": "cue",
+          "text": "(The document envelope stays where it is in the gap.)"
+        },
+        {
+          "b": "speech",
+          "who": "Reception",
+          "text": "I'll take the name and a number."
+        },
+        {
+          "b": "speech",
+          "who": "Bereaved family",
+          "text": "Just tell me where, for tonight."
+        },
+        {
+          "b": "speech",
+          "who": "Reception",
+          "text": "We'll call you when a space is assigned."
+        },
+        {
+          "b": "speech",
+          "who": "Bereaved family",
+          "text": "And before it's assigned?"
+        },
+        {
+          "b": "silence",
+          "sec": 6,
+          "note": "a voice behind asks about the next number; the clerk takes out another copy of the same form"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0039",
+      "type": "BR",
+      "source": "Radio, scheduled broadcast · reading of names",
+      "time": "Day 11 18:00",
+      "provenance": "Collected Day 11 18:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Time signal)"
+        },
+        {
+          "b": "speech",
+          "who": "Han Seung-ho",
+          "text": "I will now read the names received today."
+        },
+        {
+          "b": "speech",
+          "who": "Han Seung-ho",
+          "text": "Kim Young-bae, sixty-eight, Northern Region."
+        },
+        {
+          "b": "speech",
+          "who": "Han Seung-ho",
+          "text": "Park Jung-ho, fifty-three, Southern Region."
+        },
+        {
+          "b": "speech",
+          "who": "Han Seung-ho",
+          "text": "Lee Man-soo, seventy-two, Northern Region. Date of death unknown."
+        },
+        {
+          "b": "speech",
+          "who": "Han Seung-ho",
+          "text": "Jung Woo-chul, forty-six, Western Region."
+        },
+        {
+          "b": "speech",
+          "who": "Han Seung-ho",
+          "text": "Choi Byung-kwan, sixty-one, Eastern Region. Date of death estimated."
+        },
+        {
+          "b": "speech",
+          "who": "Han Seung-ho",
+          "text": "Song Min-kyu, twenty-nine, Southern Region."
+        },
+        {
+          "b": "speech",
+          "who": "Han Seung-ho",
+          "text": "Oh Tae-sik, fifty-eight, Western Region."
+        },
+        {
+          "b": "speech",
+          "who": "Han Seung-ho",
+          "text": "Lim Chae-won, thirty-four, Northern Region. Date of death unknown."
+        },
+        {
+          "b": "speech",
+          "who": "Han Seung-ho",
+          "text": "Kang Dae-heon, seventy-six, Southern Region."
+        },
+        {
+          "b": "speech",
+          "who": "Han Seung-ho",
+          "text": "Moon Seong-jae, forty-two, Eastern Region."
+        },
+        {
+          "b": "speech",
+          "who": "Han Seung-ho",
+          "text": "Baek Seung-ki, fifty-five, Northern Region. Date of death unknown."
+        },
+        {
+          "b": "speech",
+          "who": "Han Seung-ho",
+          "text": "Cho Young-rae, sixty-three, Western Region."
+        },
+        {
+          "b": "speech",
+          "who": "Han Seung-ho",
+          "text": "Seo In-kyu, thirty-eight, Southern Region."
+        },
+        {
+          "b": "speech",
+          "who": "Han Seung-ho",
+          "text": "On Kim Young-bae, whose name I read earlier, we have had a request for a correction. There is another person of the same name. We will check, and come back to it tomorrow."
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Han Seung-ho",
+          "text": "The rest of the names will be read tomorrow at this time."
+        },
+        {
+          "b": "speech",
+          "who": "Han Seung-ho",
+          "text": "This has been Han Seung-ho."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0040",
+      "type": "AN",
+      "source": "Regional cremation facilities · information service",
+      "time": "Day 12 11:30",
+      "provenance": "Collected Day 12 12:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Cremation Reservations: Online Booking Suspended\n\n- Online cremation reservations are suspended as of 11:30 today.\n- Registration will be taken at the counter of each facility, in number order.\n- Existing online reservations will be honored in order of reservation number.\n- The date of resumption will be announced once it has been decided."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0041",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 13 05:10",
+      "provenance": "Collected Day 13 05:10 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0041-1.jpg",
+          "alt": "A line along a wall before dawn. People with their backs to the camera. A closed iron gate.",
+          "caption": "Outside the front gate, regional cremation facility · Day 13"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Before the birds. Only the scuff of shoes along the wall.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "5:10. Front gate locked."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Forty-three people, counting from the corner of the wall. Thirty-one standing, twelve in folding chairs."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Number ticket machine is just inside the gate. Power off."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "First in line, no papers. Last in line, two document envelopes."
+        },
+        {
+          "b": "cue",
+          "text": "(Inside the iron gate, a bundle of paper is set down on a desk.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One staff member coming in. Gate still not open."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One photo. Front gate in the frame."
+        },
+        {
+          "b": "cue",
+          "text": "(Shutter. Recording ends.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0042",
+      "type": "AN",
+      "source": "Regional funeral homes · information service",
+      "time": "Day 14 08:00",
+      "provenance": "Collected Day 14 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Use of Mourning Rooms Is Restricted\n\n- No new mourning rooms will be assigned.\n- Mourning rooms now in use will be kept only until the end of the scheduled period.\n- For mortuary admission and cremation registration, see separate notices."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0043",
+      "type": "LG",
+      "source": "Regional joint transfer coordination desk · hospital and mortuary handover comparison",
+      "time": "Day 14 22:30",
+      "provenance": "Collected Day 15 07:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Hospital removal record",
+          "rows": "Transfer no.            14-0287\nRemoved from hospital   Day 14 16:42\nDestination             Exhibition Hall 2, temporary mortuary\nDate of death           Day 13\nVehicle                 No. 12\nSigned, handing over    Yes"
+        },
+        {
+          "b": "ledger",
+          "name": "Temporary mortuary, admission check",
+          "rows": "Transfer no.       14-0287\nAdmission          Not admitted\nDate of death      Day 12\nVehicle arrival    —\nPresent location   —\nInquiries made     Day 14 18:10 / 20:35 / 22:18\nReply              Removed from hospital, complete"
+        },
+        {
+          "b": "hand",
+          "text": "Family contact, last four digits 6031. Call after location is confirmed. Do not correct the date."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0044",
+      "type": "FR",
+      "source": "Temporary mortuary, installation site · work recording",
+      "time": "Day 15 14:40",
+      "provenance": "Collected Day 16 11:00 · C-2",
+      "preservation": "partial",
+      "damage": {
+        "duration": "00:58:16",
+        "recovered": "00:00–08:31"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0044.jpg",
+          "alt": "Interior of an exhibition hall. A number of white refrigerated containers and black power cables lie on both sides of the central aisle.",
+          "caption": "Exhibition Hall 2, temporary mortuary under installation · Day 15"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Indoors. The echo of a large space. A forklift's backup alarm)"
+        },
+        {
+          "b": "speech",
+          "who": "Worker 1",
+          "text": "That's container number five. Put it up against the left wall."
+        },
+        {
+          "b": "speech",
+          "who": "Worker 2",
+          "text": "Watch where the floor drain is. Leave a hand's width so the hose can get by."
+        },
+        {
+          "b": "cue",
+          "text": "(Metal being set down. A cable reel unwinding)"
+        },
+        {
+          "b": "speech",
+          "who": "Worker 3",
+          "text": "Are we running both generators?"
+        },
+        {
+          "b": "speech",
+          "who": "Worker 1",
+          "text": "One's for backup. Check the cooling first."
+        },
+        {
+          "b": "cue",
+          "text": "(A generator starts. After a moment, a second one)"
+        },
+        {
+          "b": "speech",
+          "who": "Worker 2",
+          "text": "What about signs?"
+        },
+        {
+          "b": "speech",
+          "who": "Worker 1",
+          "text": "Signs haven't come yet. Print something on paper and stick it up."
+        },
+        {
+          "b": "speech",
+          "who": "Worker 2",
+          "text": "Where do the cots go?"
+        },
+        {
+          "b": "speech",
+          "who": "Worker 1",
+          "text": "Cots go to the reception building. Over by the hall's main entrance."
+        },
+        {
+          "b": "silence",
+          "sec": 6,
+          "note": "cooling units start up one over another, getting louder"
+        },
+        {
+          "b": "speech",
+          "who": "Worker 3",
+          "text": "What did they use this place for before?"
+        },
+        {
+          "b": "speech",
+          "who": "Worker 1",
+          "text": "No idea. It's big, that's all we need."
+        },
+        {
+          "b": "cue",
+          "text": "(Forklift alarm continues)"
+        },
+        {
+          "b": "cut"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0045",
+      "type": "LG",
+      "source": "Temporary mortuary · daily status report",
+      "time": "Day 16 18:00",
+      "provenance": "Collected Day 16 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Temporary mortuary, daily status",
+          "rows": "Freezer containers   26\nCapacity             624\nPrevious day         588\nIn today             36\nReleased today       11\nPresent              613\nSpaces left          11\nUnidentified         41\nTurned away          87",
+          "note": "Includes 9 entries with \"estimated\" in the date of death box.\nAll 120 cots in use at reception building.\nPower: portable generators 2 (basis for receipt not entered)."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0046",
+      "type": "LG",
+      "source": "Regional cremation facility, ashes release desk · identification and release signature book, excerpt",
+      "time": "Day 16 21:50",
+      "provenance": "Collected Day 17 07:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Identification and release signature book · p. 17",
+          "rows": "Release no.   Relation   How checked        Confirmed by   Signature   Remarks\n0307          Spouse     Photo              —              Yes         Explained, then released\n0311          Child      —                  —              Yes         Explained, then released\n0314          Sibling    Registration no.   Counter 2      Yes         —\n0318          Child      —                  —              Yes         Explained, then released\n0320          Spouse     Belongings         —              Yes         —\n0323          Child      Registration no.   Counter 1      Yes         —\n0329          Child      —                  —              Yes         Explained, then released",
+          "note": "Lines with a signature are counted as released.\nBlanks under \"Confirmed by\" are not filled in at close."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0047",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 17 08:40",
+      "provenance": "Collected Day 17 08:40 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0047-1.jpg",
+          "alt": "The wall and iron gate of a cremation facility. Beside a number ticket machine that is switched off, small white sheets of paper are pasted to the wall, overlapping.",
+          "caption": "Front gate, regional cremation facility · Day 17"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Outdoors. Vehicles passing)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) Outside the front gate, cremation facility. Two reception windows. The line, one, two… thirty-two. Number ticket machine off, tickets handwritten."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Number board, in the 4,500s."
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified",
+          "text": "Are you a reporter?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Yes. I'm covering this."
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified",
+          "text": "Listen, they hand it over to you, but you've got no way to confirm it. Could you write about that? I signed. That doesn't mean I confirmed it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Yes. I'll write about it."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) Two reception windows. Three clerks. The line, thirty-five."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0048",
+      "type": "BR",
+      "source": "Announcement of totals · briefing",
+      "time": "Day 17 11:00",
+      "provenance": "Collected Day 17 11:05 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Moderator",
+          "text": "We'll take questions after the statement."
+        },
+        {
+          "b": "speech",
+          "who": "Official",
+          "text": "The announcement of total deaths will change from daily to weekly. It takes time to gather figures from cities, counties and districts and to sort through the reports, and the interval is being adjusted for the sake of accuracy."
+        },
+        {
+          "b": "speech",
+          "who": "Reporter 1",
+          "text": "What happens to the figures counted up to yesterday?"
+        },
+        {
+          "b": "speech",
+          "who": "Official",
+          "text": "They will be included in the weekly announcement."
+        },
+        {
+          "b": "speech",
+          "who": "Reporter 2",
+          "text": "The last daily announcement was five days ago. Could you at least give us the figures since then?"
+        },
+        {
+          "b": "speech",
+          "who": "Official",
+          "text": "They are being compiled."
+        },
+        {
+          "b": "speech",
+          "who": "Reporter 2",
+          "text": "Even just the scale of what's being compiled—"
+        },
+        {
+          "b": "speech",
+          "who": "Official",
+          "text": "They will be announced as soon as they have been compiled."
+        },
+        {
+          "b": "speech",
+          "who": "Moderator",
+          "text": "Next question, please."
+        },
+        {
+          "b": "cue",
+          "text": "(No questions. Briefing ends)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0049",
+      "type": "AN",
+      "source": "Regional funeral homes · information service",
+      "time": "Day 18 08:30",
+      "provenance": "Collected Day 18 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Please Refrain from Condolence Visits\n\n- Mourners are limited to the smallest possible number of family members.\n- The waiting area is no longer in operation."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0050",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Month 8",
+      "provenance": "Collected Month 8 · C-4",
+      "attribution": {
+        "subject": "Crematorium operations (regional cremation facility)",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: early operation of crematoriums and mortuaries",
+        "testimonyTime": "Day 19 05:30"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask about your shift early that morning. What time did you come in?"
+        },
+        {
+          "b": "speech",
+          "who": "Crematorium operations",
+          "text": "Four thirty. There's a lot to look at before you light the burners."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What did you look at first?"
+        },
+        {
+          "b": "speech",
+          "who": "Crematorium operations",
+          "text": "Temperature. We've got seven furnaces, but we were only running six. One was overdue to have its firebrick replaced. Then the fuel gauge, then the ledger."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What state was the ledger in?"
+        },
+        {
+          "b": "speech",
+          "who": "Crematorium operations",
+          "text": "It was handwritten. Once the computers went down, we put the numbers and names in a lined notebook. And before dawn, first thing, I'd post the numbers we'd be calling that day on the wall."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What were you doing at around five thirty?"
+        },
+        {
+          "b": "speech",
+          "who": "Crematorium operations",
+          "text": "The first one of the day. The family waiting room was empty."
+        },
+        {
+          "b": "silence",
+          "sec": 9
+        },
+        {
+          "b": "speech",
+          "who": "Crematorium operations",
+          "text": "The rules have a line where the family signs that they were present. I left it blank and went ahead. That was the first time. Letting one through with a blank."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Is there anything else you'd like to say about that morning?"
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Crematorium operations",
+          "text": "I opened the second furnace before six. By the timetable."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0051",
+      "type": "LG",
+      "source": "Cremation facility · operations log",
+      "time": "Day 19 23:00",
+      "provenance": "Collected Day 20 08:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Cremation facility, operations log",
+          "rows": "Furnaces                         7 (6 running · 1 awaiting repair)\nCremations today                 61\nNumbers called today             288–349\nLast number issued on site       4,772\nCarried out, no family present   12",
+          "note": "Handwritten registration since computer outage. Ledger book 3.\n1 furnace awaiting repair, no date yet for parts."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0052",
+      "type": "AN",
+      "source": "Regional funeral homes · information service",
+      "time": "Day 20 09:00",
+      "provenance": "Collected Day 20 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Remains Will Be Cremated and Released Without a Funeral\n\n- Ashes will be released at the release desk of each facility.\n- Bring identification and your registration slip."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0053",
+      "type": "FR",
+      "source": "Regional cremation facility, ashes release desk · work recording",
+      "time": "Day 20 12:20",
+      "provenance": "Collected Day 20 23:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(The slot for papers under the counter glass. A keyboard and a label printer.)"
+        },
+        {
+          "b": "speech",
+          "who": "Release desk clerk",
+          "text": "Identification and registration slip, please."
+        },
+        {
+          "b": "speech",
+          "who": "Bereaved family",
+          "text": "I don't have a slip. All I was told was, moved straight from the hospital."
+        },
+        {
+          "b": "speech",
+          "who": "Release desk clerk",
+          "text": "Name and date of birth, please."
+        },
+        {
+          "b": "speech",
+          "who": "Bereaved family",
+          "text": "I'll write the name down for you. The date's here."
+        },
+        {
+          "b": "cue",
+          "text": "(Paper being pushed across. The typing goes on for some time.)"
+        },
+        {
+          "b": "speech",
+          "who": "Release desk clerk",
+          "text": "I do have the hospital removal number. I'll write you out a new registration number."
+        },
+        {
+          "b": "speech",
+          "who": "Bereaved family",
+          "text": "Is there anything I'm supposed to confirm?"
+        },
+        {
+          "b": "speech",
+          "who": "Release desk clerk",
+          "text": "Just look at this number and the name, and sign here that you received it."
+        },
+        {
+          "b": "speech",
+          "who": "Bereaved family",
+          "text": "And that's without looking inside."
+        },
+        {
+          "b": "speech",
+          "who": "Release desk clerk",
+          "text": "The seal can't be opened."
+        },
+        {
+          "b": "cue",
+          "text": "(A label prints. Something small is moved off a metal shelf.)"
+        },
+        {
+          "b": "speech",
+          "who": "Release desk clerk",
+          "text": "This is the designated urn. Please take it with both hands."
+        },
+        {
+          "b": "speech",
+          "who": "Bereaved family",
+          "text": "This is all of it?"
+        },
+        {
+          "b": "speech",
+          "who": "Release desk clerk",
+          "text": "The exit is on your right."
+        },
+        {
+          "b": "silence",
+          "sec": 5,
+          "note": "a pen stops once above the signature line, then moves again"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0054",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 20 19:30",
+      "provenance": "Collected Day 20 19:30 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Outdoors. Wind)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) Logistics center, outside wall, west side. Saw it on the way home."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "There are names written on the wall. In a column, from the top down. Some in marker, some in chalk. Fifty or so. Could be more."
+        },
+        {
+          "b": "cue",
+          "text": "(Footsteps. They stop)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "A man in a vest is adding another one. Logistics center vest."
+        },
+        {
+          "b": "silence",
+          "sec": 7,
+          "note": "a marker being capped"
+        },
+        {
+          "b": "speech",
+          "who": "Man",
+          "text": "I only write the ones I know."
+        },
+        {
+          "b": "silence",
+          "sec": 5,
+          "note": "wind"
+        },
+        {
+          "b": "cue",
+          "text": "(Shutter, twice)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "No way to keep this one as a record."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Just took the photos."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends)"
+        }
+      ]
+    }
+  ]
+}

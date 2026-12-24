@@ -1,0 +1,1130 @@
+{
+  "schemaVersion": 1,
+  "part": 13,
+  "book": "II",
+  "period": "Month 3 - Month 4",
+  "range": {
+    "from": "0200",
+    "to": "0217"
+  },
+  "items": [
+    {
+      "kind": "record",
+      "id": "0200",
+      "type": "AN",
+      "source": "Conversion to central allocation of medicines · order, posted copy",
+      "time": "Day 93 09:00",
+      "provenance": "Collected Day 93 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Order: Conversion to Central Allocation of Medicines\n\nAs of today, distribution of the candidate treatment and of medicines designated in the Annex is converted to central allocation.\n\n1. Retail sale and private purchase of Annex items are discontinued.\n2. Distribution will be made only by allocation list, according to job classification, age, and suitability for observation of response to dosing.\n3. For prescription medicines other than Annex items, existing procedures remain in place.\n4. In urgent circumstances, an application for emergency purchase may be made on the form available at community service centers.\n5. Objections to this Order will be submitted in writing."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0201",
+      "type": "FR",
+      "source": "○○ Pharmacy, dispensing counter · continuous recording",
+      "time": "Day 94 10:30",
+      "provenance": "Collected Day 95 07:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Bell on the door. Footsteps up to the counter.)"
+        },
+        {
+          "b": "speech",
+          "who": "Customer",
+          "text": "Same thing as last month. My father's."
+        },
+        {
+          "b": "speech",
+          "who": "Pharmacist",
+          "text": "One moment."
+        },
+        {
+          "b": "cue",
+          "text": "(A drawer opening and closing. Twice.)"
+        },
+        {
+          "b": "speech",
+          "who": "Pharmacist",
+          "text": "That slot's empty. Since yesterday."
+        },
+        {
+          "b": "speech",
+          "who": "Customer",
+          "text": "It's not coming in?"
+        },
+        {
+          "b": "speech",
+          "who": "Pharmacist",
+          "text": "The wholesaler texted to say that whole class has been dropped. It doesn't say why. That text is all I've got, too."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Customer",
+          "text": "So where do I buy it?"
+        },
+        {
+          "b": "speech",
+          "who": "Pharmacist",
+          "text": "If anybody was selling it, I'd have been there ahead of you. Thirty years, and this is a first. The drug exists and I can't give it to you."
+        },
+        {
+          "b": "cue",
+          "text": "(Paper tearing. A pen.)"
+        },
+        {
+          "b": "speech",
+          "who": "Pharmacist",
+          "text": "Take this and try the community service center. They're supposed to have a form. What kind of form, I don't know. I just know there is one."
+        },
+        {
+          "b": "speech",
+          "who": "Customer",
+          "text": "If I turn in the form, do I get it?"
+        },
+        {
+          "b": "speech",
+          "who": "Pharmacist",
+          "text": "I'm not the one to ask about that."
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Pharmacist",
+          "text": "Leave the prescription with me. If it comes in, I'll call you. I'll call you even if it doesn't come in."
+        },
+        {
+          "b": "cue",
+          "text": "(Bell on the door.)"
+        },
+        {
+          "b": "speech",
+          "who": "Pharmacist",
+          "text": "(quietly, to self) Call even if it doesn't come in. What am I saying?"
+        },
+        {
+          "b": "cue",
+          "text": "(Drawer closing.)"
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "grapefruit",
+        "B": "local_resident",
+        "C": "time_to_water_the_plants"
+      },
+      "kind": "record",
+      "id": "0202",
+      "type": "WA",
+      "source": "Community information board · saved copy",
+      "time": "Day 94 21:00",
+      "provenance": "Collected Day 95 07:00 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0202.jpg",
+          "alt": "A pharmacy display shelf. One slot in the three rows is empty, and a handwritten note is taped there. The note is out of focus and cannot be read.",
+          "caption": "Attached to board post · Day 94"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "21:00",
+          "who": "A",
+          "text": "I went to pick up my father's medicine and the slot was empty. The pharmacist said I could take a picture, so I did. Even in my own picture I can't make out what the note says"
+        },
+        {
+          "b": "post",
+          "ts": "21:12",
+          "who": "B",
+          "text": "It's the same slot at our pharmacy. The pharmacist showed me the wholesaler's text, and all it had was the name of the class and a date",
+          "reply": true
+        },
+        {
+          "b": "post",
+          "ts": "21:19",
+          "who": "C",
+          "text": "I picked up the form at the community service center today. Name, illness, prescription history, job classification, contact number. That's all it is. There was so little to write that I turned it in within ten minutes"
+        },
+        {
+          "b": "post",
+          "ts": "21:25",
+          "who": "A",
+          "text": "What did you put for job classification? My father has been retired for ten years",
+          "re": "C"
+        },
+        {
+          "b": "post",
+          "ts": "21:31",
+          "who": "C",
+          "text": "I wondered about that too, so I asked at the desk, and they told me to put the old job. They don't know why the box is there either",
+          "re": "A"
+        },
+        {
+          "b": "post",
+          "ts": "21:58",
+          "who": "B",
+          "text": "The pharmacist told me to leave the prescription, and said I'd get a call even if it doesn't come in. For some reason that has stayed with me"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0203",
+      "type": "AN",
+      "source": "Reply to purchase inquiry · recipient's copy",
+      "time": "Day 96 10:00",
+      "provenance": "Collected Day 99 15:10 · C-1",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "Reply\n\nTo: (name withheld)\nReceipt no.: Annex-Inquiry-0311\n\nSummary of inquiry: \"Annex Item No. 1. What is the price? Quantity and conditions of payment are no object.\"\n\nReply: This item is not for sale.\n\nObjections to this reply may be submitted in writing within 30 days of receipt."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0204",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 99 14:00",
+      "provenance": "Collected Day 99 15:10 · C-2",
+      "attribution": {
+        "subject": "Purchase inquirer",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: transition in medicine allocation",
+        "testimonyTime": "Day 99 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to start with the day you submitted the inquiry."
+        },
+        {
+          "b": "speech",
+          "who": "Inquirer",
+          "text": "The day after the Order. Before that I'd had no occasion to submit one. It could be arranged through people. I knew someone at the laboratory in question, and where that person couldn't help, there was someone above."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What has become of those people?"
+        },
+        {
+          "b": "speech",
+          "who": "Inquirer",
+          "text": "They're all still there, just as they were. The same positions, even. Only they're no longer the ones who decide, I'm told. So I submitted it formally. I was even given a receipt number. Three hundred eleven."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How many days did the reply take?"
+        },
+        {
+          "b": "speech",
+          "who": "Inquirer",
+          "text": "Two. Quick, I thought. Shall I read it to you?"
+        },
+        {
+          "b": "cue",
+          "text": "(Paper being unfolded.)"
+        },
+        {
+          "b": "speech",
+          "who": "Inquirer",
+          "text": "This item is not for sale. Period."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Inquirer",
+          "text": "The next day I went to the laboratory in person. The one in charge of operations came out. A woman. I said to her, if the price is the problem, tell me the price. If the price is not the problem, tell me the conditions. Would a building do? I can do that. Would vehicles do? I can do that. If it has to be both, I'll do both."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What did she say?"
+        },
+        {
+          "b": "speech",
+          "who": "Inquirer",
+          "text": "No. Nothing but that. She looked sorry about it. So I said, then what about the next batch? And if not the next one, where is it made? She told me the place that makes it isn't selling either. That there's no money for them to take."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Were you told why it had come to that?"
+        },
+        {
+          "b": "speech",
+          "who": "Inquirer",
+          "text": "Only, \"That's how the notice came.\" I didn't press her. I could see it was all she knew."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Inquirer",
+          "text": "Early on, it worked. They said there were no beds, so I had beds put in. Twenty-six. They said the medical staff couldn't hold out, so I added to their pay. I was of use then. The money did its work."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Were there other options?"
+        },
+        {
+          "b": "speech",
+          "who": "Inquirer",
+          "text": "There are. There were. Overseas. I looked into that as well. The same answer came back. The sentence was different and it meant the same thing. Ah, and there is one more. An objection. That, I did file. Within thirty days, they'd said. Under grounds, I listed my assets. Three office buildings, one hotel, two warehouses, fourteen vehicles, bonds. I put down everything. Not that I thought whoever received it would look at that and have a change of heart."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Then why did you write it?"
+        },
+        {
+          "b": "silence",
+          "sec": 8
+        },
+        {
+          "b": "speech",
+          "who": "Inquirer",
+          "text": "It was all I had to write."
+        },
+        {
+          "b": "speech",
+          "who": "Inquirer",
+          "text": "These days I sweep the yard in the mornings. I've let them all go, you see, the driver, the guards. It's a large yard. I know that now."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "May I take a copy of the reply with me?"
+        },
+        {
+          "b": "speech",
+          "who": "Inquirer",
+          "text": "Please do. I'll keep the original. Period and all."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0205",
+      "type": "LG",
+      "source": "Weekly ledger of central allocation · Regional Allocation Administration",
+      "time": "Day 100 18:00",
+      "provenance": "Collected Day 100 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Weekly ledger of central allocation (Week 1)",
+          "rows": "Annex Item No. 1                            96 doses\nAllocated to  Regional test ward  96\nJob classification  Power generation 21 · Water supply 18 · Chemicals 14 · Industrial gas 11 · Power grid 9 · Other 23\nAllocated to individuals                    Not applicable\nEmergency purchase, applications received   41\nEmergency purchase, approved                0",
+          "note": "Checked against allocation list. No change to list."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0206",
+      "type": "AN",
+      "source": "Emergency purchase application form · as provided at community service center",
+      "time": "Day 101 09:00",
+      "provenance": "Collected Day 101 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "Emergency Purchase Application (for Annex items)\n\n1. Name:\n2. Year of birth:\n3. Name of illness, or symptoms:\n4. Prescription history (pharmacy, date last filled):\n5. Job classification (current or most recent job):\n6. Contact number:\n7. Reason for application (3 lines or fewer):\n\n· Replies will be made in order of receipt.\n· Attachments other than this form are not accepted."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0207",
+      "type": "AN",
+      "source": "Observed dosing notice (Round 3) · recipient's copy",
+      "time": "Day 102 09:00",
+      "provenance": "Collected Day 105 16:20 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "Observed Dosing Notice (Round 3)\n\nTo: (name withheld)\nJob classification: Industrial gas · compressors\nDate and time: Two days after date of notice, 10:00\nPlace: Dosing room, 2nd floor, regional test ward\n\n1. The responder observation will continue.\n2. Please report any abnormal symptoms within 24 hours of dosing to the contact number provided.\n3. Notice of the next round will be given separately."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0208",
+      "type": "FR",
+      "source": "○○ Bio laboratory, operations office · continuous recording",
+      "time": "Day 103 09:10",
+      "provenance": "Collected Day 104 10:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Office. Printer. Telephone ringing.)"
+        },
+        {
+          "b": "speech",
+          "who": "Operations",
+          "text": "Hello. Operations."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Operations",
+          "text": "I can only tell you yes or no. It's no."
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Operations",
+          "text": "It isn't conditions, it's materials. The materials to make the next batch aren't coming in. That's the answer."
+        },
+        {
+          "b": "cue",
+          "text": "(Receiver being put down.)"
+        },
+        {
+          "b": "speech",
+          "who": "Materials",
+          "text": "That same call again?"
+        },
+        {
+          "b": "speech",
+          "who": "Operations",
+          "text": "Different person. Third one today."
+        },
+        {
+          "b": "speech",
+          "who": "Materials",
+          "text": "About the culture medium. Ever since the notice came that we're being taken into the public system, the order screen won't open at all. You put in the item code, and it just says it's subject to allocation."
+        },
+        {
+          "b": "speech",
+          "who": "Operations",
+          "text": "Then it's not going to open."
+        },
+        {
+          "b": "speech",
+          "who": "Materials",
+          "text": "It did up to last week. What's in stock gets us to next Thursday. After that there's no medium. And we're down to one lot of filters."
+        },
+        {
+          "b": "speech",
+          "who": "Operations",
+          "text": "We run through Thursday, and Friday we start cleaning. The line comes down."
+        },
+        {
+          "b": "speech",
+          "who": "Materials",
+          "text": "If we take it down, we won't get it back up. You know that."
+        },
+        {
+          "b": "speech",
+          "who": "Operations",
+          "text": "I know."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Materials",
+          "text": "Couldn't you ask them just one more time? If they're taking us in, fine, but then shouldn't they be giving us materials?"
+        },
+        {
+          "b": "speech",
+          "who": "Operations",
+          "text": "I asked. \"That's how the notice came.\" That's the answer. I've heard that sentence three times myself."
+        },
+        {
+          "b": "cue",
+          "text": "(Printer.)"
+        },
+        {
+          "b": "speech",
+          "who": "Operations",
+          "text": "Is that the stock sheet? Let me have it."
+        },
+        {
+          "b": "silence",
+          "sec": 9,
+          "note": "pages turning"
+        },
+        {
+          "b": "speech",
+          "who": "Operations",
+          "text": "Thursday. That's right. Leave it at yes or no. Take out the part about doing our best."
+        },
+        {
+          "b": "cue",
+          "text": "(Telephone ringing.)"
+        },
+        {
+          "b": "speech",
+          "who": "Operations",
+          "text": "Hello. Operations."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0209",
+      "type": "FR",
+      "source": "Regional Public Production Line 2 · continuous recording",
+      "time": "Day 104 14:30",
+      "provenance": "Collected Day 105 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Clean-room anteroom. Air shower. Door opening.)"
+        },
+        {
+          "b": "speech",
+          "who": "Line chief",
+          "text": "Come on in. You're the one who called this morning?"
+        },
+        {
+          "b": "speech",
+          "who": "Process",
+          "text": "Yes. I'm here about moving the process over. I have the record of our first batch with me."
+        },
+        {
+          "b": "cue",
+          "text": "(Document envelope.)"
+        },
+        {
+          "b": "speech",
+          "who": "Line chief",
+          "text": "You moved over from that laboratory, right? The scale's going to be different here."
+        },
+        {
+          "b": "speech",
+          "who": "Process",
+          "text": "Scale comes later. Filters first. Could you read me the lot number on the filters you're using now?"
+        },
+        {
+          "b": "speech",
+          "who": "Line chief",
+          "text": "Filters? I figured you'd start with the active ingredient."
+        },
+        {
+          "b": "speech",
+          "who": "Process",
+          "text": "The active ingredient isn't what stops. It's the filter. The number, please."
+        },
+        {
+          "b": "speech",
+          "who": "Line chief",
+          "text": "(reading) Two zero three, four one seven."
+        },
+        {
+          "b": "speech",
+          "who": "Process",
+          "text": "Two zero three, four one seven. That's a different lot from ours. Same spec, though. All right. We run the first batch on that one, and for the second I bring in ours."
+        },
+        {
+          "b": "speech",
+          "who": "Line chief",
+          "text": "Twice? Soon as one comes out, they'll be down here to take it."
+        },
+        {
+          "b": "speech",
+          "who": "Process",
+          "text": "One coming out isn't production. The second has to come out the same as the first, and then I'll call it production. Until then we've made it once, that's all."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Line chief",
+          "text": "We've just never put it that way here. If it came out, we said it came out."
+        },
+        {
+          "b": "speech",
+          "who": "Process",
+          "text": "I'm sure you did. You've got what you've always done here. I'm the one who got moved. When you move a thing, the first thing you look at is whether it's still the same."
+        },
+        {
+          "b": "cue",
+          "text": "(Pages turning.)"
+        },
+        {
+          "b": "speech",
+          "who": "Process",
+          "text": "Read me the expiration date on the medium again, please. I just want to see that it's the same as before."
+        },
+        {
+          "b": "speech",
+          "who": "Line chief",
+          "text": "I just read it to you."
+        },
+        {
+          "b": "speech",
+          "who": "Process",
+          "text": "I know. One more time."
+        },
+        {
+          "b": "speech",
+          "who": "Line chief",
+          "text": "(reading) The nineteenth of next month."
+        },
+        {
+          "b": "speech",
+          "who": "Process",
+          "text": "The nineteenth. Good. Shall we go in?"
+        },
+        {
+          "b": "cue",
+          "text": "(Air shower. Door closing.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0210",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 105 15:00",
+      "provenance": "Collected Day 105 16:20 · C-2",
+      "attribution": {
+        "subject": "Repeat-dosing subject",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: transition in medicine allocation",
+        "testimonyTime": "Day 105 15:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to start with the day you got the first notice."
+        },
+        {
+          "b": "speech",
+          "who": "Patient",
+          "text": "Figured it was a mistake. I never applied for anything. I called the hospital, and all they'd say was, you're on the list, come in. So I went. They don't tell you what happens if you don't go either."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Why did you decide to go that time?"
+        },
+        {
+          "b": "speech",
+          "who": "Patient",
+          "text": "You've got to know the conditions to decide if you're going or not, and they won't tell you the conditions. So I went to ask. I get there, and the first thing they do is give me the shot."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Did you ask?"
+        },
+        {
+          "b": "speech",
+          "who": "Patient",
+          "text": "Sure I asked. Why me. The nurse says, because you're on the list. I say, why am I on the list, and they don't know that themselves. The third time I went, I didn't ask. You ask three times about something that has no answer, then you're the one who's strange."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Are you keeping the notices?"
+        },
+        {
+          "b": "speech",
+          "who": "Patient",
+          "text": "I've got them all. Three of them. In a file, by date. Didn't seem right to throw them out. If somebody tells me later on, these were the conditions, I can check them against that."
+        },
+        {
+          "b": "silence",
+          "sec": 7
+        },
+        {
+          "b": "speech",
+          "who": "Patient",
+          "text": "Why does the drug keep coming to me?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "…Have you asked that anywhere besides the hospital?"
+        },
+        {
+          "b": "speech",
+          "who": "Patient",
+          "text": "At the company. They say it's not a list they put in. So who put it in? That they don't know. There's two people on my crew sicker than I am. It doesn't come to those two. And there's nothing wrong with me."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Are you still working on the compressors?"
+        },
+        {
+          "b": "speech",
+          "who": "Patient",
+          "text": "Sure. You can't shut those down. That one does half of it alone now. My successor. The other half, I've still got to be standing there. The words are done. The hands aren't there yet."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Do you think there's a connection between the notices and handing the work on to your successor?"
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Patient",
+          "text": "That's just what I think. If I ask, they won't say no and they won't say yes. So I've got no choice but to decide the condition myself. And a condition I decided on myself isn't a condition, is it?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How do you think it would be if the notices stopped coming?"
+        },
+        {
+          "b": "silence",
+          "sec": 9
+        },
+        {
+          "b": "speech",
+          "who": "Patient",
+          "text": "It scares me, thinking about that. And it's a drug I don't even know why I'm getting. If I don't know the reason it comes, I'm not going to know the reason it's cut off, am I? I'm up to number eighteen now. Next one's day after tomorrow, ten o'clock. That I know by heart. Because that's a condition I do know."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And your family?"
+        },
+        {
+          "b": "speech",
+          "who": "Patient",
+          "text": "Mornings I go to the hospital, my wife dishes out two bowls of rice. She doesn't ask a thing. She knows if she asked, I couldn't answer. That's the condition at our house."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0211",
+      "type": "FR",
+      "source": "○○ Petrochemical, Reactor 3 control room · continuous recording",
+      "time": "Day 108 06:40",
+      "provenance": "Collected Day 108 18:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Control room. Ventilation. No instrument alarms. Two sets of footsteps.)"
+        },
+        {
+          "b": "speech",
+          "who": "Park Ki-soo",
+          "text": "Look at that. The needle."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Park Ki-soo",
+          "text": "Coming down. Coming down faster than yesterday, though. Same value, different speed."
+        },
+        {
+          "b": "cue",
+          "text": "(A chair being pulled. The other footsteps move toward the gauges.)"
+        },
+        {
+          "b": "speech",
+          "who": "Park Ki-soo",
+          "text": "Don't touch it. One more cycle."
+        },
+        {
+          "b": "silence",
+          "sec": 40,
+          "note": "ventilation; writing on paper"
+        },
+        {
+          "b": "speech",
+          "who": "Park Ki-soo",
+          "text": "What's that you're writing."
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Park Ki-soo",
+          "text": "Time and value. Not just that. Write the speed too. Next to yesterday's. Then tomorrow you can look at it by yourself and know."
+        },
+        {
+          "b": "cue",
+          "text": "(Writing.)"
+        },
+        {
+          "b": "speech",
+          "who": "Park Ki-soo",
+          "text": "Good. One more cycle."
+        },
+        {
+          "b": "silence",
+          "sec": 55,
+          "note": "ventilation"
+        },
+        {
+          "b": "speech",
+          "who": "Park Ki-soo",
+          "text": "See. Now it's coming the way it always does. If you'd touched it back then, it'd have gone over the other way by now."
+        },
+        {
+          "b": "cue",
+          "text": "(Cups being set down. Two.)"
+        },
+        {
+          "b": "speech",
+          "who": "Park Ki-soo",
+          "text": "Coffee. Drink it before it gets cold. Then work."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Park Ki-soo",
+          "text": "I'm here till noon today, that's all. After that, by phone. You look, you write it down. You get mixed up, you call me. Middle of the night, call."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Park Ki-soo",
+          "text": "If you don't answer, how do I know."
+        },
+        {
+          "b": "cue",
+          "text": "(Quietly, another voice, one word that cannot be made out.)"
+        },
+        {
+          "b": "speech",
+          "who": "Park Ki-soo",
+          "text": "Right. That's fine, then."
+        },
+        {
+          "b": "cue",
+          "text": "(A cup being picked up. Ventilation continues.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0212",
+      "type": "AN",
+      "source": "Observed dosing notice (Round 4) · recipient's copy",
+      "time": "Day 109 09:00",
+      "provenance": "Collected Day 112 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "Observed Dosing Notice (Round 4)\n\nTo: (name withheld)\nJob classification: Industrial gas · compressors\nDate and time: Two days after date of notice, 10:00\nPlace: Dosing room, 2nd floor, regional test ward\n\n1. The responder observation will continue.\n2. Please report any abnormal symptoms within 24 hours of dosing to the contact number provided.\n3. Notice of the next round will be given separately."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0213",
+      "type": "FR",
+      "source": "Regional treatment ward, third-floor nurses' station · continuous recording",
+      "time": "Day 111 15:00",
+      "provenance": "Collected Day 112 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Nurses' station. Bed wheels going by in the corridor, over and over.)"
+        },
+        {
+          "b": "speech",
+          "who": "Transfer staff",
+          "text": "Beds, forty, test ward. IV poles, twenty-two, test ward. Monitors, eight, test ward. Sign here, please."
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "Eight monitors? There are nine on our floor."
+        },
+        {
+          "b": "speech",
+          "who": "Transfer staff",
+          "text": "The sheet says eight."
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "One of them's in use right now. Bed 3. We're watching oxygen saturation. You can't have that one."
+        },
+        {
+          "b": "speech",
+          "who": "Transfer staff",
+          "text": "Then eight's right. Like on the sheet."
+        },
+        {
+          "b": "cue",
+          "text": "(Pen on paper.)"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "What about the beds that are left?"
+        },
+        {
+          "b": "speech",
+          "who": "Transfer staff",
+          "text": "Twenty-five to the warehouse. Curtains and screens, everything to the warehouse. This floor will run with thirty. That's how it came down."
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "Thirty means everybody who's here now stays, and nobody new comes."
+        },
+        {
+          "b": "speech",
+          "who": "Transfer staff",
+          "text": "I wouldn't know about that. I just do equipment."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "Okay. There's somebody else I can ask about that."
+        },
+        {
+          "b": "cue",
+          "text": "(Bed wheels. Moving away.)"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "(to someone else) Bed 5, afternoon meds are the same as they were. The list hasn't changed. It comes down in the morning. We just write the time next to the name. Why it's that name, it doesn't say."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Nurse",
+          "text": "That family member was asking yesterday. Why the next bed gets it and we don't."
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "The next bed gets it. That I saw. Why it does, nobody's told me either. If I haven't been told, I say I haven't been told. That's all I can do."
+        },
+        {
+          "b": "speech",
+          "who": "Nurse",
+          "text": "That's what I said to them."
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "(short laugh) I'll do the six o'clock meds and I still won't have an answer to that one. Going on rounds."
+        },
+        {
+          "b": "cue",
+          "text": "(Footsteps. Bed wheels continue.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0214",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 115 23:00",
+      "provenance": "Collected Day 115 23:00 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0214.jpg",
+          "alt": "Two notices side by side on a desk. The form is the same. Only the place with the round number is different. The text is blurred.",
+          "caption": "Sorting interview materials · Day 115"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Indoors. Paper.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) Sorting. Two folders this week."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One. The inquirer. Recording, forty-one minutes. Copy of the reply, one sheet. Receipt number 311."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Two. The repeat-dosing subject. Recording, thirty-eight minutes. Copies of notices, two. Round 3, Round 4. Same form. One digit different."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Put the two on the desk and took a picture. Side by side. Writing out of focus."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Folder order. Inquirer, subject. Subject, inquirer. Switched twice. Looks wrong with either one first."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Leaving them in order of receipt. That's the rule."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Coffee at the inquirer's house. Two apples at the subject's. Apples are in the bag."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "That's all."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0215",
+      "type": "LG",
+      "source": "Cumulative ledger of repeat dosing · Regional Allocation Administration",
+      "time": "Day 116 18:00",
+      "provenance": "Collected Day 116 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Cumulative ledger of repeat dosing (Week 4)",
+          "rows": "Subjects in region, cumulative              96\nDoses this week                             96\nNewly included                              0\nExcluded                                    0\nJob classification  Power generation 21 · Water supply 18 · Chemicals 14 · Industrial gas 11 · Power grid 9 · Other 23\nEmergency purchase, applications received   38 (Week 2) · cumulative 79\nEmergency purchase, approved                0 · cumulative 0",
+          "note": "No change to list. 4 consecutive weeks."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0216",
+      "type": "AN",
+      "source": "Close of applications for emergency purchase · public notice, posted copy",
+      "time": "Day 117 09:00",
+      "provenance": "Collected Day 117 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Emergency Purchase: Applications Closed\n\nApplications for emergency purchase of Annex items are closed as of today.\n\n1. The 79 applications already received will be answered in a single reply.\n2. From now on, inquiries concerning Annex items will be made at the general desk, 1st floor, community service center.\n3. Forms on display will be withdrawn."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0217",
+      "type": "AN",
+      "source": "Reply to objection · recipient's copy",
+      "time": "Day 118 10:00",
+      "provenance": "Collected Day 118 11:30 · C-1",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "Reply\n\nTo: (name withheld)\nReceipt no.: Annex-Objection-0044\n\nYour objection has been reviewed.\n\nReply: The reasons given do not constitute grounds for objection."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,765 @@
+{
+  "schemaVersion": 1,
+  "part": 17,
+  "book": "II",
+  "period": "Month 7 - Month 9",
+  "range": {
+    "from": "0272",
+    "to": "0283"
+  },
+  "items": [
+    {
+      "kind": "record",
+      "id": "0272",
+      "type": "AN",
+      "source": "Return to normal water supply · notice, posted copy",
+      "time": "Day 214 09:00",
+      "provenance": "Collected Day 214 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Return to Normal Water Supply\n\nFrom this week, scheduled water cutoffs will end and supply will be continuous.\n\n1. Water pressure may be low at night, 01:00–05:00.\n2. Water truck rounds will end, with the last on Saturday of this week.\n3. Water containers and water tags do not need to be returned."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0273",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 220 14:00",
+      "provenance": "Collected Day 220 16:30 · C-2",
+      "attribution": {
+        "subject": "Laundry owner (eastern part of region)",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: recovery of daily life",
+        "testimonyTime": "Day 220 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask about your days now."
+        },
+        {
+          "b": "speech",
+          "who": "Owner",
+          "text": "At six I turn the boiler on, that's first. It takes twenty minutes for the steam to come up. In those twenty minutes I put plastic over whatever I hung up the day before. These days, twenty minutes is twenty minutes. Back when it was water trucks, that was a day and a half. You can't have steam till you have water."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How did you manage, in the water truck days?"
+        },
+        {
+          "b": "speech",
+          "who": "Owner",
+          "text": "The water came every other day. I'd fill eight containers, and all I did with it was iron. I couldn't run the washers. I'd tell people I wasn't taking any washing, and they'd leave it with me anyway. It'll get done sometime, they figured. That's what's on that rack over there. There's still twelve left. Nobody comes for them."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Why didn't you close the shop at that point?"
+        },
+        {
+          "b": "speech",
+          "who": "Owner",
+          "text": "Because there were clothes here. You've got twenty-some pieces of other people's clothes hanging up, where are you going to go? And the irons worked. As long as the irons work, that's half of it, in this business."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Do you remember the day the water came back?"
+        },
+        {
+          "b": "speech",
+          "who": "Owner",
+          "text": "I couldn't tell you the date. I can tell you the day I ran the washer. I did the first load, and it beeped, and I sat down right where I was. That's what it sounds like when a washer's done. Like it's nothing at all. After that I went at the backlog, eight loads a day. It took me four days."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Have your customers come back?"
+        },
+        {
+          "b": "speech",
+          "who": "Owner",
+          "text": "Half of them. The other half moved away, or I don't know. There's new ones. From the apartments in the next complex, where the lights are back on. The side facing us had twelve lit, and now it's nineteen. In the evening I walk up that way and back, counting. I get a kick out of the counting."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Owner",
+          "text": "The water truck man. The one who came every other day. The whole neighborhood knew his face, and now he doesn't come, so you don't see him. I never did thank him properly, now that I think of it. There's people who disappear when things get better."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Were there other choices? Back then, in how you got your water."
+        },
+        {
+          "b": "speech",
+          "who": "Owner",
+          "text": "No. If there'd been one, we'd all have been doing it. You stood in line, that was all there was. I'm good at standing in line now."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Owner",
+          "text": "You're a reporter. No, I guess they don't say reporter these days. You're the one who keeps the records."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Yes."
+        },
+        {
+          "b": "speech",
+          "who": "Owner",
+          "text": "The worst of it's behind us now, isn't it?"
+        },
+        {
+          "b": "silence",
+          "sec": 9
+        },
+        {
+          "b": "speech",
+          "who": "Owner",
+          "text": "Oh, you don't have to answer that. Nobody does. Not the one at the community center, not the water truck man. I'm the only one who keeps on asking. It's because the water's running. If the water's running, that'll do, I guess."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Where do you go most often these days?"
+        },
+        {
+          "b": "speech",
+          "who": "Owner",
+          "text": "The market. The noodle shop. I turn off the steam and get there at seven, and there's a line. I'm good at lines, like I said."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0274",
+      "type": "LG",
+      "source": "Regional repair shop, weekly release ledger · excerpt",
+      "time": "Day 228 18:00",
+      "provenance": "Collected Day 228 19:00 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0274.jpg",
+          "alt": "Boxes of reconditioned parts on two shelves in the repair shop. Every box has a handwritten tag, but the writing is blurred. On the lower shelf, the box on the left is open.",
+          "caption": "Attached to release ledger · repair shop · Day 228"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Repair shop weekly release ledger (excerpt)",
+          "rows": "3172 · 4 tires replaced · wheel alignment · reconditioned\n2054 · brake pads, front, 2 · reconditioned\n4417 · oil · filter · reconditioned\n1130 · wiring check · no parts\n0871 · water pump · new",
+          "note": "Released this week: new 1 · reconditioned 6.\nPhoto of reconditioned parts shelves attached. Tags checked.\nWaiting time for appointments: 9 days."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0275",
+      "type": "BR",
+      "source": "Unified channel · scheduled announcement",
+      "time": "Day 233 12:00",
+      "provenance": "Collected Day 233 12:05 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Hourly announcement tone.)"
+        },
+        {
+          "b": "speech",
+          "who": "Announcer",
+          "text": "This is the twelve o'clock announcement. Starting next Monday, service on the metropolitan rail lines will be increased."
+        },
+        {
+          "b": "speech",
+          "who": "Announcer",
+          "text": "Trains will run every twenty minutes from six to ten in the morning, and every forty minutes during the day."
+        },
+        {
+          "b": "speech",
+          "who": "Announcer",
+          "text": "Assigned seating will return on some trains. Seats are assigned at station ticket windows."
+        },
+        {
+          "b": "speech",
+          "who": "Announcer",
+          "text": "Our next announcement. The sanitary inspection of Central Market is complete, and the reopening of shops will be announced in stages."
+        },
+        {
+          "b": "speech",
+          "who": "Announcer",
+          "text": "This concludes the announcement."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0276",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 238",
+      "provenance": "Collected Day 238 · C-2",
+      "attribution": {
+        "subject": "Second-grade homeroom teacher, elementary school",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: school operations",
+        "testimonyTime": "Day 238 14:00"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0276.jpg",
+          "alt": "A schoolyard seen from a classroom window. Half of it is a vegetable garden laid out in rows. In the other half children are running, their backs to the camera. On the inside sill, several drawings lie overlapped, with the name spaces covered.",
+          "caption": "Taken by accompanying collector · elementary school classroom · Day 238"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask how things are in the classroom now."
+        },
+        {
+          "b": "speech",
+          "who": "Teacher",
+          "text": "There's twenty-three of them. It was fourteen when school started. Six came back, and three transferred in. We were short on desks, so we borrowed two from the class next door. They're not the same height. The kids don't care."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How are the children?"
+        },
+        {
+          "b": "speech",
+          "who": "Teacher",
+          "text": "They're faster than the adults. The day school lunch started again, the scraps bin was empty. And it wasn't because the food was good. They've never learned to leave any, these kids."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How are you handling lessons?"
+        },
+        {
+          "b": "speech",
+          "who": "Teacher",
+          "text": "They're all at different points. Some kept up at home, some couldn't do anything, some have been to another region and back. So mornings we're all together, and afternoons we split into three. There are two of us teachers, for one class. Of the teachers who were pulled over to the training building, half have come back. For the other half, that's their real job now, from what I hear."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Were you told why only half came back?"
+        },
+        {
+          "b": "speech",
+          "who": "Teacher",
+          "text": "No. Even the ones who came back, ask them why, and all they got was a one-page notice. The only thing I did was find a desk."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I've heard about the picture diaries."
+        },
+        {
+          "b": "speech",
+          "who": "Teacher",
+          "text": "Last year it was all things with wheels. Water trucks, ration trucks, buses. Now I'm getting playgrounds. Birthday cakes, too. Last week one of them drew the noodle shop. With the steam coming off the pot and everything. Let me cover the name and I'll show you."
+        },
+        {
+          "b": "cue",
+          "text": "(Pages turning.)"
+        },
+        {
+          "b": "speech",
+          "who": "Teacher",
+          "text": "This is the one. There, that's the steam."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Teacher",
+          "text": "Just one other thing. There are fewer pictures of dads. It went down starting last year, and it's still down. I'll leave it there."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "All right. What do the children look forward to most these days?"
+        },
+        {
+          "b": "speech",
+          "who": "Teacher",
+          "text": "Lunch. Then gym. We've got the yard back, you see. Half of it. The other half's still garden. The cabbage does really well. They run around in their half and tell you it isn't small. Some of them think it's always been this way."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What are your plans for the garden?"
+        },
+        {
+          "b": "speech",
+          "who": "Teacher",
+          "text": "We're leaving it as it is. The kitchen uses some of it. And you never know when we might need it again. Listen to me. I can say that now like it's nothing."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What about absences?"
+        },
+        {
+          "b": "speech",
+          "who": "Teacher",
+          "text": "There's a space for absences in the daily class note. Last year they didn't fit on the one line. Now it's one a day, and some days nobody. It's colds, now. Somebody's out with a cold, and it's funny how glad I am to hear it."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0277",
+      "type": "AN",
+      "source": "Central Market shop reopenings · notice, posted copy",
+      "time": "Day 241 09:00",
+      "provenance": "Collected Day 241 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Central Market Shop Reopenings (No. 3)\n\nThe following shops will reopen this week.\n\nNoodles and snacks 2 · side dishes 3 · fruit and vegetables 2 · general goods 1 · clothing repair 1\n\n1. Business hours are as posted by each shop.\n2. Sanitary inspection has been completed.\n3. The shared water taps inside the market are open at all times."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0278",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 246 14:00",
+      "provenance": "Collected Day 246 16:00 · C-2",
+      "attribution": {
+        "subject": "Nurse, integrated outpatient dosing room",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: medical operations",
+        "testimonyTime": "Day 246 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask about your day, since the move."
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "There's no beds here. It's chairs. Sixteen chairs. People come in on their day, they sit down, they get the shot, we watch them for forty minutes, and they go. I'm finding out what a place with no emergencies is like."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What is different from the ward you were on before?"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "There's no rounds. I walk between chairs. I'm not going bed to bed. That's the biggest difference. Oh, and I don't write the time next to the name here. A machine stamps it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What are the people who come in like?"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "They know each other now. The ones who have the same day. Some of them play Go while they're waiting, so last week I found them a board. They'd been drawing one on paper."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I've heard it said that this looks like managing a chronic illness."
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "From the outside, yes. That much I've seen. The chairs are laid out the same as a diabetes clinic. The difference is, with diabetes, you know what you're being managed for. Here it's going well, and the patient doesn't know why it's going well, and neither do I. And that's not something I know. It's something I wasn't told. And it's going well, so nobody asks now."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Why do you think people stopped asking?"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "This part's just what I think. You ask, and there's no answer, and after three times of that you quit asking. I did, too."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Please tell me about the time from the emergency room up to now."
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "I was running, then I was walking, then I sat down. I didn't know there was a kind of nursing you do sitting down."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And what is that like?"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "It's comfortable. It scares me sometimes. When I was running I never had the time to be scared. When you're sitting, the names come back, the patients we had out in the hallway. At night. Those are mine. The list belongs to the hospital. What I remember, I'm not transferring."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Is there anything you hand on to the new staff?"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "Warming your hands up before you give a shot. If your hands are cold, the patient jumps. That's not written down anywhere. Fifteen years, and that's what I've got left."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "May I put that in the record?"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "(short laugh) Go ahead. Warm your hands. That's one line, isn't it. Fifteen years, and it's one line."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "It's four. I have to start the afternoon doses. You do it sitting down, and the time comes around just the same."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0279",
+      "type": "LG",
+      "source": "Spare parts stock ledger · monthly close",
+      "time": "Day 252 18:00",
+      "provenance": "Collected Day 252 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Spare parts stock ledger (monthly)",
+          "rows": "Stock index                  66\nPrevious month               81\nBaseline                     100\nBearing deliveries pending   102\nPrevious month               67\nExpected delivery date       Not set",
+          "note": "Of 102 pending, 88 are for rotating equipment.\nNo reply to inquiry about expected delivery date. Second inquiry to be made."
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "one_bowl_of_soup",
+        "B": "salamander",
+        "C": "panda_bear"
+      },
+      "kind": "record",
+      "id": "0280",
+      "type": "WA",
+      "source": "Community information board · saved copy",
+      "time": "Day 256 20:00",
+      "provenance": "Collected Day 257 07:00 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0280.jpg",
+          "alt": "Steam rising from the pot at a noodle shop. In front of it, the backs and shoulders of people in line overlap. A single ladle hanging from the pot handle is in sharp focus.",
+          "caption": "Attached to board post · Day 256"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "20:00",
+          "who": "A",
+          "text": "I went to the noodle shop at Central Market. I was in line for thirty minutes. Here's a photo. Just look at that steam"
+        },
+        {
+          "b": "post",
+          "ts": "20:11",
+          "who": "B",
+          "text": "I went yesterday. The broth is nice and rich. I heard the owner was there from the start, twenty years in that same spot. It's even the same pot",
+          "reply": true
+        },
+        {
+          "b": "post",
+          "ts": "20:19",
+          "who": "C",
+          "text": "I took my kid, and there was nothing left in the bowl. We weren't charged for the large. So we've decided to go again tomorrow"
+        },
+        {
+          "b": "post",
+          "ts": "20:33",
+          "who": "A",
+          "text": "We're going tomorrow, too. Today was the first time I've sat and wondered what to eat tomorrow. I don't mean what we'd be able to get",
+          "re": "C"
+        },
+        {
+          "b": "post",
+          "ts": "20:40",
+          "who": "B",
+          "text": "I hope you get to wonder about that for a long time. I hope we all do",
+          "re": "A"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0281",
+      "type": "FR",
+      "source": "Changwon area repair workshop, parts window · continuous recording",
+      "time": "Day 260 15:00",
+      "provenance": "Collected Day 261 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(The window. A shutter, half open. Slips being torn off a pad.)"
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "Assignment notice, please. And today's list."
+        },
+        {
+          "b": "cue",
+          "text": "(Two sheets of paper handed over.)"
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "Eleven lines. Not all of that's going out. Only what's got a slip. No slip, it doesn't go out, even if it's on the list."
+        },
+        {
+          "b": "speech",
+          "who": "Seo Da-kyung",
+          "text": "And I get the slips from where?"
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "Your crew writes them up. I'll do them for you today. Since it's your first day."
+        },
+        {
+          "b": "cue",
+          "text": "(A stamp. Three times.)"
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "Three. The other eight, there's no parts. Pending."
+        },
+        {
+          "b": "speech",
+          "who": "Seo Da-kyung",
+          "text": "If it's pending, then I don't have to do it, right?"
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "You can't. That's not the same as not having to. It stays on the list. Next week you'll see that same line, right where it is."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Seo Da-kyung",
+          "text": "So I don't cross it off the list, I just leave it. Is that right?"
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "That's right. Crossing off is for the shift leader. The window can't do it."
+        },
+        {
+          "b": "cue",
+          "text": "(Boxes being taken down from a shelf. Three times.)"
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "Shelf 6, seal kit. This one's reconditioned. Shelf 3, bearing. Also reconditioned. This one here's new, but it's the last one we have, so don't drop it."
+        },
+        {
+          "b": "speech",
+          "who": "Seo Da-kyung",
+          "text": "If it's reconditioned, shouldn't the list say reconditioned? Mine only says seal kit."
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "The list just has the name of the part. New or reconditioned, the window knows. You can tell from the box."
+        },
+        {
+          "b": "speech",
+          "who": "Seo Da-kyung",
+          "text": "Then I'll write it in next to them. Reconditioned, reconditioned, new. That's all right, isn't it?"
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "Sure it is. It's your piece of paper."
+        },
+        {
+          "b": "cue",
+          "text": "(Pen on paper.)"
+        },
+        {
+          "b": "speech",
+          "who": "Seo Da-kyung",
+          "text": "And there's no line twelve, right? It stops at eleven."
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "Today it's eleven. Tomorrow there's tomorrow's list."
+        },
+        {
+          "b": "speech",
+          "who": "Seo Da-kyung",
+          "text": "Okay. Eleven lines. Three received, eight pending. Right?"
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "Right. Take your boxes. Get a hand underneath."
+        },
+        {
+          "b": "cue",
+          "text": "(Boxes being lifted. Footsteps. The shutter comes down.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0282",
+      "type": "LG",
+      "source": "Maintenance interval adjustment ledger",
+      "time": "Day 264 18:00",
+      "provenance": "Collected Day 264 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Maintenance interval adjustment ledger",
+          "rows": "Inspection interval, rotating equipment       6 weeks → 9 weeks\nInspection interval, pumps                    6 weeks → 9 weeks\nReason: Improved operating efficiency\nEffective: This week\nApproved for conversion, parts removal only   cumulative 9 units\nPrevious month, cumulative                    5 units",
+          "note": "Previous adjustment: 4 weeks → 6 weeks (previous quarter).\nReview of 3 further conversions in progress."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0283",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 268 22:00",
+      "provenance": "Collected Day 268 22:00 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Indoors.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) Weekly filing."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Collected this week, two. Same week last month, nine. Month before that, fourteen."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Notebook. Three blank days. Didn't mark them and got mixed up later. From today, blank days get a line drawn through."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "With the line drawn, a day when nothing happened looks like a day with a record. Drawing it anyway."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Tuesday, noodles at the market. Not work."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Sorting the stacks at the preservation office. Boxes coming in slowly these days. Time to sort them now."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Opened one of the old boxes and closed it again. From the first month. Sort it another time."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "A week with nothing to write down. Writing down that there's nothing to write down."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends.)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1261 @@
+{
+  "schemaVersion": 1,
+  "part": 25,
+  "book": "III",
+  "period": "Month 18 - Month 20",
+  "range": {
+    "from": "0395",
+    "to": "0412"
+  },
+  "items": [
+    {
+      "kind": "record",
+      "id": "0395",
+      "type": "AN",
+      "source": "Repeat dosing, regular pickup · copy posted at counter",
+      "time": "Day 540 09:00",
+      "provenance": "Collected Day 540 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Repeat Dosing: Regular Pickup\n\n1. Pickup day is Monday of each week. Hours for each counter are given in the Annex.\n2. The 7 pickup counters in the region will remain open.\n3. Identity will be verified by pickup slip and by the affiliation box on the slip. If the affiliation box is blank, it will be filled in at the counter.\n4. Pickup by proxy is limited to persons registered in advance.\n5. Any abnormal symptoms after pickup will be reported to the number on the back of the slip."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0396",
+      "type": "FR",
+      "source": "○○ Market, tofu stall · daily life field recording",
+      "time": "Day 544 07:10",
+      "provenance": "Collected Day 544 12:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Market. Water being poured. A plastic bag torn off the roll.)"
+        },
+        {
+          "b": "speech",
+          "who": "Vendor",
+          "text": "Today's is on the soft side, so use it for stew. For frying you want tomorrow's."
+        },
+        {
+          "b": "speech",
+          "who": "Customer",
+          "text": "Just the one block."
+        },
+        {
+          "b": "speech",
+          "who": "Vendor",
+          "text": "One block."
+        },
+        {
+          "b": "cue",
+          "text": "(Plastic bag. Coins.)"
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Customer",
+          "text": "(in a low voice) Still alive, that one."
+        },
+        {
+          "b": "speech",
+          "who": "Vendor",
+          "text": "Well, it's Monday."
+        },
+        {
+          "b": "speech",
+          "who": "Customer",
+          "text": "What about Monday."
+        },
+        {
+          "b": "speech",
+          "who": "Vendor",
+          "text": "It's counter day. The counter's down that way. Any man you see going by at this hour today, that's where he's headed."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Customer",
+          "text": "That family's son was about that age."
+        },
+        {
+          "b": "speech",
+          "who": "Vendor",
+          "text": "You want some bean sprouts, too? They're nice and thick today."
+        },
+        {
+          "b": "speech",
+          "who": "Customer",
+          "text": "No, that's fine. Just the tofu."
+        },
+        {
+          "b": "cue",
+          "text": "(Plastic bag. Footsteps moving away.)"
+        },
+        {
+          "b": "speech",
+          "who": "Vendor",
+          "text": "(toward the collector) That customer buys one block of tofu, every day. One block every day, and every day the same remark. At first I used to say something back. I don't now. Say something back and you get what comes next."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "What comes next?"
+        },
+        {
+          "b": "speech",
+          "who": "Vendor",
+          "text": "The son. And that's not something for my stall. Me, I only talk tofu."
+        },
+        {
+          "b": "cue",
+          "text": "(Water being poured.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0397",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 548 14:00",
+      "provenance": "Collected Day 548 16:30 · C-2",
+      "attribution": {
+        "subject": "Repeat dosing recipient · process transfer complete",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: treatment operations",
+        "testimonyTime": "Day 548 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to start with how far things have come since we last met."
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "It's all done. On paper it was finished three months ago. In the hands, last month. The two of them did a start-up last month without me. I was at home. The phone didn't even ring."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How did you know there was no call?"
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "Because I was waiting for one. I had the phone in my hand the whole day. It never came. The next day I went in and looked at the log. Start-up time, pressure, two signatures. There's no place for mine. There isn't supposed to be."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "That's how it was written in the transfer conditions. When both successors have done an independent start-up, transfer complete. That condition I know by heart. It's the only one they ever told me."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask what has changed since then."
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "Nothing's changed. I thought that was strange, so I went to see the officer in charge. They can manage without me now, I'm told."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Yes."
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "So why does the drug keep coming?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What did the officer say?"
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "Because it's guaranteed treatment."
+        },
+        {
+          "b": "silence",
+          "sec": 7
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "That was all, and on to the next form. I'd asked for the condition. What I got wasn't a condition, it was a name. Guaranteed. So I asked again, what kind of condition is that, and I was told to look at the back of my slip. I looked. Item so-and-so of the guideline, and that's it. Then where's the termination condition, I said. And the answer was, that's not a box I fill in."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How do you understand it now?"
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "I don't understand it. I count. I've had thirty-nine, and the next is Monday at ten. That's not a condition, but it's something I know. I only count what I know."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And your two successors?"
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "Those two don't ask me anything now. There's nothing to ask. Yesterday I was the one who asked. What did you get for pressure. And I got an answer, too. The kind you'd give a visitor."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "If you're asking does that hurt, no, it isn't that. It went according to the contract. It all went according to the contract, and something that isn't in the contract keeps coming. I don't know what you'd call that, so I call it what the officer calls it. Guaranteed."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0398",
+      "type": "AN",
+      "source": "Protection guideline for record contributors · copy of reissued order",
+      "time": "Day 552 09:00",
+      "provenance": "Collected Day 552 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Protection Guideline for Record Contributors: Reissued\n\nThe guideline on the protection of contributors who cooperated in the early collection of records is hereby reissued as follows.\n\n1. The list of contributors will not be viewed outside the responsible department. Inquiries from other agencies will be received in writing and refused in writing.\n2. Repeat dosing for contributors will be maintained regardless of change of duties, completion of transfer, or departure from employment.\n3. Contributors' households will retain their existing housing assignment.\n4. This guideline has no end date."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0399",
+      "type": "FR",
+      "source": "Regional administration building, contributor protection office · continuous recording",
+      "time": "Day 555 10:30",
+      "provenance": "Collected Day 556 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Office. A phone rings twice.)"
+        },
+        {
+          "b": "speech",
+          "who": "Protection officer",
+          "text": "Yes, contributor protection."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Protection officer",
+          "text": "Put it in writing, please. Send it in writing and you'll get your answer in writing."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Protection officer",
+          "text": "No. Over the phone I can't even tell you whether a name is on the list. That's item 1 of the guideline. If it's urgent, put in the letter that it's urgent."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Protection officer",
+          "text": "I know. I had the same call last week. Last week's letter went back Thursday, refused. This week's will probably go the same way. Send it anyway. Even with a refusal, you'll want something on paper to show the people above you."
+        },
+        {
+          "b": "cue",
+          "text": "(Receiver being put down. A drawer opening.)"
+        },
+        {
+          "b": "speech",
+          "who": "Protection officer",
+          "text": "(to the next desk) Pass me the inquiry ledger, would you? That's the fourth this month."
+        },
+        {
+          "b": "speech",
+          "who": "Assistant",
+          "text": "Should I go ahead and stamp the refusal now?"
+        },
+        {
+          "b": "speech",
+          "who": "Protection officer",
+          "text": "No, don't. You read it, then you stamp it. Even if it only takes thirty seconds to read, you read it."
+        },
+        {
+          "b": "silence",
+          "sec": 9,
+          "note": "pages turning"
+        },
+        {
+          "b": "speech",
+          "who": "Protection officer",
+          "text": "And the Monday pickup confirmations, are they in?"
+        },
+        {
+          "b": "speech",
+          "who": "Assistant",
+          "text": "All seven counters are in. They match the list. No one missing."
+        },
+        {
+          "b": "speech",
+          "who": "Protection officer",
+          "text": "Then we're all right. As long as that matches, everything else is just letters."
+        },
+        {
+          "b": "cue",
+          "text": "(Telephone ringing.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0400",
+      "type": "LG",
+      "source": "Regional pickup ledger · weekly headcount, excerpt",
+      "time": "Day 557 17:00",
+      "provenance": "Collected Day 558 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Weekly pickup headcount (excerpt)",
+          "rows": "Days 536–542                3,214\nDays 543–549                3,211\nDays 550–556                3,208\nNot picked up, by counter   0 · 0 · 0",
+          "note": "Not picked up: 0. Pickups by proxy, by week: 12 · 14 · 12.\nNo remarks column."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0401",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 558 11:20",
+      "provenance": "Collected Day 558 11:20 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Outdoors. Market noise.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) 11:20. Alley behind the counter."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One handcart. Four cold boxes. Strapped twice. One photo."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Line in front of the counter. Counted. Eleven. Eleven men. No talking."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Passed two men on the way. Headed for the counter. Looked at the time. 11:10."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Reason for looking at the time. Putting it down. Because it's Monday."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Next. Crew chief interview, Thursday, three o'clock. One thing taken off the question sheet. Home."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "That's all."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0402",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 562 15:00",
+      "provenance": "Collected Day 562 17:10 · C-2",
+      "attribution": {
+        "subject": "Crew chief, ○○ Petrochemical",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: industrial operations",
+        "testimonyTime": "Day 562 15:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to start with what was cut off here, back then."
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "Month thirteen."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "The catalyst was late. After that, nothing was cut off. Late and cut off aren't the same. If it's late you run less, and if it's cut off you shut down. We never shut down."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What did you do while you were running less?"
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "We ran just Unit 4. On Unit 3 there's a place I closed wrong three times, and I went over that place again then. Since it was down anyway. From the fourth time on I got it right."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask what you're responsible for now."
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "My crew, eight. The crew next to us, seven. They've got a new crew chief, so I'm standing alongside. If I'm asked, I answer. If I'm not asked, I don't."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "May I ask about the makeup of the crew?"
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "The makeup."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "It's fifteen people. The youngest is twenty-two, and as of this month is the one looking after the new kid. That's it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What time does your day begin?"
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "5:30. I get my father's medicine ready, get my grandmother sitting up, and there's the 6:10 bus. Weeks I'm on nights, I make lunch for the two of them during the day and then I sleep."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And your father?"
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "Mondays he goes to the counter. He goes on his own. I only went with him the first time."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "So he has gone on his own since then."
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "Yes. While he's gone I don't ask. When he's back I look at the slip, that's all. Did it get stamped. Just that."
+        },
+        {
+          "b": "silence",
+          "sec": 7
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "Did you have anything else to ask."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask one thing about your predecessor."
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "Treated me well."
+        },
+        {
+          "b": "silence",
+          "sec": 9
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "That old hand used to make me coffee. The cup's still in the control room. Nobody uses it. That you can write down."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0403",
+      "type": "LG",
+      "source": "○○ Petrochemical shift schedule · excerpt",
+      "time": "Day 565 08:00",
+      "provenance": "Collected Day 565 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Shift schedule (excerpt)",
+          "rows": "Crew 1   days     primary 2 · assistant 2 · observer 1\nCrew 2   nights   primary 2 · assistant 2 · observer 1\nCrew 3   days     primary 2 · assistant 1 · observer 2\nCrew 4   off      —",
+          "note": "Observers are new personnel, week 3 or later.\nNo remarks column."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0404",
+      "type": "FR",
+      "source": "○○ Town community service center, care support counter · continuous recording",
+      "time": "Day 568 09:40",
+      "provenance": "Collected Day 568 18:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Counter. The ticket machine.)"
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "Number 12. Is this for care support?"
+        },
+        {
+          "b": "speech",
+          "who": "Lee Soo-yeon",
+          "text": "Home care visits. For my mother."
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "When would you need it to start?"
+        },
+        {
+          "b": "speech",
+          "who": "Lee Soo-yeon",
+          "text": "I have to be out the door at 6:30, and my mother's blood pressure pill is at eight. There's nobody in between."
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "How long has it been like that?"
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Lee Soo-yeon",
+          "text": "Since last year."
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "Since last year, and you're just coming in now?"
+        },
+        {
+          "b": "speech",
+          "who": "Lee Soo-yeon",
+          "text": "We were getting by. The house across from us was looking in on her, but they got moved to nights this month."
+        },
+        {
+          "b": "cue",
+          "text": "(Keyboard.)"
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "Visits are between 7:30 and 8:30 in the morning. There's a wait. If you apply today, three weeks."
+        },
+        {
+          "b": "speech",
+          "who": "Lee Soo-yeon",
+          "text": "Three weeks, what date is that?"
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "The beginning of the month after next."
+        },
+        {
+          "b": "speech",
+          "who": "Lee Soo-yeon",
+          "text": "And until then?"
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "That's not something I… Let me ask around for you. See if there's a place that can fill in for now."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Lee Soo-yeon",
+          "text": "It's okay. Until then I'll move her pill up to seven. I'll check with my mother. I'm memorizing the start-up order for Unit 3 right now, and I can't go and forget that the pill time changed, so I'd better put it in the notebook."
+        },
+        {
+          "b": "cue",
+          "text": "(Notebook pages turning. From the front, then from the back.)"
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "Sign the application here. They'll call you at this number."
+        },
+        {
+          "b": "speech",
+          "who": "Lee Soo-yeon",
+          "text": "I can't answer during the day. Could they call after six?"
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "After six. I've put that down."
+        },
+        {
+          "b": "cue",
+          "text": "(The ticket machine.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0405",
+      "type": "AN",
+      "source": "Household care support · posted copy",
+      "time": "Day 572 09:00",
+      "provenance": "Collected Day 572 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Household Care Support\n\n1. Early-morning child care and home care visits will be provided to households with shift workers.\n2. Applications will be accepted at the workplace or at town and neighborhood counters.\n3. There may be a wait, depending on staff available. The length of the wait will be given at the time of application.\n4. During the wait, registration for neighbor work exchange may be substituted for temporary support."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0406",
+      "type": "FR",
+      "source": "Changwon area repair cell, work order desk · continuous recording",
+      "time": "Day 576 14:10",
+      "provenance": "Collected Day 577 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Workshop. Air bleeding off. Pages turning.)"
+        },
+        {
+          "b": "speech",
+          "who": "Seo Da-kyung",
+          "text": "Today's is thirteen lines. There's no line fourteen."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "What's thirteen?"
+        },
+        {
+          "b": "speech",
+          "who": "Seo Da-kyung",
+          "text": "Torque check on the bearing housing bolts. That one I wrote in myself. It wasn't on the list originally."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "It wasn't on there, and you're allowed to write it in?"
+        },
+        {
+          "b": "speech",
+          "who": "Seo Da-kyung",
+          "text": "Well, I'd done it. Last week we sent one through without that check and had to open it back up. So I just did it. After I did it, I wrote it down. Once it's written down, the next person has it on their list."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "So what if I'm working and something comes up that's not on the list?"
+        },
+        {
+          "b": "speech",
+          "who": "Seo Da-kyung",
+          "text": "Don't do it. Come ask me. I didn't do it either, in the beginning. If it wasn't on the list, it wasn't my job."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "And now?"
+        },
+        {
+          "b": "speech",
+          "who": "Seo Da-kyung",
+          "text": "Now I'm the one writing the list. If you write it, you have to have done it. If you put a line down without ever doing it, that's the line that's wrong."
+        },
+        {
+          "b": "cue",
+          "text": "(Tools.)"
+        },
+        {
+          "b": "speech",
+          "who": "Seo Da-kyung",
+          "text": "Here's the torque wrench. Thirty-five. Right?"
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "Thirty-five."
+        },
+        {
+          "b": "speech",
+          "who": "Seo Da-kyung",
+          "text": "Until you hear the sound. Not twice. Once."
+        },
+        {
+          "b": "cue",
+          "text": "(A click.)"
+        },
+        {
+          "b": "speech",
+          "who": "Seo Da-kyung",
+          "text": "Good. Check off thirteen. Now put a name above it. Not my name, yours."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "My name?"
+        },
+        {
+          "b": "speech",
+          "who": "Seo Da-kyung",
+          "text": "One person did it."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0407",
+      "type": "FR",
+      "source": "○○ Power, shift control room · handover recording",
+      "time": "Day 580 05:50",
+      "provenance": "Collected Day 581 10:00 · C-2",
+      "preservation": "partial",
+      "damage": {
+        "duration": "00:18:40",
+        "recovered": "03:05–15:22"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0407.jpg",
+          "alt": "A pantry counter. A pot with a little seaweed soup left in it, a ladle, empty bowls, and a closed handover notebook.",
+          "caption": "Pantry after handover · taken on collection visit · Day 580"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recovered section begins. Control room. Low hum of machinery.)"
+        },
+        {
+          "b": "speech",
+          "who": "Shift 1",
+          "text": "Overnight, one item. Unit 3, 2:10, vibration, brief. Came back by itself. Values are in the log, eleven lines."
+        },
+        {
+          "b": "speech",
+          "who": "Shift 2",
+          "text": "Check. Swing after it came back."
+        },
+        {
+          "b": "speech",
+          "who": "Shift 1",
+          "text": "Inside normal. Watched it two hours."
+        },
+        {
+          "b": "speech",
+          "who": "Shift 2",
+          "text": "Check. Catalyst."
+        },
+        {
+          "b": "speech",
+          "who": "Shift 1",
+          "text": "Three days left, and the material's in. Receiving stamp's on it."
+        },
+        {
+          "b": "speech",
+          "who": "Shift 2",
+          "text": "Check. Feedwater."
+        },
+        {
+          "b": "speech",
+          "who": "Shift 1",
+          "text": "Nothing to report."
+        },
+        {
+          "b": "speech",
+          "who": "Shift 2",
+          "text": "Check. Taking over."
+        },
+        {
+          "b": "speech",
+          "who": "Shift 1",
+          "text": "Handed over."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Shift 1",
+          "text": "There's seaweed soup left in the pantry. It was the new kid's birthday. Yesterday."
+        },
+        {
+          "b": "speech",
+          "who": "Shift 2",
+          "text": "Turning what."
+        },
+        {
+          "b": "speech",
+          "who": "Shift 1",
+          "text": "Twenty. The observer kid made the soup."
+        },
+        {
+          "b": "speech",
+          "who": "Shift 2",
+          "text": "(laughs) Check. Taking that over, too."
+        },
+        {
+          "b": "speech",
+          "who": "Shift 1",
+          "text": "Also, the new kid left at twelve yesterday. I said go on, it's your birthday. I didn't put it in the log."
+        },
+        {
+          "b": "speech",
+          "who": "Shift 2",
+          "text": "Don't put it in."
+        },
+        {
+          "b": "cue",
+          "text": "(Chair. Footsteps.)"
+        },
+        {
+          "b": "speech",
+          "who": "Shift 2",
+          "text": "Who washes the pot."
+        },
+        {
+          "b": "speech",
+          "who": "Shift 1",
+          "text": "Whoever ate."
+        },
+        {
+          "b": "cue",
+          "text": "(End of recovered section.)"
+        },
+        {
+          "b": "cut"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0408",
+      "type": "LG",
+      "source": "Repeat dosing guarantee ledger · excerpt",
+      "time": "Day 584 17:00",
+      "provenance": "Collected Day 585 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Guarantee ledger (excerpt)",
+          "rows": "Category                Repeat dosing · regular\nPickup interval         7 days\nBasis of guarantee      Protection guideline, item 2\nTermination condition   —",
+          "note": "Termination condition box: present on form. No entry.\nChange of duties and completion of transfer are marked. Guarantee maintained."
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "shirt_button",
+        "B": "doo_doo_doo",
+        "C": "ready_for_winter"
+      },
+      "kind": "record",
+      "id": "0409",
+      "type": "WA",
+      "source": "Community board · saved copy",
+      "time": "Day 587 21:30",
+      "provenance": "Collected Day 588 07:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "21:30",
+          "who": "A",
+          "text": "I took my child to the market today and we went past the line at the counter. My child pointed at one of the men and asked me, where does that man belong? I said I don't know. It was asked just the way you'd ask what school somebody goes to"
+        },
+        {
+          "b": "post",
+          "ts": "21:44",
+          "who": "B",
+          "text": "My husband stands in that line. He leaves on Monday morning and he's home by ten. Sticking the stamped slip on the fridge is what Monday is at our house. Your child isn't wrong to ask, so I don't know what I would have said either"
+        },
+        {
+          "b": "post",
+          "ts": "21:52",
+          "who": "A",
+          "text": "That's just it. It wasn't wrong, so I couldn't answer",
+          "re": "B"
+        },
+        {
+          "b": "post",
+          "ts": "22:03",
+          "who": "C",
+          "text": "On our street we all keep track of each other's shifts. The weeks the house across from us is on nights, I see to their mother's lunch, and the other weeks they see to my father's medicine. I go around with another family's shift schedule in my head. Today theirs changed, so I learned it all over again"
+        },
+        {
+          "b": "post",
+          "ts": "22:19",
+          "who": "B",
+          "text": "We'd like to do that too, but the house next door is empty. I hear there's something called neighbor work exchange that you can register for at the counter. Has anyone here tried it?",
+          "re": "C"
+        },
+        {
+          "b": "post",
+          "ts": "22:31",
+          "who": "C",
+          "text": "I registered, but I haven't heard from them yet. In the meantime I just memorize",
+          "re": "B"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0410",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 591 13:00",
+      "provenance": "Collected Day 591 15:20 · C-2",
+      "attribution": {
+        "subject": "Operations staff, regional consolidated repository (Daejeon)",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: storage facility operations",
+        "testimonyTime": "Day 591 13:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What was cut off here, back then?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "Nothing was cut off. It was late. Twelve days, fourteen days, twelve days. Now it's back to ten. Since last month."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And the tanks?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "All eight are here. That's with the ones that were moved in. I measure the levels in the morning. The lowest this morning was 62. At that level I don't sleep here."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask about what is in storage."
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "The count's in the ledger. It's broken down by region. The region table only has what came in to us. If a place didn't come in, it isn't in the table. That's not something I can make up."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Can you tell the regions that came in apart from the ones that did not?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "The ones that came in, I can. With the ones that didn't, I don't know if it didn't come in or if there isn't any. That's not telling them apart."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "Starting next month I go out on inspections. Other repositories. There are places where the tanks are still there but the people aren't. Nobody's measuring the levels. So I go and measure them. Measuring is as far as my job goes."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And after you've measured?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "I write it down. I write it down, and I call and ask what day the next tanker is. After that there isn't anything."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How are donor intakes these days?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "Three this month. Two last month. The month before that, …That's in the ledger. I'll stop counting there for today."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0411",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 594 13:00",
+      "provenance": "Collected Day 594 14:40 · C-2",
+      "attribution": {
+        "subject": "Cold-box courier · Monday route",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: allocation operations",
+        "testimonyTime": "Day 594 13:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to start with what did get done."
+        },
+        {
+          "b": "speech",
+          "who": "Courier",
+          "text": "Getting it into all seven places before nine. That got done. I haven't been late once. Ten months now."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask about the route."
+        },
+        {
+          "b": "speech",
+          "who": "Courier",
+          "text": "I pick up twelve boxes at the hub at five. Seven counters. The big ones get two, the small ones get one. I start with the farthest. Mondays I wear two watches. One's mine and one's the hub's. I write down what the hub's says."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Do you know what is in the boxes?"
+        },
+        {
+          "b": "speech",
+          "who": "Courier",
+          "text": "Only the code. Cold, regular, handle with care. I do know the weight. They're light. You could put all twelve together and it wouldn't come to a sack of rice."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How are they received at the counter?"
+        },
+        {
+          "b": "speech",
+          "who": "Courier",
+          "text": "Through the back. There's the line out front. At the back door somebody from the counter reads the box code and signs. Then I come around front and head off with my handcart. Right alongside the line."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What is it like, passing the line?"
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Courier",
+          "text": "They look. Not at me, at the handcart. They see it's empty, and they face front again. That's all. Nobody says anything."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "You said you have never been late."
+        },
+        {
+          "b": "speech",
+          "who": "Courier",
+          "text": "Right. I nearly was, once. Four months ago, a tire. I took three of the boxes in my arms and ran. Two blocks. Ever since then I carry two spares. The spares weigh more than the twelve boxes do."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0412",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 597 21:00",
+      "provenance": "Collected Day 597 21:00 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0412.jpg",
+          "alt": "An industrial complex seen from a hill. Factory lights stand in a row in the distance, and thin steam rises from a single smokestack.",
+          "caption": "Hill outside the industrial complex · Day 597"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Outdoors. Wind.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) 21:00. Hill."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Lights of the complex. Night crew. One smokestack. Steam. One photo."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "This round's material, sorted. Three ledgers. Headcount, schedule, guarantee. One blank. Termination condition."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Four interviews. One thing taken off the question sheet. Left off."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Monday morning, line at the counter, eleven. Counting again next Monday."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "That's all."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends.)"
+        }
+      ]
+    }
+  ]
+}

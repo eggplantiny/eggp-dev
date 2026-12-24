@@ -1,0 +1,1055 @@
+{
+  "schemaVersion": 1,
+  "part": 8,
+  "book": "I",
+  "period": "Day 32 - Day 50",
+  "range": {
+    "from": "0127",
+    "to": "0144"
+  },
+  "items": [
+    {
+      "kind": "record",
+      "id": "0127",
+      "type": "AN",
+      "source": "Order on integrated news media operation · as posted",
+      "time": "Day 32 09:00",
+      "provenance": "Collected Day 32 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Order on Integrated Operation of News Media\n\nEffective today, the news functions of broadcasters, newspapers and wire services are combined under a single schedule.\n\n1. Disaster information will be carried on 1 unified channel. Existing channels will switch to an information screen.\n2. Reporting staff of each company will be reorganized into records collection teams. The responsible agency will notify each person individually of affiliation and place of work.\n3. News output by individual outlets is subject to separate authorization.\n4. Each company will submit a list of the reporting equipment and materials it holds when teams are formed.\n\nThis order remains in effect until lifted."
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "monaka",
+        "B": "green_light",
+        "C": "never_leaving_my_blanket",
+        "D": "anon39"
+      },
+      "kind": "record",
+      "id": "0128",
+      "type": "WA",
+      "source": "Community information board · saved copy",
+      "time": "Day 32 22:00",
+      "provenance": "Collected Day 33 07:00 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0128.jpg",
+          "alt": "A blue information screen on a living room television. A remote control lies on the arm of the sofa.",
+          "caption": "Attached to board post · Day 32"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "22:00",
+          "who": "A",
+          "text": "So there's only one channel now. Does anyone know what time the weather comes on? I always watched it at nine-fifty"
+        },
+        {
+          "b": "post",
+          "ts": "22:04",
+          "who": "B",
+          "text": "It comes on every hour, at the end of the announcements. It lasts about thirty seconds",
+          "reply": true
+        },
+        {
+          "b": "post",
+          "ts": "22:09",
+          "who": "C",
+          "text": "What happens to the person who hosted the morning show? For twenty years I've started my mornings with that voice"
+        },
+        {
+          "b": "post",
+          "ts": "22:15",
+          "who": "D",
+          "text": "The voice on the hourly announcements might be the same person. I'm not certain",
+          "re": "C"
+        },
+        {
+          "b": "post",
+          "ts": "22:33",
+          "who": "A",
+          "text": "I tried channel 2 and got a blue screen with nothing but a phone number for inquiries. Photo attached. Channel 7 is the only one broadcasting now, is that right?"
+        },
+        {
+          "b": "post",
+          "ts": "22:37",
+          "who": "D",
+          "text": "That's right. All the other numbers show that screen",
+          "re": "A"
+        },
+        {
+          "b": "post",
+          "ts": "23:12",
+          "who": "C",
+          "text": "Whether the voice I listened to for twenty years is now the voice on the announcements, or isn't. I wondered about that all day today. The things you end up wondering about"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0129",
+      "type": "AN",
+      "source": "Notice of reassignment · recipient's copy",
+      "time": "Day 33 10:00",
+      "provenance": "Collected Day 33 10:00 · C-1",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "Notice of Reassignment\n\nTo: Yoon Jae-kyung\nCurrent affiliation: (outlet subject to integration)\nNew affiliation: Records Collection Team 4\nDuties: Collection, sorting and preservation of materials\nEffective date: Today\n\n1. Of the reporting equipment, continued use of the camera and recorder is approved.\n2. Identification issued by the news company will be returned and records collection identification picked up.\n3. The place of work will be the Regional Records Preservation Office.\n4. Assigned question sheets will be issued by team."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0130",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 33 21:50",
+      "provenance": "Collected Day 33 21:50 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Indoors. Things being put into a box. Recording starts.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Returning. Press card, one. Company ID, one. Parking card, one. The corporate card was stopped the day before yesterday."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Taking. Recorder. Camera. Batteries, six. Notebooks, three. Leaving the business cards."
+        },
+        {
+          "b": "silence",
+          "sec": 5,
+          "note": "sounds of the box"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The photo on the press card is eight years old. Long hair."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Opened the box of business cards. Four cards, four titles. One name."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "No title on the new ID, they say. Only the team number. Four."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The notice. Collection, sorting, preservation. Three words. Counted them."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Tomorrow, nine o'clock. Preservation office. Question sheets issued by team."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "That's all."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0131",
+      "type": "KR",
+      "source": "○○ Cement, kiln",
+      "time": "Day 35 10:00",
+      "provenance": "Collected Day 44 · C-3",
+      "preservation": "partial",
+      "damage": {
+        "duration": "01:05:40",
+        "recovered": "00:00–03:11"
+      },
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Telephone line. Office noise.)"
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "I was hoping to see you this week. How would Thursday be?"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Thursday's my day on the kiln. Let's say next Tuesday."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "This week rather than next, if you could. Friday works too."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "What's the big hurry? The kiln's not going anywhere."
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "That's how the schedule's been set. I'll come by on Friday morning."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Honestly. All right, come Friday morning. Before we heat it up."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "Thank you. There's nothing you need to get ready. If you have a notebook or notes you normally use, just let us see those."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "What notebook. It's all in here. (laughs) Take my head, why don't you."
+        },
+        {
+          "b": "silence",
+          "sec": 2
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "See you on Friday. I'll be bringing a camera as well."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "What do you want a camera for? What good's a picture of a kiln?"
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "I was told to film the hands."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Hands?"
+        },
+        {
+          "b": "cue",
+          "text": "(End-of-call tone. End of recovered section.)"
+        },
+        {
+          "b": "cut"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0132",
+      "type": "LG",
+      "source": "District registration counter, intake log · excerpt",
+      "time": "Day 37 17:00",
+      "provenance": "Collected Day 37 18:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Vehicle registration intake log (excerpt)",
+          "rows": "137 · Kim ○○ · car · own name · voluntary\n138 · Park ○○ · van · company name · workplace vehicle\n139 · Oh Mi-young · truck (1-ton) · own name · voluntary\n140 · Lee ○○ · car · family member's name · power of attorney attached\n141 · Jung ○○ · truck (2.5-ton) · own name · voluntary",
+          "note": "41 received today. Carried over as awaiting issue.\nFor voluntary registrations, the \"able to drive\" box is left blank."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0133",
+      "type": "AN",
+      "source": "List of successors · as posted at workplace",
+      "time": "Day 39 09:00",
+      "provenance": "Collected Day 39 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ List of Successors (1st)\n\nThe following are designated as successors.\n\nMaintenance Crew 1: Kim Ha-young (replacement candidate)\nMaintenance Crew 2: Lee ○○ (replacement candidate)\nOperations Crew 1: Seo ○○ (replacement candidate)\nOperations Crew 2: Choi ○○ (replacement candidate)\nElectrical Crew: Han ○○ (replacement candidate)\n\n1. Objections to the list will be filed within 3 days of posting.\n2. Successors will undergo successor training while continuing in their present duties.\n3. Training materials will be video of interviews with predecessors and their questionnaire replies. These may be viewed at the Regional Records Preservation Office.\n4. Training schedules will be issued by crew."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0134",
+      "type": "KR",
+      "source": "○○ Paper, paper machine",
+      "time": "Day 40 14:00",
+      "provenance": "Collected Day 47 · C-3",
+      "preservation": "partial",
+      "damage": {
+        "duration": "00:52:26",
+        "recovered": "00:00–02:02"
+      },
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Machinery running.)"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Ah, you're here. I thought of something after you left last time."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "Yes. Let's start with that, please. I'll start recording."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "I was telling you about humidity, right? Well, that's not all of it. I couldn't sleep, so I lay there thinking about it, and it turns out it wasn't the humidity gauge I was looking at."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "If not the gauge, what were you looking at?"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "The sound of the paper. Going by. That's what I was listening to when I worked the rolls."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "Could you let me hear that sound now?"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "It won't do it now. Only on humid days. Come on a day like that and you'll know. So what it is, on a humid day, in the afternoon,"
+        },
+        {
+          "b": "cue",
+          "text": "(The machinery gets louder. End of recovered section.)"
+        },
+        {
+          "b": "cut"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0135",
+      "type": "LG",
+      "source": "Follow-up questionnaire mailing ledger",
+      "time": "Day 40 18:00",
+      "provenance": "Collected Day 40 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Follow-up questionnaire mailing ledger (1st)",
+          "rows": "Sent                    158\nReplied                  64\nReturned to sender       27\nNo reply                 67",
+          "note": "Reason for return: addressee could not be confirmed, 27.\nRemailing of returned items on hold pending check against the list.\nOf the replies, 9 say \"can't put it into words.\" Transferred as requests for a site visit."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0136",
+      "type": "FR",
+      "source": "○○ Power Plant, feed pump building · continuous recording",
+      "time": "Day 41 10:20",
+      "provenance": "Collected Day 42 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Echo of a pump building. One set of footsteps. A laptop being opened.)"
+        },
+        {
+          "b": "silence",
+          "sec": 14,
+          "note": "bag zipper; pages turning"
+        },
+        {
+          "b": "cue",
+          "text": "(A video starts to play. A man's voice through a speaker.)"
+        },
+        {
+          "b": "speech",
+          "who": "Worker in recording",
+          "text": "…and then here. This bolt's the one you start with. There's an order. One, here. Two, opposite."
+        },
+        {
+          "b": "cue",
+          "text": "(Playback stops. Footsteps. Tools.)"
+        },
+        {
+          "b": "cue",
+          "text": "(Playback. Same section.)"
+        },
+        {
+          "b": "speech",
+          "who": "Worker in recording",
+          "text": "…There's an order. One, here. Two, opposite."
+        },
+        {
+          "b": "cue",
+          "text": "(Stops.)"
+        },
+        {
+          "b": "silence",
+          "sec": 18,
+          "note": "tools and breathing"
+        },
+        {
+          "b": "cue",
+          "text": "(Playback. Same section, a third time.)"
+        },
+        {
+          "b": "speech",
+          "who": "Worker in recording",
+          "text": "One, here. Two, opposite."
+        },
+        {
+          "b": "cue",
+          "text": "(Stops. Chalk being drawn across a bolt.)"
+        },
+        {
+          "b": "silence",
+          "sec": 40,
+          "note": "sounds of work"
+        },
+        {
+          "b": "cue",
+          "text": "(Playback. Next section.)"
+        },
+        {
+          "b": "speech",
+          "who": "Worker in recording",
+          "text": "Tightening goes the other way. Start with the opposite one. It's not the same order as before. Don't get them mixed up."
+        },
+        {
+          "b": "cue",
+          "text": "(Stops.)"
+        },
+        {
+          "b": "silence",
+          "sec": 26,
+          "note": "tools; a ratchet turning"
+        },
+        {
+          "b": "cue",
+          "text": "(Playback. Same section.)"
+        },
+        {
+          "b": "speech",
+          "who": "Worker in recording",
+          "text": "Don't get them mixed up."
+        },
+        {
+          "b": "cue",
+          "text": "(Stops.)"
+        },
+        {
+          "b": "silence",
+          "sec": 9
+        },
+        {
+          "b": "cue",
+          "text": "(Playback. Next section.)"
+        },
+        {
+          "b": "speech",
+          "who": "Worker in recording",
+          "text": "Up to here it's in the book, too. What's not in the book starts now. This,"
+        },
+        {
+          "b": "cue",
+          "text": "(Stops. Rewinding. Playback.)"
+        },
+        {
+          "b": "speech",
+          "who": "Worker in recording",
+          "text": "What's not in the book starts now. This,"
+        },
+        {
+          "b": "cue",
+          "text": "(Stops.)"
+        },
+        {
+          "b": "silence",
+          "sec": 33,
+          "note": "footsteps; to the far end of the pump building and back"
+        },
+        {
+          "b": "cue",
+          "text": "(Playback continues.)"
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "pino_12",
+        "B": "a_regular",
+        "C": "mug_cup",
+        "D": "dawn_workout"
+      },
+      "kind": "record",
+      "id": "0137",
+      "type": "WA",
+      "source": "Community information board · saved copy",
+      "time": "Day 42 21:30",
+      "provenance": "Collected Day 43 07:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "21:30",
+          "who": "A",
+          "text": "My wife is on the list of successors. She showed me a photo of it this evening, and there was something in parentheses next to her name"
+        },
+        {
+          "b": "post",
+          "ts": "21:34",
+          "who": "B",
+          "text": "One of the younger ones in our family is on it too. Perfectly calm about it, but our mother tossed and turned all night",
+          "reply": true
+        },
+        {
+          "b": "post",
+          "ts": "21:38",
+          "who": "C",
+          "text": "Does anyone know how the shifts work? If my wife's training is at night, I'll have to redo our schedule so that I do the kids' dinner"
+        },
+        {
+          "b": "post",
+          "ts": "21:52",
+          "who": "D",
+          "text": "Is it a good thing to be on the list? In our house we still haven't brought it up with each other"
+        },
+        {
+          "b": "post",
+          "ts": "21:58",
+          "who": "A",
+          "text": "I don't know either. I said that's great, and then I said be careful, and both of them sounded wrong, so I just made dinner",
+          "re": "D"
+        },
+        {
+          "b": "post",
+          "ts": "22:29",
+          "who": "B",
+          "text": "According to the one in our family who's been to the training, the person teaching does it by video, without the actual equipment. You see the actual equipment when you get to the site. Why the person teaching doesn't come in, that didn't get asked"
+        },
+        {
+          "b": "post",
+          "ts": "22:36",
+          "who": "D",
+          "text": "This evening I brought it up for the first time. My wife said she's going to do it. So I said all right. That's all it was, but dinner was strangely quiet"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0138",
+      "type": "FR",
+      "source": "Regional Records Preservation Office, reading room · continuous recording",
+      "time": "Day 43 14:00",
+      "provenance": "Collected Day 43 15:00 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0138.jpg",
+          "alt": "A paused picture on a reading room monitor. One blurred hand points past the left edge of the screen, and the face is cut off by the top of the frame.",
+          "caption": "Taken while viewing interview video · Day 43"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Reading room. Two chairs being pulled out. Video playing.)"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief in recording",
+          "text": "…So this is, what, twenty years back now. I was going by the manual that time, and I wrecked a casing. After that I changed the order."
+        },
+        {
+          "b": "speech",
+          "who": "Interviewer in recording",
+          "text": "I'd like to ask about the order you changed it to."
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief in recording",
+          "text": "Open the B side vent first. And then… ah, you say this out loud and it comes out funny. (laughs)"
+        },
+        {
+          "b": "cue",
+          "text": "(Stops.)"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Ha-young",
+          "text": "I've watched it up to here a few times myself. Up to the laugh. It's what comes after that's the problem."
+        },
+        {
+          "b": "cue",
+          "text": "(Playback.)"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief in recording",
+          "text": "There were four of us on the crew."
+        },
+        {
+          "b": "speech",
+          "who": "Interviewer in recording",
+          "text": "(quietly) And now?"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief in recording",
+          "text": "Me."
+        },
+        {
+          "b": "cue",
+          "text": "(Stops.)"
+        },
+        {
+          "b": "silence",
+          "sec": 7
+        },
+        {
+          "b": "cue",
+          "text": "(Playback. On the video, pages turning.)"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief in recording",
+          "text": "This one's no good in words. There, the one under the pipe over there."
+        },
+        {
+          "b": "cue",
+          "text": "(Stops. Playback again. Same section.)"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief in recording",
+          "text": "There, the one under the pipe over there."
+        },
+        {
+          "b": "cue",
+          "text": "(Stops.)"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Ha-young",
+          "text": "Do you know where that is?"
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "At the time, I only filmed the chief's face."
+        },
+        {
+          "b": "silence",
+          "sec": 9
+        },
+        {
+          "b": "speech",
+          "who": "Kim Ha-young",
+          "text": "It's all right. Could you play it one more time?"
+        },
+        {
+          "b": "cue",
+          "text": "(Playback. A camera shutter, once.)"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief in recording",
+          "text": "There, the one under the pipe over there."
+        },
+        {
+          "b": "cue",
+          "text": "(Stops. A chair.)"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Ha-young",
+          "text": "Let me at least see which way the finger's pointing. The hand is in the picture."
+        },
+        {
+          "b": "cue",
+          "text": "(Playback. Stops. Writing on paper.)"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Ha-young",
+          "text": "Under the pipe. Lower left, forty-five degrees. Going by the screen."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I do know where the camera was standing. By the door. It's the only outlet."
+        },
+        {
+          "b": "speech",
+          "who": "Kim Ha-young",
+          "text": "By the door. I'll write that down, too."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Kim Ha-young",
+          "text": "Did you send the questionnaire?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "It's in the second mailing. When the reply comes, it'll be passed on to the reading room."
+        },
+        {
+          "b": "speech",
+          "who": "Kim Ha-young",
+          "text": "That's fine, then. Until it does, I'll go by the screen."
+        },
+        {
+          "b": "cue",
+          "text": "(Playback continues.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0139",
+      "type": "KR",
+      "source": "○○ Combined Heat and Power, turbine hall",
+      "time": "Day 44 11:00",
+      "provenance": "Collected Day 49 · C-3",
+      "preservation": "partial",
+      "damage": {
+        "duration": "01:18:09",
+        "recovered": "00:00–01:47"
+      },
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Indoors. A recorder being switched on.)"
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "Recording now. As of today, this is my third visit."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Sit down. Coffee black, like last time?"
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "Yes. Thank you."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "So how far do we need to get today?"
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "Last time we stopped partway through turbine vibration. On a cold start."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Ah, the cold start. That's a long story. Let's have it over coffee."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "Today I'm going to set the camera on your hands."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Why the hands? It's not a thing you tell with your hands."
+        },
+        {
+          "b": "cue",
+          "text": "(A cup being set down. End of recovered section.)"
+        },
+        {
+          "b": "cut"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0140",
+      "type": "LG",
+      "source": "Follow-up questionnaire mailing ledger",
+      "time": "Day 46 18:00",
+      "provenance": "Collected Day 46 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Follow-up questionnaire mailing ledger (2nd)",
+          "rows": "Sent                    147\nReplied                  52\nReturned to sender       36\nNo reply                 59",
+          "note": "Reason for return: addressee could not be confirmed, 36.\nRemarks: Official letter sent requesting update of the list.\nOf the returns, 21 were also returned in the 1st mailing."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0141",
+      "type": "KR",
+      "source": "○○ Foundry",
+      "time": "Day 47 15:00",
+      "provenance": "Collected Day 50 · C-3",
+      "preservation": "lost",
+      "damage": {
+        "duration": "00:44:31"
+      },
+      "media": null,
+      "blocks": []
+    },
+    {
+      "kind": "record",
+      "id": "0142",
+      "type": "AN",
+      "source": "Returned questionnaire · copy",
+      "time": "Day 48 09:00",
+      "provenance": "Collected Day 48 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "Follow-up Questionnaire (3rd generated set)\n\nAddressee: Cho Seong-man\nMailing: 2nd\nHandled by: Records Collection Team 4\n\n1. Please write down the rest of the tightening order you were describing in the previous interview. The interview record breaks off at \"Open the B side vent first.\"\n2. Please write down the name or the location of the part under the pipe that you pointed to on screen. Going by the screen, it is at the lower left.\n3. If there is anything that has not been recorded, please write it down.\n\nReplies: Regional Records Preservation Office, in the envelope enclosed.\n\n[Return stamp] Addressee absent · Cannot be redelivered"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0143",
+      "type": "FR",
+      "source": "○○ Power Plant, feed pump building · continuous recording",
+      "time": "Day 49 10:40",
+      "provenance": "Collected Day 49 11:30 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0143.jpg",
+          "alt": "The underside of a run of pipe, lit by a flashlight. Several bolt heads are loose, and around them are chalk circles, drawn one over another.",
+          "caption": "Under the piping, feed pump building · Day 49"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Echo of a pump building. One set of footsteps. No video playing.)"
+        },
+        {
+          "b": "silence",
+          "sec": 22,
+          "note": "a hand going along the pipe, tapping"
+        },
+        {
+          "b": "cue",
+          "text": "(Metal being tapped. Several times, at intervals.)"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified",
+          "text": "(to self, quietly) By the door. From by the door, lower left."
+        },
+        {
+          "b": "silence",
+          "sec": 15
+        },
+        {
+          "b": "cue",
+          "text": "(Bolts being counted. One. Two. Three. Four.)"
+        },
+        {
+          "b": "cue",
+          "text": "(A flashlight being switched on. Someone getting down flat on the floor.)"
+        },
+        {
+          "b": "silence",
+          "sec": 31,
+          "note": "feeling around under the pipe"
+        },
+        {
+          "b": "cue",
+          "text": "(A small metallic sound. A hand meeting something.)"
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "cue",
+          "text": "(A camera shutter, twice.)"
+        },
+        {
+          "b": "cue",
+          "text": "(Someone getting up. Chalk being drawn.)"
+        },
+        {
+          "b": "silence",
+          "sec": 12
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified",
+          "text": "(to self) Or is it over there?"
+        },
+        {
+          "b": "cue",
+          "text": "(Footsteps. Tapping from the opposite side. Shorter than before.)"
+        },
+        {
+          "b": "silence",
+          "sec": 8
+        },
+        {
+          "b": "cue",
+          "text": "(Footsteps coming back. A circle being drawn in chalk.)"
+        },
+        {
+          "b": "cue",
+          "text": "(Notebook pages turning. Writing.)"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified",
+          "text": "(to self, very quietly) It's all right. Again tomorrow."
+        },
+        {
+          "b": "cue",
+          "text": "(Footsteps. Moving away.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0144",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 50 23:20",
+      "provenance": "Collected Day 50 23:20 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "partial",
+      "damage": {
+        "duration": "00:04:12",
+        "recovered": "00:00–02:04"
+      },
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Indoors. A keyboard.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Sorting footage. Starting with folder 41."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "interview_0422_Dangjin. Video. Forty-seven minutes. Opened it yesterday, too."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "On the screen. Face. Hands. Desk. Paper cup. Wall clock. Not on the screen."
+        },
+        {
+          "b": "silence",
+          "sec": 11
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Never moved the camera once in forty-seven minutes. Because it was the face that was talking."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Got two photos from the pump building today. Under the pipe. Chalk circles. No hands in them. Whether it's been found, the photos alone don't say."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Filming guidelines, Article 2, paragraph 3. Priority will be given to filming the object being worked on and the position of the hands. Read it. Read it, and still"
+        },
+        {
+          "b": "cue",
+          "text": "(End of recovered section.)"
+        },
+        {
+          "b": "cut"
+        }
+      ]
+    }
+  ]
+}

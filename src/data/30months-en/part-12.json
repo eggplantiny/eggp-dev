@@ -1,0 +1,839 @@
+{
+  "schemaVersion": 1,
+  "part": 12,
+  "book": "I",
+  "period": "Day 80 - Day 92",
+  "range": {
+    "from": "0182",
+    "to": "0199"
+  },
+  "items": [
+    {
+      "kind": "record",
+      "id": "0182",
+      "type": "AN",
+      "source": "End of wide-area search · public notice, posted copy",
+      "time": "Day 80 09:00",
+      "provenance": "Collected Day 80 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Wide-Area Search for New Extraction Subjects: Ended\n\nThe wide-area search for new extraction subjects ends as of this week.\n\n1. Cases already received will be processed in order of receipt.\n2. New cases will be received only at desks within the corridor.\n3. Cases already received from areas outside the corridor will be processed as set out in a separate notice.\n4. Search personnel will be notified individually by the agency in charge."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0183",
+      "type": "AN",
+      "source": "Reorganization of regional operations · public notice, posted copy",
+      "time": "Day 80 14:00",
+      "provenance": "Collected Day 80 14:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Reorganization of Regional Operations\n\nThe operating regions for administration, rationing, medical care and transport are reorganized around the corridor.\n\n1. After reorganization, the operating units will be the corridor and the sections connected to it.\n2. Former region names are retained in the comparison table in Annex 2.\n3. Hours at ration centers and medical desks remain as before.\n4. Effective: this week."
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "finding_my_way",
+        "B": "health_comes_first",
+        "C": "off_to_work_again"
+      },
+      "kind": "record",
+      "id": "0184",
+      "type": "WA",
+      "source": "Community information board · saved copy",
+      "time": "Day 80 21:30",
+      "provenance": "Collected Day 81 07:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "21:30",
+          "who": "A",
+          "text": "My mother asked me to read her the public notices, so I read her both of today's, start to finish. Both of them use the word \"corridor.\" She asked me about it and I couldn't answer her. What is the corridor?"
+        },
+        {
+          "b": "post",
+          "ts": "21:34",
+          "who": "B",
+          "text": "I don't know either. I'm going to the community service center tomorrow anyway, so I'll look at the notice board and report back",
+          "reply": true
+        },
+        {
+          "b": "post",
+          "ts": "21:39",
+          "who": "C",
+          "text": "I'm more curious about item 3 than about that word. I got next week's ration slip today, and I wonder if the ration center is staying where it is. The slip has the ration center's old name printed on it"
+        },
+        {
+          "b": "post",
+          "ts": "21:47",
+          "who": "A",
+          "text": "It says there's a comparison table in Annex 2, but no annex was attached. There's only the word \"annex\"",
+          "re": "C"
+        },
+        {
+          "b": "post",
+          "ts": "22:03",
+          "who": "B",
+          "text": "It says the hours are the same as before, so I suppose the place is, too. I'm going to trust that and go tomorrow",
+          "re": "C"
+        },
+        {
+          "b": "post",
+          "ts": "22:41",
+          "who": "A",
+          "text": "I told my mother that the old region names are staying as they were. There's supposed to be a comparison table, so I don't think that's wrong. About the corridor, I said I'd tell her tomorrow, once I've seen the post from health_comes_first"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0185",
+      "type": "DX",
+      "source": "Transcript of shortwave reception · transferred from receiving station · includes segments in unidentified language",
+      "time": "Recorded Day 31 (est.)",
+      "provenance": "Collected Day 82 · C-2",
+      "preservation": "partial",
+      "damage": {
+        "duration": "00:11:40",
+        "recovered": "00:00–02:12"
+      },
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Static. A call sign is repeated twice.)"
+        },
+        {
+          "b": "speech",
+          "who": "Receiving",
+          "text": "Signal strength two. If you can hear this, please respond. Please respond."
+        },
+        {
+          "b": "speech",
+          "who": "Sending",
+          "text": "I hear you. Faintly."
+        },
+        {
+          "b": "speech",
+          "who": "Receiving",
+          "text": "We'll start with a head count. How many of you are there now?"
+        },
+        {
+          "b": "speech",
+          "who": "Sending",
+          "text": "(static) …Eight. We only run the generator in the evenings."
+        },
+        {
+          "b": "speech",
+          "who": "Receiving",
+          "text": "Eight. Generator, evenings. Got it. Go ahead with what you need. It'll go up on the next relay."
+        },
+        {
+          "b": "speech",
+          "who": "Sending",
+          "text": "What we need is… (unidentified language)"
+        },
+        {
+          "b": "speech",
+          "who": "Receiving",
+          "text": "Once more, please. Slowly."
+        },
+        {
+          "b": "speech",
+          "who": "Sending",
+          "text": "(static) …Batteries. Not the big ones, the little ones that go in a flashlight."
+        },
+        {
+          "b": "speech",
+          "who": "Receiving",
+          "text": "Batteries, small. Next."
+        },
+        {
+          "b": "speech",
+          "who": "Sending",
+          "text": "Cold medicine for the kids would be good, and if there isn't any… even just something to bring a fever down."
+        },
+        {
+          "b": "speech",
+          "who": "Receiving",
+          "text": "Fever reducer. Got it. We can't promise you a date for the next relay either. You know how it is."
+        },
+        {
+          "b": "speech",
+          "who": "Sending",
+          "text": "We know. We'll wait. We've waited this long."
+        },
+        {
+          "b": "speech",
+          "who": "Receiving",
+          "text": "When you finish sending, give your call sign once more, please. It goes in the record."
+        },
+        {
+          "b": "speech",
+          "who": "Sending",
+          "text": "(Unidentified language. Several voices overlapping. A segment that sounds like a child laughing.)"
+        },
+        {
+          "b": "cue",
+          "text": "(Static grows louder. Recovered segment ends.)"
+        },
+        {
+          "b": "cut"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0186",
+      "type": "LG",
+      "source": "Post office mailbag ledger · excerpt",
+      "time": "Day 83 18:00",
+      "provenance": "Collected Day 83 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Mailbag intake ledger (weekly)",
+          "rows": "Week 1    Mailbags 14    Areas served 31\nWeek 2    Mailbags 11    Areas served 27\nWeek 3    Mailbags  9    Areas served 24\nWeek 4    Mailbags  6    Areas served 19",
+          "note": "Mailbags that have not arrived cannot be traced. No means of checking with sender's end.\nItems that cannot be returned: hold, pending separate instructions.\nAmong this week's arrivals, 3 items postmarked more than 60 days ago. No rule for this. Delivered."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0187",
+      "type": "DX",
+      "source": "Invoice · arrived by mailbag · copy",
+      "time": "Recorded Day 4 (est.)",
+      "provenance": "Collected Day 84 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0187.jpg",
+          "alt": "Copy of an invoice. One handwritten line beneath the list of items. The edges of the letters are smudged from copying.",
+          "caption": "Mail postmarked 80 days earlier · mail collection and copying point"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "Invoice\n\nTo: ○○ Maintenance\nFrom: ○○ Parts (North)\n\nItems: Impeller shaft, 2 · Gasket set, 5 · Bolt socket set, 1\nAmount: Total 1,847,000 won\nPayment: On end-of-month statement\n\n[Handwritten] Please send it whenever you're able to. There's no hurry."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0188",
+      "type": "AN",
+      "source": "Posting of corridor map · public notice, posted copy",
+      "time": "Day 84 09:00",
+      "provenance": "Collected Day 84 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Corridor Map Posted\n\nA map of the corridor is posted on the notice board at each community service center.\n\n1. The map is for posting only and is not handed out.\n2. Photographing the map is not restricted.\n3. Questions about the map are taken on the information phone beside the notice board."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0189",
+      "type": "FR",
+      "source": "○○-ri village hall · recording of residents' meeting",
+      "time": "Day 85 19:30",
+      "provenance": "Collected Day 86 10:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Village hall. Boiler running. Paper cups being set down.)"
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "Let's start. Thirty households here, out of forty-two. We're recording. I'll write up the minutes later."
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "First. This talk that our village is moving out. There's been no notice. The township office says they don't know either."
+        },
+        {
+          "b": "speech",
+          "who": "Rice mill",
+          "text": "What do you mean, no notice? The Lees, down in the lower village, came by last weekend and gave us a hundred head of garlic. And a tub of chili paste on top of that. I thought, that's an awful lot to be giving away. So that's what that was about. The ones who are going already know."
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "Knowing's one thing and a notice is another. Second."
+        },
+        {
+          "b": "speech",
+          "who": "Commuter",
+          "text": "Hold on, let me just say something. The factory's staying. That much is certain. The crew chief passed a sheet around yesterday. Says our line keeps going as is."
+        },
+        {
+          "b": "speech",
+          "who": "Rice mill",
+          "text": "If the factory stays and the people leave, who's going to work at the factory?"
+        },
+        {
+          "b": "speech",
+          "who": "Commuter",
+          "text": "I am. By bus. From over on the corridor side, six thirty in the morning, seven in the evening. Twice a day. That's what it says on the sheet."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Commuter",
+          "text": "It's the village bus that'll be gone, not the factory bus. That's all I'm going to say."
+        },
+        {
+          "b": "speech",
+          "who": "Young mother",
+          "text": "So what about the kids' school? Who does the transfer papers? I don't even know if the school's closing or if it's just us going."
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "We don't know that either. That goes down as third. School."
+        },
+        {
+          "b": "speech",
+          "who": "Young mother",
+          "text": "Who decides that? The township, or the school?"
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "Don't know. What we don't know, we write down that we don't know."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Rice mill",
+          "text": "How much we can take with us, I wish they'd tell us that first. I know we can't take the whole house."
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "That'll have to wait for the notice, too. Fourth. Belongings."
+        },
+        {
+          "b": "cue",
+          "text": "(Paper turning. Chairs being pulled.)"
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "That's it for today. In the minutes I'll put that we don't know, for all four of them. When a notice goes up, we meet again."
+        },
+        {
+          "b": "speech",
+          "who": "Commuter",
+          "text": "I'm on the early shift tomorrow, so I'm going to get going."
+        },
+        {
+          "b": "cue",
+          "text": "(Door opening and closing. Recording continues. Small talk.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0190",
+      "type": "AN",
+      "source": "Advance notice of relocation · posted copy",
+      "time": "Day 86 09:00",
+      "provenance": "Collected Day 86 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Advance Notice of Relocation\n\nAdvance notice is given of relocation in connection with the reorganization of the corridor.\n\n1. Areas and dates will be announced at a later time.\n2. Limit on belongings carried: 40 kg per person.\n3. Handling of belongings over the limit will be included in the notice for each area.\n4. School transfer procedures for school-age children will be included in the notice for each area."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0191",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 87",
+      "provenance": "Collected Day 87 · C-2",
+      "attribution": {
+        "subject": "Resident of area scheduled for relocation",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: residential relocation",
+        "testimonyTime": "Day 87 15:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to start with how long you've lived in this neighborhood."
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "Since I was born, straight through. I lived in town for six years in the middle there. For the school kitchen job. Take that out and it's straight through."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Where was the kitchen?"
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "The elementary school here. Twenty-two years I did that. The kids' lunches. I only quit because there got to be fewer kids. It's not that I wanted to quit."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Have you seen the advance notice?"
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "I saw it. Forty kilos. A sack of rice is twenty. So, two sacks. One person comes to two sacks."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask about the factory next door."
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "People from our neighborhood always walked to work there. We used to send lunch over from our kitchen, too. Three hundred servings. Three big pots."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What happens to the factory?"
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "It stays, they say. The workers are going to come by bus, from over on the corridor side."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Did you hear who decided on the relocation?"
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "Nobody told us. I asked the township office and they don't know either. It's just how the sums came out."
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "There's eight thousand people in our neighborhood."
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "There's three hundred working at the factory next door."
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "And we're the ones leaving."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "Meals for eight thousand, and whatever it is the three hundred make. Where they measure the one against the other, and how, I couldn't tell you. I'm somebody who measured by the pot."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Are you getting ready?"
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "I bought a scale. It turned out there wasn't one in the house. We had a big scale at the kitchen, but at home, no. In my whole life I never had any reason to weigh anything at home."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What did you weigh first?"
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "The albums. Four photo albums, six and a half kilos. A blanket, four kilos. The rice cooker, five kilos. There'll be a rice cooker where we're going, I expect. I have to say there will, or I can't put the albums in."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "I didn't weigh the soy sauce crocks. I know those can't go."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Is there anything you'd like to say in closing?"
+        },
+        {
+          "b": "silence",
+          "sec": 7
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "The three big pots are still over at the school, just as they were. Who's going to weigh those?"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0192",
+      "type": "LG",
+      "source": "Corridor inclusion confirmation ledger · excerpt",
+      "time": "Day 88 18:00",
+      "provenance": "Collected Day 88 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Corridor inclusion confirmation ledger",
+          "rows": "East, Region 1             Confirmed\nEast, Region 2             Confirmed\nCentral, Region 1          Confirmed\nCentral, Region 2          Confirmed\nSouthwest, Region 1        Confirmed\nSouthwest, Region 2        (blank)\nNorth, Region 1            (blank)\nNorth, Region 2            (blank)\nIslands Region             (blank)",
+          "note": "Confirmation stamps, 5. Blank, 4.\nNo instructions for handling blanks."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0193",
+      "type": "DX",
+      "source": "Local radio relay recording · transferred from township broadcast room",
+      "time": "Recorded Day 55 (est.)",
+      "provenance": "Collected Day 89 · C-2",
+      "preservation": "partial",
+      "damage": {
+        "duration": "00:19:05",
+        "recovered": "00:00–03:30"
+      },
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Theme music. Fades.)"
+        },
+        {
+          "b": "speech",
+          "who": "Host",
+          "text": "Well, it's two o'clock. You're all sitting down again today, aren't you? So am I."
+        },
+        {
+          "b": "speech",
+          "who": "Host",
+          "text": "Household notes first. Thursday's rations are out in front of the village hall, and the water truck comes Friday morning. Do wash your water cans before you put them out. Last week they wouldn't take the ones that hadn't been washed, I'm told."
+        },
+        {
+          "b": "speech",
+          "who": "Host",
+          "text": "And the owner of the mill says laundry dries best if you hang it in the afternoon. For what it's worth."
+        },
+        {
+          "b": "speech",
+          "who": "Host",
+          "text": "Oh, and those batteries I mentioned last time. Some have come in at the township office, I hear. The little ones. Take your ID along, and it's up to four per household. The big ones, not yet."
+        },
+        {
+          "b": "speech",
+          "who": "Host",
+          "text": "I have one letter today. It's from Lee ○○, at the township office. Let me read it to you. The post office has closed and there's no way to mail a letter, so this is to say hello by radio instead. To my older boy and my younger boy, Mother is doing fine, don't worry, and be sure you eat. There. I've passed it on. I hope you heard it, wherever you are."
+        },
+        {
+          "b": "speech",
+          "who": "Host",
+          "text": "And I have a request. Kim ○○, out in front of the rice mill, asked for this song with a daughter in mind. I'm fond of this one myself. Let's meet again next week, same time. I'll say goodbye while you listen."
+        },
+        {
+          "b": "cue",
+          "text": "(Opening of the music. Recovered segment ends.)"
+        },
+        {
+          "b": "cut"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0194",
+      "type": "AN",
+      "source": "Adjustment of mail service areas · public notice, posted copy",
+      "time": "Day 89 14:00",
+      "provenance": "Collected Day 89 14:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Adjustment of Mail Service Areas\n\nFrom this week, the mail service areas are as follows.\n\nAreas served: East 1·2, Central 1·2, Southwest 1 (19 areas in a total of 5 regions)\n\n1. Mail for areas not on the list is not accepted.\n2. Mail already accepted will be held and handled under separate instructions.\n3. Within the areas served, mail will be delivered 2 times a week."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0195",
+      "type": "BR",
+      "source": "Unified channel · scheduled announcement",
+      "time": "Day 90 12:00",
+      "provenance": "Collected Day 90 12:05 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Hourly announcement tone.)"
+        },
+        {
+          "b": "speech",
+          "who": "Announcer",
+          "text": "This is the twelve o'clock announcement. Operating regions have been reorganized around the corridor."
+        },
+        {
+          "b": "speech",
+          "who": "Announcer",
+          "text": "Residents within the corridor may continue to use ration, medical and administrative services as before."
+        },
+        {
+          "b": "speech",
+          "who": "Announcer",
+          "text": "The corridor map can be seen on the notice board at your community service center."
+        },
+        {
+          "b": "speech",
+          "who": "Announcer",
+          "text": "Inquiries concerning areas outside the corridor are taken at the relocation information desk. The desk is open weekday mornings."
+        },
+        {
+          "b": "speech",
+          "who": "Announcer",
+          "text": "That is the end of the announcements. The next announcement is at one o'clock."
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "rooftop_cat",
+        "B": "in_the_gap",
+        "C": "username_pending"
+      },
+      "kind": "record",
+      "id": "0196",
+      "type": "WA",
+      "source": "Community information board · saved copy",
+      "time": "Day 90 22:00",
+      "provenance": "Collected Day 91 07:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "22:00",
+          "who": "A",
+          "text": "Is anyone able to get into the North community board? It hasn't opened for me since yesterday. My cousin is up there, so I look in every day"
+        },
+        {
+          "b": "post",
+          "ts": "22:04",
+          "who": "B",
+          "text": "It won't open for me either. At first I thought it was my phone, so I turned it off and on again",
+          "reply": true
+        },
+        {
+          "b": "post",
+          "ts": "22:13",
+          "who": "C",
+          "text": "Same here. It isn't even an error page. It just keeps spinning. If it were server maintenance there'd have been an announcement first, but this time there isn't one"
+        },
+        {
+          "b": "post",
+          "ts": "22:33",
+          "who": "A",
+          "text": "The North came off the mail service list yesterday, too. I know the mail is the mail and the board is the board, so it probably has nothing to do with it. It's just that it's both in the same week"
+        },
+        {
+          "b": "post",
+          "ts": "22:47",
+          "who": "C",
+          "text": "The Islands board hasn't opened for me since last month either, so I deleted the bookmark. It was only taking up space"
+        },
+        {
+          "b": "post",
+          "ts": "22:55",
+          "who": "B",
+          "text": "Please don't delete it. It could open again, couldn't it? If you clear away its spot, then even if it opens again we won't know",
+          "re": "C"
+        },
+        {
+          "b": "post",
+          "ts": "23:04",
+          "who": "C",
+          "text": "I've put it back",
+          "re": "B"
+        },
+        {
+          "b": "post",
+          "ts": "23:11",
+          "who": "A",
+          "text": "I'll try again tomorrow and post if it opens. I tried calling my cousin as well, but it just rings. Must be busy"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0197",
+      "type": "AN",
+      "source": "Corridor travel · notice, posted copy",
+      "time": "Day 91 09:00",
+      "provenance": "Collected Day 91 09:30 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0197.jpg",
+          "alt": "A corridor map posted on the notice board of a community service center. Because of reflections on the glass and soft focus, the boundary lines and place names cannot be read.",
+          "caption": "Notice board, community service center · the day the travel notice was posted"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Corridor Travel\n\nMovement within the corridor is not restricted.\n\n1. Identification and proof of residence will be presented when crossing the corridor boundary.\n2. For vehicles, the registration will be presented as well.\n3. Clearance to cross will follow instructions on site."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0198",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 91 23:30",
+      "provenance": "Collected Day 91 23:30 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Indoors. Cardboard box being dragged.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) Day 91. Sorting."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Boxes for transfer to the archive, nine. A list for each box. What doesn't go on a list goes in an envelope. Number tickets, three. Reception slips, four. Business card, one."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Text message, one. Three sentences. Arrived. Got equipment. Ate. Answered in two. Started working out the time difference and stopped. If it's night there too, good enough."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Was putting six notebooks in a box and opened the first. The handwriting on page one is bigger than it is now. Wasn't thinking about running out of paper then."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Collected and transferred, 141. Photos, 326. Recordings, fifty-nine. On the sixth notebook."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What came in within four days at the start now takes dozens of days. Mail today, two pieces. One postmarked two months ago."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Writing down the postmark dates. Not doing the math."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Copy of a diary turned up in a transfer box today. Two months old. Register it tomorrow, then to the archive."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Counting in months from tomorrow. Days don't fit anymore."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0199",
+      "type": "DX",
+      "source": "Copy of a personal diary · box of transferred documents",
+      "time": "Recorded Day 61 (est.)",
+      "provenance": "Collected Day 92 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Copy of diary (excerpt)",
+          "rows": "Day 53  Put the peppers out to dry. Patrol car went by. First in a while.\nDay 54  The Kims' grandkid from out back came by. Gave a hundred head of garlic.\nDay 55  Tin roof loud. Listened to the two o'clock show on the radio.\nDay 56  Water truck came. Got four cans. Washed the cans and put them out.\nDay 57  No water truck. Got two cans off the house out back.\nDay 58  Flour ration. Senior center closed.\nDay 59  Power came on in the evening. Radio works.\nDay 60  Post office says this is the last. Mailed two letters.\nDay 61  Nothing out of the ordinary today."
+        }
+      ]
+    }
+  ]
+}

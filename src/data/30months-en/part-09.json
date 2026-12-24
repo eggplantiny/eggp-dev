@@ -1,0 +1,940 @@
+{
+  "schemaVersion": 1,
+  "part": 9,
+  "book": "I",
+  "period": "Day 40 - Day 58",
+  "range": {
+    "from": "0145",
+    "to": "0162"
+  },
+  "items": [
+    {
+      "kind": "record",
+      "id": "0145",
+      "type": "AN",
+      "source": "Directive to prepare for special elections · copy of official letter",
+      "time": "Day 40 10:00",
+      "provenance": "Collected Day 40 10:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Directive to Prepare for Special Elections\n\nElection officers in each city and county will carry out the following.\n\n1. Prepare a status table, on the attached form, of districts whose elected members are deceased, and report it every 3 days.\n2. Draw up a draft schedule for special elections. The schedule will be sent in once the status table is final.\n3. At the same time, survey the availability of polling and counting stations and the number of poll workers secured.\n\nAttached: Status table form, 1 copy (1 page)."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0146",
+      "type": "LG",
+      "source": "Special election status table · 1st report",
+      "time": "Day 41 18:00",
+      "provenance": "Collected Day 41 18:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Special election status table (1st)",
+          "rows": "Special elections required      11\nCity council                     8\nCounty council                   3",
+          "note": "Breakdown by district attached, 1 page.\nScheduled date column: to be filled in once the schedule is drawn up.\nRemarks: 2 presumed late notifications. Contacting families.\nList of available poll workers in preparation. 3 have replied."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0147",
+      "type": "LG",
+      "source": "Special election status table · 2nd report",
+      "time": "Day 44 18:00",
+      "provenance": "Collected Day 44 18:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Special election status table (2nd)",
+          "rows": "Special elections required      13\nCity council                     9\nCounty council                   4",
+          "note": "Change from last report +2. The 2 late notifications are confirmed and included.\nBreakdown by district attached, 2 pages. (Exceeds 1 page allowed by form.)\nScheduled date column: entry on hold. Awaiting instructions to draw up schedule.\nPoll workers who have replied, cumulative, 5."
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "need_a_half_day_off",
+        "B": "lemon_drop",
+        "C": "mackerel88",
+        "D": "asdf"
+      },
+      "kind": "record",
+      "id": "0148",
+      "type": "WA",
+      "source": "Community information board · saved copy",
+      "time": "Day 45 22:00",
+      "provenance": "Collected Day 46 07:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "22:00",
+          "who": "A",
+          "text": "Last week there was an obituary for the city council member from our neighborhood. What happens to the seat? This was someone who answered when you sent in a complaint"
+        },
+        {
+          "b": "post",
+          "ts": "22:04",
+          "who": "B",
+          "text": "I suppose they'll hold a special election. That's how it normally works. I called the office and all they'll say is that they're preparing",
+          "reply": true
+        },
+        {
+          "b": "post",
+          "ts": "22:11",
+          "who": "C",
+          "text": "The district next to ours is vacant too. That's three seats that I know of. I started counting them and then I stopped"
+        },
+        {
+          "b": "post",
+          "ts": "22:19",
+          "who": "D",
+          "text": "I counted too. I got as far as four. I may have counted the same person twice",
+          "re": "C"
+        },
+        {
+          "b": "post",
+          "ts": "22:27",
+          "who": "B",
+          "text": "If they're going to follow procedure, I'd think the first thing they need to tell us is how many seats they're filling at once"
+        },
+        {
+          "b": "post",
+          "ts": "22:36",
+          "who": "A",
+          "text": "My mother used to follow the campaign truck around at election time. When she heard, she spent the whole day just looking through the photo album",
+          "re": "B"
+        },
+        {
+          "b": "post",
+          "ts": "22:44",
+          "who": "D",
+          "text": "While there's no council member, who takes the complaints from that district? I mean right now"
+        },
+        {
+          "b": "post",
+          "ts": "22:50",
+          "who": "B",
+          "text": "The complaints desk at city hall, I suppose. Where they send them after that, I don't know either",
+          "re": "D"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0149",
+      "type": "AN",
+      "source": "Internal official letter · copy",
+      "time": "Day 46 14:00",
+      "provenance": "Collected Day 46 14:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Directive to Place Special Election Schedule on Hold\n\n1. Drawing up of the special election schedule is placed on hold.\n2. Reason for hold: (                    )\n3. Status reports will continue at the existing interval.\n4. The survey of available poll workers is discontinued.\n\nEnd."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0150",
+      "type": "LG",
+      "source": "Work memo · back of scrap paper",
+      "time": "Day 47 20:30",
+      "provenance": "Collected Day 47 20:30 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0150.jpg",
+          "alt": "Pencil arithmetic on the back of a sheet of scrap paper. Several lines of figures, two underlinings. The figures at the bottom are smeared by the heel of a hand and half unreadable.",
+          "caption": "Election office · Day 47"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Memo on scrap paper",
+          "rows": "City council, full membership     24\nMen                               21\nWomen                              3\nObituaries to date                14  (table 13 + today 1)\nAble to attend now                10\n\nCounting full membership as 24, need 13 to open. Can't be met from day 33 on.\nNot counting vacancies, membership 10, need 6 to open. Works.",
+          "note": "Find the rule on which way to count. Council rules, Article ?\nCounted again. Same.\nCounted again. Same."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0151",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Month 22",
+      "provenance": "Collected Month 22 · C-4",
+      "attribution": {
+        "subject": "City/county election officer",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: administrative operations",
+        "testimonyTime": "Day 48 09:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to start from when you received the directive to prepare for special elections."
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "The form came. The form for the status table. One page. Special elections are a normal thing, so I didn't think much of it. We do one or two a year."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "When did you begin to think something of it?"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "The second week. When the attached sheet went from one page to two. That form was made so everything would fit on one."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And when you were told to put the schedule on hold?"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "I kept reporting. Every three days. Reports where only the number changes."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Did you get replies to your reports?"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "The first two times, we got a reply saying it had been received. After that, no. I sent them anyway. Nobody told me to stop, either."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I understand you did a calculation around that time."
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "I wouldn't call it a calculation. You make up a status table, you end up counting the people who've passed away. So I was counting, and then one day I noticed I was counting the ones who were left. Nobody had asked for that."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "May I ask what the result was?"
+        },
+        {
+          "b": "silence",
+          "sec": 8
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "I'm going to keep that to myself. I still don't know if I did it right."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Was it a difficult calculation?"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "No. How many members, how many's a majority. It's grade-school arithmetic."
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "There must have been a few hundred people like me around the country. All of them with their own calculators."
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "That's the part that scares me most. That it wasn't a difficult calculation."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And after you'd done the calculation?"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "I put it in a drawer. And kept on reporting, every three days."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Did you ever show that memo to anyone?"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "No. It wasn't anything I'd been told to do. Who would I have shown it to?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And when the notice of postponement came?"
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "I opened the drawer once. Then I closed it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What was the office like that day?"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "Same as ever. Notice comes in, stamp it received, update the status table. All I did was move the list of poll workers to a different drawer. Five people. They'd written back to us, and I never got in touch with them about it. What would I have said?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Where is the memo now?"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "Still there, as it was. I go to throw it away and it feels like an official document. It isn't even one."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Did you go on sending the status table after that?"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "I don't think I should get into that here. Just that nobody ever sent instructions to stop."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "If you could go back to that time, what would you do differently?"
+        },
+        {
+          "b": "silence",
+          "sec": 9
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "There's nothing I'd do differently. I did everything by the form. From inside the form, there was no way to know. On the back of some scrap paper, maybe."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0152",
+      "type": "AN",
+      "source": "Notice of postponement of special elections",
+      "time": "Day 50 09:00",
+      "provenance": "Collected Day 50 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Notice of Indefinite Postponement of Special Elections\n\nSpecial elections now in preparation are postponed indefinitely.\n\n1. Reason: Conditions of election staffing and voting management.\n2. Resumption: To be announced separately.\n3. Status reports will be maintained at the existing interval.\n4. Draft schedules already drawn up will not be sent in."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0153",
+      "type": "BR",
+      "source": "Unified channel · scheduled announcement",
+      "time": "Day 50 12:00",
+      "provenance": "Collected Day 50 12:05 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Hourly announcement tone)"
+        },
+        {
+          "b": "speech",
+          "who": "Announcer",
+          "text": "This is the twelve o'clock announcement. Special elections have been postponed indefinitely. The reason is conditions of election staffing and voting management. Resumption will be announced separately."
+        },
+        {
+          "b": "speech",
+          "who": "Announcer",
+          "text": "Next announcement. This week's ration schedule is the same as before."
+        },
+        {
+          "b": "speech",
+          "who": "Announcer",
+          "text": "Next announcement. The way private asset registrations are processed is due to change. For details, please check the public notice to follow."
+        },
+        {
+          "b": "speech",
+          "who": "Announcer",
+          "text": "Next announcement. For inquiries about a public notice, please use the information line printed on that notice. Inquiries in person are not accepted."
+        },
+        {
+          "b": "speech",
+          "who": "Announcer",
+          "text": "That is the end of the announcements. The next announcement is at one o'clock."
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "cup_of_warm_water",
+        "B": "flippers",
+        "C": "corner_store",
+        "D": "roro5"
+      },
+      "kind": "record",
+      "id": "0154",
+      "type": "WA",
+      "source": "Community information board · saved copy",
+      "time": "Day 50 22:30",
+      "provenance": "Collected Day 51 07:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "22:30",
+          "who": "A",
+          "text": "What does postponed indefinitely mean? Does it mean they won't, or that they can't?"
+        },
+        {
+          "b": "post",
+          "ts": "22:34",
+          "who": "B",
+          "text": "I suppose it means they will when conditions allow. The dictionary says it's putting something off without setting a date",
+          "reply": true
+        },
+        {
+          "b": "post",
+          "ts": "22:41",
+          "who": "C",
+          "text": "I was curious, so I tried counting. Our city council is twenty-four. If you take away the ones there have been obituaries for, how many are left now?"
+        },
+        {
+          "b": "post",
+          "ts": "22:47",
+          "who": "D",
+          "text": "I counted yesterday too. It came to around ten. I may have missed someone",
+          "re": "C"
+        },
+        {
+          "b": "post",
+          "ts": "22:53",
+          "who": "A",
+          "text": "How many does it take for a meeting to open? I believe it has to be more than half"
+        },
+        {
+          "b": "post",
+          "ts": "22:59",
+          "who": "C",
+          "text": "Half of twenty-four is twelve, so it would be from thirteen up, wouldn't it?",
+          "re": "A"
+        },
+        {
+          "b": "post",
+          "ts": "23:06",
+          "who": "D",
+          "text": "But I'm not sure whether that twenty-four still counts as twenty-four. If you leave them out, half is a different number, isn't it?",
+          "re": "C"
+        },
+        {
+          "b": "post",
+          "ts": "23:14",
+          "who": "A",
+          "text": "That's true. Which way do they count it…"
+        },
+        {
+          "b": "post",
+          "ts": "23:31",
+          "who": "B",
+          "text": "My father has never missed a vote in his life. He read the notice today and didn't say a word"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0155",
+      "type": "AN",
+      "source": "Public notice of scope and duration of emergency powers",
+      "time": "Day 52 09:00",
+      "provenance": "Collected Day 52 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Public Notice of Scope and Duration of Emergency Powers\n\nFor purposes of disaster response, the following affairs will be conducted under emergency powers.\n\n1. Rations and supplies: Establishment and revision of ration standards.\n2. Registration and assets: Operation of private asset registration and adjustment of the use of registered assets.\n3. Movement and passage: Approval and restriction of movement between regions.\n4. Qualification and placement: Verification of qualifications and placement of industrial personnel.\n\nDuration: Until further notice."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0156",
+      "type": "AN",
+      "source": "Notice on private asset registration",
+      "time": "Day 53 09:00",
+      "provenance": "Collected Day 53 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Private Asset Registration\n\nRegistration is processed online.\n\n1. Please use the online counter to register, make changes or check status.\n2. The walk-in counter accepts objections only.\n3. Registrations already received are being processed in order. Results will be sent by text message."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0157",
+      "type": "FR",
+      "source": "Behind the registration counter · continuous recording",
+      "time": "Day 54 11:40",
+      "provenance": "Collected Month 21 · C-3",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Behind the counter. A keyboard, off and on. No sound of paper.)"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk 2",
+          "text": "How many came in today?"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk 1",
+          "text": "They don't come."
+        },
+        {
+          "b": "speech",
+          "who": "Clerk 2",
+          "text": "…At all?"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk 1",
+          "text": "Not to us. Just the objections."
+        },
+        {
+          "b": "silence",
+          "sec": 9,
+          "note": "keyboard"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk 2",
+          "text": "Should I turn off the number ticket machine?"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk 1",
+          "text": "Leave it. It looks better on."
+        },
+        {
+          "b": "silence",
+          "sec": 14,
+          "note": "keyboard"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk 2",
+          "text": "Those two objections from yesterday, where do I send them?"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk 1",
+          "text": "Up."
+        },
+        {
+          "b": "speech",
+          "who": "Clerk 2",
+          "text": "Up where?"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk 1",
+          "text": "It's on the screen. Hit send and it goes."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Clerk 2",
+          "text": "What would you like for lunch?"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk 1",
+          "text": "Anything's fine."
+        },
+        {
+          "b": "cue",
+          "text": "(A chair. The keyboard continues.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0158",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Month 21",
+      "provenance": "Collected Month 21 · C-4",
+      "attribution": {
+        "subject": "Registration counter clerk",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: administrative operations",
+        "testimonyTime": "Day 56 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How many years did you work at the counter?"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "Fourteen, in that same seat. If you count from when it was made a temporary counter, not very long."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to start with the days when registrations were entered by hand."
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "We typed them in. One line for each name. Three names, three lines. The senior clerk next to me said, \"Then type it three times.\" I wonder why I still remember that."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I understand the counter was busy in those days."
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "We gave out hundreds of number tickets a day. The first job in the morning was putting new paper in the machine. Later on that machine was quiet all day. It was on. Right to the end, it was on."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask about the work after it went online."
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "Taking in objections, and checking the lists that came down. That was all there was."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What were the objections about?"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "My car's on the list and I never registered it. Or the opposite, I registered it and it's not on the list. It's one or the other. We take it in and send it on. The answer goes out by text. It doesn't come to us."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What were these lists that came down?"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "Allocation lists for registered assets. Which vehicle goes where. That came down already decided. We printed it and put it up."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Was there anything different from the lists you used to make?"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "The format's nearly the same. Anybody could see it was learned straight from our forms. The way the columns are divided, the way things are abbreviated."
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "There's one difference. When we made them, there was a reason for every box. If you asked why this car was going there, I could tell you."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And the lists that came down?"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "There's nowhere to ask. The answers are all filled in. It's only the reason column that isn't there."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Before that, who made those lists?"
+        },
+        {
+          "b": "silence",
+          "sec": 7
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "It's not that my job went away."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What was it, then?"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "The list I used to make, now I was the one receiving it."
+        },
+        {
+          "b": "silence",
+          "sec": 11
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "From then on, if you ask me why it came out the way it did, I can't tell you."
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "I'd only received it, too."
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "three_laps",
+        "B": "still_waiting",
+        "C": "eraser",
+        "D": "round_persimmon"
+      },
+      "kind": "record",
+      "id": "0159",
+      "type": "WA",
+      "source": "Community information board · saved copy",
+      "time": "Day 56 22:00",
+      "provenance": "Collected Day 57 07:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "22:00",
+          "who": "A",
+          "text": "Doesn't it seem like there are a lot more public notices lately? There's no room on the notice board. I think two or three new ones go up every day"
+        },
+        {
+          "b": "post",
+          "ts": "22:07",
+          "who": "B",
+          "text": "These days, though, the notices all come from one and the same abbreviation. It used to be the name of a ministry, written out in full",
+          "reply": true
+        },
+        {
+          "b": "post",
+          "ts": "22:14",
+          "who": "C",
+          "text": "I noticed that too. The name of the person in charge at the bottom is gone. There's only a phone number for inquiries",
+          "re": "B"
+        },
+        {
+          "b": "post",
+          "ts": "22:20",
+          "who": "A",
+          "text": "Does anyone answer if you call it?"
+        },
+        {
+          "b": "post",
+          "ts": "22:25",
+          "who": "C",
+          "text": "You get a recording. It reads the notice out to you as is",
+          "re": "A"
+        },
+        {
+          "b": "post",
+          "ts": "22:33",
+          "who": "D",
+          "text": "Does anyone know what the abbreviation stands for? I've searched and nothing comes up"
+        },
+        {
+          "b": "post",
+          "ts": "22:39",
+          "who": "B",
+          "text": "I couldn't find it either. Everyone just leaves it at that",
+          "re": "D"
+        },
+        {
+          "b": "post",
+          "ts": "22:51",
+          "who": "D",
+          "text": "I was curious how old the notice underneath all the others was, so I lifted them up to look. It wasn't old. They're all recent"
+        },
+        {
+          "b": "post",
+          "ts": "23:02",
+          "who": "A",
+          "text": "So it isn't that they take the old ones down because there's no room. There just aren't any old ones",
+          "re": "D"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0160",
+      "type": "LG",
+      "source": "Special election status table · 3rd report",
+      "time": "Day 57 18:00",
+      "provenance": "Collected Day 57 18:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Special election status table (3rd)",
+          "rows": "Special elections required      16\nCity council                    11\nCounty council                   5",
+          "note": "Change from last report +3.\nBreakdown by district attached, 2 pages.\nScheduled date column: all blank. Form unchanged.\nNo instruction to change reporting interval. Reporting continues.\nReplies acknowledging receipt: none."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0161",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 57 23:00",
+      "provenance": "Collected Day 57 23:00 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0161.jpg",
+          "alt": "A public notice board at night. Sheets of paper posted one over another, thumbtacks caught in the flash, folded corners. The writing cannot be read.",
+          "caption": "Notice board outside the community service center · Day 57"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Outdoors. Cars in the distance.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) Notice board. Eleven p.m."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Nine notices on top. Counting the ones with only a corner showing, over twenty. Lost count, so taking a photo."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Reading the date on the corner at the very bottom. Fifteen days ago. Fifteen days' worth, one over another, makes it this thick."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Six of the nine are from the same abbreviation. Not one of the nine has a signatory's name on it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The number for inquiries under the abbreviation is the same on all nine. Tried that number during the day."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Short of thumbtacks, it seems. The top two are sharing tacks with other notices."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The latch on the glass door of the board has been torn off. Not old damage. The box for the person in charge is blank."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The postponement of the special elections is in the third layer. Two sheets have gone up over it."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0162",
+      "type": "AN",
+      "source": "Public notice of implementation",
+      "time": "Day 58 09:00",
+      "provenance": "Collected Day 58 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Public Notice of Partial Change to Ration Standards\n\nEffective this week, ration standards are changed as set out on the attached sheet.\n\n1. Changes: See attached sheet.\n2. Effective date: Today.\n3. Inquiries: Information line.\n\nThis public notice has not been put to a resolution of the National Assembly.\nMost public notices from this point on will be issued by the same procedure, under the provisions on emergency powers."
+        }
+      ]
+    }
+  ]
+}

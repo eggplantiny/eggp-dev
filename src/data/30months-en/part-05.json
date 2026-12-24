@@ -1,0 +1,749 @@
+{
+  "schemaVersion": 1,
+  "part": 5,
+  "book": "I",
+  "period": "Day 18 - Day 32",
+  "range": {
+    "from": "0073",
+    "to": "0090"
+  },
+  "items": [
+    {
+      "kind": "record",
+      "id": "0073",
+      "type": "AN",
+      "source": "Worksite transition notice · posted copy",
+      "time": "Day 18 09:00",
+      "provenance": "Collected Day 18 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Notice of Transition at Nonessential Worksites\n\nThe following standards take effect as of today.\n\n1. Worksites in the industries listed in Annex 1 will cease on-site work and transition to work from home.\n2. The transition will take effect within 3 days of the date of this notice.\n3. Whether a worksite is essential will be determined by individual notice from the responsible agency.\n4. This is a temporary measure. The date it will be lifted will be announced separately.\n\nAnnex 1: Omitted (27 industries in the posted version)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0074",
+      "type": "AN",
+      "source": "Request for work handover materials · copy of official letter",
+      "time": "Day 19 10:00",
+      "provenance": "Collected Day 19 10:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Request for Work Handover Materials\n\nEach department at transition worksites will submit the following within 3 days.\n\n1. List of accounts and access rights for each job (name the person in charge)\n2. List of documents for work in progress, and where they are kept\n3. Client contacts and status of contracts\n4. Where electronic files are stored and how to access them\n5. Anything else that only the person in charge knows (no set form)\n\nMaterials will be submitted to the handover clerk at each worksite. The handover clerk will confirm the handover."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0075",
+      "type": "FR",
+      "source": "Office at a transition worksite · field recording",
+      "time": "Day 20 18:10",
+      "provenance": "Collected Day 20 21:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(An office. A printer warming up. Over it, tape being pulled off boxes.)"
+        },
+        {
+          "b": "speech",
+          "who": "Office manager",
+          "text": "Only laptops with the company sticker go in this box. Chargers, too."
+        },
+        {
+          "b": "speech",
+          "who": "Sales",
+          "text": "What about monitors?"
+        },
+        {
+          "b": "speech",
+          "who": "Office manager",
+          "text": "They're not on the list. Just leave them."
+        },
+        {
+          "b": "speech",
+          "who": "Sales",
+          "text": "If we leave them, who takes them?"
+        },
+        {
+          "b": "speech",
+          "who": "Office manager",
+          "text": "I don't know. That one sheet of paper is all I got, too."
+        },
+        {
+          "b": "silence",
+          "sec": 3,
+          "note": "packing tape"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified",
+          "text": "Excuse me, is this work from home, or wait at home?"
+        },
+        {
+          "b": "speech",
+          "who": "Office manager",
+          "text": "The notice says work from home."
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified",
+          "text": "Work from home on what? All our clients have closed."
+        },
+        {
+          "b": "speech",
+          "who": "Office manager",
+          "text": "I'm not the one to ask about that. Oh, you can take your plants. They're not on the list."
+        },
+        {
+          "b": "cue",
+          "text": "(From the hallway, a plant stand on casters rolling across tile.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What list is that?"
+        },
+        {
+          "b": "speech",
+          "who": "Office manager",
+          "text": "The return list. Laptop, entry pass, company card. It's three lines."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And besides the three lines?"
+        },
+        {
+          "b": "speech",
+          "who": "Office manager",
+          "text": "Nothing. That's what I'm telling you, I don't know what I'm supposed to do about the monitors either."
+        },
+        {
+          "b": "cue",
+          "text": "(The elevator arrives. A plant gets caught in the doorway. Someone laughs.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0076",
+      "type": "FR",
+      "source": "Work handover interview, recording · original attached to handover ledger",
+      "time": "Day 21 16:10",
+      "provenance": "Collected Day 22 18:00 · C-3",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(A meeting room. Traffic noise from the street outside. A recorder being set down on the table.)"
+        },
+        {
+          "b": "speech",
+          "who": "Handover clerk",
+          "text": "We're recording. Handing over, Choi Min-kyu, Logistics. I'll just go down the items. Accounts."
+        },
+        {
+          "b": "speech",
+          "who": "Choi Min-kyu",
+          "text": "Four. Two ordering sites, one for looking up carriers, one for tax invoices. The passwords are in the next column."
+        },
+        {
+          "b": "speech",
+          "who": "Handover clerk",
+          "text": "Documents."
+        },
+        {
+          "b": "speech",
+          "who": "Choi Min-kyu",
+          "text": "I wrote down where the shared folder is. The folder has my name on it. I didn't change it."
+        },
+        {
+          "b": "speech",
+          "who": "Handover clerk",
+          "text": "Clients."
+        },
+        {
+          "b": "speech",
+          "who": "Choi Min-kyu",
+          "text": "Eleven. Phone numbers and who to ask for. Three of them stopped picking up last week."
+        },
+        {
+          "b": "speech",
+          "who": "Handover clerk",
+          "text": "Just put that down as is. Anything else."
+        },
+        {
+          "b": "speech",
+          "who": "Choi Min-kyu",
+          "text": "When you raise the warehouse shutter, you've got to lift the left side first. I put that in. And… that's it."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Handover clerk",
+          "text": "So a page and a half."
+        },
+        {
+          "b": "speech",
+          "who": "Choi Min-kyu",
+          "text": "A page and a half."
+        },
+        {
+          "b": "speech",
+          "who": "Handover clerk",
+          "text": "And it took you three days."
+        },
+        {
+          "b": "speech",
+          "who": "Choi Min-kyu",
+          "text": "The first day I didn't know what I was supposed to write, so that day was gone. Once I started writing it was half a day."
+        },
+        {
+          "b": "cue",
+          "text": "(A page is turned. A drawer opens.)"
+        },
+        {
+          "b": "speech",
+          "who": "Choi Min-kyu",
+          "text": "Where do I put this?"
+        },
+        {
+          "b": "speech",
+          "who": "Handover clerk",
+          "text": "What is it?"
+        },
+        {
+          "b": "speech",
+          "who": "Choi Min-kyu",
+          "text": "Business cards. A box of them. From clients. Twenty years' worth."
+        },
+        {
+          "b": "speech",
+          "who": "Handover clerk",
+          "text": "…You don't have to write that down."
+        },
+        {
+          "b": "speech",
+          "who": "Choi Min-kyu",
+          "text": "Okay."
+        },
+        {
+          "b": "cue",
+          "text": "(The lid goes back on a box. A moment later the recording cuts off.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0077",
+      "type": "LG",
+      "source": "Worksite, work handover ledger · one site",
+      "time": "Day 22 17:00",
+      "provenance": "Collected Day 22 18:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Work handover ledger",
+          "rows": "List of accounts     1 copy   Confirmed\nList of documents    1 copy   Confirmed\nClient contacts      1 copy   Confirmed (no answer 3)\nWarehouse keys       2        Received\nVehicle keys         3        Received\nServer access        1        Transferred\nOther matters        1 item   Accepted\nUnresolved matters   None",
+          "note": "Handover complete. Signed by person handing over. Signed by handover clerk.\nKeys kept in cabinet in handover clerk's office.\nAttached: handover interview recording, 1."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0078",
+      "type": "AN",
+      "source": "End of on-site work · posted copy",
+      "time": "Day 23 09:00",
+      "provenance": "Collected Day 23 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ End of On-Site Work\n\nStaff at worksites that have completed handover will no longer report to work after today.\n\n1. Return entry passes to the security office on the last day on site.\n2. Clear personal items from lockers and desks by the closing date.\n3. Items left behind will be stored together and handled according to separate notice.\n4. Individual notice regarding pay and settlement will be given at a later date."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0079",
+      "type": "BR",
+      "source": "Public broadcaster, evening news · community information",
+      "time": "Day 23 19:05",
+      "provenance": "Collected Day 23 19:10 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(News chime)"
+        },
+        {
+          "b": "speech",
+          "who": "Host",
+          "text": "Now for community information. As of today, staff at transition worksites no longer report to work."
+        },
+        {
+          "b": "speech",
+          "who": "Host",
+          "text": "Please return your entry pass to the security office on your last day, and wait for individual notice about pay and settlement."
+        },
+        {
+          "b": "speech",
+          "who": "Host",
+          "text": "Whether a worksite is essential is confirmed only by individual notice from the responsible agency. We here at the station have no authority to confirm it."
+        },
+        {
+          "b": "speech",
+          "who": "Host",
+          "text": "Next, traffic."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0080",
+      "type": "AN",
+      "source": "Laundry pickup and delivery service, closing notice · as sent to customers",
+      "time": "Day 24 10:00",
+      "provenance": "Collected Day 24 10:00 · C-1",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "Thank you for using our service.\n\nAs of today, the service has closed.\n\n- Laundry already picked up will be delivered in turn, and service will then end.\n- No pickup or delivery vehicles will run after today.\n- Laundry not delivered may be collected in person at the branch. Branch hours will be shortened.\n- For refunds and inquiries, please use the customer service board. Replies may be delayed.\n\nOur thanks to everyone who used our service."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0081",
+      "type": "AN",
+      "source": "Request for registration of worksite assets · copy of official letter",
+      "time": "Day 24 14:00",
+      "provenance": "Collected Day 24 14:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Request for Registration of Worksite Assets\n\nTransition worksites will register the following assets at the local registration counter.\n\n1. Warehouses and storage facilities (location, floor area, items now stored)\n2. Vehicles (registration number, type, load capacity)\n3. Servers and computer equipment (quantity, place of installation, whether running)\n\nRegistration will be completed within 7 days of receipt of this letter.\nThe registration counter is the temporary counter inside the local community service center."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0082",
+      "type": "AN",
+      "source": "Private vehicle registration program · posted copy",
+      "time": "Day 25 09:00",
+      "provenance": "Collected Day 25 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Private Vehicle Registration Program\n\nVoluntary registration of privately owned vehicles opens today.\n\nRegistered vehicles will be provided with the following.\n\n1. Fuel allocation (monthly)\n2. Maintenance support (at designated garages)\n3. Easier passage (when carrying the certificate)\n\nRegistration is voluntary and is accepted at the local registration counter.\nBring the vehicle's title and identification."
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "the_bus_home",
+        "B": "out_for_a_walk"
+      },
+      "kind": "record",
+      "id": "0083",
+      "type": "WA",
+      "source": "Community information board · saved copy",
+      "time": "Day 25 23:10",
+      "provenance": "Collected Day 26 07:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "23:10",
+          "who": "A",
+          "text": "I went to the registration counter today. Go in the morning. I took a ticket and it was three hours"
+        },
+        {
+          "b": "post",
+          "ts": "23:22",
+          "who": "B",
+          "text": "Does anyone know how much the monthly fuel allocation is? I'd like to find out before I go",
+          "reply": true
+        },
+        {
+          "b": "post",
+          "ts": "23:41",
+          "who": "A",
+          "text": "They don't know at the counter. Only that it starts next month. Also, the business closure report was one page, but the registration application was four. You're told to attach the report behind the application",
+          "re": "B"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0084",
+      "type": "FR",
+      "source": "Behind the registration counter · recording left running",
+      "time": "Day 26 11:20",
+      "provenance": "Collected Month 21 · C-3",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Behind the counter. Papers turning. The call chime sounds through the wall.)"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk (woman)",
+          "text": "When are we supposed to finish all this?"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk (man)",
+          "text": "No idea. They keep coming."
+        },
+        {
+          "b": "cue",
+          "text": "(A stamp, twice. A drawer opens and closes.)"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk (woman)",
+          "text": "Choi Dong-soo. This one has three vehicles, and they're all in different names."
+        },
+        {
+          "b": "speech",
+          "who": "Clerk (man)",
+          "text": "Then type it three times."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Clerk (woman)",
+          "text": "…We do this by hand?"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk (man)",
+          "text": "What else would we do it with?"
+        },
+        {
+          "b": "cue",
+          "text": "(Call button. A chair being dragged.)"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk (man)",
+          "text": "(toward the counter) Next, please. Papers over here."
+        },
+        {
+          "b": "silence",
+          "sec": 9,
+          "note": "paper; far off, a customer's voice, words unclear"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk (man)",
+          "text": "(toward the counter) We can take it today. The certificate comes later. Yes. Later."
+        },
+        {
+          "b": "speech",
+          "who": "Clerk (woman)",
+          "text": "What about lunch?"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk (man)",
+          "text": "In turns. Keep one open."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Clerk (woman)",
+          "text": "We're not done with yesterday's, and now there's more from today."
+        },
+        {
+          "b": "speech",
+          "who": "Clerk (man)",
+          "text": "I know."
+        },
+        {
+          "b": "cue",
+          "text": "(From here on, only the sound of paper.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0085",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 27 14:20",
+      "provenance": "Collected Day 27 14:20 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0085.jpg",
+          "alt": "A sheet of paper on a writing counter. A bunch of keys in the left hand, a ballpoint pen in the right. Beyond it, the backs of the heads of people filling the waiting area.",
+          "caption": "Waiting area, registration counter · Day 27"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Indoors. The call chime sounds far off.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) Registration counter. 14:20. Number 207."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Waiting chairs, twenty-four. All taken. More people standing than sitting."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Man in the front row. Work clothes. Filling out the form with his truck keys in his hand. Won't put the keys down, so the writing comes out crooked."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Application, four pages. Report, one page, at the very back. The next person over said that's how to attach it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Not reporting a closure. Filling out a registration."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The company goes away. The truck stays."
+        },
+        {
+          "b": "silence",
+          "sec": 5,
+          "note": "call chime"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "No notice on the wall. Just the number board. The numbers get changed by hand. 141."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0086",
+      "type": "AN",
+      "source": "Private vehicle registration certificate · copy forwarded by holder",
+      "time": "Day 28 11:00",
+      "provenance": "Collected Day 28 11:00 · C-1",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "Private Vehicle Registration Certificate\n\nRegistration no.: V-0491\nType: Truck (1 ton)\nUse: Not designated\nSupport: Fuel allocation · maintenance support · easier passage\nValid: Until further notice\n\nThis certificate will not be reissued. If lost, report to the local counter."
+        }
+      ]
+    },
+    {
+      "personas": {
+        "B": "getting_some_air",
+        "C": "hand_warmer"
+      },
+      "kind": "record",
+      "id": "0087",
+      "type": "WA",
+      "source": "Community information board · saved copy",
+      "time": "Day 28 21:00",
+      "provenance": "Collected Day 29 07:00 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0087.jpg",
+          "alt": "A laminated registration certificate held in a hand in a dark room. Light reflects off the middle, so the lettering looks wiped out.",
+          "caption": "Poster's home · Day 28"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "21:00",
+          "who": "B",
+          "text": "I got my certificate laminated. There were two other people at the stationery store getting theirs done too"
+        },
+        {
+          "b": "post",
+          "ts": "21:04",
+          "who": "C",
+          "text": "I'm going to keep mine in my wallet. I hear they ask to see it at checkpoints",
+          "reply": true
+        },
+        {
+          "b": "post",
+          "ts": "21:09",
+          "who": "B",
+          "text": "I went with the thick kind, and now you can't read the lettering under a light. If you tilt it you can see just the one line, about not being reissued",
+          "re": "C"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0088",
+      "type": "LG",
+      "source": "Registration counter · daily totals, received and processed",
+      "time": "Day 31 18:00",
+      "provenance": "Collected Day 32 09:40 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Registrations received and processed, daily totals",
+          "rows": "24th   Received 180   Processed 120   Remaining 60\n25th   Received 320   Processed 120   Remaining 260\n26th   Received 480   Processed 120   Remaining 620\n27th   Received 610   Processed 120   Remaining 1,110\n28th   Received 700   Processed 120   Remaining 1,690\n29th   Received 680   Processed 120   Remaining 2,250\n30th   Received 680   Processed 120   Remaining 2,810\n31st   Received 711   Processed 104   Remaining 3,417",
+          "note": "On the 31st, counter closed early at 16:00.\nRemainder carried over to next day. No change in method of checking."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0089",
+      "type": "AN",
+      "source": "Registration processing delays · posted copy",
+      "time": "Day 32 09:00",
+      "provenance": "Collected Day 32 09:40 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Private Asset Registration: Processing Delays\n\n3,400 registrations are currently pending.\n\nProcessing may take a considerable time."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0090",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 32 19:30",
+      "provenance": "Collected Day 32 19:30 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0090.jpg",
+          "alt": "An office with the lights off. Desks and chairs are still in place, and there are two calendars on the wall. In the middle of the floor, a square marked out in tape is empty, and cables with number tags run across it.",
+          "caption": "Office, transition worksite · Day 32"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Indoors. Footsteps, very loud.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) 19:30. Transition worksite. Third on the assignment list."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Picked up the original of the handover ledger. One recording attached. Cabinet locked, handover clerk not in."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Twelve desks. Twelve chairs. All of it as it was."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Two wall calendars. Turned to this month. It is still this month."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Nothing where the rack stood. Just a square of tape on the floor. The cables run across it. Number tags on the ends. One, two, three."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One cup on the farthest desk. Washed and set upside down."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One entry pass by the door. Photo side down."
+        },
+        {
+          "b": "silence",
+          "sec": 4,
+          "note": "footsteps"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Desks, as they were."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Only the servers are gone."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends)"
+        }
+      ]
+    }
+  ]
+}

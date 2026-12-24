@@ -45,5 +45,11 @@ After review, commit and push the public JSON, media, React reader, and route ch
 - `/30months/` — published-part index
 - `/30months/part/1/` through `/30months/part/30/`
 - `/30months/part/epilogue/`
+- `/en/fiction/` — English index
+- `/en/30months/part/1/` through `/en/30months/part/30/`, and `/en/30months/part/epilogue/`
 
 When no approved release has been imported, production exposes only the empty index. The development server supplies a clearly marked synthetic Part 1 fixture for visual and interaction testing; it is never emitted by a production build.
+
+## English edition
+
+The translation lives in `src/data/30months-en/`, one JSON file per part, in the same schema as the Korean release. It sits outside `public/30months/` because the importer replaces that directory. The build stops when a translated part no longer matches the records, block order, silences, post times, or media of the Korean part, so import a changed Korean part together with its translation.

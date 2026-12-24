@@ -69,3 +69,13 @@ export const partLabel = (part: ArchivePart) =>
   part === "epilogue" ? "EPILOGUE" : `PART ${part}`;
 
 export const partSlug = (part: ArchivePart) => String(part);
+
+export const partPath = (part: ArchivePart, lang: "ko" | "en" = "ko") =>
+  `${lang === "en" ? "/en" : ""}/30months/part/${partSlug(part)}/`;
+
+export const partAlternates = (part: ArchivePart) =>
+  (["ko", "en"] as const).map((lang) => ({
+    lang,
+    href: partPath(part, lang),
+    default: lang === "ko",
+  }));

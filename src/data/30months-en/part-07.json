@@ -1,0 +1,1198 @@
+{
+  "schemaVersion": 1,
+  "part": 7,
+  "book": "I",
+  "period": "Day 22 - Day 38",
+  "range": {
+    "from": "0109",
+    "to": "0126"
+  },
+  "items": [
+    {
+      "kind": "record",
+      "id": "0109",
+      "type": "AN",
+      "source": "Order on Records Collection from Skilled Industrial Workers · as posted",
+      "time": "Day 22 09:00",
+      "provenance": "Collected Day 22 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Order on Records Collection from Skilled Industrial Workers\n\nRecords collection from skilled industrial workers is in effect as of today.\n\n1. Subjects will be selected by the responsible agency and notified individually. The list of subjects will be kept by number.\n2. Collection will be by interview visit and audio recording. Copies of work documents, notebooks and photographs will be collected at the same time.\n3. Collected records will be transferred to the preservation archive.\n4. Interview dates may be adjusted according to the subject's work and state of health. A subject may refuse to be interviewed. In case of refusal, only the fact of refusal will be entered.\n\nThis order remains in effect until lifted."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0110",
+      "type": "AN",
+      "source": "Notice of collection assignment · recipient's copy",
+      "time": "Day 22 14:00",
+      "provenance": "Collected Day 22 14:00 · C-1",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "Notice of Collection Assignment\n\nTo: Reporting staff (cooperative assignment)\nAssigned: List numbers 41–52 (12 subjects)\nDeadline: 16 days from date of notice. Equipment to be returned on the morning of the final day.\nEquipment: Recorder, 1 set. To be picked up at the community service center, 2nd floor.\n\n1. Sessions are limited in principle to 1 per subject.\n2. The questions on the attached sheet will be used. Exchanges outside the questions are not restricted.\n3. Original recordings will be returned on the day of the session. Access after return will be decided by the receiving office.\n4. If a subject refuses, enter the refusal and proceed to the next number."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0111",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 22 21:40",
+      "provenance": "Collected Day 22 21:40 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0111.jpg",
+          "alt": "Issued equipment on a desk. A recorder, batteries, and a case with a number tag.",
+          "caption": "Record of equipment received · Day 22"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Indoors. Pages turning.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) Assignment notice. Twelve subjects. Sixteen days."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "No names on the list. Only numbers. 41 to 52."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Number 41. Steel. Number 42. Steel. Number 43. Chemicals. …Number 49. Port crane. …Number 52. Power generation."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One a day leaves four days over. One every two days comes up short."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Equipment. Recorder, one. Batteries, eight. Case. There's a number tag on the case. Not my name. The equipment number."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The questions came on an attached sheet. Not mine to write."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Different questions for every number on the list. Read number 41's ahead of time. These questions know what this person answered before. I don't know those answers."
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Number 41, first question. \"You have answered that you perform a procedure differently from the manual.\" Answered whom."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0112",
+      "type": "KR",
+      "source": "Hot rolling line, steel mill · collection session recording",
+      "time": "Day 24 10:00",
+      "provenance": "Collected Day 31 · C-3",
+      "preservation": "partial",
+      "damage": {
+        "duration": "01:12:40",
+        "recovered": "00:00–04:32"
+      },
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Machinery noise. An intermittent alarm.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Could I first confirm your name and the line you work on?"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Hot rolling. The roughing end. Name ought to be written down there."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I only have a number. 41."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Then let's go with 41."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How many years have you worked on the line?"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Here, twenty-six. Cold rolling before that, four."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "First question. You answered that there are parts you don't do in the order given in the manual. When did you start doing it that way?"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "I answered? Me?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "That's what it says in the question."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "…I did say something like that once, to somebody who came around doing a survey. That got all the way here?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Please tell me when it started."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "It's not that I don't do it. Go by the manual, and there are places this one doesn't like it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What do you mean by \"doesn't like it\"?"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "The sound changes. When the rolls bite. It's, how would you put it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Does the sound get higher, or lower?"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Not higher, no. It gets hurried. The sound gets hurried. Like a person short of breath, something like that."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What do you do then?"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Hold it back one beat. The manual says fixed speed, but here's this one telling you it's in a hurry. How are you going to keep it fixed?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How many seconds is one beat?"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Never counted it in seconds."
+        },
+        {
+          "b": "cue",
+          "text": "(Alarm. The conversation breaks off.)"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Hang on. Let me see to that first."
+        },
+        {
+          "b": "cue",
+          "text": "(Footsteps. End of recovered section.)"
+        },
+        {
+          "b": "cut"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0113",
+      "type": "AN",
+      "source": "Collection questions · copy of attached sheet",
+      "time": "Day 25 09:00",
+      "provenance": "Collected Day 25 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "Attached sheet — Questions (generated by list number) · No. 41\n\n1. You have answered that you perform a procedure differently from the manual. Please state when you began to do so.\n2. You have answered that you use \"sound\" as the basis for judgment in that procedure. Please describe the sound separately, when normal and when not.\n3. Please state the number of people who used that method with you, and the number of people who know it at present.\n4. If you have ever tried to pass it on to a successor, please describe what was difficult to pass on.\n5. If you have documents, notebooks, photographs or other records, please present them.\n6. If there is anything not covered by the questions above that has not been recorded, please describe it.\n\n※ Different questions are generated for each list number. Do not use the attached sheet for another number."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0114",
+      "type": "KR",
+      "source": "Chemical plant control room · collection session recording",
+      "time": "Day 26 14:00",
+      "provenance": "Collected Day 33 · C-3",
+      "preservation": "partial",
+      "damage": {
+        "duration": "00:58:12",
+        "recovered": "00:00–07:05"
+      },
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Ventilation noise.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Number 43. First question. You answered that you open and close the valves in a different order from the manual."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Order's the same. It's the gap that's different. Close this valve, one beat. Then this one."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "If I put what you just pointed to into words, is that valve 3, and then valve 7?"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Uh. Is that what they are? I never learned them by number."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How many seconds is one beat?"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Seconds, I couldn't tell you. Till the pressure's down about this far."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Could you give me \"this far\" in marks on the gauge?"
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "It's not the marks, it's how fast the needle's dropping… It's, you know it when you see it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Yes. Please take your time."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "You know it when you see it, and then you go to say it and it comes out funny."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Second question. How many people leave the same gap you do?"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Three on our shift. No, two. One left last month."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "When you say \"left.\""
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Doesn't come in. Doesn't answer the phone, either. That's not in the questions, is it?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "No, it isn't."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Then two."
+        },
+        {
+          "b": "cue",
+          "text": "(End of recovered section.)"
+        },
+        {
+          "b": "cut"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0115",
+      "type": "FR",
+      "source": "Recording of collection visit · subject's home",
+      "time": "Day 26 16:00",
+      "provenance": "Collected Day 26 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Front door. Footsteps coming inside. A chair being pulled out.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'm here about the assignment for number 45. May we begin the interview?"
+        },
+        {
+          "b": "speech",
+          "who": "Subject",
+          "text": "Have a seat. Sitting's one thing."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'll start recording now."
+        },
+        {
+          "b": "speech",
+          "who": "Subject",
+          "text": "Turn that off, though."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Without a record, the assignment can't be completed."
+        },
+        {
+          "b": "speech",
+          "who": "Subject",
+          "text": "I know. Put down that I refused. That's a record too, isn't it?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "May I ask why?"
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Subject",
+          "text": "If I tell you all of it, then I'm not somebody who knows anymore."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "…All right."
+        },
+        {
+          "b": "speech",
+          "who": "Subject",
+          "text": "Don't take it the wrong way. It's nothing you did."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Not at all."
+        },
+        {
+          "b": "speech",
+          "who": "Subject",
+          "text": "If they need me, tell them to call me. I'll go and do it, that's all it takes. It's being told to leave it in words and go. That's what I don't like."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "May I keep what you just said in the record?"
+        },
+        {
+          "b": "speech",
+          "who": "Subject",
+          "text": "Keep that, if you want."
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Subject",
+          "text": "That recorder, is it still on?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Yes. I'll turn it off now."
+        },
+        {
+          "b": "speech",
+          "who": "Subject",
+          "text": "Drink your tea before you go. You came a long way."
+        },
+        {
+          "b": "cue",
+          "text": "(A cup being set down. Recording ends.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0116",
+      "type": "LG",
+      "source": "Collection progress ledger · interim close",
+      "time": "Day 29 18:00",
+      "provenance": "Collected Day 29 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Collection progress ledger",
+          "rows": "Assigned        120\nCompleted        20\nRefused           4\nUnreachable      17\nRemaining        79",
+          "note": "Reasons will be entered as one of three only: completed, refused, unreachable.\nUnreachable is entered after 3 visits.\n2 late returns of equipment. To be recovered the next day."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0117",
+      "type": "KR",
+      "source": "Shipyard paint shop · collection session recording",
+      "time": "Day 30 09:30",
+      "provenance": "Collected Day 36 · C-3",
+      "preservation": "partial",
+      "damage": {
+        "duration": "02:04:55",
+        "recovered": "00:00–03:08"
+      },
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Outdoors. A container door being shut.)"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Long way to come. Make you a cup of coffee?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'm fine, thank you. We can just talk a little before we start."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Just talk, huh. They've moved lunch up to eleven-thirty. The line's that long."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Is that so?"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "And the only gloves left are the ones that don't fit. I've got big hands. Look at that."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(laughs) They are big."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "My wife says so. How do you paint those thin places with hands like that, she says."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "But it's not hand size, this job. It's the wrist. Everybody thinks it's the fingertips."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "That's what I was hoping to ask you about today. Painting the thin places."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "That's a long one to tell, so coffee first."
+        },
+        {
+          "b": "cue",
+          "text": "(Water coming to a boil.)"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Ah, that. Now, the thing with that is."
+        },
+        {
+          "b": "cue",
+          "text": "(End of recovered section.)"
+        },
+        {
+          "b": "cut"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0118",
+      "type": "KR",
+      "source": "Port crane cab · collection session recording",
+      "time": "Day 31 11:00",
+      "provenance": "Collected Day 37 · C-3",
+      "preservation": "lost",
+      "damage": {
+        "duration": "01:41:26"
+      },
+      "media": null,
+      "blocks": []
+    },
+    {
+      "kind": "record",
+      "id": "0119",
+      "type": "KR",
+      "source": "Die finishing bench · collection session recording",
+      "time": "Day 32 10:00",
+      "provenance": "Collected Day 37 · C-3",
+      "preservation": "partial",
+      "damage": {
+        "duration": "00:41:18",
+        "recovered": "00:00–09:14"
+      },
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(A workbench. The sound of a grinder winds down and stops.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Number 47. In the finishing process, where does the machine end and the hand begin?"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "The machine does ninety-nine and I do the one. But leave out the one and what you've got is something nobody'll buy."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask about that one percent."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "At the end I stroke the surface, like this, like this."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Could you describe in words what your hand is doing now?"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Say it in words and it's…"
+        },
+        {
+          "b": "silence",
+          "sec": 14
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Say it in words and it's just rubbing. But it isn't rubbing."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Yes."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "It isn't rubbing, and rubbing's the only word there is."
+        },
+        {
+          "b": "silence",
+          "sec": 9
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "You stroke down it and you're listening. To the sound. No, it's not listening, either."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Is it something you feel in your fingertips?"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Not that, either. Oh, for heaven's sake."
+        },
+        {
+          "b": "silence",
+          "sec": 7
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "My kids tell me there's a word for this, the grain. Grain. That comes closest."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "May I ask how you can tell the grain?"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "If I knew that, I'd have taught it to somebody by now."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'll go on to the next question. How many people know that method now?"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Me."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Just the one?"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "There was one more. But the hands won't do it now. They shake."
+        },
+        {
+          "b": "cue",
+          "text": "(The grinder starts up again. End of recovered section.)"
+        },
+        {
+          "b": "cut"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0120",
+      "type": "KR",
+      "source": "Refinery process control room · collection session recording",
+      "time": "Day 33 15:00",
+      "provenance": "Collected Day 38 · C-3",
+      "preservation": "partial",
+      "damage": {
+        "duration": "01:22:03",
+        "recovered": "00:00–05:40"
+      },
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Control room ventilation. Intermittent radio static.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Number 48. You answered that at shift handover there are things that can't be passed on in words."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Things the handover sheet's got no box for. Let's get them down. One. Pump number 3 is loud for two minutes after it starts. It's not broken. My successor heard that and shut it down three times."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Yes."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Two. Third step on the Building B stairs, on days they've hosed it down. Slippery. They've repainted it three times, and all three times it's the same."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Yes."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Three. Gauge 6 reads half a mark high at night. It's the lighting. It only looks that way, so don't let it scare you."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Couldn't that be written on the handover sheet?"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "I wrote it. Three times. All three times the next one on crossed it out. Said it wasn't in the manual."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Is there a fourth?"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "There is. Four,"
+        },
+        {
+          "b": "cue",
+          "text": "(End of recovered section.)"
+        },
+        {
+          "b": "cut"
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "night_fishing",
+        "B": "morning_person",
+        "C": "watermelon_seed",
+        "D": "no_name9"
+      },
+      "kind": "record",
+      "id": "0121",
+      "type": "WA",
+      "source": "Community information board · saved copy",
+      "time": "Day 34 21:00",
+      "provenance": "Collected Day 35 07:00 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0121.jpg",
+          "alt": "A work notebook, dark with handling. The corners are worn and there is a rubber band around it.",
+          "caption": "Attached to board post · Day 34"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "21:00",
+          "who": "A",
+          "text": "Today my father did one of those interviews. Two people came and recorded him for three hours, and they photographed his work notebook, every single page. That notebook goes back thirty years. They photographed all of it. Here is a picture"
+        },
+        {
+          "b": "post",
+          "ts": "21:06",
+          "who": "B",
+          "text": "My father did one last week too. Afterward he didn't say anything at all",
+          "reply": true
+        },
+        {
+          "b": "post",
+          "ts": "21:10",
+          "who": "C",
+          "text": "Do you get something for doing it? Is there some kind of payment?"
+        },
+        {
+          "b": "post",
+          "ts": "21:14",
+          "who": "A",
+          "text": "They said no. It's just for the record",
+          "re": "C"
+        },
+        {
+          "b": "post",
+          "ts": "21:21",
+          "who": "D",
+          "text": "Our family turned them down. My father didn't want to. Apparently they said it was fine to refuse"
+        },
+        {
+          "b": "post",
+          "ts": "21:40",
+          "who": "B",
+          "text": "During the interview my father was giving the names of the people he used to work with, and then he didn't speak for a long time. He said the person who came just waited for him"
+        },
+        {
+          "b": "post",
+          "ts": "21:52",
+          "who": "A",
+          "text": "They left the notebook with us. They only took pictures. In the evening my father sat turning the pages for a good while, and then he wrote something more in it. I didn't ask him what"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0122",
+      "type": "KR",
+      "source": "Power plant maintenance shop · collection session recording",
+      "time": "Day 35 10:00",
+      "provenance": "Collected Day 38 · C-3",
+      "preservation": "partial",
+      "damage": {
+        "duration": "00:49:17",
+        "recovered": "00:00–06:22"
+      },
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Echo of a maintenance shop. Rotating machinery running in the distance.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Number 52. You answered that you can tell the condition of equipment by its sound."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "When a bearing's about due, the sound goes up a half step. That one, right now. Hear it?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "…I can't really tell."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "That's normal. You've got to know normal to know what isn't."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Will this recording be able to capture the difference?"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Hard to say. The mic on this thing isn't my ear."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Could you make the normal sound and the other one for me, back to back?"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "How would I make the other one? A machine's got to be sick to make that sound."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Oh, with my mouth? With my mouth it's… (imitates machinery running) that's normal, and (a half step higher) you hear that, you'd better go take a look."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Could you make those two sounds just once more?"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "(machinery running) (a half step higher) …Does this pick it up?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "It does."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "What good is that. Whoever's listening has to know."
+        },
+        {
+          "b": "cue",
+          "text": "(End of recovered section.)"
+        },
+        {
+          "b": "cut"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0123",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 36 14:00",
+      "provenance": "Collected Day 36 18:00 · C-2",
+      "attribution": {
+        "subject": "List number 50 (casting) · successor sitting in",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: skilled industrial workers",
+        "testimonyTime": "Day 36 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Question 4. Please tell me what was difficult to pass on to your successor."
+        },
+        {
+          "b": "speech",
+          "who": "Subject",
+          "text": "Difficult, sure. It's all difficult."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "If there's a specific case, please tell me about it."
+        },
+        {
+          "b": "speech",
+          "who": "Subject",
+          "text": "Hm. A case."
+        },
+        {
+          "b": "silence",
+          "sec": 8
+        },
+        {
+          "b": "speech",
+          "who": "Successor (sitting in)",
+          "text": "Chief, that time the gate plugged up. Why'd you bring the ladle around that way?"
+        },
+        {
+          "b": "speech",
+          "who": "Subject",
+          "text": "Oh, that? That's because the iron goes cold from the left. More so with the shutters closed. So when it's like that, you've got to pour from the right first. Pour from the left and it plugs where it went cold first. That's what plugged that day. Happened the year before you came, too. That time I changed the ladle altogether and…"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(pages turning) That isn't covered by the questions, but please go on."
+        },
+        {
+          "b": "speech",
+          "who": "Subject",
+          "text": "Not in the questions? This is the most important part."
+        },
+        {
+          "b": "speech",
+          "who": "Successor (sitting in)",
+          "text": "Chief, so what about when the shutters are open?"
+        },
+        {
+          "b": "speech",
+          "who": "Subject",
+          "text": "Then it's the opposite. The right goes cold first. The wind's coming in from a different side."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "So the order you pour in changes with the direction of the wind. I'll record that."
+        },
+        {
+          "b": "speech",
+          "who": "Subject",
+          "text": "It's the wind, not the shutters. The shutters you open to let the wind in."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Subject",
+          "text": "(to successor) Don't write this down. Memorize it. Write it down and you never look at it."
+        },
+        {
+          "b": "speech",
+          "who": "Successor (sitting in)",
+          "text": "We're being recorded right now, though."
+        },
+        {
+          "b": "speech",
+          "who": "Subject",
+          "text": "The recording's theirs. Yours has to be in your hands."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0124",
+      "type": "LG",
+      "source": "Collection progress ledger · final",
+      "time": "Day 38 09:00",
+      "provenance": "Collected Day 38 10:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Collection progress ledger",
+          "rows": "Assigned        120\nCompleted        43\nRefused           8\nUnreachable      31\nRemaining        38",
+          "note": "Closed on expiry of deadline. Remaining subjects will be handled under separate instructions.\nAll equipment recovered. Recovery stickers affixed.\nOriginal recordings of completed sessions have been transferred. 3 inquiries about access. Replies on hold."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0125",
+      "type": "AN",
+      "source": "Order concerning records collection · as posted",
+      "time": "Day 38 11:00",
+      "provenance": "Collected Day 38 11:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Order Stating That Records Collection Has No Bearing on Support\n\nThe following is announced in connection with records collection from skilled industrial workers.\n\n1. Whether or not a record has been completed has no bearing on rations, medical care or housing support.\n2. No support of any kind will be discontinued for a subject whose record has been completed.\n3. A subject's work assignment will not be changed after the record has been completed.\n4. Anyone who receives guidance different from the above will inform the responsible agency.\n\nEnd."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0126",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 38 22:10",
+      "provenance": "Collected Day 38 22:10 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Indoors.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) Deadline day. Of my twelve, nine."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Completed, seven. Refused, one. Unreachable, one. Went to number 44 three times, and all three times there was no one there. The neighbor said hospital, then the second time said don't know. The third time, didn't open the door."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The other three stay as numbers. 49, 51, and 46. Went to 46 twice. Never got the third one in."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "There was a sticker on the recorder when it went back. Recovered. Not my name on it. The equipment number."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Once it's returned it can't be listened to again. How many seconds number 41 said one beat was, I can no longer check."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "An order came out today. Reading it. Whether or not a record has been completed has no bearing on rations, medical care or housing support. No support of any kind will be discontinued for a subject whose record has been completed."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Support won't be discontinued for people who have completed. Why bother saying that."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Who misunderstood, and what."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends)"
+        }
+      ]
+    }
+  ]
+}

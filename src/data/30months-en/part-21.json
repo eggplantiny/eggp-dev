@@ -1,0 +1,1214 @@
+{
+  "schemaVersion": 1,
+  "part": 21,
+  "book": "III",
+  "period": "Month 13",
+  "range": {
+    "from": "0338",
+    "to": "0355"
+  },
+  "items": [
+    {
+      "kind": "record",
+      "id": "0338",
+      "type": "LG",
+      "source": "Regional air separation plant, operating log · excerpt",
+      "time": "Day 402 17:00",
+      "provenance": "Collected Day 403 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Operating log (excerpt)",
+          "rows": "17th  02:14  Main compressor trip\n17th  04:40  Restarted · normal\n17th  11:52  Main compressor trip\n18th  09:20  Restart attempted 3 times · failed · shutdown continues\n19th  —      Shut down · parts request sent (main compressor shaft assembly)",
+          "note": "Shipments continuing from storage tank. Quantities per dispatch schedule.\nRestart date box: blank."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0339",
+      "type": "AN",
+      "source": "Public notice, adjustment of industrial gas supply · posted copy",
+      "time": "Day 403 10:00",
+      "provenance": "Collected Day 403 10:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Public Notice: Adjustment of Industrial Gas Supply\n\nDue to the shutdown of the regional air separation plant, the supply of liquid nitrogen is adjusted as follows.\n\n1. Volumes for medical support will be maintained at existing levels.\n2. For all other uses, dispatch will be reduced to what is held in storage. The number of tankers for each use will be given in the weekly dispatch schedule.\n3. The date of resumption will be announced separately once parts have been obtained.\n4. Individual requests for increased supply will not be accepted."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0340",
+      "type": "FR",
+      "source": "○○ Cold Storage, blast freezing warehouse office · continuous recording",
+      "time": "Day 403 14:20",
+      "provenance": "Collected Day 404 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Office. A refrigeration unit running, low, on the other side of the wall. Telephone rings.)"
+        },
+        {
+          "b": "speech",
+          "who": "Warehouse owner",
+          "text": "○○ Cold Storage."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Warehouse owner",
+          "text": "I saw it, the notice. So it's this week's that isn't coming, never mind next week's. I'll blast freeze through tonight on what we've got in the warehouse. After that it's slow freeze."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Warehouse owner",
+          "text": "On slow freeze I can't take your load. You know that as well as I do. The flesh splits. I can't take it in just to throw it out."
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Warehouse owner",
+          "text": "Sell it fresh. Today, tomorrow. This isn't me feeling bad about turning you down. If I took it, we'd both lose."
+        },
+        {
+          "b": "cue",
+          "text": "(Receiver being put down.)"
+        },
+        {
+          "b": "speech",
+          "who": "Warehouse owner",
+          "text": "Is the forklift around?"
+        },
+        {
+          "b": "speech",
+          "who": "Forklift driver",
+          "text": "Yeah. Row 3's all cleared. Twenty-two pallets."
+        },
+        {
+          "b": "speech",
+          "who": "Warehouse owner",
+          "text": "Twenty-two. Those go in the blast room. Get them all in tonight. Starting tomorrow we don't open the blast room door."
+        },
+        {
+          "b": "speech",
+          "who": "Forklift driver",
+          "text": "What temperature do you want in there?"
+        },
+        {
+          "b": "speech",
+          "who": "Warehouse owner",
+          "text": "Whatever we can hold on what we've got, for as long as it holds. Tape a sheet up next to the gauge and write it down every two hours. And write that the boss said to write it down."
+        },
+        {
+          "b": "speech",
+          "who": "Forklift driver",
+          "text": "What about the power? You said slow freeze takes twice the electricity."
+        },
+        {
+          "b": "speech",
+          "who": "Warehouse owner",
+          "text": "It does. That bill comes later. The stock's thawing now. There's later and there's now, and now goes first."
+        },
+        {
+          "b": "cue",
+          "text": "(Telephone ringing.)"
+        },
+        {
+          "b": "speech",
+          "who": "Warehouse owner",
+          "text": "○○ Cold Storage. …Yes, I saw it, the notice."
+        },
+        {
+          "b": "cue",
+          "text": "(Forklift starting up. Moves off.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0341",
+      "type": "LG",
+      "source": "Liquid nitrogen, weekly dispatch schedule · regional gas dispatch",
+      "time": "Day 404 08:00",
+      "provenance": "Collected Day 404 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Liquid nitrogen, weekly dispatch schedule (number of tankers)",
+          "rows": "Use                           Before shutdown    This week\nMedical oxygen support        10                 10\nStorage facilities            1                  0\nSemiconductors                4                  1\nFood, blast freezing          3                  0\nPharmaceutical manufacturing  2                  1",
+          "note": "Medical oxygen comes from a separate plant. Tankers, drivers and roads are shared.\nThis week's dispatch is based on what is in storage. Next week's will be notified separately."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0342",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 404 14:00",
+      "provenance": "Collected Day 404 17:00 · C-2",
+      "attribution": {
+        "subject": "Skilled worker, air separation plant compressors",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: equipment operations",
+        "testimonyTime": "Day 404 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to go through this in the order of the log. Starting with the first trip."
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "2:14 in the morning. I got that one at home, by phone. They said the vibration climbed and it shut itself off. We brought it back up at 4:40. I went in and did that one myself. Then around midday it went down again."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And the three restarts the next day?"
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "I stood there for all three. It was my successor who brought it up. After the third I said that's enough. Keep turning it and you damage the shaft. The shaft has to be saved."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What did the parts request go out as?"
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "Main compressor, shaft assembly. That isn't the shaft. It's what holds the shaft. The bearings, the seals, the spacers in between. I asked for one full set. That part is my job, so I wrote it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Was there no spare?"
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "There was one set. We used it last year. I put in a request for another at the same time, and the reply was \"pending.\" It has been pending for ten months."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What does it mean, a reply of \"pending\"?"
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "I asked them that too. Does it mean nobody makes them, or does it mean they exist and we have a place in line? The answer is \"pending.\" I have to know the condition before I can do the next thing, and the condition is \"pending.\""
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "Right now we have it apart and we're measuring. We brought in an old hand from the shipyards, seventy-two years old, to see whether the parts can be cut on a lathe. My successor is sticking close. That was on my orders."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How much can your successor do alone?"
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "Bring it up, yes. Shut it down, yes. For taking it apart I still have to be standing there. The words are done. The hands aren't there yet."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "While the plant is down, what is your work?"
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "I watch them take it apart. I watch them measure. I watch my successor write it down. And on Thursdays I have something of my own. Number nineteen was last Thursday, and the next is the day after tomorrow. That much I know. The notice has a date on it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Does that notice still come when the plant is down?"
+        },
+        {
+          "b": "silence",
+          "sec": 7
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "I asked them that. If the machine isn't running, I'm not doing anything, am I? So where does that leave my conditions? The answer was that it isn't in the notice. Whether that means nothing changes, or it means not yet, I don't know."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "If it runs again on parts cut here, how long will they last?"
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "A factory set is good for ten years. With these, we won't know till it runs. The old hand says so. I say so too. It's what you hear most at our plant these days. Won't know till it runs."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One last question. What's left in the storage tank, how long will that last?"
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "The dispatch schedule knows that. I only know the compressor. When the compressor is down, the tank does nothing but drop. How fast it drops isn't something we decide."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0343",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 405 10:30",
+      "provenance": "Collected Day 405 10:30 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0343.jpg",
+          "alt": "A nitrogen tanker standing at the filling line of a gas filling station. The cab door is closed and there is no one inside. A wheel chock in front of the front wheel.",
+          "caption": "Gas filling station · Day 405"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Outdoors. No compressor sound in the distance.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) Filling station. 10:30. Tankers, three. One at the line. Hose not connected."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Chock at the front wheel. Same spot yesterday."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Office window. One person. Phone down."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Filling ledger on the notice board. Today, blank. Yesterday, blank. Day before, two trucks."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One photo. Tanker and empty driver's seat."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "That's all."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0344",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 406 11:00",
+      "provenance": "Collected Day 406 13:00 · C-2",
+      "attribution": {
+        "subject": "Han Ji-yeon · germ-cell storage facility operations",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: storage facility operations",
+        "testimonyTime": "Day 406 11:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to start with this morning's level."
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "864. I measured at eight. On the 16th it was 1,340. We lose 68 a day. That hasn't changed in eleven years."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And the filling truck?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "Thursday's didn't come. Last week's. And yesterday they told me there won't be one tomorrow either. Yesterday they said it before I'd even asked."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Where do you ask?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "The supplier. I call at nine. What day is the next truck? That's all I ask. I don't ask why it isn't coming. The person who picks up isn't the one who makes it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask about the condition of the tanks."
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "The tanks are here. It's the nitrogen that isn't coming."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "All four are in perfect shape. Pressure normal, level gauge normal. What's inside is normal too. Going by the gauges."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Are you counting the days that are left?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "You divide 1,340 by 68 and there it is. I count twenty days. From the 16th. Today's day eight. So, twelve more."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And after the twelve days?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "A truck comes before then. Or the consolidation gets here first. Word's come down that they're collecting everything at the big places. We're a big place. The small ones are supposed to come to us."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "When the small facilities' holdings come in, what happens to your level?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "Those come tank and all. They don't draw on ours. It's only our four that draw. Four tanks, 68."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask about what is in storage."
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "It's in the ledger. By region, too. You can look at that."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "Last month we took in three. Two from the capital area, one from the southeast. None so far this month. There were six calls, and the ones who actually came in, …I'll leave it there. It's in the ledger."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I understand you make the same call every day."
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "Same number, same time, same sentence. Same person picks up. We don't say sorry to each other. Say that and the call gets longer. What day? Not yet. Okay. That's the whole thing."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Is a partial fill possible?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "I asked. If a medical truck's going by and can spare some, they'll give us some. No date for that. So I ask about that at nine, too."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0345",
+      "type": "LG",
+      "source": "Storage facility, tank level log · excerpt",
+      "time": "Day 406 17:00",
+      "provenance": "Collected Day 406 18:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Tank level log (L · excerpt)",
+          "rows": "16th        1,340\n20th        1,068\n23rd          864",
+          "note": "Measured daily at 08:00. Excerpt.\nExpected filling date box: blank.\nCalls to supplier 08:58 · 09:02 · 09:00."
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "chipmunk",
+        "B": "zxcv11",
+        "C": "sparrow"
+      },
+      "kind": "record",
+      "id": "0346",
+      "type": "WA",
+      "source": "Industrial complex workers' board · saved copy",
+      "time": "Day 408 20:40",
+      "provenance": "Collected Day 409 07:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "20:40",
+          "who": "A",
+          "text": "Line 3 didn't run again today. This makes three days of clocking in and just cleaning. There's nothing left to clean, so today I scrubbed the grout between the floor tiles"
+        },
+        {
+          "b": "post",
+          "ts": "20:52",
+          "who": "B",
+          "text": "We can't open our chamber. If you open it without a purge, everything inside is ruined. What's in there is worth more than I make in a year, so I just sit in front of it",
+          "reply": true
+        },
+        {
+          "b": "post",
+          "ts": "21:01",
+          "who": "C",
+          "text": "This is the cafeteria. Lunch was half the usual. On days the lines don't run, everyone seems to bring a packed lunch. I made the soup anyway and there was some left over"
+        },
+        {
+          "b": "post",
+          "ts": "21:09",
+          "who": "A",
+          "text": "I'll come to the cafeteria tomorrow. Three days of packing a lunch and I'm tired of that too",
+          "re": "C"
+        },
+        {
+          "b": "post",
+          "ts": "21:20",
+          "who": "B",
+          "text": "The management office put up a notice saying resumption of dispatch is undecided. There's nothing under \"undecided.\" There's a box for the date and it's empty"
+        },
+        {
+          "b": "post",
+          "ts": "21:34",
+          "who": "C",
+          "text": "I saw that sheet too. I'll heat the leftover soup up again tomorrow. If anyone's coming, that is",
+          "re": "B"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0347",
+      "type": "AN",
+      "source": "Notification, regional consolidation and transfer plan for storage facilities · posted copy",
+      "time": "Day 410 09:00",
+      "provenance": "Collected Day 410 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Regional Consolidation and Transfer Plan for Storage Facilities\n\nWhile the supply of liquid nitrogen is under adjustment, items held at small storage facilities will be transferred to the regional consolidated repository.\n\n1. Facilities covered: 6 small storage facilities in the region. The consolidated repository will be the ○○ facility, Daejeon.\n2. Items will be transferred in their storage containers. Containers will not be opened.\n3. The order and schedule of transfer will be notified to each facility. The person in charge of the facility will attend as witness on the day of transfer.\n4. Facilities whose transfer is complete will be entered in the reconciliation ledger."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0348",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 412 13:00",
+      "provenance": "Collected Day 412 15:30 · C-2",
+      "attribution": {
+        "subject": "Person in charge of a small repository (stayed on at a university hospital center)",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: storage facility operations",
+        "testimonyTime": "Day 412 13:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to start with the size of the facility."
+        },
+        {
+          "b": "speech",
+          "who": "Person in charge",
+          "text": "Two containers. They're what was left when the center closed. I'm from the culture lab. I used to look after dishes and now I look after tanks. Twelve years I did that, and this is a different job."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "After the filling truck stopped coming, how did you manage?"
+        },
+        {
+          "b": "speech",
+          "who": "Person in charge",
+          "text": "Ours hold for fifty-five days on their own. That's what I'd been told, and that's how it turned out. Nitrogen wasn't the problem."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Then what was?"
+        },
+        {
+          "b": "speech",
+          "who": "Person in charge",
+          "text": "The electricity. The power on the circulation side went out in the night. And the machine that texts you the alarm was plugged into the same power. So no text came. I found out when I opened the door in the morning."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What happened to the temperature?"
+        },
+        {
+          "b": "speech",
+          "who": "Person in charge",
+          "text": "There's six hours of it on the recorder."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Person in charge",
+          "text": "It's a paper one. The needle goes up and then it comes back down. It makes a hill. One hill, and it's six hours wide."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What did those six hours do to what is stored?"
+        },
+        {
+          "b": "speech",
+          "who": "Person in charge",
+          "text": "I don't know. Nobody does. To look at, nothing's happened. The gauges are normal now. What went on inside, you'd have to take it out to see, and we can't take it out here. That was never something we did here."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Did you report it?"
+        },
+        {
+          "b": "speech",
+          "who": "Person in charge",
+          "text": "I copied the recorder paper and sent the whole thing up. The form has a box for \"effect.\" I had nothing to put there, so I put \"unknown.\" It isn't a lie."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Have you been given your place in the transfer order?"
+        },
+        {
+          "b": "speech",
+          "who": "Person in charge",
+          "text": "Fourth. Next week. I'll be standing right there when they do it. The small one I'm going to carry myself. It's light enough. In twelve years the heaviest thing I ever lifted was a dish, though."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Will anyone tell the people it belongs to?"
+        },
+        {
+          "b": "speech",
+          "who": "Person in charge",
+          "text": "That's not up to me. If it were me. If it were me, I'm not even sure I'd want to know. Say they tell me six hours. I wouldn't know what to ask next."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0349",
+      "type": "LG",
+      "source": "Pharmaceutical ingredients, revised production schedule · excerpt",
+      "time": "Day 414 16:00",
+      "provenance": "Collected Day 415 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Revised production schedule (excerpt)",
+          "rows": "batch postponed     2\nReason              Supply of raw materials\nRevised date        To be notified",
+          "note": "Form has no column for product name.\nPostponed batches to be placed in the next available slots, in order."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0350",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 415 15:00",
+      "provenance": "Collected Day 415 17:00 · C-2",
+      "attribution": {
+        "subject": "Filling-room worker, sterile manufacturing building",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: manufacturing facilities",
+        "testimonyTime": "Day 415 15:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask where nitrogen is used in the filling room."
+        },
+        {
+          "b": "speech",
+          "who": "Filling-room worker",
+          "text": "Three places. On top of the raw material in the tanks, purging the pipes, and the air in the filling room. The third one's mine. I read the gauge before I go in and I read it when I come out."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Did the procedure change after the supply was reduced?"
+        },
+        {
+          "b": "speech",
+          "who": "Filling-room worker",
+          "text": "The procedure doesn't change. If the procedure changes, it's a different product. What changed was the order. Two batches moved down this week."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Moved down?"
+        },
+        {
+          "b": "speech",
+          "who": "Filling-room worker",
+          "text": "On the schedule. It comes down from upstairs and we go by the numbers. Two of the numbers went to a lower line. The reason box said raw material supply."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Do you know what those numbers are?"
+        },
+        {
+          "b": "speech",
+          "who": "Filling-room worker",
+          "text": "No. All we get on our floor is numbers. The names get put on upstairs. I go by the numbers, gown up, and go in."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask about making something without knowing what it is."
+        },
+        {
+          "b": "speech",
+          "who": "Filling-room worker",
+          "text": "It felt strange at first. Now I think it's the right way. If we knew the names, I bet there'd be a batch here and there we handled differently. We don't, so they all get the same care. We check the gauge the same number of times."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "When will the two postponed ones come back in?"
+        },
+        {
+          "b": "speech",
+          "who": "Filling-room worker",
+          "text": "When there's a slot. The late ones make the next ones late. What I'm doing this week was supposed to be next week's. That's as much as I know."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Have you ever thought about the end of that line?"
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Filling-room worker",
+          "text": "When I watch a line get moved down, yes. I think, there must be somebody at the end of this number. I get that far. Past that isn't my floor. My floor is the gauge."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0351",
+      "type": "FR",
+      "source": "Small repository transfer work · field recording",
+      "time": "Day 417 09:40",
+      "provenance": "Collected Day 418 10:00 · C-2",
+      "preservation": "partial",
+      "damage": {
+        "duration": "00:31:20",
+        "recovered": "00:00–11:05"
+      },
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Outdoors. Truck backup alarm. A lift gate comes down.)"
+        },
+        {
+          "b": "speech",
+          "who": "Work chief",
+          "text": "Number 1. Strap, left."
+        },
+        {
+          "b": "speech",
+          "who": "Work assistant",
+          "text": "Left strap on."
+        },
+        {
+          "b": "speech",
+          "who": "Work chief",
+          "text": "Right."
+        },
+        {
+          "b": "speech",
+          "who": "Work assistant",
+          "text": "Right strap on."
+        },
+        {
+          "b": "speech",
+          "who": "Work chief",
+          "text": "Pressure gauge."
+        },
+        {
+          "b": "speech",
+          "who": "Work assistant",
+          "text": "It's in the green."
+        },
+        {
+          "b": "speech",
+          "who": "Work chief",
+          "text": "Give me the number."
+        },
+        {
+          "b": "speech",
+          "who": "Work assistant",
+          "text": "…Point five."
+        },
+        {
+          "b": "speech",
+          "who": "Work chief",
+          "text": "Point five. Close the vent valve."
+        },
+        {
+          "b": "speech",
+          "who": "Work assistant",
+          "text": "Closed."
+        },
+        {
+          "b": "speech",
+          "who": "Work chief",
+          "text": "Going up. Hands off."
+        },
+        {
+          "b": "cue",
+          "text": "(Lift motor. Metal comes to rest on the cradle.)"
+        },
+        {
+          "b": "speech",
+          "who": "Work chief",
+          "text": "Down. Level."
+        },
+        {
+          "b": "speech",
+          "who": "Work assistant",
+          "text": "Level."
+        },
+        {
+          "b": "speech",
+          "who": "Work chief",
+          "text": "Number 2."
+        },
+        {
+          "b": "silence",
+          "sec": 20,
+          "note": "footsteps; straps being undone"
+        },
+        {
+          "b": "speech",
+          "who": "Work assistant",
+          "text": "Number 2's a small one. Two straps on this too?"
+        },
+        {
+          "b": "speech",
+          "who": "Work chief",
+          "text": "If the list says two, it's two. You don't go by size."
+        },
+        {
+          "b": "speech",
+          "who": "Work assistant",
+          "text": "Left strap on. Right strap on."
+        },
+        {
+          "b": "speech",
+          "who": "Work chief",
+          "text": "Pressure gauge."
+        },
+        {
+          "b": "speech",
+          "who": "Work assistant",
+          "text": "Point four."
+        },
+        {
+          "b": "speech",
+          "who": "Work chief",
+          "text": "Point four. Valve."
+        },
+        {
+          "b": "speech",
+          "who": "Work assistant",
+          "text": "Closed."
+        },
+        {
+          "b": "speech",
+          "who": "Person in charge",
+          "text": "(close by, quietly) I'll carry that one. Number 2 on the list."
+        },
+        {
+          "b": "speech",
+          "who": "Work chief",
+          "text": "You're only here to witness."
+        },
+        {
+          "b": "speech",
+          "who": "Person in charge",
+          "text": "I'll witness it and carry it. I've been doing this twelve years."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Work chief",
+          "text": "We'll do the straps. Just the carrying, please. Slowly."
+        },
+        {
+          "b": "cue",
+          "text": "(Two sets of footsteps. Lift motor.)"
+        },
+        {
+          "b": "speech",
+          "who": "Work chief",
+          "text": "Down. Level."
+        },
+        {
+          "b": "speech",
+          "who": "Person in charge",
+          "text": "It's level."
+        },
+        {
+          "b": "speech",
+          "who": "Work chief",
+          "text": "You don't have to repeat it back."
+        },
+        {
+          "b": "speech",
+          "who": "Person in charge",
+          "text": "Okay. It's level."
+        },
+        {
+          "b": "speech",
+          "who": "Work chief",
+          "text": "Number 3."
+        },
+        {
+          "b": "cue",
+          "text": "(End of recovered section.)"
+        },
+        {
+          "b": "cut"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0352",
+      "type": "LG",
+      "source": "Transfer reconciliation ledger · storage network administration",
+      "time": "Day 418 18:00",
+      "provenance": "Collected Day 419 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Transfer reconciliation ledger",
+          "rows": "Facilities covered      6\nTransfer complete       5\nNot transferred         1",
+          "note": "5 complete: no containers opened. Received and signed for at consolidated repository, 5.\n1 not transferred, reason box: blank.\nConfirming signatures: signed 1 · blank 1."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0353",
+      "type": "FR",
+      "source": "○○ Petrochemical, Reactor 3 control room · continuous recording",
+      "time": "Day 419 06:20",
+      "provenance": "Collected Day 419 18:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Control room. Ventilation. Just after shift handover.)"
+        },
+        {
+          "b": "speech",
+          "who": "Shift leader",
+          "text": "Purge before opening. Two today."
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "Item 4 in the procedure says three."
+        },
+        {
+          "b": "speech",
+          "who": "Shift leader",
+          "text": "Two. The filling station only gave us half this week. Look at the pressure."
+        },
+        {
+          "b": "cue",
+          "text": "(Footsteps toward the instruments.)"
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "Point three."
+        },
+        {
+          "b": "speech",
+          "who": "Shift leader",
+          "text": "Run it three times and there's none for the next opening. Run it twice, then check the gauge. If it's in range, open."
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "Why are we doing it that way?"
+        },
+        {
+          "b": "speech",
+          "who": "Shift leader",
+          "text": "I just told you. They gave us half."
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "I get that they gave us half. But the procedure says no opening without three. There's no item about doing two and going by the gauge."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Shift leader",
+          "text": "No, there isn't. That's why I'm telling you."
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "Then what do I put in the handover log?"
+        },
+        {
+          "b": "speech",
+          "who": "Shift leader",
+          "text": "Put two. We did two. Don't put three. Put the gauge reading, too."
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "Two, gauge reading. I'll also put that it's different from item 4 in the procedure."
+        },
+        {
+          "b": "speech",
+          "who": "Shift leader",
+          "text": "Go ahead. But that goes in your own notebook. In the log, just the reading."
+        },
+        {
+          "b": "cue",
+          "text": "(Pages turning. Writing.)"
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "Why does the filling station only give us half?"
+        },
+        {
+          "b": "speech",
+          "who": "Shift leader",
+          "text": "Don't know. It's what the dispatch schedule says. Ask them and that's what you get."
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "I'll write that down too. I'll ask you again tomorrow."
+        },
+        {
+          "b": "speech",
+          "who": "Shift leader",
+          "text": "I won't know tomorrow either. Start the purge."
+        },
+        {
+          "b": "cue",
+          "text": "(A valve turning. Ventilation continues.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0354",
+      "type": "LG",
+      "source": "Regional consolidated repository, storage tank log · excerpt",
+      "time": "Day 421 11:00",
+      "provenance": "Collected Day 421 12:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Tank level log (L · excerpt)",
+          "rows": "26th         660\n30th         588   Partial fill +200 (from passing medical support truck)\n3rd          316\n6th          112\n7th  10:20  Filling complete  +1,800\n7th  11:00  Level             1,912",
+          "note": "Containers brought in, 5 (from small facilities). Measured separately from storage tank.\nNext expected filling date box: to be entered later."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0355",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 422 15:00",
+      "provenance": "Collected Day 422 15:00 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0355.jpg",
+          "alt": "Close-up of a frosted valve handle and the level gauge beside it. The photographer's hand is faintly reflected in the glass of the gauge.",
+          "caption": "Consolidated repository, tank room · Day 422"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Indoors. Low hum of machinery.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) Tank room. 15:00. Big tanks, four. On the floor, small containers, five."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Frost on the big ones only. Small ones still dry."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Sound. One, low, turning over. Heard it before. Not writing down where."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Log on the wall. Yesterday's date on the last line. Empty lines under it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Valve handle. Touched it. Cold. Writing down only that."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One photo. Valve and gauge."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "That's all."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends.)"
+        }
+      ]
+    }
+  ]
+}

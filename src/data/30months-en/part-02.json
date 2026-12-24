@@ -1,0 +1,942 @@
+{
+  "schemaVersion": 1,
+  "part": 2,
+  "book": "I",
+  "period": "Day 8 - Day 14",
+  "range": {
+    "from": "0019",
+    "to": "0036"
+  },
+  "items": [
+    {
+      "kind": "record",
+      "id": "0019",
+      "type": "BR",
+      "source": "Disease response · regular briefing",
+      "time": "Day 8 11:00",
+      "provenance": "Collected Day 8 11:05 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Moderator",
+          "text": "We'll begin the regular briefing. We'll take questions after the statement."
+        },
+        {
+          "b": "speech",
+          "who": "Official",
+          "text": "Reports of deterioration from medical institutions and temporary shelters are continuing at about the same level as yesterday. The current guidance on isolation and separation remains in place."
+        },
+        {
+          "b": "speech",
+          "who": "Reporter 1",
+          "text": "Deterioration is still being reported among people inside the shelters, meaning people who are already separated. Has a reason been confirmed?"
+        },
+        {
+          "b": "speech",
+          "who": "Official",
+          "text": "We are gathering the reports from each shelter and analyzing them. That is as much as I can tell you today."
+        },
+        {
+          "b": "speech",
+          "who": "Reporter 2",
+          "text": "Are there any plans to change the guidelines?"
+        },
+        {
+          "b": "speech",
+          "who": "Official",
+          "text": "The current guidance remains in place."
+        },
+        {
+          "b": "speech",
+          "who": "Moderator",
+          "text": "The next briefing is tomorrow at the same time."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0020",
+      "type": "AN",
+      "source": "Regional temporary shelters · operating notice",
+      "time": "Day 9 08:30",
+      "provenance": "Collected Day 9 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Temporary Shelters: New Admissions Suspended\n\n- As of 09:00 today, regional temporary shelters are no longer accepting new admissions.\n- People already on the waiting list will be told individually whether they have been assigned a place.\n- For current residents, daily life in the shelters and the drop-off of items will continue under existing guidance.\n\nBecause of the large number of inquiries, there are delays in answering calls. We ask for your understanding."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0021",
+      "type": "AN",
+      "source": "Broadcaster, internal notice · copy",
+      "time": "Day 9 14:00",
+      "provenance": "Collected Day 9 14:00 · C-1",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "Death Notice\n\nLee Hyung-gyu, video journalist in the News Camera Department, has died.\n\nFuneral arrangements will be announced once they have been settled with the family.\nPlease direct questions about condolence visits to the News Support Team.\n\nWe extend our deepest condolences."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0022",
+      "type": "FR",
+      "source": "Simulator training room · session recording",
+      "time": "Day 10 09:40",
+      "provenance": "Collected Day 11 10:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Training room with fixed simulator. Equipment starting up)"
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "Today we start with sitting. Seat, harness, distance to the pedals. You won't touch the controls until next week."
+        },
+        {
+          "b": "speech",
+          "who": "Trainee 1",
+          "text": "How many of us to a machine?"
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "Six. The schedule's on the door."
+        },
+        {
+          "b": "speech",
+          "who": "Trainee 2",
+          "text": "How long does this course normally take?"
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "Normally. That doesn't mean a whole lot right now. The full course is eighteen months."
+        },
+        {
+          "b": "silence",
+          "sec": 6,
+          "note": "only the equipment fan is recorded"
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "Have a seat. Today we start with sitting."
+        },
+        {
+          "b": "cue",
+          "text": "(People taking seats. Harness buckles click shut one after another)"
+        },
+        {
+          "b": "speech",
+          "who": "Trainee 1",
+          "text": "(quietly) Why are my hands shaking like this?"
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "Everybody's do, at first."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0023",
+      "type": "LG",
+      "source": "Regional temporary shelters, drop-off table · ledger of returned items",
+      "time": "Day 10 21:30",
+      "provenance": "Collected Day 11 00:20 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0023.jpg",
+          "alt": "A returned box on the ground at the outside drop-off table. The tape seal has not been broken, and the stamp on the notice sheet has smeared.",
+          "caption": "Outside drop-off table, Foothill Training Center · Day 10"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Family items returned · final",
+          "rows": "No.      Received   Items                             Returned        Reason\n10-041   09:12      Underwear 2 · towel 1             16:08           —\n10-044   09:31      Glasses case · batteries 4        16:11           Nonstandard item\n10-052   10:05      Bags of prescription medicine 2   16:19           Not confirmed by staff\n10-058   10:42      Thermos · socks 3                 16:23           —\n10-063   11:17      Envelope of photos                16:31           —\n10-071   12:06      Razor · charging cable            16:38           No longer accepted\n10-074   12:44      Sealed food 3                     16:40           No longer accepted\n10-081   13:20      Radio · earphones                 16:47           —\n10-086   14:03      Coat 1                            16:55           —\n10-093   14:29      Bag of prescription medicine 1    Not picked up   Not confirmed by staff",
+          "note": "Items picked up: RETURNED stamped on both the item tag and the family signature box.\nItems with no reason entered: closed with the box left blank."
+        },
+        {
+          "b": "hand",
+          "text": "10-052, medicine bags: seals not broken. Tried to check with family again whether today's dose is in there. Could not reach them."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0024",
+      "type": "LG",
+      "source": "Ocean freighter, radio and medical log · excerpt, copy",
+      "time": "Day 11 06:00",
+      "provenance": "Collected Day 13 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Voyage and medical log, excerpt",
+          "rows": "Aboard   37\n2nd      08:20   1 with fever, weakness. Moved to isolation cabin\n3rd      14:00   1 more. Same action taken\n4th      06:00   Routine check. Engine normal\n5th      02:00   1 in isolation dead. Placed in cold store B\n5th      11:30   1 more deteriorated\n6th      09:10   1 in isolation dead. Placed in same\n6th      19:40   1 more deteriorated\n7th      06:00   Routine check. Steering, communications normal\n8th      07:40   1 dead. In cold store, 3\n8th      13:00   2 more deteriorated. Isolation cabin full. Officers' cabin converted\n9th      16:00   1 more deteriorated\n9th      18:00   Food stocks checked. 21 days' supply\n10th     03:20   1 dead. In cold store, 4\n10th     22:50   1 dead. In cold store, 5\n11th     04:00   1 dead. In cold store, 6\n11th     06:00   2 more deteriorated. Under observation 3. Navigation watch cut to 2 shifts",
+          "note": "No port calls or outside contact during voyage. No reply on arrangements for port entry.\nEntries after this point are not included in this copy."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0025",
+      "type": "BR",
+      "source": "Public broadcaster, disaster coverage · foreign press reports",
+      "time": "Day 11 20:00",
+      "provenance": "Collected Day 11 20:05 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Anchor (man)",
+          "text": "Now to news from abroad. A polar research station in the Southern Hemisphere is in its fourth month cut off from the outside, with no change of personnel. Of the eighteen people there, five have shown acute deterioration, and four of the five have died, according to local media."
+        },
+        {
+          "b": "speech",
+          "who": "Anchor (woman)",
+          "text": "The station says it has had no contact with anyone from outside since its last supply delivery. Similar reports keep coming in from ships at sea that have made no port calls."
+        },
+        {
+          "b": "speech",
+          "who": "Anchor (man)",
+          "text": "Health authorities here say they are checking on these cases. In other news."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0026",
+      "type": "FR",
+      "source": "Isolation ward corridor · continuous recording",
+      "time": "Day 12 02:30",
+      "provenance": "Collected Day 13 17:00 · C-2",
+      "preservation": "partial",
+      "damage": {
+        "duration": "00:41:22",
+        "recovered": "00:00–07:14"
+      },
+      "media": null,
+      "blocks": [
+        {
+          "b": "silence",
+          "sec": 44,
+          "note": "ventilation noise"
+        },
+        {
+          "b": "cue",
+          "text": "(Cart wheels come closer, then move away)"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified (radio)",
+          "text": "Room 3."
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified (radio)",
+          "text": "Okay."
+        },
+        {
+          "b": "silence",
+          "sec": 28,
+          "note": "ventilation noise"
+        },
+        {
+          "b": "cue",
+          "text": "(No sound of a door opening or closing. Four sets of footsteps, evenly spaced)"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified",
+          "text": "(quietly) Which one first?"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified",
+          "text": "The end room."
+        },
+        {
+          "b": "silence",
+          "sec": 51,
+          "note": "ventilation noise; far off, a phone rings twice and stops"
+        },
+        {
+          "b": "cut"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0027",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Month 17",
+      "provenance": "Collected Month 17 · C-4",
+      "attribution": {
+        "subject": "Nurse (isolation ward, capital area)",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: early operation of isolation wards",
+        "testimonyTime": "Day 12 03:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask about your shift that night. What time did it start?"
+        },
+        {
+          "b": "speech",
+          "who": "Nurse",
+          "text": "Nine at night till seven in the morning. There were two of us on nights."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How was access to the ward controlled?"
+        },
+        {
+          "b": "speech",
+          "who": "Nurse",
+          "text": "There was a door at the end of the hall and one by the nurses' station. You opened them with a card. The only ones with cards were me and one of the doctors."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Do you remember how things were at around three in the morning?"
+        },
+        {
+          "b": "speech",
+          "who": "Nurse",
+          "text": "That was rounds. You start at the top of the list. You keep the flashlight pointed at the floor."
+        },
+        {
+          "b": "silence",
+          "sec": 7
+        },
+        {
+          "b": "speech",
+          "who": "Nurse",
+          "text": "The doors were locked. But they kept dying."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How did you make sense of that at the time?"
+        },
+        {
+          "b": "speech",
+          "who": "Nurse",
+          "text": "I don't know that I did. I went around in the order on the list. That was my job."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Is there anything else you'd like to say about that night?"
+        },
+        {
+          "b": "silence",
+          "sec": 12
+        },
+        {
+          "b": "speech",
+          "who": "Nurse",
+          "text": "Toward morning I drank half a cup of coffee. It was cold by then. That I remember."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0028",
+      "type": "BR",
+      "source": "Disease Control Agency · announcement",
+      "time": "Day 12 11:00",
+      "provenance": "Collected Day 12 11:05 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Moderator",
+          "text": "We have an announcement that was not on the schedule, so we are starting early. We'll take questions after the statement."
+        },
+        {
+          "b": "speech",
+          "who": "Official",
+          "text": "I'll report the results of our review of cases from isolation facilities in this country and overseas, and from groups in complete isolation. The deterioration now under way is not caused by new infections."
+        },
+        {
+          "b": "speech",
+          "who": "Reporter 1",
+          "text": "Could you say that again, please?"
+        },
+        {
+          "b": "speech",
+          "who": "Official",
+          "text": "The same course has been confirmed even in groups in complete isolation. No meaningful difference has been confirmed between groups that were cut off from contact and groups that were not."
+        },
+        {
+          "b": "speech",
+          "who": "Reporter 2",
+          "text": "Then what is the cause?"
+        },
+        {
+          "b": "speech",
+          "who": "Official",
+          "text": "It is under investigation."
+        },
+        {
+          "b": "speech",
+          "who": "Reporter 3",
+          "text": "What happens to the isolation guidelines?"
+        },
+        {
+          "b": "speech",
+          "who": "Official",
+          "text": "The current guidance, which centers on isolation and separation, will be adjusted in stages. Details will be announced after consultation with the agencies concerned."
+        },
+        {
+          "b": "speech",
+          "who": "Reporter 1",
+          "text": "And the people who've been in the shelters all this time, what happens to them?"
+        },
+        {
+          "b": "speech",
+          "who": "Official",
+          "text": "The agencies concerned will be issuing guidance shortly."
+        },
+        {
+          "b": "cue",
+          "text": "(Noise in the room. The announcement that questions are closed is lost in the noise)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0029",
+      "type": "FR",
+      "source": "Regional temporary shelter, outside family waiting room · field recording",
+      "time": "Day 12 12:40",
+      "provenance": "Collected Day 12 23:50 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(The end of the question session is playing on a wall-mounted television. The main number runs along the bottom of the screen.)"
+        },
+        {
+          "b": "speech",
+          "who": "Official (on TV)",
+          "text": "The same course has been confirmed even in groups in complete isolation."
+        },
+        {
+          "b": "speech",
+          "who": "Family 1",
+          "text": "So even for the people in isolation, it was the same?"
+        },
+        {
+          "b": "speech",
+          "who": "Family 2",
+          "text": "I don't know either."
+        },
+        {
+          "b": "speech",
+          "who": "Family 1",
+          "text": "The small room, the one my husband's in, I've even got the gaps around the door stuffed with towels. This is day twelve. Is it okay to open it now?"
+        },
+        {
+          "b": "cue",
+          "text": "(Someone crushes a paper cup.)"
+        },
+        {
+          "b": "speech",
+          "who": "Announcement",
+          "text": "To check on a family member, please call the shelter's main number. The whereabouts of residents will not be confirmed at the waiting room window."
+        },
+        {
+          "b": "speech",
+          "who": "Family 3",
+          "text": "Nobody picks up at the main number."
+        },
+        {
+          "b": "cue",
+          "text": "(A call ringing. It is ended before the automated message starts. The same number is dialed again.)"
+        },
+        {
+          "b": "speech",
+          "who": "Family 3",
+          "text": "I need to ask my father first, though."
+        },
+        {
+          "b": "silence",
+          "sec": 12,
+          "note": "the television moves on to the next question; the same number is heard ringing three more times"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0030",
+      "type": "AN",
+      "source": "Regional temporary shelters · operating notice",
+      "time": "Day 13 09:00",
+      "provenance": "Collected Day 13 09:20 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Temporary Shelters: Closure and Return Home\n\nThe regional temporary shelters are closing.\n\n1. Residents will return home in stages beginning today, on the date assigned to each shelter.\n2. When leaving, please show identification at the reception desk and collect any belongings held for you.\n3. Residents who have difficulty moving on their own should request transport assistance at the shelter office.\n4. Residents who need medical observation will be given separate guidance.\n5. Items left in the shelters will be disposed of after closure.\n\nThank you for your cooperation during this time."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0031",
+      "type": "FR",
+      "source": "North Gymnasium, closing work · field recording",
+      "time": "Day 13 15:20",
+      "provenance": "Collected Day 14 10:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Inside a gymnasium. Metal being struck, power tools over it)"
+        },
+        {
+          "b": "speech",
+          "who": "Worker 1",
+          "text": "Two oxygen concentrators, what's the slip number?"
+        },
+        {
+          "b": "speech",
+          "who": "Worker 2",
+          "text": "740. Transfer to the regional hospital."
+        },
+        {
+          "b": "speech",
+          "who": "Worker 1",
+          "text": "What about the generator?"
+        },
+        {
+          "b": "speech",
+          "who": "Worker 2",
+          "text": "Generator's going someplace else. Check the loading order before you put it on."
+        },
+        {
+          "b": "cue",
+          "text": "(Packing tape. A cart being moved)"
+        },
+        {
+          "b": "speech",
+          "who": "Worker 3",
+          "text": "And this box, with the lists of names?"
+        },
+        {
+          "b": "speech",
+          "who": "Worker 2",
+          "text": "That goes to the office. Don't put it on the truck."
+        },
+        {
+          "b": "speech",
+          "who": "Worker 3",
+          "text": "What do we do about the cots?"
+        },
+        {
+          "b": "speech",
+          "who": "Worker 2",
+          "text": "Leave them. They're not on the list."
+        },
+        {
+          "b": "silence",
+          "sec": 9,
+          "note": "power tools"
+        },
+        {
+          "b": "speech",
+          "who": "Worker 1",
+          "text": "The name tags on the wall here, do they come down or do we leave them?"
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Worker 2",
+          "text": "Take them down and bring them to the office."
+        },
+        {
+          "b": "cue",
+          "text": "(Work sounds continue)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0032",
+      "type": "LG",
+      "source": "Temporary shelters, closing report · six sites combined",
+      "time": "Day 13 18:00",
+      "provenance": "Collected Day 13 19:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "North Gymnasium",
+          "rows": "Initial roster                73\nTo return home                56\nDeteriorated, cumulative      17\nDeaths, cumulative            14\nHanded over for observation   3\nTransferred                   Oxygen concentrators 2 (slip 740, regional hospital) · portable generator 1 (slip 741)",
+          "note": "4 remaining staff sent to regional hospital as of today."
+        },
+        {
+          "b": "ledger",
+          "name": "Foothill Training Center",
+          "rows": "Admitted                       91\nReturned home                  68\nSent to hospital, cumulative   20\nUnder observation              3",
+          "note": "Of 20 sent to hospital, 20 death notices received. Entry corrected.\nOxygen concentrator 1 and some kitchen equipment transferred (agency not entered)."
+        },
+        {
+          "b": "ledger",
+          "name": "South Gate Student Hall",
+          "rows": "Total on list               118\nReturned home               86\nRoom transfer, cumulative   9\nDeaths                      23",
+          "note": "Prepared by: day shift. Whereabouts of 9 room transfers awaiting reply from receiving hospital."
+        },
+        {
+          "b": "ledger",
+          "name": "Exhibition Hall 2",
+          "rows": "Number accommodated        134\nTo return home             98\nDeteriorated, cumulative   36\nOf these, deaths           28",
+          "note": "120 cots kept on site. No agency to take them over."
+        },
+        {
+          "b": "ledger",
+          "name": "Riverside Residence Hall",
+          "rows": "Roster              147\nReturned home       113\nDeaths              31\nUnder observation   3",
+          "note": "Part of night record missing. For exact times see attached sheet.\nNo attached sheet."
+        },
+        {
+          "b": "ledger",
+          "name": "West Harbor Logistics Building",
+          "rows": "Admitted                   153\nDeteriorated, cumulative   47\nDeaths                     34\nUnder observation          13\nReturned home              106",
+          "note": "Change from previous day not entered. Change of person in charge.\nPortable generators 2 taken out (destination not entered)."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0033",
+      "type": "FR",
+      "source": "North Gymnasium, area for residents returning home · work recording, closure support",
+      "time": "Day 13 21:40",
+      "provenance": "Collected Day 14 07:00 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0033-1.jpg",
+          "alt": "The front entrance of a gymnasium at night. Paper notices are posted on the inside of the glass, and tied plastic sacks sit on the floor.",
+          "caption": "Front entrance, North Gymnasium · Day 13"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Gymnasium floor. Plastic sacks being shaken open, tape being cut.)"
+        },
+        {
+          "b": "speech",
+          "who": "Closure support",
+          "text": "Numbers 41 through 60, nine o'clock tomorrow. Tie your number ticket to the handle, please."
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "Does this blanket go in too?"
+        },
+        {
+          "b": "speech",
+          "who": "Closure support",
+          "text": "The blanket belongs to the shelter, so leave that. Just clothes and your own things."
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "What about the next cot? Isn't anybody packing that up?"
+        },
+        {
+          "b": "speech",
+          "who": "Closure support",
+          "text": "They told us not to touch any spot with an observation handover tag on it."
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "But they're going home tomorrow too, aren't they?"
+        },
+        {
+          "b": "speech",
+          "who": "Closure support",
+          "text": "All I got was the list of who's going home. And what's your name?"
+        },
+        {
+          "b": "cue",
+          "text": "(A sack is dragged a long way while someone looks for the number ticket.)"
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "Number 47."
+        },
+        {
+          "b": "speech",
+          "who": "Closure support",
+          "text": "47. Morning. No transport assistance requested."
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "My daughter said she'd come."
+        },
+        {
+          "b": "speech",
+          "who": "Closure support",
+          "text": "Then you just check out at the front entrance and you can go. For shoes, only leave out what you'll wear today."
+        },
+        {
+          "b": "cue",
+          "text": "(Tape goes around twice and is cut.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0034",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 14 08:50",
+      "provenance": "Collected Day 14 08:50 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0034-1.jpg",
+          "alt": "Glass doors of a gymnasium in the morning. On the floor just inside, folded metal cot frames are stacked low.",
+          "caption": "South entrance, North Gymnasium · Day 14"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Outdoors. A roll call goes on over a megaphone)"
+        },
+        {
+          "b": "speech",
+          "who": "Staff (megaphone)",
+          "text": "Next, numbers 41 through 60. Up to the reception desk."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) Outside North Gymnasium. Thirty minutes since they started sending people home. Two lines."
+        },
+        {
+          "b": "cue",
+          "text": "(Bags being dragged, coming closer)"
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "You'd be a reporter, then."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Yes. I'm covering this. You don't have to say anything if you'd rather not."
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "No, no, just one thing. They're sending us home because we're all right now, I guess."
+        },
+        {
+          "b": "silence",
+          "sec": 5,
+          "note": "megaphone roll call continues"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Yes. I'm sure that's it."
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "Right. Thank you."
+        },
+        {
+          "b": "cue",
+          "text": "(Bags being dragged, moving away)"
+        },
+        {
+          "b": "silence",
+          "sec": 8
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) Numbers 41 through 60, past reception."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0035",
+      "type": "BR",
+      "source": "Public broadcaster, disaster coverage · shelter closing, live",
+      "time": "Day 14 19:00",
+      "provenance": "Collected Day 14 19:05 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Anchor (woman)",
+          "text": "As of today, all six regional temporary shelters have closed. We go live to one of them."
+        },
+        {
+          "b": "speech",
+          "who": "Reporter",
+          "text": "The last vehicle taking people home left about an hour ago. What you're seeing now is equipment being moved out. Oxygen concentrators and generators are being loaded onto trucks. Where they're going has not been confirmed."
+        },
+        {
+          "b": "speech",
+          "who": "Anchor (woman)",
+          "text": "So have all the residents gone home?"
+        },
+        {
+          "b": "speech",
+          "who": "Reporter",
+          "text": "The shelter says everyone who was to return home has done so. As to those who need medical observation, it would say only that they were handed over separately."
+        },
+        {
+          "b": "speech",
+          "who": "Anchor (woman)",
+          "text": "Thank you. That was from outside North Gymnasium."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0036",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 14 23:40",
+      "provenance": "Collected Day 14 23:40 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Check. What came in this week."
+        },
+        {
+          "b": "cue",
+          "text": "(Playback: \"The current guidance remains in place.\" Stop)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Time, yes. Source, yes."
+        },
+        {
+          "b": "cue",
+          "text": "(Playback: megaphone roll call. \"Yes. I'm sure that's it.\" Stop)"
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Time, yes. Source, yes."
+        },
+        {
+          "b": "silence",
+          "sec": 4,
+          "note": "pages turning"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Death notice. Time. Source."
+        },
+        {
+          "b": "cue",
+          "text": "(Playback: \"The current deterioration is not due to new infections.\" Stop)"
+        },
+        {
+          "b": "silence",
+          "sec": 9
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "All of it taken down the way it came in."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Not one sentence is wrong."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends)"
+        }
+      ]
+    }
+  ]
+}

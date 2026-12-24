@@ -1,0 +1,1051 @@
+{
+  "schemaVersion": 1,
+  "part": 1,
+  "book": "I",
+  "period": "Day 0 - Day 7",
+  "range": {
+    "from": "0001",
+    "to": "0018"
+  },
+  "items": [
+    {
+      "kind": "record",
+      "id": "0001",
+      "type": "BR",
+      "source": "Public broadcaster, general election night · Segment 1",
+      "time": "Day 0 19:58",
+      "provenance": "Collected Day 0 20:05 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Main results screen. Captions show the count by region.)"
+        },
+        {
+          "b": "speech",
+          "who": "Anchor (woman)",
+          "text": "Polls have closed, and 4.2 percent of the vote has now been counted nationwide. These are still early figures."
+        },
+        {
+          "b": "speech",
+          "who": "Anchor (man)",
+          "text": "That's right, and early on the lead will change hands a few times. Just in the regions on your screen now, it's flipped three times since eight o'clock."
+        },
+        {
+          "b": "speech",
+          "who": "Anchor (woman)",
+          "text": "Final turnout stands, provisionally, at 67.4 percent."
+        },
+        {
+          "b": "speech",
+          "who": "Anchor (man)",
+          "text": "That's slightly up on the last general election. We'll also be going live to the counting centers, and to each candidate's headquarters in turn."
+        },
+        {
+          "b": "cue",
+          "text": "(Standby screen for live remote. Test slate. Camera: Lee Hyung-gyu)"
+        },
+        {
+          "b": "speech",
+          "who": "Lee Hyung-gyu",
+          "text": "(audio bleed) Can you check my level a second? One, two, three. How many minutes till we're on?"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified (studio line)",
+          "text": "Four. We're coming to you in four."
+        },
+        {
+          "b": "speech",
+          "who": "Lee Hyung-gyu",
+          "text": "Got it. Oh, and it looks like tonight's going to run long, so if there's any cup ramyeon left in the van, could somebody stash me one?"
+        },
+        {
+          "b": "speech",
+          "who": "Anchor (man)",
+          "text": "You were getting picture and sound from one of our crews setting up there for a moment. Our apologies."
+        },
+        {
+          "b": "speech",
+          "who": "Anchor (woman)",
+          "text": "We'll have that live report for you shortly. Let's turn to the count in our next region."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0002",
+      "type": "BR",
+      "source": "Public broadcaster, general election night · Campaign headquarters link",
+      "time": "Day 0 20:17",
+      "provenance": "Collected Day 0 20:22 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Remote link to campaign headquarters. Applause and chanting overlap.)"
+        },
+        {
+          "b": "speech",
+          "who": "Election anchor",
+          "text": "We're joined now by candidate Lim Tae-seop. Can you hear us all right? How does the count look from where you are?"
+        },
+        {
+          "b": "speech",
+          "who": "Lim Tae-seop",
+          "text": "Yes, I can hear you fine. It's early yet, and we'll have to watch it through to the end. But before any of that, to everyone who came out here tonight, let me first—"
+        },
+        {
+          "b": "cue",
+          "text": "(Contact noise on the microphone)"
+        },
+        {
+          "b": "silence",
+          "sec": 6,
+          "note": "chanting stops; a chair is dragged"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified (off mic)",
+          "text": "A chair, please."
+        },
+        {
+          "b": "speech",
+          "who": "Election anchor",
+          "text": "All right, …all right. We seem to be having some trouble with that connection."
+        },
+        {
+          "b": "cue",
+          "text": "(Studio transition sound)"
+        },
+        {
+          "b": "speech",
+          "who": "Election anchor",
+          "text": "We'll go back as soon as the link is restored. On to our next district."
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "counting_stars",
+        "B": "just_a_regular_person"
+      },
+      "kind": "record",
+      "id": "0003",
+      "type": "WA",
+      "source": "Election broadcast video page · saved comments",
+      "time": "Day 0 20:31",
+      "provenance": "Collected Day 0 22:10 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "20:31",
+          "who": "A",
+          "text": "anyone else just see that Lim Tae-seop interview?"
+        },
+        {
+          "b": "post",
+          "ts": "20:32",
+          "who": "B",
+          "text": "what about it",
+          "reply": true
+        },
+        {
+          "b": "post",
+          "ts": "20:32",
+          "who": "A",
+          "text": "cuts off dead in the middle of a sentence. somebody in back asked for a chair. around 2:41:00",
+          "re": "B"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0004",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 0 23:12",
+      "provenance": "Collected Day 0 23:12 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Beginning of first sentence cut off.)"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Sang-jin",
+          "text": "—none of that. Don't summarize. Don't comment. What came in stays the way it came in. Put the time and the source on it, that's all."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What about the live links?"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Sang-jin",
+          "text": "Live links go in as live links. The comments, screenshot the whole page. We'll talk again in the morning."
+        },
+        {
+          "b": "cue",
+          "text": "(Call-ended tone)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Desk chief's instructions. Doing it just as told."
+        },
+        {
+          "b": "silence",
+          "sec": 4,
+          "note": "refrigerator door opening and closing"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Saved today. Live links, one, the 20:17. Comments, eight screens. Got the original clip before whoever posted it took it down."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "With Lim Tae-seop it looks like campaign fatigue. There were people to meet right up to this evening, and that was no collapse, just someone sitting down in a chair. Just need to check with the campaign tomorrow."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Texted Jun-seo not to meet up with anyone and to come straight home. Got an answer. Ramyeon first, then home."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "As long as we keep contact down, we should be fine."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0005",
+      "type": "AN",
+      "source": "Regional Emergency Medical Center · duty notice",
+      "time": "Day 1 06:40",
+      "provenance": "Collected Day 1 07:15 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Emergency Room: Restricted Services\n\nBecause of a sharp increase in emergency room arrivals, treatment and waiting areas have reached capacity.\n\n- Patients who are able to walk will be screened first at the temporary reception desk outside the building.\n- New entry is limited to one family member per patient.\n- Patients with outpatient appointments should confirm that they can be seen before coming to the hospital.\n- Before transporting a patient by ambulance, please confirm capacity with the emergency room duty desk.\n\nRegistered patients may be called in a different order as conditions on site change."
+        },
+        {
+          "b": "hand",
+          "text": "* The outside desk is the tent in the parking lot. Not the white tent, the blue one."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0006",
+      "type": "BR",
+      "source": "Public broadcaster, special disaster coverage · Bulletin 1",
+      "time": "Day 1 09:00",
+      "provenance": "Collected Day 1 09:05 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Regular programming cut-off tone)"
+        },
+        {
+          "b": "speech",
+          "who": "Anchor (woman)",
+          "text": "We are interrupting our regular programming to begin disaster coverage. Since the early hours of this morning, emergency rooms in several regions have seen a sudden surge of patients with acute symptoms of unknown cause. We go now to our reporter."
+        },
+        {
+          "b": "speech",
+          "who": "Reporter",
+          "text": "(phone-line audio) I'm outside the regional emergency medical center. Counting only the hospitals we've confirmed for ourselves, that's three— four. One more was confirmed just now. At all four, there are more patients arriving and waiting than the hospital can take."
+        },
+        {
+          "b": "speech",
+          "who": "Anchor (woman)",
+          "text": "Do these patients have anything in common?"
+        },
+        {
+          "b": "speech",
+          "who": "Reporter",
+          "text": "Most of the patients who've been admitted or are waiting for a transfer are men. But every hospital counts differently, so at this stage it's hard to give you overall figures."
+        },
+        {
+          "b": "speech",
+          "who": "Anchor (woman)",
+          "text": "What are you seeing there?"
+        },
+        {
+          "b": "speech",
+          "who": "Reporter",
+          "text": "The reception desk has been moved outside the building, and the line is still growing behind me. The hospital will say only that it is bringing in more staff."
+        },
+        {
+          "b": "speech",
+          "who": "Anchor (woman)",
+          "text": "Health authorities say they are gathering reports of cases region by region. The cause and the route of transmission have not yet been confirmed. We'll bring you more as it's confirmed."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0007",
+      "type": "FR",
+      "source": "Regional Emergency Medical Center, outside reception · field recording",
+      "time": "Day 1 13:22",
+      "provenance": "Collected Day 1 16:00 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0007-1.jpg",
+          "alt": "A blue tent and a reception desk in a hospital parking lot. Outside the tent the line doubles back on itself and runs to the right edge of the frame.",
+          "caption": "Parking lot, Regional Emergency Medical Center · Day 1"
+        },
+        {
+          "type": "image",
+          "src": "/30months/m/0007-2.jpg",
+          "alt": "A hand holding a crumpled paper number ticket. The number 214 is visible in bold.",
+          "caption": "Outside reception · Day 1"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Parking lot. The tent canvas snaps again and again in the wind. Numbers are called over a handheld megaphone.)"
+        },
+        {
+          "b": "speech",
+          "who": "Reception",
+          "text": "Number 131. One family member only, please. 131."
+        },
+        {
+          "b": "speech",
+          "who": "Family of No. 187",
+          "text": "Excuse me. My father can't get up. I can't move him by myself."
+        },
+        {
+          "b": "speech",
+          "who": "Reception",
+          "text": "What number are you?"
+        },
+        {
+          "b": "speech",
+          "who": "Family of No. 187",
+          "text": "187. I got it at seven this morning."
+        },
+        {
+          "b": "speech",
+          "who": "Reception",
+          "text": "You've got a while to go yet. Let me get you a wheelchair first. Where's the patient?"
+        },
+        {
+          "b": "speech",
+          "who": "Family of No. 187",
+          "text": "Next to the white tent, where we parked. You won't find him unless I come with you."
+        },
+        {
+          "b": "speech",
+          "who": "Reception",
+          "text": "If you step out of the line, getting you back in is— Hang on. Blue vest, over here, please!"
+        },
+        {
+          "b": "silence",
+          "sec": 5,
+          "note": "megaphone calling number 132"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified",
+          "text": "We're 214. They're in the 130s now, right?"
+        },
+        {
+          "b": "speech",
+          "who": "Reception",
+          "text": "Don't throw away your ticket, and stay in this line right where you are."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Where are the wheelchairs coming from?"
+        },
+        {
+          "b": "speech",
+          "who": "Reception",
+          "text": "If you're press, please clear the aisle first. There's one coming through now."
+        },
+        {
+          "b": "cue",
+          "text": "(Metal footrests knock twice against the lip of the asphalt.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0008",
+      "type": "AN",
+      "source": "Regional men's temporary shelters · operating notice",
+      "time": "Day 1 18:00",
+      "provenance": "Collected Day 1 18:20 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Men's Temporary Shelters: Admission and Operation\n\nTemporary shelters will operate in each region in order to reduce contact within homes and medical institutions and to spread the burden of care.\n\n1. Residents will go only to the shelter assigned to them.\n2. Time of admission, accompanying persons and current symptoms will be entered at the reception desk.\n3. Inside the shelter, residents will not leave their designated section.\n4. Family visits are suspended. Items will be passed on from the outside drop-off table.\n5. The drop-off table is open 09:00–17:00. Checking items may take some time.\n6. Any change in symptoms will be reported immediately to staff on rounds.\n7. Unauthorized movement between shelters is not permitted.\n\nSeparation will remain in effect until further notice."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0009",
+      "type": "KR",
+      "source": "Personal video · Unit 4, Maintenance Crew 1",
+      "time": "Day 2 06:50",
+      "provenance": "Collected Day 5 11:20 · C-3",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0009-1.jpg",
+          "alt": "Rubber expansion joint on a workbench. Chalk numbers beside the flange holes.",
+          "caption": "Still from video · Day 2"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Shot on a phone. For some time the picture shows the floor.)"
+        },
+        {
+          "b": "speech",
+          "who": "Cho Seong-man",
+          "text": "This thing on? …It's on."
+        },
+        {
+          "b": "cue",
+          "text": "(On the workbench, a spare spool piece, isolated and unpressurized. Nameplate: DN150 / PN16 / EPDM)"
+        },
+        {
+          "b": "speech",
+          "who": "Cho Seong-man",
+          "text": "All right. Names first, today."
+        },
+        {
+          "b": "speech",
+          "who": "Cho Seong-man",
+          "text": "What we've got here is auxiliary cooling water, over by the Unit 4 feed pump. Not the main line. Separate water, goes around on its own, low pressure. And this goes on the B train, discharge side of the circulating pump."
+        },
+        {
+          "b": "cue",
+          "text": "(The camera passes over the rubber arch, the split retaining ring, the tie rods. Focus is lost twice.)"
+        },
+        {
+          "b": "speech",
+          "who": "Cho Seong-man",
+          "text": "Ah, this damn focus."
+        },
+        {
+          "b": "silence",
+          "sec": 2,
+          "note": "Cho Seong-man laughs briefly"
+        },
+        {
+          "b": "speech",
+          "who": "Cho Seong-man",
+          "text": "Full-face type. The rubber sits flat, face to face, and that's your seal. This arch here, it's got to have life in it."
+        },
+        {
+          "b": "cue",
+          "text": "(Chalk numbers are visible beside the eight bolt positions.)"
+        },
+        {
+          "b": "speech",
+          "who": "Cho Seong-man",
+          "text": "Eight places to bolt. Those numbers are mine. So you don't mix up the positions."
+        },
+        {
+          "b": "speech",
+          "who": "Cho Seong-man",
+          "text": "You've got to hear the sound, though, and you can't get that by filming."
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Cho Seong-man",
+          "text": "Never mind. Just get the names today, and what it looks like."
+        },
+        {
+          "b": "speech",
+          "who": "Cho Seong-man",
+          "text": "The kids might watch this later on, so."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0010",
+      "type": "FR",
+      "source": "Apartment front-door camera · provided by resident",
+      "time": "Day 2 21:04",
+      "provenance": "Collected Day 3 00:10 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Motion-triggered recording from a camera just inside the front door. The hallway light is on.)"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified (woman)",
+          "text": "It's right outside your door. There's a lid on the soup."
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified (man, behind door)",
+          "text": "Any word from the shelter?"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified (woman)",
+          "text": "Not yet. Just that we're on standby."
+        },
+        {
+          "b": "cue",
+          "text": "(A dish touches the floor. The towel rolled up under the door moves a little.)"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified (man, behind door)",
+          "text": "Should I put yesterday's cup out?"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified (woman)",
+          "text": "Wait till I'm out of the hallway. Don't open it before then."
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified (child)",
+          "text": "Daddy, aren't you coming out today?"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified (woman)",
+          "text": "Go wait in your room. Wash your hands."
+        },
+        {
+          "b": "silence",
+          "sec": 7,
+          "note": "one cough from inside the small room; near the front door, water running"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified (man, behind door)",
+          "text": "I guess this is the right thing to do."
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified (woman)",
+          "text": "Let's just do it till we hear from them."
+        },
+        {
+          "b": "cue",
+          "text": "(The entry sensor light goes off and the video ends.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0011",
+      "type": "BR",
+      "source": "Disease response · regular briefing",
+      "time": "Day 3 11:00",
+      "provenance": "Collected Day 3 11:05 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Moderator",
+          "text": "We'll begin the regular briefing. We'll take questions after the statement."
+        },
+        {
+          "b": "speech",
+          "who": "Official",
+          "text": "I'll go over the cases confirmed so far. The cases of acute deterioration reported by medical institutions and temporary shelters are markedly concentrated in men. The same tendency is observed when they are broken down by age group and by region, and new cases of deterioration continue to be reported. Daily changes and common factors are being analyzed."
+        },
+        {
+          "b": "speech",
+          "who": "Reporter 1",
+          "text": "Have any severe cases of the same kind been confirmed in women?"
+        },
+        {
+          "b": "speech",
+          "who": "Official",
+          "text": "At present, no severe cases in women meeting the same classification criteria have been confirmed."
+        },
+        {
+          "b": "speech",
+          "who": "Reporter 2",
+          "text": "So this is a disease only men get?"
+        },
+        {
+          "b": "speech",
+          "who": "Official",
+          "text": "I'd ask you to be careful how you phrase that. What has been observed is a concentration, and we have said nothing beyond that. A clear association with sex is observed, but we have not reached a conclusion on the mechanism."
+        },
+        {
+          "b": "speech",
+          "who": "Reporter 3",
+          "text": "Do the existing isolation guidelines still stand?"
+        },
+        {
+          "b": "speech",
+          "who": "Official",
+          "text": "The current guidance remains in place. Any confirmed change will be announced separately."
+        },
+        {
+          "b": "speech",
+          "who": "Moderator",
+          "text": "The next briefing is tomorrow at the same time."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0012",
+      "type": "LG",
+      "source": "Men's temporary shelters, daily report · six sites combined",
+      "time": "Day 4 18:00",
+      "provenance": "Collected Day 4 19:15 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0012.jpg",
+          "alt": "Interior of a large exhibition hall. Between straight markings on the floor, blue partitions and cots stand on both sides of the central aisle.",
+          "caption": "Exhibition Hall 2 temporary shelter · Day 4"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "North Gymnasium",
+          "rows": "Initial roster              73\nNow under observation       67\nDeteriorated, cumulative    6\nNight rounds                2\nMeals (lunch/dinner)        67 / 66",
+          "note": "One shift handover sheet missing.\nFigures are for the 18:00 report. The handover sheet used is marked 15:30.\nDifference of one dinner not confirmed."
+        },
+        {
+          "b": "ledger",
+          "name": "Foothill Training Center",
+          "rows": "Admitted                    91 persons\nPresent                     83 persons\nSent to hospital            7 persons\nDeaths                      1 person\nStaff on duty               4 by day, 2 by night\nItems dropped off           21",
+          "note": "Of items dropped off, 2 that could not be stored were returned."
+        },
+        {
+          "b": "ledger",
+          "name": "South Gate Student Hall",
+          "rows": "Total on list               118\nRoom transfer               9\nDeaths                      2\nUnder observation           107",
+          "note": "Prepared by: night shift. Some entries not handed over by day shift.\nForm has no space for reason for room transfer. Reported verbally instead."
+        },
+        {
+          "b": "ledger",
+          "name": "Exhibition Hall 2",
+          "rows": "Number accommodated         134\nNow under observation       123\nDeteriorated, cumulative    11\nCots short                  12",
+          "note": "Checking whether \"deteriorated\" includes transfers and deaths.\nCots due in tomorrow, by verbal reply only."
+        },
+        {
+          "b": "ledger",
+          "name": "Riverside Residence Hall",
+          "rows": "Roster                      147\nPresent                     134\nSent to hospital            9\nDeaths                      4",
+          "note": "02:00–04:00 missing from record (night handover not completed).\nPhone log shows 1 transfer at 03:10.\nNo signature of person taking the call."
+        },
+        {
+          "b": "ledger",
+          "name": "West Harbor Logistics Building",
+          "rows": "Admitted                    153\nDeteriorated, cumulative    14\nUnder observation           139\nOf these, deaths            6",
+          "note": "Previous day's form discarded. Cannot be reconstructed.\nToday's form borrowed from a neighboring site."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0013",
+      "type": "FR",
+      "source": "North Gymnasium, outside drop-off table · field recording",
+      "time": "Day 4 21:10",
+      "provenance": "Collected Day 5 07:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Drop-off table, shutter half down. One strip of fluorescent light and one portable lamp are on. The intake slip is stamped 16:47.)"
+        },
+        {
+          "b": "speech",
+          "who": "Family member",
+          "text": "My father's on the roster. But you said the evening handover sheet doesn't have a section for him."
+        },
+        {
+          "b": "speech",
+          "who": "Drop-off staff",
+          "text": "Could you write the name down again?"
+        },
+        {
+          "b": "speech",
+          "who": "Family member",
+          "text": "I already did. Here, on this one."
+        },
+        {
+          "b": "cue",
+          "text": "(Two sheets of paper being turned over)"
+        },
+        {
+          "b": "speech",
+          "who": "Drop-off staff",
+          "text": "There's a roster number, but the box for the room is blank. I'll ask inside one more time."
+        },
+        {
+          "b": "speech",
+          "who": "Family member",
+          "text": "This medicine has to go in today. It's the evening dose."
+        },
+        {
+          "b": "speech",
+          "who": "Drop-off staff",
+          "text": "Does it need to be refrigerated?"
+        },
+        {
+          "b": "speech",
+          "who": "Family member",
+          "text": "No. Morning and evening, it's written on the bag."
+        },
+        {
+          "b": "speech",
+          "who": "Drop-off staff",
+          "text": "We can't take any items until the name is confirmed. Just wait over here to the side for a moment."
+        },
+        {
+          "b": "speech",
+          "who": "Family member",
+          "text": "Until when?"
+        },
+        {
+          "b": "speech",
+          "who": "Drop-off staff",
+          "text": "Until it's confirmed."
+        },
+        {
+          "b": "silence",
+          "sec": 8,
+          "note": "radio call from behind the shutter; no reply recorded"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0014",
+      "type": "KR",
+      "source": "Procedure recording session · Unit 4, Maintenance Crew 1",
+      "time": "Day 5 11:20",
+      "provenance": "Collected Day 5 12:05 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Procedure recording session. Begins after notice of recording.)"
+        },
+        {
+          "b": "speech",
+          "who": "Interviewer",
+          "text": "Session subject, Cho Seong-man, Unit 4, Maintenance Crew 1. The original video shot on Day 2 at 06:50 is entered as an attachment."
+        },
+        {
+          "b": "cue",
+          "text": "(Part of the original video is played)"
+        },
+        {
+          "b": "speech",
+          "who": "Interviewer",
+          "text": "The EPDM rubber expansion joint on the screen is installed in the auxiliary cooling water system, an independent closed loop for the Unit 4 feed pump set, on the discharge side of the Train B circulating pump. Is that correct?"
+        },
+        {
+          "b": "speech",
+          "who": "Cho Seong-man",
+          "text": "Yes. That's separate water from the feedwater main."
+        },
+        {
+          "b": "speech",
+          "who": "Interviewer",
+          "text": "The written procedure we have says to check the pipe alignment, the supports and the anchors, hand-tighten all the bolts, and then tighten them in order, opposite pairs, over several passes. Is that procedure sufficient?"
+        },
+        {
+          "b": "speech",
+          "who": "Cho Seong-man",
+          "text": "That'll do."
+        },
+        {
+          "b": "speech",
+          "who": "Interviewer",
+          "text": "On the job, do you ever start in a different order from this one?"
+        },
+        {
+          "b": "silence",
+          "sec": 12,
+          "note": "only the ventilation fan is recorded"
+        },
+        {
+          "b": "speech",
+          "who": "Cho Seong-man",
+          "text": "Go by the procedure. That'll do."
+        },
+        {
+          "b": "speech",
+          "who": "Interviewer",
+          "text": "I'll record that as the same answer. Next item."
+        },
+        {
+          "b": "cue",
+          "text": "(Moves on to the next piece of equipment)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0015",
+      "type": "AN",
+      "source": "Emergency assignment notice · copy forwarded by recipient",
+      "time": "Day 5 16:40",
+      "provenance": "Collected Day 5 16:40 · C-1",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "Emergency Assignment Notice\n\nTo: Jun-seo\nPlace of assignment: Capital Area Emergency Support Office\nReporting time: Day 6 08:00\nReason for assignment: Shortage of personnel to support continuity of operations\n\nAfter an identity check, the recipient will report to the assignment officer at the designated seat."
+        },
+        {
+          "b": "para",
+          "text": "Forwarding note: No idea if it's a good thing. Pretty sure it's a needed one."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0016",
+      "type": "DX",
+      "source": "Coastal receiving network recording · Japanese-language transmission",
+      "time": "Recorded Day 2 04:10 (est.)",
+      "provenance": "Collected Day 6 04:35 · C-2",
+      "preservation": "partial",
+      "damage": {
+        "duration": "00:03:12",
+        "recovered": "00:00–01:46"
+      },
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording of original transmission in Japanese. Call sign and place names cannot be identified.)"
+        },
+        {
+          "b": "speech",
+          "who": "Originating station (translated)",
+          "text": "This is a temporary coastal station. Time of record, the 2nd, 04:10."
+        },
+        {
+          "b": "silence",
+          "sec": 5,
+          "note": "interference"
+        },
+        {
+          "b": "speech",
+          "who": "Originating station (translated)",
+          "text": "The line of male patients waiting now reaches the harbor warehouses. The temporary clinic is still taking people in."
+        },
+        {
+          "b": "speech",
+          "who": "Originating station (translated)",
+          "text": "The regular freighter did not come in this week. If any station has word of the next arrival, please tell us."
+        },
+        {
+          "b": "cue",
+          "text": "(Voice unintelligible for 11 seconds)"
+        },
+        {
+          "b": "speech",
+          "who": "Originating station (translated)",
+          "text": "Any station receiving this, please give your call sign. We will transmit again in the early hours."
+        },
+        {
+          "b": "cue",
+          "text": "(Original transmission ends. Recording of emergency amateur radio relay. Time of relay cannot be identified.)"
+        },
+        {
+          "b": "speech",
+          "who": "Relay operator (translated)",
+          "text": "Received part of a recording of the preceding transmission. Location of originating station not identified. Retransmitting the recording over the coastal emergency network."
+        },
+        {
+          "b": "silence",
+          "sec": 9,
+          "note": "signal continues; no voice can be made out"
+        },
+        {
+          "b": "cut"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0017",
+      "type": "BR",
+      "source": "Joint epidemiological briefing",
+      "time": "Day 7 09:00",
+      "provenance": "Collected Day 7 09:05 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Moderator",
+          "text": "We will now present initial epidemiological observations reviewed jointly by several agencies. There will be two presenters, and in the interest of time we will take only four questions."
+        },
+        {
+          "b": "speech",
+          "who": "Official 1",
+          "text": "In the cohort of men being followed, the proportion who have not entered the acute deterioration phase is falling, over the period observed, by about half every 30 days. This estimate may change as more data come in."
+        },
+        {
+          "b": "speech",
+          "who": "Reporter 1",
+          "text": "You mean the entire male population is—"
+        },
+        {
+          "b": "speech",
+          "who": "Official 1",
+          "text": "Next question, please."
+        },
+        {
+          "b": "speech",
+          "who": "Reporter 2",
+          "text": "Has the cause been confirmed?"
+        },
+        {
+          "b": "speech",
+          "who": "Official 2",
+          "text": "It is under investigation. Today's announcement is limited to the decline observed."
+        },
+        {
+          "b": "speech",
+          "who": "Reporter 3",
+          "text": "Are the people who went into the temporary shelters included in the same analysis?"
+        },
+        {
+          "b": "speech",
+          "who": "Official 2",
+          "text": "The data from each shelter are being reviewed separately."
+        },
+        {
+          "b": "speech",
+          "who": "Moderator",
+          "text": "We'll take one last question."
+        },
+        {
+          "b": "speech",
+          "who": "Reporter 4",
+          "text": "When is the next briefing?"
+        },
+        {
+          "b": "speech",
+          "who": "Official 2",
+          "text": "That will be announced once it has been decided."
+        },
+        {
+          "b": "cue",
+          "text": "(Briefing ends. Noise in the room.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0018",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 7 21:40",
+      "provenance": "Collected Day 7 21:40 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Pages turning; typing on a keyboard.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Day 4 daily shelter reports. Originals, six. Captures, six."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Three kinds of form. Times written don't match. Two attached sheets."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Checked against the originals. Done. Blanks left as they are."
+        },
+        {
+          "b": "cue",
+          "text": "(Papers are squared into a stack, once.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "File names standardized, nothing else. Contents not changed."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Folder closed."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1102 @@
+{
+  "schemaVersion": 1,
+  "part": 28,
+  "book": "IV",
+  "period": "Month 23 - Month 25",
+  "range": {
+    "from": "0449",
+    "to": "0466"
+  },
+  "items": [
+    {
+      "kind": "record",
+      "id": "0449",
+      "type": "AN",
+      "source": "Public notice: standard controller series finalized",
+      "time": "Day 692 09:00",
+      "provenance": "Collected Day 692 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Standard Controller Series Finalized\n\n1. Standard Series 8 for controllers is finalized.\n2. New production of existing series will stop. Existing series now in operation will be kept until the end of their service life.\n3. Replacement requests will state both the equipment number and the existing series number. Where the series number cannot be read, the nameplate will be attached.\n4. Drawings and training courses for the standard series will be kept open to the public.\n\n* This notice is not an instruction to withdraw existing controllers now in operation."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0450",
+      "type": "LG",
+      "source": "Controller series cross-reference table · cover totals",
+      "time": "Day 695 17:00",
+      "provenance": "Collected Day 696 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Series cross-reference",
+          "rows": "Old series registered    512 types\nStandard series            8 types\nMatched                  471 types\nNo match possible         41 types",
+          "note": "Table itself: 1 separate volume.\nList of those with no match: envelope inside back cover. To be reviewed separately.\nDo not order replacement parts from the cover totals alone."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0451",
+      "type": "KR",
+      "source": "Drawing handover session · Standard No. 1",
+      "time": "Day 698 10:00",
+      "provenance": "Collected Day 699 · C-2",
+      "preservation": "full",
+      "damage": {
+        "duration": "00:24:18"
+      },
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Training room. Paper being unfolded.)"
+        },
+        {
+          "b": "speech",
+          "who": "Fabrication",
+          "text": "Where does this line go?"
+        },
+        {
+          "b": "speech",
+          "who": "Design",
+          "text": "Which line?"
+        },
+        {
+          "b": "speech",
+          "who": "Fabrication",
+          "text": "It goes out here, and then there's no next sheet."
+        },
+        {
+          "b": "speech",
+          "who": "Design",
+          "text": "Have you been looking at the old drawings? That line's gone. Let me see what you brought."
+        },
+        {
+          "b": "cue",
+          "text": "(Paper being pulled across a table.)"
+        },
+        {
+          "b": "speech",
+          "who": "Design",
+          "text": "With this one, the design is the list of what we took out. The deletion table's on the front sheet. You can't go taking that one first."
+        },
+        {
+          "b": "speech",
+          "who": "Fabrication",
+          "text": "I thought the front sheet was just the approvals."
+        },
+        {
+          "b": "speech",
+          "who": "Design",
+          "text": "Turn it over. Here, three lines on the communications side. It's not that there's nothing left to connect to. We changed it so it doesn't connect. Don't even make the holes."
+        },
+        {
+          "b": "speech",
+          "who": "Fabrication",
+          "text": "We've already drilled the enclosures."
+        },
+        {
+          "b": "cue",
+          "text": "(No one speaks for a moment.)"
+        },
+        {
+          "b": "speech",
+          "who": "Design",
+          "text": "How many?"
+        },
+        {
+          "b": "speech",
+          "who": "Fabrication",
+          "text": "Today's. Two."
+        },
+        {
+          "b": "speech",
+          "who": "Design",
+          "text": "Set them aside for now. I'll find out how to plug them and let you know. And don't drill any more."
+        },
+        {
+          "b": "speech",
+          "who": "Camera",
+          "text": "I'm going to get the deletion table too. Your hand, just for a second."
+        },
+        {
+          "b": "speech",
+          "who": "Fabrication",
+          "text": "So this is gone too? Where it does the updates."
+        },
+        {
+          "b": "speech",
+          "who": "Design",
+          "text": "No. That line's crossed out too."
+        },
+        {
+          "b": "speech",
+          "who": "Fabrication",
+          "text": "Make the crossed-out parts darker, would you? When we copy it, the lines underneath come back."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0452",
+      "type": "FR",
+      "source": "Pumping station shift handover · recording",
+      "time": "Day 701 18:10",
+      "provenance": "Collected Day 702 07:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Pump running. A metal door closes.)"
+        },
+        {
+          "b": "speech",
+          "who": "Person handing over",
+          "text": "This side's the only one I changed. The one behind it is still as it was."
+        },
+        {
+          "b": "speech",
+          "who": "Receiver",
+          "text": "I did press it."
+        },
+        {
+          "b": "speech",
+          "who": "Person handing over",
+          "text": "I saw. Give it a minute."
+        },
+        {
+          "b": "speech",
+          "who": "Receiver",
+          "text": "I don't think it went in."
+        },
+        {
+          "b": "speech",
+          "who": "Person handing over",
+          "text": "Just once. If you press it twice I don't know what I'm supposed to be looking at."
+        },
+        {
+          "b": "cue",
+          "text": "(The sound of the pump changes.)"
+        },
+        {
+          "b": "speech",
+          "who": "Person handing over",
+          "text": "Now. See, the needle's up to here."
+        },
+        {
+          "b": "speech",
+          "who": "Receiver",
+          "text": "Oh."
+        },
+        {
+          "b": "speech",
+          "who": "Person handing over",
+          "text": "I pressed it twice too, my first day. That's why I've got that taped up."
+        },
+        {
+          "b": "speech",
+          "who": "Receiver",
+          "text": "Where?"
+        },
+        {
+          "b": "speech",
+          "who": "Person handing over",
+          "text": "Inside the door."
+        },
+        {
+          "b": "speech",
+          "who": "Receiver",
+          "text": "You can't see it when the door's open."
+        },
+        {
+          "b": "cue",
+          "text": "(Tape being peeled off.)"
+        },
+        {
+          "b": "speech",
+          "who": "Person handing over",
+          "text": "Can you see it here?"
+        },
+        {
+          "b": "speech",
+          "who": "Receiver",
+          "text": "My hand's in the way. Up a little."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0453",
+      "type": "LG",
+      "source": "Standard No. 1 · specification comparison",
+      "time": "Day 705 10:00",
+      "provenance": "Collected Day 706 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Specification comparison (Standard No. 1 · against old model of same class)",
+          "rows": "Computing cycle        6 times slower\nEnclosure volume       3 times larger\nPower consumption      1.4 times\nNumber of functions    214 → 31",
+          "note": "No remarks column."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0454",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 708 14:00",
+      "provenance": "Collected Day 708 15:00 · C-2",
+      "attribution": {
+        "subject": "Inspector, standard plant",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Checking a hold mark in the inspection record",
+        "testimonyTime": "Day 708 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The same number appears twice on this morning's sheet."
+        },
+        {
+          "b": "speech",
+          "who": "Inspector",
+          "text": "I sent it back once. The door wouldn't close."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "But the operating test had been done?"
+        },
+        {
+          "b": "speech",
+          "who": "Inspector",
+          "text": "With the door open, sure. Then I closed it and the wires caught. Look here. See the mark?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "So it was rewound?"
+        },
+        {
+          "b": "speech",
+          "who": "Inspector",
+          "text": "That'd be a winding. This is a wire bundle. All I did was move where it's tied."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I wrote that down wrong."
+        },
+        {
+          "b": "cue",
+          "text": "(Pen on paper.)"
+        },
+        {
+          "b": "speech",
+          "who": "Inspector",
+          "text": "If this had gone out in the morning, it would've been back by tonight. That's what the haulers hate most. Carrying the same number in again."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Do returns come here?"
+        },
+        {
+          "b": "speech",
+          "who": "Inspector",
+          "text": "The ones we sent out do. I don't know about anybody else's."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The older units as well?"
+        },
+        {
+          "b": "speech",
+          "who": "Inspector",
+          "text": "Anything that says return to maker gets stacked separately. That shelf there. Every box has a different address on it."
+        },
+        {
+          "b": "cue",
+          "text": "(An enclosure door opened and closed.)"
+        },
+        {
+          "b": "speech",
+          "who": "Inspector",
+          "text": "Wait, don't write anything yet. Now this corner's touching, too."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0455",
+      "type": "KR",
+      "source": "Technical record session · checking the point where the winding stops",
+      "time": "Day 712 10:00",
+      "provenance": "Collected Day 713 · C-2",
+      "preservation": "full",
+      "damage": {
+        "duration": "00:31:12"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0455.jpg",
+          "alt": "Still frame from a training video. The instructor's two hands hold copper wire above a workbench.",
+          "caption": "Winding training room · Day 712"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Workshop. The machine is stopped.)"
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "Could we go again from here?"
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "Here?"
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "No. You switched hands before that."
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "Did I?"
+        },
+        {
+          "b": "speech",
+          "who": "Camera",
+          "text": "You passed it from your right to your left. Right at the edge of the picture."
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "Then I've got to unwind it. Hang on."
+        },
+        {
+          "b": "cue",
+          "text": "(Sounds of work.)"
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "Should I hold the end you're pulling?"
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "No, let go. What we need on here is one person doing it alone."
+        },
+        {
+          "b": "speech",
+          "who": "Camera",
+          "text": "Could you keep your hands in the middle of the bench, please?"
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "My arm catches if I do it like that."
+        },
+        {
+          "b": "speech",
+          "who": "Camera",
+          "text": "I'll move, then."
+        },
+        {
+          "b": "cue",
+          "text": "(A chair dragged. Something brushes the recorder.)"
+        },
+        {
+          "b": "speech",
+          "who": "Camera",
+          "text": "Whenever you're ready."
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "Okay, I've got it here. And here's where I pass it."
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "Oh. You're not switching hands. You're letting go on this side."
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "Right. If you don't let go, it tangles. You try it now."
+        },
+        {
+          "b": "cue",
+          "text": "(No one speaks for some time.)"
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "Tangled again."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0456",
+      "type": "AN",
+      "source": "Notice: distribution of replication packages between corridors",
+      "time": "Day 716 09:00",
+      "provenance": "Collected Day 716 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Standard Series Replication Package: First Distribution\n\nGoing to: 3 neighboring corridors · 2 remote corridors.\nContents: set of drawings · 1 set of jigs and tools · training videos · 2 sample units.\n\nRecipients will first reply with the number of boxes and the drawing revision number.\nDamaged or missing items will be marked in the matching box on the packing list.\nWhere a task cannot be made out in the training videos, recipients may give the section number and request a new recording.\n\nProduction start dates in each corridor are not part of this confirmation of receipt."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0457",
+      "type": "LG",
+      "source": "Replication package shipping ledger",
+      "time": "Day 720 17:00",
+      "provenance": "Collected Day 721 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Packages shipped",
+          "rows": "Packages shipped         5\nNeighboring corridors    3    receipt confirmed 3\nRemote corridors         2    receipt confirmed 1 · in transit 1",
+          "note": "Sample units: 2 per package. Entered separately from units sold or installed.\nReceipt is confirmed when the boxes are accepted.\nArrival date for the 1 in transit: not entered."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0458",
+      "type": "FR",
+      "source": "Inspection bench · field recording",
+      "time": "Day 723 11:00",
+      "provenance": "Collected Day 723 11:00 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Indoors. Metal being set down on a desk.)"
+        },
+        {
+          "b": "speech",
+          "who": "Inspector",
+          "text": "Get the lid in the picture too, please."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "With the screws laid out on it, you mean."
+        },
+        {
+          "b": "speech",
+          "who": "Inspector",
+          "text": "Right. Otherwise you close it up and never know there was one left over."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Are they all there now?"
+        },
+        {
+          "b": "speech",
+          "who": "Inspector",
+          "text": "Count them."
+        },
+        {
+          "b": "cue",
+          "text": "(Small metallic sounds.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "There's one under the door."
+        },
+        {
+          "b": "speech",
+          "who": "Inspector",
+          "text": "I must have put it there before. Just a second."
+        },
+        {
+          "b": "cue",
+          "text": "(A metallic sound.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Got it."
+        },
+        {
+          "b": "speech",
+          "who": "Inspector",
+          "text": "Did you get the inside?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Let me check."
+        },
+        {
+          "b": "cue",
+          "text": "(No one speaks for a moment.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "My shadow's across it. One more, please."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0459",
+      "type": "KR",
+      "source": "Six-week maintenance course · last practical",
+      "time": "Day 727 10:00",
+      "provenance": "Collected Day 728 · C-2",
+      "preservation": "full",
+      "damage": {
+        "duration": "00:47:30"
+      },
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Training room. Chairs moving.)"
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "What did you forget to do before you started?"
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "I didn't write my name."
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "Besides your name."
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "I checked that it's isolated. I marked it here."
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "Then put your gloves on. You took them off a minute ago."
+        },
+        {
+          "b": "cue",
+          "text": "(Rustle of cloth.)"
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "Is today another one that won't turn on?"
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "Write down the symptom first. You haven't tried turning it on yet."
+        },
+        {
+          "b": "cue",
+          "text": "(18 minutes of work follow.)"
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "I changed this part and checked it."
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "And the ledger?"
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "Here."
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "Read it to me."
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "Won't turn on. Replaced. Normal."
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "Replaced what?"
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "Ah."
+        },
+        {
+          "b": "cue",
+          "text": "(Pen on paper.)"
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "So I can do this by myself now, right?"
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "What you did today, yes. This much, anybody can do in six weeks."
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "Do we do the inside of the board next?"
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "Not here. If you can't find it in this table, you close it up and send it on."
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "But then I haven't fixed anything."
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "You can still write what you checked. How far you got. So whoever gets it doesn't have to start from scratch."
+        },
+        {
+          "b": "cue",
+          "text": "(A page is turned.)"
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "Oh, that box is on the back too."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0460",
+      "type": "LG",
+      "source": "Pumping station maintenance intake slip · 1 sheet",
+      "time": "Day 730 16:20",
+      "provenance": "Collected Day 731 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Field intake 11",
+          "rows": "Received               08:40\nEquipment              Pump 2 · Standard No. 1\nReported               No sign of operation\nChecked                External power normal / internal checklist attached\nWork                   Designated replacement part changed\nRun check              14:10\nHandover               16:20\n\nSent back              ─\nReturns box turned in  Confirmed by storekeeper",
+          "note": "Removed part placed in the empty bag from the new part and kept with the intake slip."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0461",
+      "type": "LG",
+      "source": "Standard Series 8 failure and repair ledger · first quarter final",
+      "time": "Day 734 17:00",
+      "provenance": "Collected Day 735 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "First quarter failures and repairs",
+          "rows": "Failures received    17\nRepaired on site     16\nSent back             1",
+          "note": "Of the seventeen, sixteen were closed on site the day they were received.\n1 sent back: on-site checklist enclosed. Final cause box not filled in.\nIntake 11: returns box confirmed turned in."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0462",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 738 14:00",
+      "provenance": "Collected Day 738 15:00 · C-2",
+      "attribution": {
+        "subject": "Trainee from another corridor",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Checking handover of training materials before return",
+        "testimonyTime": "Day 738 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Outside the lodgings. The zipper of a bag.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "You stayed on a few days after you finished."
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "There wasn't a ride till today. I just watched other people's practicals while I waited."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And you did the whole six weeks, start to finish."
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "Yes. Mine are done. Could you press down on this for me?"
+        },
+        {
+          "b": "cue",
+          "text": "(The zipper stops.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I think it's the book that's keeping it from closing."
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "The book's at the very bottom. My laundry didn't dry all the way, so it's in an extra bag."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Are you taking a sample unit home as well?"
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "That went on ahead. It's not what you carry back, though, it's what you learned. The paper just helps."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What were you going over again today?"
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "Passing the wire. Different person, so it all went the other way around. Left-handed."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Who will be learning it, where you're from?"
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "I heard they've got somebody picked, but I'll have to get there and see. I don't know yet if they're left-handed too."
+        },
+        {
+          "b": "cue",
+          "text": "(Someone is called in the distance.)"
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "Just a second. I think that's my name."
+        },
+        {
+          "b": "cue",
+          "text": "(Footsteps going away and coming back.)"
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "It wasn't. Keep pressing, just like that, for a minute. I'll do this side first."
+        },
+        {
+          "b": "cue",
+          "text": "(Boarding call follows. A bag being dragged. A vehicle door closes and the engine moves off into the distance.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0463",
+      "type": "AN",
+      "source": "Order on compatibility of standard parts · as posted at the parts counter",
+      "time": "Day 741 09:00",
+      "provenance": "Collected Day 741 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Check Before Requesting Standard Parts\n\n1. Parts for Standard Series 8 are subject to the cross-series compatibility table.\n2. The specification number will not be omitted, even for parts marked as common.\n3. Parts will not be used in place of parts from old equipment on the grounds that they look the same.\n4. When a removed part is brought in, the number of the equipment it came from will be written down as well.\n\n* Samples left at the counter can be collected with the receipt."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0464",
+      "type": "KR",
+      "source": "Training video for the next class · filling in the intake slip",
+      "time": "Day 744 10:00",
+      "provenance": "Collected Day 745 · C-2",
+      "preservation": "partial",
+      "damage": {
+        "duration": "01:21:05",
+        "recovered": "12:40–55:18"
+      },
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recovered section begins. Pages turning.)"
+        },
+        {
+          "b": "speech",
+          "who": "Student",
+          "text": "I put down normal here. Do I erase it?"
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "What did you look at when you wrote it?"
+        },
+        {
+          "b": "speech",
+          "who": "Student",
+          "text": "They said it was running up till yesterday."
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "That goes under Reported. Under Checked, you write what you saw today."
+        },
+        {
+          "b": "speech",
+          "who": "Student",
+          "text": "I couldn't turn it on today."
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "Then write that."
+        },
+        {
+          "b": "speech",
+          "who": "Student",
+          "text": "That it's broken?"
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "That you couldn't turn it on. You don't know if it's broken yet."
+        },
+        {
+          "b": "cue",
+          "text": "(Pen on paper.)"
+        },
+        {
+          "b": "speech",
+          "who": "Another student",
+          "text": "Mine doesn't have a series number."
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "It isn't a standard one. The desks at the back have the old ones today."
+        },
+        {
+          "b": "speech",
+          "who": "Another student",
+          "text": "What are these here for?"
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "They come in, so somebody has to sort them. So nobody goes putting the same parts in them."
+        },
+        {
+          "b": "cue",
+          "text": "(A chair pulled up.)"
+        },
+        {
+          "b": "speech",
+          "who": "Student",
+          "text": "Sorry, does 'couldn't' have an apostrophe?"
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "Just write it so people can read it."
+        },
+        {
+          "b": "cue",
+          "text": "(End of recovered section.)"
+        },
+        {
+          "b": "cut"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0465",
+      "type": "LG",
+      "source": "Training materials · correction and shipping ledger",
+      "time": "Day 746 17:00",
+      "provenance": "Collected Day 747 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Additional materials shipped",
+          "rows": "Material                     Action\nCopy of deletion table       Deletion lines darkened\nWinding video 07:12–08:03    Version with workbench moved, added\nMaintenance intake slip      Copied on both sides, back included\n\nRecipients                   5 recipients of first package\nShipped                      5\nReceipt of this shipment     Not yet counted",
+          "note": "No functional change to existing drawings.\nEarlier section of winding video not deleted. Kept alongside."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0466",
+      "type": "FR",
+      "source": "Training materials packing table · field recording",
+      "time": "Day 748 16:00",
+      "provenance": "Collected Day 748 16:00 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Indoors. Paper being squared up.)"
+        },
+        {
+          "b": "speech",
+          "who": "Packing",
+          "text": "Whose is this?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "That's a collection copy. I'll be taking it with me."
+        },
+        {
+          "b": "speech",
+          "who": "Packing",
+          "text": "Could you move it over here, then? It'll get mixed in with what's going out."
+        },
+        {
+          "b": "cue",
+          "text": "(Paper being moved.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The back is blank."
+        },
+        {
+          "b": "speech",
+          "who": "Packing",
+          "text": "Which one?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "This one sheet."
+        },
+        {
+          "b": "speech",
+          "who": "Packing",
+          "text": "Oh, hold on. That's from when the machine jammed. It got mixed in."
+        },
+        {
+          "b": "cue",
+          "text": "(A photocopier running in the distance.)"
+        },
+        {
+          "b": "speech",
+          "who": "Packing",
+          "text": "Here, swap it for this."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like the blank one as well, please."
+        },
+        {
+          "b": "speech",
+          "who": "Packing",
+          "text": "What for?"
+        },
+        {
+          "b": "cue",
+          "text": "(Pages turning.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'll tuck it in here."
+        },
+        {
+          "b": "speech",
+          "who": "Packing",
+          "text": "Then write blank on the outside. Or I'll end up sending it out again."
+        },
+        {
+          "b": "cue",
+          "text": "(Pen on paper.)"
+        }
+      ]
+    }
+  ]
+}

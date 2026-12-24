@@ -1,0 +1,1030 @@
+{
+  "schemaVersion": 1,
+  "part": 10,
+  "book": "I",
+  "period": "Day 51 - Day 51",
+  "range": {
+    "from": "0163",
+    "to": "0163"
+  },
+  "items": [
+    {
+      "kind": "record",
+      "id": "0163",
+      "type": "FR",
+      "source": "Cargo truck ride-along recording · Records Collection Team 4",
+      "time": "Day 51 05:40",
+      "provenance": "Collected Day 51 19:40 · C-1",
+      "preservation": "full",
+      "damage": {
+        "duration": "08:22:41"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0163-1.jpg",
+          "alt": "A cargo hold lit by a flashlight. Boxes covered with blankets, and tie-down straps. Beyond the reach of the light, the inside is dark.",
+          "caption": "Record of load · Day 51"
+        },
+        {
+          "type": "image",
+          "src": "/30months/m/0163-2.jpg",
+          "alt": "The edge of a pier. In front, a bollard with a rope wound around it. Beyond the railing, a moored freighter and two cranes, and in the distance a line of hills.",
+          "caption": "Pier 7, Port of Busan · Day 51"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Before dawn. Outdoors, freight yard. Forklift backup alarm. Recording starts)"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Not that side, this side. Heavy stuff goes in deep. Cardboard boxes last of all."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'll read the mixed-load manifest. Shippers, seven. Medical supplies, twenty-two boxes. Water purification parts, eight. Tool sets, fourteen. Seeds, two boxes. Precision bearing, 1 box, handle with care. Bundles of documents, three."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Bearing. That the thing about the size of a shoebox?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Yes."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "That's the smallest thing on this truck and the most expensive. Takes up the least room, too. Put it under the passenger seat. By my feet."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How do you know it's expensive?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "It's the only thing on the manifest that says handle with care. Everything else is twenty-two boxes, fourteen of this, and that one's one box. They count a thing by itself, it's because it costs."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'll read the dispatch order, too. Vehicle 3172. Estimated time, six hours thirty minutes. Unloading point, Pier 7, Port of Busan. No entry to night-operation sections."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Six and a half hours. (laughs) Sure. Let them go on thinking that."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How long will it really take?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Won't know till we get there. Be strange if you knew that ahead of time."
+        },
+        {
+          "b": "cue",
+          "text": "(Flashlight clicking on. Shutter sound)"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "What are you taking pictures of?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The load. To check it against when we unload."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Shoot as far as where the strap goes around twice. Where it goes around once, I know that part."
+        },
+        {
+          "b": "cue",
+          "text": "(Cargo doors closing. A padlock. It is tugged twice)"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "You put the blanket over the seed boxes?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I did. It wasn't on the paper."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Right. They don't write that kind of thing down. Do only what's written and the load gets ruined."
+        },
+        {
+          "b": "cue",
+          "text": "(Driver's door. Ignition. Catches on the second try)"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "(toward the dash) Let's go. Long way today."
+        },
+        {
+          "b": "silence",
+          "sec": 420,
+          "note": "driving"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How long has it been since you last drove?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Been back at it a week. Before that, twenty-four years. Turns out a license doesn't die on you."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And in between?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Dispatch. Had a little company. Nine drivers, twelve trucks. Two phones on the desk, and all day long you're matching things up. This load on that truck, this person on that road."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What happened to the company?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Went to register, and they tell me closing the business comes after. List the vehicles first, they said. So I listed them. This is one I listed that day. Oldest truck we had, I'd switched it over to my own name. Just had a feeling I ought to."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "So now that speaker there is…"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Doing my job. And I'm doing the driver's. We traded seats, that's all."
+        },
+        {
+          "b": "silence",
+          "sec": 1900,
+          "note": "driving"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Look at that. Water trucks. One, two… six of them, all in a row."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Where do you think they're going?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Dunno. Some pipe burst over there, I guess. We've got our own place to get to."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "They're painted the same. Are they all from one outfit?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "No, look again. The front three are fire department. The three in back are cement mixers somebody converted. See the tanks, they're a different shape. Anything that hauls water's a water truck these days."
+        },
+        {
+          "b": "silence",
+          "sec": 600,
+          "note": "driving"
+        },
+        {
+          "b": "cue",
+          "text": "(Radio switched on. Static. A man's voice: \"…Kim ○-su. Sixty-one. Park ○-young. Fifty-seven. Lee ○…\")"
+        },
+        {
+          "b": "cue",
+          "text": "(Dial turning. Static. Two bars of music. Static again. Radio switched off)"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "There was one station still playing music. Gone now."
+        },
+        {
+          "b": "silence",
+          "sec": 300,
+          "note": "driving"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "You don't listen to the lists?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Might hear a name I know. Not while I'm driving."
+        },
+        {
+          "b": "silence",
+          "sec": 900,
+          "note": "driving"
+        },
+        {
+          "b": "cue",
+          "text": "(Speaker: incoming tone)"
+        },
+        {
+          "b": "speech",
+          "who": "Dispatch",
+          "text": "Vehicle 3172. Please report currently available cargo space."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Dunno."
+        },
+        {
+          "b": "speech",
+          "who": "Dispatch",
+          "text": "Please repeat your answer. Please report available cargo space by volume."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "There's a hand's width up top, but this load can't be sliding around. Put down none."
+        },
+        {
+          "b": "speech",
+          "who": "Dispatch",
+          "text": "Confirmed. Next question. Please report road conditions on your route."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Don't know that either. Haven't been down it yet. I'll go and then I'll tell you."
+        },
+        {
+          "b": "speech",
+          "who": "Dispatch",
+          "text": "Confirmed. Please report after passing through."
+        },
+        {
+          "b": "cue",
+          "text": "(End-of-transmission tone)"
+        },
+        {
+          "b": "silence",
+          "sec": 20
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "The programs we had before never asked. They said they knew it all."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And now?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "This one says it doesn't know, and asks. Few times a day."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Doesn't it bother you?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Sure it does. But asking's better. That's how it is with dispatch. Somebody doesn't know and acts like they do, and people get hurt. I did it once myself, way back. Acted like I knew, and just about sent a driver down a back highway before dawn. After that I always asked. How's the road today. And now that thing's the one asking."
+        },
+        {
+          "b": "silence",
+          "sec": 700,
+          "note": "driving"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "(toward the dash) Hey, what's the matter with you? Every time there's a hill, this one's a beat late."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The truck is?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "The transmission. It's a twenty-year-old truck. Late or not, it gets up there."
+        },
+        {
+          "b": "silence",
+          "sec": 800,
+          "note": "driving"
+        },
+        {
+          "b": "cue",
+          "text": "(Speaker: incoming tone)"
+        },
+        {
+          "b": "speech",
+          "who": "Dispatch",
+          "text": "Vehicle 3172. Please report the current condition of the following cargo item: precision bearing."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Condition? It's sitting in its box, behaving. By my feet."
+        },
+        {
+          "b": "speech",
+          "who": "Dispatch",
+          "text": "Please report whether the item has been exposed to vibration."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Sure it's exposed, the truck's moving. I've got it wrapped in a blanket."
+        },
+        {
+          "b": "speech",
+          "who": "Dispatch",
+          "text": "Confirmed. Handover by hand is requested for this item at unloading."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Give it by hand, take it by hand? Got it."
+        },
+        {
+          "b": "cue",
+          "text": "(End-of-transmission tone)"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "See that? Doesn't ask about anything else, and that one it asks about twice."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What is it, anyway?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Dunno. But it's the only thing on this truck it asks about twice. So that's the most important one. I couldn't tell you the reason, but I can tell you the order."
+        },
+        {
+          "b": "silence",
+          "sec": 1000,
+          "note": "driving"
+        },
+        {
+          "b": "cue",
+          "text": "(Slowing. Window rolling down)"
+        },
+        {
+          "b": "speech",
+          "who": "Checkpoint",
+          "text": "Registration and trip order, please."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Here. The passenger's with Records Collection, Team 4."
+        },
+        {
+          "b": "speech",
+          "who": "Checkpoint",
+          "text": "…That's confirmed. You have to be out of the region before night hours."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "I know. That's why we left before dawn."
+        },
+        {
+          "b": "speech",
+          "who": "Checkpoint",
+          "text": "There's a backup ahead. Where it starts, we don't know either."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "We'll see when we get there."
+        },
+        {
+          "b": "cue",
+          "text": "(Window rolling up. Accelerating)"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "That used to be a tollbooth, that spot. Where they took your money. Now it's where they look at your papers. Same spot as ever, they're just looking at something else."
+        },
+        {
+          "b": "silence",
+          "sec": 900,
+          "note": "driving"
+        },
+        {
+          "b": "cue",
+          "text": "(Rest area. Outdoors. Fuel pump running. Doors opening and closing)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Let me get that can for you."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Leave it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "It looks heavy."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "It's heavy, so I'm the one who carries it. With a heavy thing it ought to be whoever knows the weight. Whoever knows which way it's going to spill if you drop it."
+        },
+        {
+          "b": "cue",
+          "text": "(Fueling. A can being set down)"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Coffee I'll let you get. That's not heavy."
+        },
+        {
+          "b": "cue",
+          "text": "(Vending machine. Two paper cups)"
+        },
+        {
+          "b": "silence",
+          "sec": 400,
+          "note": "outdoor noise"
+        },
+        {
+          "b": "cue",
+          "text": "(Phone vibrating. Passenger side. Footsteps moving away)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Hey, it's me. …When? …Japan?"
+        },
+        {
+          "b": "silence",
+          "sec": 8
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "No, it's not that I'm shocked. …By ship? Is there a sailing date yet?"
+        },
+        {
+          "b": "silence",
+          "sec": 11
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Mm-hm. …Mm-hm. They're giving you the equipment there? …Then that's all right. That's all right."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "You didn't ask why?"
+        },
+        {
+          "b": "silence",
+          "sec": 14
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Yeah. They wouldn't know if you did ask. Nobody does."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Text me when you get there. And once before you board. …Okay. Okay."
+        },
+        {
+          "b": "cue",
+          "text": "(Call-ended tone)"
+        },
+        {
+          "b": "silence",
+          "sec": 130,
+          "note": "outdoor noise"
+        },
+        {
+          "b": "cue",
+          "text": "(Vending machine again, once. A paper cup)"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "(footsteps approaching) Family?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Yes. Being sent somewhere far away."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Everybody's going somewhere these days. My drivers, too. One went up north, one to an island. Last dispatching I did before the company closed, that was it. Working out where people were going."
+        },
+        {
+          "b": "silence",
+          "sec": 15
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Let's go. They said there's a backup. Got to be through before they shut it for the night."
+        },
+        {
+          "b": "cue",
+          "text": "(Ignition)"
+        },
+        {
+          "b": "silence",
+          "sec": 2400,
+          "note": "driving"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Uh-oh. There it is, all stopped up. Looks like they're letting traffic through one way at a time."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Is it an accident?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "If it was an accident there'd be a tow truck. Look at those, they've just been left sitting there. You call for a tow, it takes two days, I hear."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "So what about those vehicles?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "They sit there. Till somebody comes along to put gas in, or something comes along to pull them. Whoever gets there first can have them."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The ones left here… one, two, three. Four. Four just on this stretch."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Yesterday there were two on this road. Tomorrow it'll be five."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What happens to the loads?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "If it's urgent, another truck comes and they move it over. If it's not… then that's what it is, a load that's not urgent."
+        },
+        {
+          "b": "silence",
+          "sec": 500,
+          "note": "driving at low speed"
+        },
+        {
+          "b": "cue",
+          "text": "(Knocking on the window. Window rolling down)"
+        },
+        {
+          "b": "speech",
+          "who": "Man",
+          "text": "Excuse me, if you're headed for Busan, could you take this? It's just an envelope. The address is on it."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "What is it, mail?"
+        },
+        {
+          "b": "speech",
+          "who": "Man",
+          "text": "The mail isn't going. Three weeks now."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Hand it in the passenger side. If it's close to where we're going, I'll drop it off. If it's far, I can't."
+        },
+        {
+          "b": "speech",
+          "who": "Man",
+          "text": "Thank you. Thank you."
+        },
+        {
+          "b": "cue",
+          "text": "(Window rolling up. Accelerating)"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "I'm not supposed to take these."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Why did you?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Three weeks, you heard. After three weeks, whatever's in there, it's already too late or it's not too late yet. One or the other. I don't know which, so on it goes."
+        },
+        {
+          "b": "silence",
+          "sec": 900,
+          "note": "driving at low speed"
+        },
+        {
+          "b": "cue",
+          "text": "(Speaker: incoming tone)"
+        },
+        {
+          "b": "speech",
+          "who": "Dispatch",
+          "text": "Vehicle 3172. Deviation from the planned route is confirmed. Please report the reason."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "It was blocked up ahead, so I cut around the side. You don't have it on your map? This road?"
+        },
+        {
+          "b": "speech",
+          "who": "Dispatch",
+          "text": "There is no information for this section. Please report the maximum passable vehicle width."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "If our truck fits, it fits. We're on it right now."
+        },
+        {
+          "b": "speech",
+          "who": "Dispatch",
+          "text": "Confirmed. Information for this section will be updated. Travel time will be recalculated."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Recalculate, sure. It always does its figuring after we're already through."
+        },
+        {
+          "b": "cue",
+          "text": "(End-of-transmission tone)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "You do go along with it, though."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "It's not that I trust it. I don't know the reason, and here I am trusting there is one. Same with this load. What are two boxes of seeds going to Busan for? I don't know. But somebody's sending them, so I load them."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Aren't you curious?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "You can't do this work if you're curious."
+        },
+        {
+          "b": "silence",
+          "sec": 1300,
+          "note": "driving"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Three tunnels to go. And this one's late on the hills, like I said."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Does the speaker know about the tunnels?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Must. They're on the map. What it doesn't know is this one's late. That thing knows a lot about the world. Me, I know a little about this truck."
+        },
+        {
+          "b": "silence",
+          "sec": 9
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "And that little bit's what's getting this load to Busan today."
+        },
+        {
+          "b": "silence",
+          "sec": 1200,
+          "note": "driving. radio on briefly, then off"
+        },
+        {
+          "b": "cue",
+          "text": "(Harbor. Cranes running. Seagulls)"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Here we are. Seven hours forty. Six and a half, they said."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What do you put on the order?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "I put that we arrived. How many hours it took, that thing's already got written down. It'll have it down and next time it'll still say six and a half."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Why is that?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "The road's different every day, how's it supposed to know? I think it's gotten as far as knowing it changes. How it changes, it doesn't know. The wheels know that."
+        },
+        {
+          "b": "cue",
+          "text": "(Backup alarm. Truck stops. Doors)"
+        },
+        {
+          "b": "cue",
+          "text": "(Unloading. Forklift)"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "The bearing goes by hand. Get somebody over here, so they can take it by hand."
+        },
+        {
+          "b": "cue",
+          "text": "(Footsteps. Three people)"
+        },
+        {
+          "b": "speech",
+          "who": "Receiver",
+          "text": "Is this it? Three of us came out to pick up this one thing."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "So be careful with it. Who's signing?"
+        },
+        {
+          "b": "speech",
+          "who": "Receiver",
+          "text": "I am. …Here, confirmed."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "(quietly) Thing the size of a shoebox, and it calls out three people."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What about that envelope?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "The address is two blocks from here. I'll run over. And get this one fed."
+        },
+        {
+          "b": "cue",
+          "text": "(Footsteps moving away. Unloading continues)"
+        },
+        {
+          "b": "cue",
+          "text": "(Recording paused)"
+        },
+        {
+          "b": "cue",
+          "text": "(Recording resumes. Edge of the pier. Waves against concrete. Two sets of footsteps)"
+        },
+        {
+          "b": "speech",
+          "who": "Mechanic",
+          "text": "You're the one who goes around recording people, right? You people came through our side a while back. I didn't do it that time. When your team was here."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I remember. And now you're willing to."
+        },
+        {
+          "b": "speech",
+          "who": "Mechanic",
+          "text": "Last week somebody at another port was on the air, saying it. What I know. A word different here and there, and otherwise the exact same thing."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Mechanic",
+          "text": "The day that got said, what I had was gone."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Is that why you're talking now?"
+        },
+        {
+          "b": "speech",
+          "who": "Mechanic",
+          "text": "You wait to talk, you lose out."
+        },
+        {
+          "b": "silence",
+          "sec": 7
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'll leave the recorder running as it is. From the beginning, please."
+        },
+        {
+          "b": "speech",
+          "who": "Mechanic",
+          "text": "Let's start with the mooring lines. Those are the most urgent."
+        },
+        {
+          "b": "speech",
+          "who": "Mechanic",
+          "text": "The lines you tie a ship up with. They stretch. People are only scared of them snapping, but when one snaps, at least it makes a sound. Stretching doesn't make a sound."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How can you tell when one has stretched?"
+        },
+        {
+          "b": "speech",
+          "who": "Mechanic",
+          "text": "You touch it in the morning, you know. If the ship was moving around all night, the line's lukewarm."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "If you know it by touch, how would you put it in words?"
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Mechanic",
+          "text": "You'd say it's lukewarm. I just did it, didn't I, in words. (laughs) Try it and it comes out."
+        },
+        {
+          "b": "speech",
+          "who": "Mechanic",
+          "text": "Maybe I should've done this a long time ago. No, if I had, it wouldn't have come out like this. There's things that only come out after they've been taken from you."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The person you heard on the air, which port was that?"
+        },
+        {
+          "b": "speech",
+          "who": "Mechanic",
+          "text": "Don't know. I only heard the voice. Talking about the lines on our pier, and it's not our pier. That was the strangest part."
+        },
+        {
+          "b": "silence",
+          "sec": 2100,
+          "note": "pier noise; the two going on with questions and answers"
+        },
+        {
+          "b": "cue",
+          "text": "(A truck starting in the distance. Oh Mi-young's voice: \"I'm heading out. Dropped off the envelope.\")"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(calling into the distance) Thank you."
+        },
+        {
+          "b": "silence",
+          "sec": 40,
+          "note": "truck moving off"
+        },
+        {
+          "b": "cue",
+          "text": "(Shutter)"
+        },
+        {
+          "b": "speech",
+          "who": "Mechanic",
+          "text": "What are you taking a picture of?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The bollard. To check it against next time."
+        },
+        {
+          "b": "speech",
+          "who": "Mechanic",
+          "text": "The line'll be different again by tomorrow."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "That's why."
+        },
+        {
+          "b": "cue",
+          "text": "(Waves continue. Recording ends)"
+        }
+      ]
+    }
+  ]
+}

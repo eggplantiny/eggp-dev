@@ -1,0 +1,1225 @@
+{
+  "schemaVersion": 1,
+  "part": 29,
+  "book": "IV",
+  "period": "Month 25 - Month 27",
+  "range": {
+    "from": "0467",
+    "to": "0484"
+  },
+  "items": [
+    {
+      "kind": "record",
+      "id": "0467",
+      "type": "LG",
+      "source": "Standard motor assembly and inspection ledger · excerpt",
+      "time": "Day 752 17:00",
+      "provenance": "Collected Day 753 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Standard motors · day's final",
+          "rows": "Assembled                   14 units\nPassed inspection           12 units\nAwaiting reinspection        2 units\nDelivered and signed for    12 units",
+          "note": "The 2 for reinspection: noise to be measured again. Not included in units delivered.\nNo recovered housings used.\nNameplate stamp, numeral 7: faulty stroke. 3 nameplates affected, replaced before fitting."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0468",
+      "type": "LG",
+      "source": "Bearing reconditioning ledger · excerpt",
+      "time": "Day 755 17:00",
+      "provenance": "Collected Day 756 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Reconditioned bearings · this shipment",
+          "rows": "Stripped and inspected              62\nReconditioned, passed inspection    57\nCannot be reconditioned              5\nPacked                              57",
+          "note": "Original receiving slip enclosed inside each package.\nMarked reconditioned on outer label. Not loaded with boxes of new stock.\nShort of small boxes: 18 packed in returned boxes fitted with dividers."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0469",
+      "type": "AN",
+      "source": "Public notice: limited reopening of mines · posted copy, on site",
+      "time": "Day 758 09:00",
+      "provenance": "Collected Day 758 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Work to Resume at Two Mines\n\n1. Inspection of drainage and roof supports and preparations for mining will resume in approved sections only.\n2. Haulage vehicles will not be admitted until the underground checklist has been signed.\n3. The date of first ore out will be announced separately once the weighbridge has been checked.\n4. Old passes will be exchanged at the mine entrance. Persons waiting for a pass to be issued will wait under the shade canopy beside the guardhouse."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0470",
+      "type": "LG",
+      "source": "Urban mine recovery volume ledger · quarterly totals, excerpt",
+      "time": "Day 762 17:00",
+      "provenance": "Collected Day 763 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Incoming weight",
+          "rows": "Day 450–539    1,240 t\nDay 540–629    1,080 t\nDay 630–719      870 t",
+          "note": "Loads weighed in rain corrected to weight after draining.\nYard piles with no intake slip excluded from the totals above.\nRow D temporary storage sign taken down. Cleaning of floor drain requested."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0471",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 765 11:00",
+      "provenance": "Collected Day 765 12:10 · C-2",
+      "attribution": {
+        "subject": "Oh Mi-young · dispatch and recovery driving",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: dispatch",
+        "testimonyTime": "Day 765 11:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(An engine starting outside the window. Papers being turned.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What is it you're working on now?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Two sheets, every morning. Recovery routes and parts routes. Right now I'm fixing the afternoon one."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Did something come up?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "This one didn't show. The driver, not the truck. I called already. Took the kid to the clinic, they said."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Will someone else go instead?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Here by one, it goes the way it is. Not here, this line comes off. Don't write on there, please. There's carbon underneath, it all goes through."
+        },
+        {
+          "b": "cue",
+          "text": "(A notebook being moved.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'm sorry."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "You're fine. Nothing on it yet."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Are you running the company again?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Not the company, no. The trucks here, a few of us split up the dispatching. They gave me a desk to make up the sheets at, that's all. There's no money coming in under my name."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Are you still driving yourself as well?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "One run, afternoons. Just looking at sheets, my back gets worse. I need something to get out and walk for."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Is it the same truck?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "3172. Got to look at one of the front wheels on this one today. Made a bit of a noise coming in. When we're back, I'll look."
+        },
+        {
+          "b": "cue",
+          "text": "(A phone vibrates. A voice moving away from the recorder.)"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Yeah. All done? Did you eat? …Eat first, then come. If I send you straight out from here you won't get anything till tonight. Ten minutes late is okay."
+        },
+        {
+          "b": "cue",
+          "text": "(Receiver being put down.)"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Guess that line stays on."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Do you always keep the spare line blank?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "The driver's name, I leave that blank. There's a truck there, one. Used it yesterday, actually. One had a coolant leak and we moved the load across."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Onto the spare."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Yeah. Getting the straps off and on again took longer than the load did. It's more strap than load."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Do you run into any of the drivers from before, here?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Some faces I know. Somebody said \"Boss\" and I turned my head, and it wasn't me they wanted. Next office over's got another one who used to have a company, turns out."
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Me, I told them it's just Oh. When there's a rush on, call me something long and I won't hear it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "May I ask a little more?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "What?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The day you first took on dispatch—"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Hang on. Why's that truck coming in. That one went out this morning."
+        },
+        {
+          "b": "cue",
+          "text": "(A chair pushed back. A window opening.)"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Hey, you. Not there, come on in further. You're blocking the one behind."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0472",
+      "type": "LG",
+      "source": "Daily dispatch sheet · final copy",
+      "time": "Day 768 08:00",
+      "provenance": "Collected Day 768 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Day's schedule",
+          "rows": "Recovery routes    6 trucks\nParts routes       9 trucks\nSpare              1 truck",
+          "note": "Spare line: no driver's name entered. Garage position 4.\nRoute 2 afternoon run includes pickup of empty boxes.\nVehicle 7: coolant check on return. Confirm before next day's sheet is made up."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0473",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 771 10:30",
+      "provenance": "Collected Day 771 10:30 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0473.jpg",
+          "alt": "A medium-sized ship at berth beyond a bollard and a railing. A pair of cranes overlaps the mountain ridge.",
+          "caption": "Pier 7, Port of Busan · Day 771"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Outdoors. Wind brushes the microphone.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "In front of the same bollard. One photo."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Last photo opened on the phone. Third railing post lined up with the right edge. Back a little. Here."
+        },
+        {
+          "b": "cue",
+          "text": "(Gravel underfoot.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Ship, green. Ship's name in the earlier photo, can't be read even enlarged. Today's name, no angle on it either."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Where the pallets were stacked. White line on the ground, visible. Wet mark runs out past the line."
+        },
+        {
+          "b": "silence",
+          "sec": 7
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Only the right-hand crane moving. One box coming down. Before it touches the ground, someone takes hold of the line."
+        },
+        {
+          "b": "cue",
+          "text": "(A ship's horn. Then a low engine sound.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Recording stops here. Three photos, same position. Kept together."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0474",
+      "type": "FR",
+      "source": "Replicated repair cell, assembly floor · work recording",
+      "time": "Day 774 14:00",
+      "provenance": "Collected Day 775 10:00 · C-2",
+      "preservation": "partial",
+      "damage": {
+        "duration": "00:33:20",
+        "recovered": "06:10–21:45"
+      },
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recovered section begins. Tools being set down.)"
+        },
+        {
+          "b": "speech",
+          "who": "Assembly",
+          "text": "There's paper under your foot. You're standing on it."
+        },
+        {
+          "b": "speech",
+          "who": "Wiring",
+          "text": "Oh. Is this our drawing?"
+        },
+        {
+          "b": "speech",
+          "who": "Assembly",
+          "text": "Look at the date, left-hand end."
+        },
+        {
+          "b": "speech",
+          "who": "Wiring",
+          "text": "It's not. This came in with the packing."
+        },
+        {
+          "b": "cue",
+          "text": "(Paper being shaken off.)"
+        },
+        {
+          "b": "speech",
+          "who": "Assembly",
+          "text": "Where'd the gray wire go?"
+        },
+        {
+          "b": "speech",
+          "who": "Wiring",
+          "text": "Here. It's white on the drawing."
+        },
+        {
+          "b": "speech",
+          "who": "Assembly",
+          "text": "Don't put the power on. Terminal numbers first."
+        },
+        {
+          "b": "speech",
+          "who": "Wiring",
+          "text": "16. And 16 at the other end."
+        },
+        {
+          "b": "speech",
+          "who": "Assembly",
+          "text": "Hand me the revision sheet. The one stuck in the back."
+        },
+        {
+          "b": "cue",
+          "text": "(Pages turning.)"
+        },
+        {
+          "b": "speech",
+          "who": "Wiring",
+          "text": "Insulation color changed. Number stays."
+        },
+        {
+          "b": "speech",
+          "who": "Assembly",
+          "text": "Put a line through where it says white. Don't get rid of it, write the change next to it."
+        },
+        {
+          "b": "speech",
+          "who": "Wiring",
+          "text": "The next crew's going to use this too. Should I print a new one?"
+        },
+        {
+          "b": "speech",
+          "who": "Assembly",
+          "text": "Take this one with the corrections and print that. And put the date at the bottom."
+        },
+        {
+          "b": "cue",
+          "text": "(Sounds of fastening for some time. Speech cannot be made out.)"
+        },
+        {
+          "b": "speech",
+          "who": "Wiring",
+          "text": "Can I take the clamp off?"
+        },
+        {
+          "b": "speech",
+          "who": "Assembly",
+          "text": "Not yet. We still have to check the ground."
+        },
+        {
+          "b": "cue",
+          "text": "(Footsteps. Metal touches the floor.)"
+        },
+        {
+          "b": "speech",
+          "who": "Assembly",
+          "text": "Okay. All tools out. Power's going on."
+        },
+        {
+          "b": "cue",
+          "text": "(A relay pulls in. A low start-up hum.)"
+        },
+        {
+          "b": "speech",
+          "who": "Wiring",
+          "text": "Is that light supposed to blink?"
+        },
+        {
+          "b": "speech",
+          "who": "Assembly",
+          "text": "Till it settles down. …Look now."
+        },
+        {
+          "b": "speech",
+          "who": "Wiring",
+          "text": "It stopped."
+        },
+        {
+          "b": "speech",
+          "who": "Assembly",
+          "text": "Twenty-one minutes. Put it in the start-up box. And don't write it on your lunchbox."
+        },
+        {
+          "b": "cue",
+          "text": "(Brief laughter. Pen on paper.)"
+        },
+        {
+          "b": "cue",
+          "text": "(End of recovered section.)"
+        },
+        {
+          "b": "cut"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0475",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 778 15:00",
+      "provenance": "Collected Day 778 16:20 · C-2",
+      "attribution": {
+        "subject": "Jung Hye-won · process training",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: training",
+        "testimonyTime": "Day 778 15:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Classroom. Chairs scraping, several times. In the hallway, a water jug being set down.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Is the class over?"
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "Break time. Pass me that sheet, would you. Under your arm."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Was I on it?"
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "No. It's got the answers on it. That's why it's face down."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What kind of exercise is it?"
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "Pressure goes up, you choose where to look first. There's no machine hooked up to it. Just the screen and the handles."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Is it all right if they turn the wrong one?"
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "It's a practice rig. Get it wrong, clear it, do it again."
+        },
+        {
+          "b": "cue",
+          "text": "(The door opens.)"
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "Excuse me, handle 4 won't turn."
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "Don't force it. That one's locked. It's not supposed to turn."
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "I thought it was broken."
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "Broken or not, that's part of the question. Go take another look at the gauge in front."
+        },
+        {
+          "b": "cue",
+          "text": "(The door closes.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Do you cover why it's locked, in class?"
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "Yes. By tomorrow that kid'll be asking me to lock one. They set each other problems."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "When you were learning, was there practice like this?"
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "I was standing in front of the real one. So scared of getting it wrong, somebody'd call me from right beside me and I wouldn't hear. That kid came in here just now holding a towel. Washing up, and remembered the handle that won't turn, I guess."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "Watch, on the way back in. Wet hands, you have to tell them, dry those first. That's no different here."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Which class is this now?"
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "Here, the next one's Class 7, they tell me. Other instructors had the ones before. The people I was put with, I barely learned their names."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What do they find difficult?"
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "Once it's wrong, the hand comes off. Straight back, like that. Then they look at my face. Look at where your hand was, I tell them."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Have you asked them why they do that?"
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "Scared of getting yelled at, they say. So I said, when did I ever yell at you. And they tell me, your eyebrows go up. Well, I went and looked in a mirror."
+        },
+        {
+          "b": "cue",
+          "text": "(Laughter.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Do they go up?"
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "They go up. So now I try and say something first. You stopped, that's fine. Now let's see where you stopped. Like that."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Did you get the teaching equipment together yourself?"
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "This handle I got off the maintenance crew. Nothing behind it, so it's light. I hung some weights on. That one over there's still light. Somebody who learned on that one went out to a site and couldn't believe it, I hear. Got a sore wrist moving it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Will you be changing it?"
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "Yes. The textbook doesn't say what they weigh, I found out. So I put a box in. Handle weight."
+        },
+        {
+          "b": "cue",
+          "text": "(A bell rings in the hallway.)"
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "That sheet from before, I'll have it back now. Could you see the answers?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "No."
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "Good. You've got to get it without looking."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0476",
+      "type": "LG",
+      "source": "Regional process training completion ledger · cumulative, excerpt",
+      "time": "Day 781 17:00",
+      "provenance": "Collected Day 782 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Process training",
+          "rows": "Classes completed         6\nPersons completed       141\nPlaces in next class     32\nEnrollment              Open",
+          "note": "Those who completed an earlier class not registered twice.\nPractice rig handle load checklist: to be submitted once unit 2 has been corrected.\n4 weights borrowed from another department to go back to the maintenance crew after the training ends."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0477",
+      "type": "FR",
+      "source": "Living area repair counter · pickup check, recording",
+      "time": "Day 784 20:30",
+      "provenance": "Collected Day 785 07:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(The counter shutter comes halfway down.)"
+        },
+        {
+          "b": "speech",
+          "who": "Repair desk",
+          "text": "What's your number?"
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "17. I'm late, aren't I."
+        },
+        {
+          "b": "speech",
+          "who": "Repair desk",
+          "text": "17's all done. Are you taking it?"
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "Is it heavy?"
+        },
+        {
+          "b": "speech",
+          "who": "Repair desk",
+          "text": "It's got a different motor, so a little more than it was."
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "Then I'll borrow a cart and come back tomorrow. I'll just see if it works today."
+        },
+        {
+          "b": "cue",
+          "text": "(A switch. The machine running.)"
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "It sounds different."
+        },
+        {
+          "b": "speech",
+          "who": "Repair desk",
+          "text": "I lined up the shaft too. That wobble's gone."
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "When we ran it at home, it shook right through to next door. At first the neighbor would bang on the wall. Later on they'd just sit and wait it out with us."
+        },
+        {
+          "b": "speech",
+          "who": "Repair desk",
+          "text": "You need to look at what it's standing on, too. Don't go wedging bits of wood under it."
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "How did you know about the wood?"
+        },
+        {
+          "b": "speech",
+          "who": "Repair desk",
+          "text": "It came in stuck to the bottom. Here. I took it off."
+        },
+        {
+          "b": "cue",
+          "text": "(A small object set down on the counter.)"
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "I'll take that."
+        },
+        {
+          "b": "speech",
+          "who": "Repair desk",
+          "text": "Not if you're going to wedge it under there again."
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "No, no. It's what I used to keep the door from closing. Originally."
+        },
+        {
+          "b": "cue",
+          "text": "(The machine is switched off.)"
+        },
+        {
+          "b": "speech",
+          "who": "Repair desk",
+          "text": "What time tomorrow?"
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "Ten. I'll call if I can't get a cart."
+        },
+        {
+          "b": "speech",
+          "who": "Repair desk",
+          "text": "Leave the number the way it is. If it goes in with the finished ones, I just have to go find it again."
+        },
+        {
+          "b": "cue",
+          "text": "(Pen on paper. The shutter comes down.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0478",
+      "type": "LG",
+      "source": "Register of parts produced within the region · revised entries",
+      "time": "Day 787 17:00",
+      "provenance": "Collected Day 788 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Items registered",
+          "rows": "Previously registered    201 items\nAdded this time            6 items\nNow registered           207 items\nItems added              Large fuses · terminals, 3 types · seals, 2 types",
+          "note": "Only items with a confirmed inspection standard and a confirmed maker are registered.\nOne type of terminal: pack quantity corrected. Check individual unit when ordering.\nRequests for unregistered items filed separately. No delivery dates in this table."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0479",
+      "type": "AN",
+      "source": "Public notice: changes to recovery routes",
+      "time": "Day 790 09:00",
+      "provenance": "Collected Day 790 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Changes to Recovery Routes\n\n1. Two designated routes will run every other week from the next schedule.\n2. Reason for change: decrease in incoming volume.\n3. Remaining dispatch personnel will be assigned to parts routes.\n4. Sites with goods ready to go out will not enter them on the discontinued weekly sheet and will register under a new number.\n5. Existing covers will be kept on goods awaiting pickup so that they do not get wet in the rain."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0480",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 793 14:00",
+      "provenance": "Collected Day 793 15:10 · C-2",
+      "attribution": {
+        "subject": "Urban mine crew chief",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: recovery and outgoing shipments",
+        "testimonyTime": "Day 793 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Yard. Wheels rolling. Someone sweeping close by.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Are you moving those racks over there?"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Well, they're empty. And the floor's cracked underneath. Every time a truck goes by, it bangs."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "You couldn't move them before?"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "They were packed with motors. We'd ship a load out and more came in. This time they've been empty for days, so we figured we'd start with the floor."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Is there less to ship out now?"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "There's less coming in to us. What other places get, I couldn't tell you. When we send a truck off empty, the driver calls us first. Is this really all you've got, they say."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I understand the route has gone to every other week."
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "So we brought in whatever can't get wet. It's going to be sitting here an extra week."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Are the people who work here moving as well?"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Three went to the reconditioning plant. They went in our vests, so then I had to go over there and get the vests back."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The vests?"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "The storeroom key was clipped inside one of them, in the inner pocket. We sent it off and nobody knew. They hadn't noticed over there either. Every pocket had a fistful of sawdust in it."
+        },
+        {
+          "b": "cue",
+          "text": "(A piece of scrap metal falls nearby.)"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Hey, don't just put it on the floor there. The white box."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What do you check before something goes out?"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "If it's marked usable, we run it one more time. Just because it worked coming in doesn't mean it works going out. And if it doesn't turn, you put a tag on that says it doesn't turn, so they're not wasting their time over there."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Do they find putting things together very different from taking them apart?"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "One of the kids, quick hands, got chewed out at first, I heard. Tightening things the way you'd loosen them. Here, if it wouldn't come loose, we cut it off. Over there the screws are new, so you can't be doing that."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And now?"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "I don't know. All I got yesterday was the vests. At the door."
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "When you leave, don't go around the back. We're taking the floor up there."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "All right."
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Where'd this broom come from? This isn't ours."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0481",
+      "type": "LG",
+      "source": "Maintenance spares inventory ledger · stock count, excerpt",
+      "time": "Day 796 17:00",
+      "provenance": "Collected Day 797 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Spares, main systems",
+          "rows": "Main compressor shaft assembly     3 sets\nStandard board                    40\nStandard motor                    12",
+          "note": "Main compressor shaft assemblies: location of all three sets confirmed.\nWarehouse A, 2 sets / Warehouse B, 1 set. Packing not opened.\nWarehouse B shelf number corrected: B-4 → B-6.\nCount sheets returned."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0482",
+      "type": "LG",
+      "source": "Mine ore-out weighing ledger · first shipment",
+      "time": "Day 801 17:00",
+      "provenance": "Collected Day 802 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Ore out",
+          "rows": "Day 801, first shipment    41 t\nWeigh tickets              3\nReceipt confirmed          Done",
+          "note": "Empty weight of second truck re-entered. Figure before correction struck out.\nNext ore out: planned in fifteen days. Trucks to be requested after the checklist is closed."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0483",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 804 05:50",
+      "provenance": "Collected Day 804 05:50 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Outdoors. Several engines.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "5:50. Outside the dispatch yard. Left of the exit. One photo."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Front truck moved, then stopped. Driver down, locking one of the rear doors again."
+        },
+        {
+          "b": "silence",
+          "sec": 8
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Second truck, chalk on a box in the back. Reads: empty box. Which plant's, not visible."
+        },
+        {
+          "b": "cue",
+          "text": "(The idling grows louder for a moment.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One more truck behind. Not coming to the exit. Stops beside the garage."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "First truck out. In the booth window, only a hand showing. Turns over one sheet of paper."
+        },
+        {
+          "b": "cue",
+          "text": "(Footsteps close by. The microphone being moved.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Asked to clear the way. Moved back. License plates blocked from here."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "No more photos from this position."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0484",
+      "type": "FR",
+      "source": "Corridor monthly maintenance meeting · transcript",
+      "time": "Day 808 10:00",
+      "provenance": "Collected Day 809 10:00 · C-2",
+      "preservation": "partial",
+      "damage": {
+        "duration": "00:52:10",
+        "recovered": "30:00–41:12"
+      },
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recovered section begins. Pages turning.)"
+        },
+        {
+          "b": "speech",
+          "who": "Chair",
+          "text": "Status of equipment replacement."
+        },
+        {
+          "b": "speech",
+          "who": "Staff 1",
+          "text": "Due for replacement this month, 214 units."
+        },
+        {
+          "b": "speech",
+          "who": "Chair",
+          "text": "New units in?"
+        },
+        {
+          "b": "speech",
+          "who": "Staff 1",
+          "text": "219."
+        },
+        {
+          "b": "speech",
+          "who": "Chair",
+          "text": "Next."
+        },
+        {
+          "b": "speech",
+          "who": "Staff 2",
+          "text": "Repairs to the warehouse roof. The materials are here, but we'll need the vehicles moved out on the day of the work."
+        },
+        {
+          "b": "speech",
+          "who": "Chair",
+          "text": "Which bays?"
+        },
+        {
+          "b": "speech",
+          "who": "Staff 2",
+          "text": "Second and third. The sheet only says third."
+        },
+        {
+          "b": "cue",
+          "text": "(Pages turning.)"
+        },
+        {
+          "b": "speech",
+          "who": "Chair",
+          "text": "Add second. And if it rains?"
+        },
+        {
+          "b": "speech",
+          "who": "Staff 2",
+          "text": "We put it off to the next dry day. Please get the goods inside first."
+        },
+        {
+          "b": "speech",
+          "who": "Chair",
+          "text": "Pass that on to whoever's in charge. Moving on, the key to the training room."
+        },
+        {
+          "b": "cue",
+          "text": "(A chair moving. End of recovered section.)"
+        },
+        {
+          "b": "cut"
+        }
+      ]
+    }
+  ]
+}

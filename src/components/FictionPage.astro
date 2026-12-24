@@ -8,9 +8,12 @@ import {
   sectionAlternates,
   type Locale,
 } from "../lib/i18n";
-import { loadArchiveDocuments } from "../lib/thirty-months/content";
+import {
+  loadArchiveDocuments,
+  loadEnglishDocuments,
+} from "../lib/thirty-months/content";
 import { previewArchiveDocument } from "../lib/thirty-months/preview";
-import { partLabel, partSlug } from "../lib/thirty-months/types";
+import { partLabel, partPath } from "../lib/thirty-months/types";
 
 interface Props {
   lang: Locale;
@@ -19,7 +22,8 @@ const { lang } = Astro.props;
 const t = copy[lang].fiction;
 const alternates = sectionAlternates("fiction");
 
-const published = await loadArchiveDocuments();
+const published =
+  lang === "en" ? await loadEnglishDocuments() : await loadArchiveDocuments();
 const previewOnly = import.meta.env.DEV && published.length === 0;
 const documents = previewOnly ? [previewArchiveDocument] : published;
 const partCount = published.filter(
@@ -36,12 +40,12 @@ const schema = {
   alternateName: "The Last Dependency",
   description,
   url: `https://eggp.dev${sectionPaths[lang].fiction}`,
-  inLanguage: "ko",
+  inLanguage: lang,
   author: { "@type": "Person", name: "eggplantiny", url: "https://eggp.dev/" },
   hasPart: published.map((document) => ({
     "@type": "CreativeWork",
-    name: `30개월 — ${partLabel(document.part)}`,
-    url: `https://eggp.dev/30months/part/${partSlug(document.part)}/`,
+    name: `${t.title} — ${partLabel(document.part)}`,
+    url: `https://eggp.dev${partPath(document.part, lang)}`,
   })),
 };
 ---
@@ -89,7 +93,7 @@ const schema = {
           firstPart && (
             <a
               class="archive-start-link"
-              href={`/30months/part/${partSlug(firstPart.part)}/`}
+              href={partPath(firstPart.part, lang)}
             >
               {t.start} <span aria-hidden="true">→</span>
             </a>
@@ -113,7 +117,7 @@ const schema = {
           <ol class="archive-part-list">
             {documents.map((document) => (
               <li>
-                <a href={`/30months/part/${partSlug(document.part)}/`}>
+                <a href={partPath(document.part, lang)}>
                   <span class="archive-part-list-label">
                     {partLabel(document.part)}
                   </span>

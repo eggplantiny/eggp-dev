@@ -6,6 +6,9 @@ import { assertRetainedMedia, isRetainedMedia } from "./retained-media.mjs";
 
 const PUBLIC_ROOT = path.resolve(process.cwd(), "public", "30months");
 const CONTENT_ROOT = path.join(PUBLIC_ROOT, "content");
+// The English edition lives outside public/30months because the release
+// importer replaces that directory wholesale.
+const ENGLISH_ROOT = path.resolve(process.cwd(), "src", "data", "30months-en");
 const MEDIA_ROOT = path.join(PUBLIC_ROOT, "m");
 const EPISODE_FILE = /^(part-(0[1-9]|[12]\d|30)|epilogue)\.json$/;
 const MEDIA_FILE = /^[A-Za-z0-9][A-Za-z0-9._-]*\.(?:jpe?g|png|webp)$/i;
@@ -147,10 +150,13 @@ function assertPublicDocument(
 
 const partOrder = (part: ArchivePart) => (part === "epilogue" ? 31 : part);
 
-export async function loadArchiveDocuments(): Promise<ArchiveDocument[]> {
+async function readDocuments(
+  root: string,
+  label: string,
+): Promise<ArchiveDocument[]> {
   let names: string[];
   try {
-    names = await readdir(CONTENT_ROOT);
+    names = await readdir(root);
   } catch (error) {
     if ((error as NodeJS.ErrnoException).code === "ENOENT") return [];
     throw error;
@@ -161,7 +167,7 @@ export async function loadArchiveDocuments(): Promise<ArchiveDocument[]> {
   );
   if (unexpectedContent.length > 0) {
     throw new Error(
-      `public/30months/content contains unexpected files: ${unexpectedContent.join(", ")}`,
+      `${label} contains unexpected files: ${unexpectedContent.join(", ")}`,
     );
   }
 
@@ -169,7 +175,7 @@ export async function loadArchiveDocuments(): Promise<ArchiveDocument[]> {
     names
       .filter((name) => EPISODE_FILE.test(name))
       .map(async (name) => {
-        const file = path.join(CONTENT_ROOT, name);
+        const file = path.join(root, name);
         const value: unknown = JSON.parse(await readFile(file, "utf8"));
         assertPublicDocument(value, name);
         const expected =
@@ -180,9 +186,54 @@ export async function loadArchiveDocuments(): Promise<ArchiveDocument[]> {
       }),
   );
 
-  const sorted = documents.sort(
+  return documents.sort(
     (left, right) => partOrder(left.part) - partOrder(right.part),
   );
+}
+
+// A translation may change words only. Records, block order, silences, clock
+// times and media must stay those of the original.
+const outline = (document: ArchiveDocument) =>
+  document.items.map((item) =>
+    item.kind === "collapse"
+      ? [item.from, item.to]
+      : [
+          item.id,
+          item.type,
+          item.preservation,
+          item.media?.map((entry) => entry.src) ?? [],
+          item.blocks.map((block) => [
+            block.b,
+            block.b === "silence" ? block.sec : null,
+            block.b === "post"
+              ? [block.ts, block.who, block.reply, block.re]
+              : null,
+          ]),
+        ],
+  );
+
+export async function loadEnglishDocuments(): Promise<ArchiveDocument[]> {
+  const [originals, translations] = await Promise.all([
+    readDocuments(CONTENT_ROOT, "public/30months/content"),
+    readDocuments(ENGLISH_ROOT, "src/data/30months-en"),
+  ]);
+  for (const translation of translations) {
+    const original = originals.find(({ part }) => part === translation.part);
+    if (
+      !original ||
+      JSON.stringify([original.range, outline(original)]) !==
+        JSON.stringify([translation.range, outline(translation)])
+    ) {
+      throw new Error(
+        `src/data/30months-en: part ${translation.part} does not match the original records`,
+      );
+    }
+  }
+  return translations;
+}
+
+export async function loadArchiveDocuments(): Promise<ArchiveDocument[]> {
+  const sorted = await readDocuments(CONTENT_ROOT, "public/30months/content");
   const referencedMedia = new Set(
     sorted.flatMap((document) =>
       document.items.flatMap((item) =>

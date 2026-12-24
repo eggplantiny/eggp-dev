@@ -1,0 +1,1104 @@
+{
+  "schemaVersion": 1,
+  "part": 11,
+  "book": "I",
+  "period": "Day 55 - Day 82",
+  "range": {
+    "from": "0164",
+    "to": "0181"
+  },
+  "items": [
+    {
+      "kind": "record",
+      "id": "0164",
+      "type": "AN",
+      "source": "Successor training assignment notice · preserved copy of form",
+      "time": "Day 55 09:00",
+      "provenance": "Collected Day 55 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "Successor Training Assignment Notice\n\nTo: (name withheld)\nPlace of assignment: ○○ Process, Ulsan\nAssigned crew: Crew 3\nPredecessor: (name withheld)\nReason for assignment: Successor training\nReports: 1 per week from the date of assignment, through the crew chief\n\n1. Lodging will be in the designated building on site.\n2. Items to bring are listed on the attached sheet. Writing materials are not provided.\n3. Working hours will follow those of the predecessor."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0165",
+      "type": "BR",
+      "source": "Unified channel · scheduled announcement",
+      "time": "Day 58 12:00",
+      "provenance": "Collected Day 58 12:05 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Hourly announcement tone.)"
+        },
+        {
+          "b": "speech",
+          "who": "Announcer",
+          "text": "This is the twelve o'clock announcement. Observed dosing of a candidate treatment will begin at the regional test ward."
+        },
+        {
+          "b": "speech",
+          "who": "Announcer",
+          "text": "Recipients are selected according to separate criteria. Individual applications and inquiries are not accepted."
+        },
+        {
+          "b": "speech",
+          "who": "Announcer",
+          "text": "Those selected will be notified by household."
+        },
+        {
+          "b": "speech",
+          "who": "Announcer",
+          "text": "Next announcement. Parts of the water truck schedule are changing. Please check the notice board in your building."
+        },
+        {
+          "b": "speech",
+          "who": "Announcer",
+          "text": "That is the end of the announcements."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0166",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 62",
+      "provenance": "Collected Day 62 · C-2",
+      "attribution": {
+        "subject": "Successor training assignee (Ulsan)",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: industrial workforce transition",
+        "testimonyTime": "Day 62 10:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to start with the day you received the notice."
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "There was a box on the notice for the predecessor. The name was covered over. But I saw the crew number and I knew who it was. Somebody I used to see from a distance, back when I was in quality control."
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "Oh, sorry. Going on about the name first."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "That's all right. How was the first day?"
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "The first day I got put off to one side and wasn't given a single thing to do, all day long. Just told to watch. And not the gauges. The hands."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The hands?"
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "Yes. Where they go. They'd go to a valve, and not turn it, just hold on to it, and then let go. And when I ask what that's for, I get, \"One more cycle.\""
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "I still don't know what that is. I haven't done it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "May I ask why you accepted the assignment?"
+        },
+        {
+          "b": "silence",
+          "sec": 7
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "I mean, the reason I'm sitting here is that my predecessor's going to be gone soon."
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "…Sorry. That came out wrong."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Not at all."
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "I can't say that with my predecessor right there. I just get treated so well. Yesterday I got coffee made for me. I'm the one who should be making it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How many hours of training are there in a day?"
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "Just the eight-hour shift. Watching, writing it down, asking. Then at night, where I'm staying, I go back over what I wrote. And when I do that, things come up that I didn't get to ask during the day."
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "Yesterday it was, let me see that notebook, and then, never mind writing it, try it once with your hands. So I did, and afterward it wasn't the same as what I'd written. What the difference is, I can't put into words."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to get that difference on record."
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "Can you record that?"
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "Sorry. I was only asking."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'll go on to the next question. What do you put in the weekly report?"
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "What I've done. What I haven't done, I write that I haven't done it. That section's still the longer one."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0167",
+      "type": "AN",
+      "source": "Observed dosing · public notice of selection criteria",
+      "time": "Day 64 09:00",
+      "provenance": "Collected Day 64 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Observed Dosing: Selection Criteria\n\nSubjects for observed dosing at the regional test ward will be selected according to the following criteria.\n\n1. Job classification (Annex 1)\n2. Age\n3. Suitability for observation of response to dosing (including feasibility of continued responder observation)\n\nHouseholds will be notified of selection results. The points assigned to each criterion are not disclosed. Objections to selection results are not accepted."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0168",
+      "type": "LG",
+      "source": "Observed dosing, weekly report · Week 1",
+      "time": "Day 66 18:00",
+      "provenance": "Collected Day 66 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Observed dosing, weekly report (Week 1)",
+          "rows": "Doses for the week               60\nSubjects on list              3,840\nSelection notices sent           60\nDoses given                      60\nObservation continuing           57\nObservation discontinued          3",
+          "note": "Reason for discontinuing observation: (       )\nDoses for next week: 60.\nList for next week: to be entered after update."
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "three_oclock_pm",
+        "B": "backstreet_walks",
+        "C": "USB2"
+      },
+      "kind": "record",
+      "id": "0169",
+      "type": "WA",
+      "source": "Community information board · saved copy",
+      "time": "Day 67 21:30",
+      "provenance": "Collected Day 68 07:00 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0169.jpg",
+          "alt": "Front gate of the test ward. People stand in single file under a banner. Only their backs and the backs of their heads are visible. The lettering on the banner is washed out by the flash and cannot be read.",
+          "caption": "Attached to board post · Day 67"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "21:30",
+          "who": "A",
+          "text": "Took this just now on my way past the ward. They say they aren't taking applications, but there's a line at the front gate. Does anyone know what it's for?"
+        },
+        {
+          "b": "post",
+          "ts": "21:38",
+          "who": "B",
+          "text": "It's the line for visitors. Families of the people inside. My mother-in-law stood in it yesterday, from six o'clock",
+          "reply": true
+        },
+        {
+          "b": "post",
+          "ts": "21:41",
+          "who": "A",
+          "text": "So visits are allowed. Did you happen to hear how the people inside were picked?",
+          "re": "B"
+        },
+        {
+          "b": "post",
+          "ts": "21:52",
+          "who": "B",
+          "text": "One notice came, just the one sheet. It didn't give the criteria. My mother-in-law still doesn't know why it was my husband, and neither do I",
+          "re": "A"
+        },
+        {
+          "b": "post",
+          "ts": "22:03",
+          "who": "C",
+          "text": "My father didn't get a notice. The man in the next building did. They worked at the same company. That's all I'll say"
+        },
+        {
+          "b": "post",
+          "ts": "22:19",
+          "who": "A",
+          "text": "All I did today was take a picture of the line, too. What the banner says didn't come out because of the flash",
+          "re": "C"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0170",
+      "type": "AN",
+      "source": "Registration of expectant mothers · as posted at community service center",
+      "time": "Day 70 09:00",
+      "provenance": "Collected Day 70 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Registration of Expectant Mothers\n\nExpectant mothers may register at their local community service center.\n\n1. Please bring: identification, maternity record book.\n2. Registered households will receive nutritional supplies once a month. The distribution date will be given at registration.\n3. Once the due date has passed, registration details will be updated together with the birth registration.\n4. Registration is to be made in person. Please take a number ticket in the waiting area."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0171",
+      "type": "FR",
+      "source": "Community service center, pregnancy registration waiting area · field recording",
+      "time": "Day 71 14:00",
+      "provenance": "Collected Day 71 14:00 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Waiting area. Number ticket machine. Several chairs.)"
+        },
+        {
+          "b": "speech",
+          "who": "Front desk",
+          "text": "Number 17. Over here, please."
+        },
+        {
+          "b": "cue",
+          "text": "(Footsteps. A chair being pulled out.)"
+        },
+        {
+          "b": "speech",
+          "who": "Front desk",
+          "text": "Your ID and your maternity book, please. When are you due?"
+        },
+        {
+          "b": "speech",
+          "who": "Expectant mother",
+          "text": "December."
+        },
+        {
+          "b": "speech",
+          "who": "Front desk",
+          "text": "December. What day?"
+        },
+        {
+          "b": "speech",
+          "who": "Expectant mother",
+          "text": "The sixteenth."
+        },
+        {
+          "b": "cue",
+          "text": "(Keyboard.)"
+        },
+        {
+          "b": "speech",
+          "who": "Front desk",
+          "text": "Supplies are given out on the third Wednesday of every month. Ten in the morning to four in the afternoon. It's written on this sheet."
+        },
+        {
+          "b": "speech",
+          "who": "Expectant mother",
+          "text": "So I just have to pick those up?"
+        },
+        {
+          "b": "speech",
+          "who": "Front desk",
+          "text": "Yes. Just bring your ID."
+        },
+        {
+          "b": "speech",
+          "who": "Expectant mother",
+          "text": "No, I mean, what am I supposed to do?"
+        },
+        {
+          "b": "speech",
+          "who": "Front desk",
+          "text": "You're all registered now. After your due date, you come back when you register the birth."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Expectant mother",
+          "text": "Don't I just have to stay home?"
+        },
+        {
+          "b": "cue",
+          "text": "(Keyboard. Pages turning.)"
+        },
+        {
+          "b": "speech",
+          "who": "Front desk",
+          "text": "The pickup day is on the sheet. If you can't come that day, it goes to the next month. They don't carry over."
+        },
+        {
+          "b": "speech",
+          "who": "Expectant mother",
+          "text": "So I just have to stay home?"
+        },
+        {
+          "b": "speech",
+          "who": "Front desk",
+          "text": "Here's your maternity book. And your ID."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Front desk",
+          "text": "Number 18."
+        },
+        {
+          "b": "cue",
+          "text": "(A chair. One set of footsteps moving away. Number ticket machine.)"
+        },
+        {
+          "b": "speech",
+          "who": "Front desk",
+          "text": "Is number 18 here?"
+        },
+        {
+          "b": "cue",
+          "text": "(From Yoon Jae-kyung's side, writing on paper.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0172",
+      "type": "FR",
+      "source": "Regional test ward, second-floor corridor · continuous recording",
+      "time": "Day 72 08:40",
+      "provenance": "Collected Day 73 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Corridor. Cart wheels. Doors opening and closing.)"
+        },
+        {
+          "b": "speech",
+          "who": "Caller",
+          "text": "Number 14. Number 14, please come out."
+        },
+        {
+          "b": "cue",
+          "text": "(Footsteps. A door.)"
+        },
+        {
+          "b": "speech",
+          "who": "Caller",
+          "text": "Number 15."
+        },
+        {
+          "b": "silence",
+          "sec": 9
+        },
+        {
+          "b": "speech",
+          "who": "Caller",
+          "text": "Is number 15 not here?"
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "cue",
+          "text": "(A mark being made on paper.)"
+        },
+        {
+          "b": "speech",
+          "who": "Caller",
+          "text": "Number 16."
+        },
+        {
+          "b": "speech",
+          "who": "Visitor",
+          "text": "(passing by, quietly) Excuse me, is it only up to 30 again today?"
+        },
+        {
+          "b": "speech",
+          "who": "Caller",
+          "text": "Yes. Today, too."
+        },
+        {
+          "b": "speech",
+          "who": "Visitor",
+          "text": "(quietly) I thought it'd go up. It was 30 yesterday."
+        },
+        {
+          "b": "speech",
+          "who": "Caller",
+          "text": "It's 30. Number 16."
+        },
+        {
+          "b": "silence",
+          "sec": 40,
+          "note": "cart; numbers called at intervals; doors"
+        },
+        {
+          "b": "speech",
+          "who": "Caller",
+          "text": "This is the last one for the morning. Number 30."
+        },
+        {
+          "b": "cue",
+          "text": "(Several sets of footsteps. Cart.)"
+        },
+        {
+          "b": "speech",
+          "who": "Visitor",
+          "text": "(from a distance) Excuse me. What about number 15? Just went to the bathroom, that's all."
+        },
+        {
+          "b": "speech",
+          "who": "Caller",
+          "text": "We'll call it again this afternoon. One thirty."
+        },
+        {
+          "b": "speech",
+          "who": "Visitor",
+          "text": "(from a distance) One thirty. Okay. Thank you."
+        },
+        {
+          "b": "cue",
+          "text": "(Corridor sounds continue.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0173",
+      "type": "LG",
+      "source": "Weekly allocation ledger, cryogenic transport",
+      "time": "Day 74 18:00",
+      "provenance": "Collected Day 74 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Weekly allocation ledger, cryogenic transport",
+          "rows": "Allocated for the week                       11\n  Medical oxygen                              5\n  Industrial oxygen · nitrogen                5\n  Liquid nitrogen (germ-cell storage)         1\nRun                                          10\nCanceled                                      1",
+          "note": "Canceled: 1 industrial run. Vehicle maintenance.\nNo carryover of canceled runs. Closed per regulations.\nStorage facility's signature of receipt confirmed."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0174",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 76",
+      "provenance": "Collected Day 76 · C-2",
+      "attribution": {
+        "subject": "Operations staff, germ-cell storage facility (Daejeon)",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: storage facility operations",
+        "testimonyTime": "Day 76 11:00"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0174.jpg",
+          "alt": "A storage tank covered in frost. A valve handle and a level gauge, and beside them a filling log pinned to the wall. The writing in the log is blurred and cannot be read.",
+          "caption": "Provided by interview subject · tank room, storage facility · Day 76"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask about a day at the facility."
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "Eight in the morning, I check the levels. Four tanks. Look at the frost. That goes in the log. After that it's the phone."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Who do you call?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "The supplier. To ask what day the next filling truck is. If they say Thursday, I write down Thursday."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Has a filling ever been late?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "Twice. By a day once, by three days once. The three days, I slept here. There's nothing you can do asleep, but I did."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How were the levels during those three days?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "Tank 1 went down to 41. Normally it doesn't go below 60. It was at 41 when the truck came. I still have that number in my head."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask about what is in storage."
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "The count's in the ledger. It's broken down by region, too. You can look at that."
+        },
+        {
+          "b": "silence",
+          "sec": 7
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "Inside our tanks, nobody's been born yet."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "I don't know if that's the right way to say it. It's there, but it isn't there yet."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask about the one slot a week."
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "One out of eleven. I saw the table when we got the ledger. Oxygen, ten. Us, one. That's how it was laid out."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How did you take that allocation?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "There's no taking it or not taking it. Does the truck come Thursday or doesn't it. That's all I look at. Last week it came."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What about inquiries from donors?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "Fewer calls. Twenty-three last month, nine this month. Out of those, the ones who actually came in, four, three, …I'll leave it there. It's in the ledger."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0175",
+      "type": "LG",
+      "source": "Donation intake ledger · excerpt by region",
+      "time": "Day 76 15:00",
+      "provenance": "Collected Day 76 16:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Donation intake ledger (by region · excerpt, cumulative)",
+          "rows": "Capital Area      214\nCentral            31\nSoutheast          48\nSouthwest          12\nEast                7\nNorth               —\nIslands             —",
+          "note": "Blank: no intake desk operating in region.\nDonations by mail from regions without an intake desk are not accepted."
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "melon_bread",
+        "B": "lilac_8",
+        "C": "juju"
+      },
+      "kind": "record",
+      "id": "0176",
+      "type": "WA",
+      "source": "Community information board · saved copy",
+      "time": "Day 77 22:00",
+      "provenance": "Collected Day 78 07:00 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0176.jpg",
+          "alt": "A few newborn outfits, folded, on an old fabric sofa, with a plain paper bag. At one side of the frame, an adult hand holding the bag is partly cut off.",
+          "caption": "Attached to board post · Day 77"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "22:00",
+          "who": "A",
+          "text": "Giving away newborn clothes. Size 70, nearly new, all washed. Photo attached. Please message me. We don't use them anymore"
+        },
+        {
+          "b": "post",
+          "ts": "22:09",
+          "who": "B",
+          "text": "I've sent you a message. I'm due in December, so it's still early. Would that be all right?",
+          "reply": true
+        },
+        {
+          "b": "post",
+          "ts": "22:14",
+          "who": "A",
+          "text": "That's fine. Come by and I'll give you the whole bag. I'm out during the day, so after seven",
+          "re": "B"
+        },
+        {
+          "b": "post",
+          "ts": "22:23",
+          "who": "C",
+          "text": "I went and registered today. There were three of us in the waiting area, counting me. The person at the desk asked my due date twice and didn't ask anything else"
+        },
+        {
+          "b": "post",
+          "ts": "22:31",
+          "who": "B",
+          "text": "I was asked twice, too. I got a sheet of paper with the dates for the supplies on it. That was all",
+          "re": "C"
+        },
+        {
+          "b": "post",
+          "ts": "22:47",
+          "who": "C",
+          "text": "Is anyone going for a checkup next month who'd like to go together? They told me I can't bring family in with me. I'd rather not go by myself"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0177",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 78",
+      "provenance": "Collected Day 78 · C-2",
+      "attribution": {
+        "subject": "Nursing staff, regional test ward",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: medical operations",
+        "testimonyTime": "Day 78 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask about a day on the ward."
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "Check the list in the morning, give the doses, observation notes every six hours. In the evening the next day's list comes down. That's all of it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Where were you before you came to this ward?"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "Fifteen years in emergency. Then one of the early wards. In emergency we took everybody who came. No beds, we put them in the hallway. Hallway's full, the lobby. There were days we couldn't take people. There was never a day we wouldn't."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And now?"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "Now the list does the taking. We come after the list."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Where does the list come down from?"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "From above. We just write the time next to the name. That much I've seen for myself. Higher than that is only what I've heard, so I won't say."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask about what you observe."
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "Temperature, blood pressure, oxygen saturation. And there's a separate item. That one isn't mine to talk about."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask about the people who don't receive a dose."
+        },
+        {
+          "b": "silence",
+          "sec": 8
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "Before, we couldn't give it, because we couldn't get it."
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "Now we have it, and we don't give it."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "The next bed got it and this bed didn't. That I saw. Why it was that bed isn't written down."
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "(short laugh) I'll leave it there. I've got vitals at three."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Just one more. What does \"responder\" mean?"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "The word in the notice? We asked, too, at a meeting."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Did you get an answer?"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "That we'd find out by observing. That was the answer. So we observe."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Do you ever run into the families in the visitors' line?"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "Every day. If they ask why number 15 isn't coming out, I tell them it'll be called again in the afternoon. Because that's true."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "It's three. I've got to go."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0178",
+      "type": "AN",
+      "source": "Observed dosing · public notice of partial amendment to selection criteria",
+      "time": "Day 80 09:00",
+      "provenance": "Collected Day 80 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Observed Dosing: Partial Amendment to Selection Criteria\n\n1. Annex 1 (job classification) will be item 1.\n2. Former item 2 (age) will be item 3.\n3. Former item 3 (suitability for observation of response to dosing) will be item 2.\n4. All other criteria remain as before.\n\nReason for amendment: (       )\nEffective: today."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0179",
+      "type": "FR",
+      "source": "Cryogenic filling station, loading bay · continuous recording",
+      "time": "Day 80 14:20",
+      "provenance": "Collected Day 81 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Loading bay. Pump. A long hiss of vapor.)"
+        },
+        {
+          "b": "speech",
+          "who": "Loader",
+          "text": "Truck 3. Liquid nitrogen. Thursday run, storage facility."
+        },
+        {
+          "b": "speech",
+          "who": "Driver",
+          "text": "Thursday's me. How much are you putting in?"
+        },
+        {
+          "b": "speech",
+          "who": "Loader",
+          "text": "What's allocated. Two hundred less than last week. That's how it came down."
+        },
+        {
+          "b": "speech",
+          "who": "Driver",
+          "text": "Two hundred less, won't they have something to say over there?"
+        },
+        {
+          "b": "speech",
+          "who": "Loader",
+          "text": "If they do, show them the allocation table. One out of eleven. That one's theirs."
+        },
+        {
+          "b": "silence",
+          "sec": 28,
+          "note": "pump"
+        },
+        {
+          "b": "speech",
+          "who": "Driver",
+          "text": "That industrial run that fell through yesterday, doesn't that come over to this side?"
+        },
+        {
+          "b": "speech",
+          "who": "Loader",
+          "text": "It doesn't. Canceled is canceled. No carryover."
+        },
+        {
+          "b": "speech",
+          "who": "Driver",
+          "text": "It only fell through because the truck broke down."
+        },
+        {
+          "b": "speech",
+          "who": "Loader",
+          "text": "Even so. That's what the table says."
+        },
+        {
+          "b": "cue",
+          "text": "(Hose. Valve being shut.)"
+        },
+        {
+          "b": "speech",
+          "who": "Loader",
+          "text": "Truck 3, done. Next Thursday, same time."
+        },
+        {
+          "b": "speech",
+          "who": "Driver",
+          "text": "Same time. I like it over there, it's always quiet. Hospitals, it's a madhouse from the loading dock on in."
+        },
+        {
+          "b": "speech",
+          "who": "Loader",
+          "text": "Sure it's quiet. They've got quiet customers."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Loader",
+          "text": "I didn't mean that as a joke. Truck 4. Medical oxygen."
+        },
+        {
+          "b": "cue",
+          "text": "(Pump continues.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0180",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 81 23:00",
+      "provenance": "Collected Day 81 23:00 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Indoors. Notebook pages turning.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) This week. Ulsan. Daejeon. The ward. The center."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Items written down, forty-two. Documents received, eleven. Photos, nine. Two of those from the board."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Notices, four. Reason for amendment left blank, one. Reason for discontinuing observation left blank, one."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Lists, three. Criteria for each. Whoever wrote the criteria wasn't there, all three times."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Last page of the notebook. One question with no answer. Number 17."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Don't know where a question like that gets asked."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Circle next to the question. Gets erased when the answer comes."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0181",
+      "type": "AN",
+      "source": "Regional test ward · public notice of operation",
+      "time": "Day 82 09:00",
+      "provenance": "Collected Day 82 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Test Ward: Extension of Operation\n\nOperation of the regional test ward is extended.\n\n1. Period of extension: until further notice.\n2. Weekly doses: unchanged.\n3. Selection criteria: as amended."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,889 @@
+{
+  "schemaVersion": 1,
+  "part": 30,
+  "book": "IV",
+  "period": "Month 27 - Month 30",
+  "range": {
+    "from": "0485",
+    "to": "0502"
+  },
+  "items": [
+    {
+      "personas": {
+        "A": "pebble",
+        "B": "need_a_vacation"
+      },
+      "kind": "record",
+      "id": "0485",
+      "type": "WA",
+      "source": "Community board · saved copy",
+      "time": "Day 812 21:00",
+      "provenance": "Collected Day 813 07:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "21:00",
+          "who": "A",
+          "text": "Is page 3 missing from this week's newsletter? There is only one column of obituaries and then it goes straight to the back. I wanted to check before I hand them out."
+        },
+        {
+          "b": "post",
+          "ts": "21:09",
+          "who": "B",
+          "text": "This is the print room. Nothing is missing. That is everything we received for this issue."
+        },
+        {
+          "b": "post",
+          "ts": "21:12",
+          "who": "A",
+          "text": "Then I have the right thing. I saw the old fold line, thought two sheets were stuck together, and kept rubbing at them."
+        },
+        {
+          "b": "post",
+          "ts": "21:18",
+          "who": "B",
+          "text": "We don't use the staple in the middle anymore, either. You can just fold it in half."
+        },
+        {
+          "b": "post",
+          "ts": "21:24",
+          "who": "A",
+          "text": "All right. Thank you."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0486",
+      "type": "LG",
+      "source": "Weekly broadcast schedule ledger · changes, excerpt",
+      "time": "Day 815 17:00",
+      "provenance": "Collected Day 816 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Weekly schedule",
+          "rows": "Tue 20:00    Weekly count of male deaths    Regular segment discontinued\nTue 20:00    Community information          New",
+          "note": "Individual announcements accepted as unscheduled items.\nOriginals of existing counts transferred to the archive room. Not to be deleted."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0487",
+      "type": "LG",
+      "source": "Repeat treatment annual registration ledger · revised form page",
+      "time": "Day 818 10:00",
+      "provenance": "Collected Day 819 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Annual registration",
+          "rows": "Persons registered          6,842\nStandard pickup interval    7 days\nPrinted copies remaining    86 books\nEssential duty category box discontinued. All registrants guaranteed equally.\n\nInstructions for using remaining printed copies",
+          "note": "Draw a diagonal line through the box. Not to be put to any other use.\nSpace for attaching certificate of affiliation also deleted.\nChanges of pickup day and contact for missed pickups entered as before."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0488",
+      "type": "AN",
+      "source": "Public notice: nationwide cross-check of the storage network",
+      "time": "Day 822 09:00",
+      "provenance": "Collected Day 822 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Cross-check of Stored Items Against Regional Lists\n\nEach storage facility will check the regional lists it has received against its own inventory and submit the result.\n\n1. The heading of the original list and the date it was received will both be entered.\n2. The place an item was sent from will not be confused with the place it was last transferred to.\n3. Where the same list has been sent again, the later copy will carry the original receipt number.\n4. Place names that cannot be read will not be restored by guesswork. The page in question will be attached.\n\nDeadline for submission: Day 830 17:00\nRegular refilling and inspection will continue in the existing order during the cross-check."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0489",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 826 11:00",
+      "provenance": "Collected Day 826 12:00 · C-2",
+      "attribution": {
+        "subject": "Han Ji-yeon · storage network cross-check",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: storage network cross-check",
+        "testimonyTime": "Day 826 11:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "Not on top of those, please. I haven't matched them yet."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'm only moving the recorder."
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "Next to my cup, then. That part's done."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Are these two bundles from the same region?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "They sent the same thing twice. One last week, one yesterday. Two different people took them in, so they both got a new number."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Do you take one of them out?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "The number stays. On this one I write that it's a copy of the same thing. If I take it out, somebody counts it again next time."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And the ones you haven't been able to match?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "This line. The end of it got wet. I can't tell if it's the name of a region or the name of whoever sent it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Is there anyone you can ask?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "I called the number on the envelope. They said to try again this afternoon."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And until then you leave it blank?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "Yes. It got here, that much is right. It's where it came from that doesn't match."
+        },
+        {
+          "b": "cue",
+          "text": "(Pages turning.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The table I've just been given, is that the complete list?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "I can only count the regions that have a list. Whether that's all of them, I don't know either. The index of what came in is attached at the back, isn't it?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "It is."
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "Please don't take that off. It's always just the front page that gets passed around."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'll keep them together."
+        },
+        {
+          "b": "cue",
+          "text": "(A cup being set down.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How did it look to you, back then?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "Back when?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "In the beginning, when you stayed on at the center."
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "Oh. Then."
+        },
+        {
+          "b": "cue",
+          "text": "(Pause.)"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "I thought the truck was late."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The filling truck?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "Yes. They must be doing the other places first. It'll be here tomorrow. I just kept asking what time. Whether somebody told me it was coming or I just thought it would, I'm not really sure now."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And while you were waiting?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "I measured. I measured, I wrote it down, I measured again. I kept writing over the same line, and in the end I couldn't read my own numbers."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Do you still have that ledger?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "I do. I put it aside. I was going to copy it out clean. Not all of it can be read."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Could I see it?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "I didn't bring it today. Next time."
+        },
+        {
+          "b": "cue",
+          "text": "(A phone vibrates.)"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "Just a second. It's that number."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'll turn this off."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0490",
+      "type": "LG",
+      "source": "Storage network regional cross-check table · compiled for the region",
+      "time": "Day 830 17:00",
+      "provenance": "Collected Day 831 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Regional cross-check",
+          "rows": "Region    Cross-check status\nA         represented\nB         represented\nC         absent\nD         UNKNOWN\nE         represented\n\nrepresented    Stored items confirmed, can be cross-checked\nabsent         Cross-check of list complete · no stored items\nUNKNOWN        Region confirmed to exist · whether any were collected cannot be determined\n\nAttached: index of lists received, 3 sheets\nScope: lists in the attached index only"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0491",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 833 14:20",
+      "provenance": "Collected Day 833 14:20 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0491.jpg",
+          "alt": "The central aisle of the tank hall in the consolidated repository. Storage tanks stand on both sides.",
+          "caption": "Consolidated repository · Day 833"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Ventilation. Footsteps.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Central aisle. One from here."
+        },
+        {
+          "b": "cue",
+          "text": "(Shutter.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Told not to photograph the number tags up close. Only the rows will show, probably."
+        },
+        {
+          "b": "cue",
+          "text": "(Footsteps stop.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Gloves left outside the door. Go back for them."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0492",
+      "type": "BR",
+      "source": "Public broadcaster · evening news brief",
+      "time": "Day 837 19:00",
+      "provenance": "Collected Day 837 19:05 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Time signal.)"
+        },
+        {
+          "b": "speech",
+          "who": "Anchor",
+          "text": "The regional research institute has begun a limited trial of a prenatal preventive procedure. The institute says it plans to confirm the mechanism and early safety, under set conditions for taking part."
+        },
+        {
+          "b": "speech",
+          "who": "Anchor",
+          "text": "It added that there are no results to announce at this stage, and that the trial does not mean existing repeat treatment will be stopped or changed."
+        },
+        {
+          "b": "speech",
+          "who": "Anchor",
+          "text": "Next, passenger services for tomorrow."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0493",
+      "type": "PV",
+      "source": "Personal notebook",
+      "time": "Day 840 22:00",
+      "provenance": "Collected Day 840 22:00 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "hand",
+          "text": "Day 837, evening news brief.\n'Has begun a trial.' Not completed.\n\nTo ask the institute\n— Who the procedure is done to.\n— What they are trying to confirm now.\n— What can't be known yet.\n\nAsked at the health desk. No answer beyond the text of the announcement.\nHow far the brief really goes, not known.\n\nOriginal audio, 00:18, 'limited' overlaps with the refrigerator.\nListen again at the office."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0494",
+      "type": "AN",
+      "source": "Notice: taking part in the institute's trial · as posted at the health desk",
+      "time": "Day 845 09:00",
+      "provenance": "Collected Day 845 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Inquiries About Taking Part in the Trial\n\nConditions and procedures for taking part are explained in individual consultations at the health desk.\nDo not leave names, registration numbers or information about a pregnancy on the notice board.\n\nInquiring and taking part are voluntary, and you may withdraw.\nWhether or not you take part has no bearing on existing health and ration services.\nThe list of names and the identifying information on samples are kept separately.\n\nDesk hours: 9 to 11 a.m.\nThe slip you are given confirms your appointment to inquire. It is not approval to take part."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0495",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 850 10:00",
+      "provenance": "Collected Day 850 11:00 · C-2",
+      "attribution": {
+        "subject": "Intake clerk, regional records office",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Checking the procedure for transferring collected records",
+        "testimonyTime": "Day 850 10:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Records office clerk",
+          "text": "You can't bring that box in the way it is."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "It hasn't gotten wet."
+        },
+        {
+          "b": "speech",
+          "who": "Records office clerk",
+          "text": "It's not that, it's the bottom. Have you tried lifting it? You pick it up and this side comes apart."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'll tie it up with string."
+        },
+        {
+          "b": "speech",
+          "who": "Records office clerk",
+          "text": "Tie it, and put a board under it. It only has to hold till it gets here. We'll be putting everything in new boxes anyway."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Some of it is stored in different places. Do I need to bring that as well?"
+        },
+        {
+          "b": "speech",
+          "who": "Records office clerk",
+          "text": "If you can. Paper lasts if it lives with other paper. I can't go around to everybody's house looking for leaks, can I?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Are there leaks here, too?"
+        },
+        {
+          "b": "speech",
+          "who": "Records office clerk",
+          "text": "That far end, we're not using yet. I want to see it on a rainy day before I put anything in."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "So even the empty shelves have been assigned."
+        },
+        {
+          "b": "speech",
+          "who": "Records office clerk",
+          "text": "They're not empty, they're no good yet. I'd just as soon that part didn't end up in a picture."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'm only recording sound at the moment."
+        },
+        {
+          "b": "speech",
+          "who": "Records office clerk",
+          "text": "Oh, that's right. I didn't want it to sound like I was showing off our spare rooms."
+        },
+        {
+          "b": "cue",
+          "text": "(A drawer opens.)"
+        },
+        {
+          "b": "speech",
+          "who": "Records office clerk",
+          "text": "This is the intake slip. This one's the list of contents. For the bundles, write them down in the order they're in. Even if the dates run backwards. We don't go in and fix that."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And if originals and copies are mixed together?"
+        },
+        {
+          "b": "speech",
+          "who": "Records office clerk",
+          "text": "Just mark as much as you know. If you don't know, say you don't know. And don't put recordings in the same box as paper, please."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Do I send them separately?"
+        },
+        {
+          "b": "speech",
+          "who": "Records office clerk",
+          "text": "We take them in separately. With some people the paper gets here first and the device doesn't come, so it has its own checkbox."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The collection isn't finished yet, though."
+        },
+        {
+          "b": "speech",
+          "who": "Records office clerk",
+          "text": "You don't have to give it to us all at once. Whatever you give us, you get a receipt for."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Would I be able to see the originals again?"
+        },
+        {
+          "b": "speech",
+          "who": "Records office clerk",
+          "text": "Sure. Bring this receipt when you come. We'll find it by the number."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And if I lose it?"
+        },
+        {
+          "b": "speech",
+          "who": "Records office clerk",
+          "text": "We can find it by name, too. But don't lose it."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0496",
+      "type": "LG",
+      "source": "Records office transfer ledger · received into new stacks",
+      "time": "Day 855 17:00",
+      "provenance": "Collected Day 856 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Received",
+          "rows": "Administrative documents    214 boxes\nPrivate records              96 boxes\nCollected records           Quantity not set · accepted in installments\n\nInspection",
+          "note": "7 boxes of private records accepted after bottoms were reinforced.\nNumber tags replaced on 2 boxes of administrative documents. Old tags enclosed.\nWhether audio storage devices came with them is entered in a separate ledger.\nNew building, shelves at east end: not assigned."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0497",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 860 14:00",
+      "provenance": "Collected Day 860 15:00 · C-2",
+      "attribution": {
+        "subject": "Recovery worker, central Seoul",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: work in the recovery zones",
+        "testimonyTime": "Day 860 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "That foot, back. Outside the line."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Here?"
+        },
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "Yeah. It comes down from up there."
+        },
+        {
+          "b": "cue",
+          "text": "(Metal scraping. A short signal tone.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What are you bringing down today?"
+        },
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "Pipe. From the upper floors first. We finished the wiring yesterday. The elevator's out in this building, so it all goes down the outside."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Do you sort it again at the bottom?"
+        },
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "It stays in the bundles it's in now. Mix them up and we have to lift it all over again. See the tag on the end there?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I can't make out the writing."
+        },
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "Don't go near it. I'll show you when it's down."
+        },
+        {
+          "b": "cue",
+          "text": "(Pause. Signal tone.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Do you bring out things that were left in the rooms?"
+        },
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "Not on today's list."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Not desks, or papers?"
+        },
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "That's separate. Paper, you write the floor and the room on it and box it up. They told us not to mix it. The wet stuff's laid out to dry."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Does that go to the records office?"
+        },
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "They said they'd come and get it. It's still here for now."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Is there a room you remember, from the work?"
+        },
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "Why?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Some sign that it had been used for a long time, or—"
+        },
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "The one where the door wouldn't open. There was a bookcase down on the inside. You have to take the door off, and then the hinges aren't on this side. That was the morning, that one door."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Did you go in?"
+        },
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "We went in. It was about lunchtime by then."
+        },
+        {
+          "b": "cue",
+          "text": "(Radio static.)"
+        },
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "Okay, it's coming down. Don't cross that line."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'll wait here."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0498",
+      "type": "LG",
+      "source": "Seoul zone operations ledger · excerpt",
+      "time": "Day 865 10:00",
+      "provenance": "Collected Day 866 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Current zones",
+          "rows": "Machinery hubs    4\nRecords office    1\nRecovery zones    2 · work in progress\nLiving areas      3\n\nScheduled passenger stops    3 living areas\nBoarding on work runs        As per assignment table\nWater supply                 By living area meter\nTaps outside living areas    Checked one by one on site",
+          "note": "Do not issue a passenger ticket on the strength of an old address alone.\nNo getting on or off while passing through a recovery zone."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0499",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 870 18:30",
+      "provenance": "Collected Day 870 18:30 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0499.jpg",
+          "alt": "A city below a hill. Lights are gathered around the low buildings, and behind them a few lit windows can be seen here and there in the high-rises.",
+          "caption": "Hill on the outskirts of Seoul · Day 870"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Wind. A collar brushes the microphone.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Hill behind the stop. Low roofs below, warehouses to the left of them. At the warehouses, the entrance light comes on every time a truck goes in."
+        },
+        {
+          "b": "cue",
+          "text": "(Shutter.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Lights on in a few places in the tall buildings too. Which floors, can't tell from here. Can't go up any farther. There's a wire fence."
+        },
+        {
+          "b": "cue",
+          "text": "(Wind.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Last one back is at 6:40. Have to go down."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0500",
+      "type": "BR",
+      "source": "Public broadcaster · morning news brief",
+      "time": "Day 878 11:00",
+      "provenance": "Collected Day 878 11:05 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Anchor",
+          "text": "The regional research institute says it has confirmed the mechanism of the prenatal preventive procedure."
+        },
+        {
+          "b": "speech",
+          "who": "Anchor",
+          "text": "The institute reported that early safety was also confirmed in the limited trial. That finding applies only to this observation period and to the group that took part. Long-term birth outcomes have not yet been confirmed."
+        },
+        {
+          "b": "speech",
+          "who": "Anchor",
+          "text": "The institute says it will continue follow-up observation, and that today's announcement does not replace existing repeat treatment for adults."
+        },
+        {
+          "b": "speech",
+          "who": "Anchor",
+          "text": "More information is available at the health desk. Next, today's rail services."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0501",
+      "type": "LG",
+      "source": "Collection ledger · excerpt",
+      "time": "Day 885 17:00",
+      "provenance": "Collected Day 885 17:00 · C-1",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Collection",
+          "rows": "Cumulative: 501 records · ongoing\nPreservation: some full · some partial · some lost\nTransfer: in installments\nLoan of originals: by receipt number"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0502",
+      "type": "PV",
+      "source": "Personal notebook · last page",
+      "time": "Day 897 21:00",
+      "provenance": "Collected Day 897 21:00 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "hand",
+          "text": "Month 30.\n\nNothing out of the ordinary today."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,666 @@
+{
+  "schemaVersion": 1,
+  "part": 22,
+  "book": "III",
+  "period": "Month 14",
+  "range": {
+    "from": "0356",
+    "to": "0373"
+  },
+  "items": [
+    {
+      "kind": "record",
+      "id": "0356",
+      "type": "FR",
+      "source": "○○ Distribution Center, freezer building · recovery crew, field recording",
+      "time": "Day 424 14:20",
+      "provenance": "Collected Day 425 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Empty warehouse. Footsteps echo a long way. Handcart wheels.)"
+        },
+        {
+          "b": "speech",
+          "who": "Crew leader",
+          "text": "This is it. Unit 3. Use the code they gave us yesterday, as is."
+        },
+        {
+          "b": "speech",
+          "who": "Ha Jin-ju",
+          "text": "Okay."
+        },
+        {
+          "b": "cue",
+          "text": "(A label being stuck on. A wrench fitted to a bolt.)"
+        },
+        {
+          "b": "speech",
+          "who": "Crew leader",
+          "text": "Hold on. We used to drain the refrigerant first. Before we opened the pipes. Otherwise your hands freeze. There's an order to it."
+        },
+        {
+          "b": "speech",
+          "who": "Ha Jin-ju",
+          "text": "It's empty now, though."
+        },
+        {
+          "b": "speech",
+          "who": "Crew leader",
+          "text": "It's empty?"
+        },
+        {
+          "b": "speech",
+          "who": "Ha Jin-ju",
+          "text": "Gauge is at zero. I shook it and it didn't move."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Crew leader",
+          "text": "All right, then. Open it."
+        },
+        {
+          "b": "silence",
+          "sec": 38,
+          "note": "wrench; a pipe cap dropping off"
+        },
+        {
+          "b": "speech",
+          "who": "Crew leader",
+          "text": "It used to take three of us to lift one of these. One underneath, holding it up."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Ha Jin-ju",
+          "text": "Now it's two."
+        },
+        {
+          "b": "speech",
+          "who": "Crew leader",
+          "text": "Two, yeah."
+        },
+        {
+          "b": "cue",
+          "text": "(The handcart pulled up. The dull thud of the unit being loaded.)"
+        },
+        {
+          "b": "speech",
+          "who": "Crew leader",
+          "text": "Heavy, isn't it. The compressor's where all the weight is."
+        },
+        {
+          "b": "speech",
+          "who": "Ha Jin-ju",
+          "text": "Got it. Next one."
+        },
+        {
+          "b": "speech",
+          "who": "Crew leader",
+          "text": "Nice job."
+        },
+        {
+          "b": "silence",
+          "sec": 7
+        },
+        {
+          "b": "cue",
+          "text": "(Footsteps, toward the next unit. Label paper being torn.)"
+        },
+        {
+          "b": "speech",
+          "who": "Crew leader",
+          "text": "Number 4. The door on this one won't open. It probably wouldn't open last year either."
+        },
+        {
+          "b": "speech",
+          "who": "Ha Jin-ju",
+          "text": "This is how it is now. I'll go in from the side."
+        },
+        {
+          "b": "cue",
+          "text": "(Drill.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0357",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 425 22:10",
+      "provenance": "Collected Day 425 22:10 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0357.jpg",
+          "alt": "Under the eaves in front of a house. A single light is on, and the mailbox below it is empty. The door is closed.",
+          "caption": "Repeat photograph · eaves in front of house · Day 425"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Indoors.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) 22:10. Home."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One photo of the eaves. Same spot as last time. Light on. Mailbox empty."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Two texts. From over there. Shift changed. Days and nights switched. One answer. Says to get some sleep."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Daytime. Follow-up material, consolidated repository. One ledger page, reason box blank. Added to the question sheet. Last in the order."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Next week, three interviews. Storage network, two. Farm village, one. Question sheets half done. From Tuesday."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Tuesday's route. No bus. One hour by bicycle. Looked it over ahead of time."
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Dinner. White rice, seaweed, radish. One bowl."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "That's all."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0358",
+      "type": "LG",
+      "source": "Central allocation priority ledger · excerpt",
+      "time": "Day 426 17:00",
+      "provenance": "Collected Day 427 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Allocation priority ledger (top tier, excerpt)",
+          "rows": "Tier 1  Nos. 001–014         Receipt expected 23rd         Exempt from adjustment\nTier 2  Nos. 015–131         Receipt expected 26th         Interval adjusted (7 days → 10 days)\nTier 3  Nos. 132 and below   Receipt expected in sequence  Interval adjusted (10 days → 14 days)",
+          "note": "Tier 1 is excluded from adjustment. Expected date of receipt, 23rd.\nNumbers are managed anonymously. Roster kept in a separate ledger.\nMovement between tiers is subject to the re-review procedure."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0359",
+      "type": "AN",
+      "source": "Notification of continued allocation · recipient's copy",
+      "time": "Day 427 10:00",
+      "provenance": "Collected Day 427 10:00 · C-1",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Notification of Continued Allocation\n\nTo: Jun-seo\n\n1. Your allocation remains in the top tier.\n2. Expected arrival of next delivery: the 18th.\n3. You will be notified again if there is any change in the schedule."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0360",
+      "type": "LG",
+      "source": "Manufacturing facility release ledger · excerpt",
+      "time": "Day 429 14:00",
+      "provenance": "Collected Day 430 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Release ledger (excerpt)",
+          "rows": "Scheduled release    14th 02:00\nActual release       15th 14:00\nInspection           Passed\nSeal check           Normal\nHandover             Cold transfer crew · 15th 14:40",
+          "note": "Thirty-six hours behind schedule. Reason: schedule adjustment."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0361",
+      "type": "AN",
+      "source": "Notice, overland transfer of cargo arriving by sea · translated copy",
+      "time": "Day 430 09:00",
+      "provenance": "Collected Day 430 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Overland Transfer of Cargo Arriving by Sea\n\n1. The sea shuttle from Busan is running normally, and this week's sailing will enter port as scheduled.\n2. The existing rail line remains closed.\n3. The cargo concerned will be assigned to the southern overland detour.\n4. For chilled and temperature-controlled cargo, time spent on the detour will be monitored separately.\n5. Inquiries about assignment will be directed to the overland dispatch desk."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0362",
+      "type": "LG",
+      "source": "Port arrival and refrigerated truck loading ledger · translated copy",
+      "time": "Day 431 08:30",
+      "provenance": "Collected Day 431 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Port arrival and truck loading ledger",
+          "rows": "Entered port         17th 06:10\nUnloading complete   17th 07:40\nLoaded on truck      17th 08:30\nLoad                 Refrigerated 4.5 t · mixed, designated pharmaceutical and 7 other items\nLoad temperature     Within normal range\nCheck interval       4 hours\nSeal number          Entered, in order\nDeparted             17th 09:00 · southern overland detour",
+          "note": "Itemized list of mixed cargo on separate sheet."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0363",
+      "type": "LG",
+      "source": "Road transport accident ledger · translated copy",
+      "time": "Day 432 19:30",
+      "provenance": "Collected Day 433 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Road transport accident report",
+          "rows": "Received             18th 19:30\nVehicle              Refrigerated 4.5 t · run departing 17th 09:00\nLocation             Southern overland detour · at marker 41\nCondition            Overturned\nPersons              2 · rescued · taken to nearby clinic\nRefrigeration unit   Stopped · time stopped 18th 18:50 (vehicle record)\nLoad                 Condition being checked",
+          "note": "Overturned within the southern overland detour section. Persons rescued, 2.\nRequest to close section sent. Request for tow sent."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0364",
+      "type": "AN",
+      "source": "Public notice, temporary closure of section, southern overland detour · translated copy",
+      "time": "Day 433 10:00",
+      "provenance": "Collected Day 433 10:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Temporary Closure of Section, Southern Overland Detour\n\n1. The southern overland detour is temporarily closed between markers 38 and 44.\n2. Reason: investigation of an accident within the section and repair of the road surface.\n3. Vehicles due to pass through the closed section will wait or be switched to a replacement run.\n4. The date of reopening will be announced after the investigation ends."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0365",
+      "type": "LG",
+      "source": "Delivery status ledger",
+      "time": "Day 434 18:00",
+      "provenance": "Collected Day 435 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Delivery status ledger",
+          "rows": "Release              Complete  15th 14:00\nCold transfer        Complete  16th 19:20\nLeft port            Complete  16th 23:00\nSea section          Complete\nEntered port         Complete  17th 06:10\nLoaded on truck      Complete  17th 08:30\nFinal road section   —\nArrival confirmed    —",
+          "note": "Cold-hold limit, 20th 08:30, passed.\nBlank means section not confirmed. Time to be entered when confirmed."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0366",
+      "type": "LG",
+      "source": "Replacement run request ledger · translated copy",
+      "time": "Day 435 11:00",
+      "provenance": "Collected Day 435 12:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Replacement run request",
+          "rows": "Request received       21st 11:00\nType                   Designated pharmaceutical · refrigerated\nPriority mark          Top tier · retained\nAvailability           None available at present\nReason                 Detour section closed · all refrigerated trucks waiting\nNext available date    29th\nPlace in queue         7",
+          "note": "Priority mark retained. None available at present. Next available date, 29th.\nAssigned in order received."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0367",
+      "type": "LG",
+      "source": "Facility dosing schedule ledger · excerpt",
+      "time": "Day 437 09:00",
+      "provenance": "Collected Day 438 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Dosing schedule (excerpt)",
+          "rows": "Previous dose        16th  Given\nScheduled date       23rd\nGiven                —\nFollow-up            To be given immediately on arrival",
+          "note": "\"Given\" box blank. Reason: delivery not received."
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "square",
+        "B": "circle",
+        "C": "peanut72"
+      },
+      "kind": "record",
+      "id": "0368",
+      "type": "WA",
+      "source": "Community board · saved copy",
+      "time": "Day 438 20:30",
+      "provenance": "Collected Day 439 07:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "20:30",
+          "who": "A",
+          "text": "Has anyone else had a delivery that was due this week turn into another notice? Ours is my mother's medicine. This is the third time this month we've been told next week"
+        },
+        {
+          "b": "post",
+          "ts": "20:41",
+          "who": "B",
+          "text": "Ours is farm machine parts. This is the second time we've been sent another notice. The fields don't read notices"
+        },
+        {
+          "b": "post",
+          "ts": "20:52",
+          "who": "C",
+          "text": "I keep all the notices. I have three months' worth now. The recent ones don't have dates on them. \"Further notice,\" two words"
+        },
+        {
+          "b": "post",
+          "ts": "21:03",
+          "who": "A",
+          "text": "Ours says further notice too. They told us it goes in the order received, so we're waiting in the order received. All I know is that it isn't in order of who needs it most",
+          "re": "C"
+        },
+        {
+          "b": "post",
+          "ts": "21:15",
+          "who": "B",
+          "text": "It's true that it goes in the order received. The trouble is that it doesn't go in the order of need. I'm going out to the fields before dawn tomorrow. I'll start with whatever can be done without the parts",
+          "re": "A"
+        },
+        {
+          "b": "post",
+          "ts": "21:27",
+          "who": "C",
+          "text": "I've put today's away with the others. Good night, everyone"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0369",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 438 23:10",
+      "provenance": "Collected Day 438 23:10 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Indoors.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) 23:10."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Three texts. Day before yesterday, yesterday, today. No answer."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Shift with days and nights switched. Worked out the time difference. No time difference. Same hour."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Three question sheets, finished. First question the same on all three. What did you do that day?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Tuesday. Bicycle. One hour."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Sent one more. No need to answer if busy."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "That's all."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0370",
+      "type": "DX",
+      "source": "Overland cold freight dispatch office, radio transcript · transferred · translation",
+      "time": "Recorded Day 432 (est.)",
+      "provenance": "Collected Day 439 · C-2",
+      "preservation": "partial",
+      "damage": {
+        "duration": "00:04:50",
+        "recovered": "00:00–01:58"
+      },
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Radio static. Office noise.)"
+        },
+        {
+          "b": "speech",
+          "who": "Dispatch",
+          "text": "17th, 09:00 run. Give me your location, please."
+        },
+        {
+          "b": "speech",
+          "who": "Truck",
+          "text": "Just past marker 41. Not on the shoulder. The truck's over on its side."
+        },
+        {
+          "b": "speech",
+          "who": "Dispatch",
+          "text": "What about people?"
+        },
+        {
+          "b": "speech",
+          "who": "Truck",
+          "text": "We both got out. It's my arm. My partner's fine. We can walk."
+        },
+        {
+          "b": "speech",
+          "who": "Dispatch",
+          "text": "Copy. I've put in for an ambulance. The refrigeration unit?"
+        },
+        {
+          "b": "speech",
+          "who": "Truck",
+          "text": "It's off. Went off when we went over. It won't come back on. I tried."
+        },
+        {
+          "b": "speech",
+          "who": "Dispatch",
+          "text": "What time was that?"
+        },
+        {
+          "b": "speech",
+          "who": "Truck",
+          "text": "Six-fifty. It's still showing on the dash."
+        },
+        {
+          "b": "speech",
+          "who": "Dispatch",
+          "text": "18:50. I have that down. What about the cargo door?"
+        },
+        {
+          "b": "speech",
+          "who": "Truck",
+          "text": "Closed. The seal's just as it was. You want me to open it?"
+        },
+        {
+          "b": "speech",
+          "who": "Dispatch",
+          "text": "Do not open it. Leave it as is. I'm requesting a replacement truck. There's nothing close by. You've got two more stopped behind you now, right?"
+        },
+        {
+          "b": "speech",
+          "who": "Truck",
+          "text": "Three. One turned back."
+        },
+        {
+          "b": "speech",
+          "who": "Dispatch",
+          "text": "Copy. I've put in for a tow. No time on that yet."
+        },
+        {
+          "b": "speech",
+          "who": "Truck",
+          "text": "Past the marker here it's rice paddy, not a cliff. That's the only reason it's no worse than this."
+        },
+        {
+          "b": "speech",
+          "who": "Dispatch",
+          "text": "Copy. Keep checking in, please. Every ten minutes."
+        },
+        {
+          "b": "speech",
+          "who": "Truck",
+          "text": "Will do. (static)"
+        },
+        {
+          "b": "cue",
+          "text": "(End of recovered section.)"
+        },
+        {
+          "b": "cut"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0371",
+      "type": "LG",
+      "source": "Facility log · transferred copy",
+      "time": "Day 440 08:00",
+      "provenance": "Collected Day 442 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Facility log (excerpt)",
+          "rows": "23rd        Scheduled dosing date passed · observation increased\n25th        Change in condition entered\n26th        Observation ended"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0372",
+      "type": "AN",
+      "source": "Notification of death · recipient's copy",
+      "time": "Day 441 09:30",
+      "provenance": "Collected Day 441 09:30 · C-1",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Notification of Death\n\nSubject: Jun-seo\nDate: the 26th\nFrom: Residence facility management\nTo: Yoon Jae-kyung\n\n1. You are hereby notified of the death of the person named above.\n2. For further procedures, follow the instructions on the separate sheet."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0373",
+      "type": "LG",
+      "source": "Collection schedule ledger · change entered",
+      "time": "Day 444 09:00",
+      "provenance": "Collected Day 444 09:00 · C-1",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Collection schedule (change)",
+          "rows": "[The three interviews that had been scheduled were postponed 11 days.]"
+        }
+      ]
+    }
+  ]
+}

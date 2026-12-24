@@ -1,0 +1,1035 @@
+{
+  "schemaVersion": 1,
+  "part": 14,
+  "book": "II",
+  "period": "Day 121 - Day 148",
+  "range": {
+    "from": "0218",
+    "to": "0235"
+  },
+  "items": [
+    {
+      "kind": "record",
+      "id": "0218",
+      "type": "AN",
+      "source": "Designation of closed zones · public notice, posted copy",
+      "time": "Day 121 09:00",
+      "provenance": "Collected Day 121 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Designation of Closed Zones\n\nThe following areas are designated closed zones.\n\nClosed Zone 1: ○○ Complex 1, Complex 2 and the adjoining shops\nClosed Zone 2: All residential areas north of the ○○ Line\nClosed Zone 3: The entire ○○ water supply area\n\n1. The relocation schedule for each zone will be announced separately.\n2. Remaining worksites are listed in the Annex. Housing for workers at remaining worksites will be designated on the site itself.\n3. Inquiries about zone boundaries will be made to the local community service center.\n\nAnnex. Remaining worksite: ○○ Valve (authorized headcount 306)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0219",
+      "type": "FR",
+      "source": "○○ Complex 2, management office · continuous recording",
+      "time": "Day 121 14:10",
+      "provenance": "Collected Day 122 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(An office. A phone rings. The receiver is picked up.)"
+        },
+        {
+          "b": "speech",
+          "who": "Office clerk",
+          "text": "Management office. Yes. Yes, Complex 2's included. Complex 1, Complex 2, and the shops too."
+        },
+        {
+          "b": "speech",
+          "who": "Office clerk",
+          "text": "We don't know that either. We found out at nine, from the broadcast. The schedule will be announced separately, that's all they said."
+        },
+        {
+          "b": "speech",
+          "who": "Office clerk",
+          "text": "Yes. Yes. The maintenance fee… I can't give you an answer on that. You're the eleventh person to ask me."
+        },
+        {
+          "b": "cue",
+          "text": "(The receiver is put down. The phone rings again at once.)"
+        },
+        {
+          "b": "speech",
+          "who": "Office clerk",
+          "text": "Management office. Yes, it's included. The shops too."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Office clerk",
+          "text": "Crocks? Where would you put your crocks… I don't know that either. When the instructions come out, it should be in there. If it's not, I'll ask. Let me write it down. Crocks."
+        },
+        {
+          "b": "cue",
+          "text": "(The receiver is put down. A ballpoint pen.)"
+        },
+        {
+          "b": "speech",
+          "who": "Office clerk",
+          "text": "(to self) Crocks. Maintenance fee. Cars in the lot. Dogs."
+        },
+        {
+          "b": "cue",
+          "text": "(A door opens. Footsteps.)"
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "Miss, that broadcast, was that our building or the one next door?"
+        },
+        {
+          "b": "speech",
+          "who": "Office clerk",
+          "text": "It's all of Complex 2, ma'am. This one too."
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "This one too."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "We've got two fridges. One's for the kimchi."
+        },
+        {
+          "b": "speech",
+          "who": "Office clerk",
+          "text": "That'll have to wait for the relocation instructions. All I've got right now is the list. And the list just has the names of the zones."
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "So our place is on the list, is what you're saying."
+        },
+        {
+          "b": "speech",
+          "who": "Office clerk",
+          "text": "It's all of Complex 2, so. Yes."
+        },
+        {
+          "b": "cue",
+          "text": "(The phone rings. The receiver is picked up.)"
+        },
+        {
+          "b": "speech",
+          "who": "Office clerk",
+          "text": "Management office. Yes. It's included."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0220",
+      "type": "AN",
+      "source": "Relocation instructions · posted copy",
+      "time": "Day 123 09:00",
+      "provenance": "Collected Day 123 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Relocation Instructions\n\n1. Belongings carried are limited to 40 kg per person.\n2. Weight will be checked at the inspection station on the day of the move. Any excess will be handed over on site.\n3. Items handed over will not be stored.\n4. Furniture, appliances and other large items do not qualify as belongings carried.\n5. Pets are limited to 1 per household. The weight of the carrier will be counted toward belongings carried.\n6. Each building will be notified of its moving date and boarding point."
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "half_moon_cookie",
+        "B": "passerby_1",
+        "C": "koma22"
+      },
+      "kind": "record",
+      "id": "0221",
+      "type": "WA",
+      "source": "Community information board · saved copy",
+      "time": "Day 125 22:00",
+      "provenance": "Collected Day 126 07:00 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0221.jpg",
+          "alt": "An upright piano put out in an alley. The blanket over it has slid to one side, and about half of the keyboard lid shows. The ground is wet.",
+          "caption": "Attached to board post · Day 125"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "22:00",
+          "who": "A",
+          "text": "If you don't have a scale at home, use the one at the bathhouse. Hold the thing, step on, and take off your own weight. At our place one blanket came to four kilos. With two kids' blankets, that's eight kilos right there"
+        },
+        {
+          "b": "post",
+          "ts": "22:09",
+          "who": "B",
+          "text": "I took the books out first. They're the heaviest and the least urgent. But then it looked as if I was taking everything else and leaving only the books, so I put two back in",
+          "reply": true
+        },
+        {
+          "b": "post",
+          "ts": "22:17",
+          "who": "C",
+          "text": "There's a piano out in our alley. The kid next door used to play it every evening. Somebody put a blanket over it, but it keeps sliding off. I've pulled it back up twice. Here's a photo"
+        },
+        {
+          "b": "post",
+          "ts": "22:26",
+          "who": "A",
+          "text": "With forty kilos, a piano was never going to happen. We have twelve potted plants and we're taking one. The smallest. Soil weighs more than you'd think",
+          "re": "C"
+        },
+        {
+          "b": "post",
+          "ts": "22:41",
+          "who": "B",
+          "text": "I wonder who put the blanket there. If it was the family that's leaving, they covered it before they walked away. If it was a neighbor, they covered it on the way past. Either way it's going to get wet tonight",
+          "re": "C"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0222",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 128",
+      "provenance": "Collected Day 128 · C-2",
+      "attribution": {
+        "subject": "Relocating household (Closed Zone 1)",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: residential relocation",
+        "testimonyTime": "Day 128 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to start with how you divided up your things."
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "There's four of us, so I figured a hundred and sixty. Forty times four. But it doesn't work like that. The kids' things don't fill up the kids' share, and ours go over. And you can't move what's over to the kids' side, because everybody gets weighed separately."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What took you the longest to decide?"
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "The piano."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "Not that there was anything to decide. Forty kilos, how's a piano going to fit in that? It doesn't fit, and we still hung on to it for a week, the two of us. So what we were deciding wasn't the piano. It was when to tell our second kid."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And when did you?"
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "Day before yesterday. And all we got back was, can I play it just once. So that evening we had the piano going, with the windows open. Three or four people stopped in the alley and stood there listening. Nobody said a word about it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How is the child now?"
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "Wrote out a packing list yesterday, without any help. Crayons. A workbook. A teddy bear. All three together don't come to two kilos."
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "The kids' bags are the lightest. I feel bad about that, and I couldn't tell you why."
+        },
+        {
+          "b": "silence",
+          "sec": 7
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Where is the piano now?"
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "In the living room. Where it always was. We're not putting it out in the alley. We'll put a blanket over it, lock the door and go. Putting it out and leaving it behind aren't the same. They're just not."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0223",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 130",
+      "provenance": "Collected Day 130 · C-2",
+      "attribution": {
+        "subject": "Market trader (Closed Zone 2)",
+        "interviewer": "Records Collection Team 4",
+        "purpose": "Records collection: residential relocation",
+        "testimonyTime": "Day 130 11:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "I'd like to start with the day you heard the broadcast."
+        },
+        {
+          "b": "speech",
+          "who": "Trader",
+          "text": "I didn't hear the broadcast. The shop next door came over and told me. Our neighborhood's in it, too. No, Two. Number Two. So that's what we are now, the whole neighborhood. A number."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "Please tell me how big the neighborhood is, as far as you know."
+        },
+        {
+          "b": "speech",
+          "who": "Trader",
+          "text": "Eight thousand, people say, but that's the roster's business. I go by my shop. On a market day I'd sell about two hundred. Bags. Two hundred bags is two hundred households, and there's got to be twice that many who don't come in, so six hundred. And that's one side of our alley. So eight thousand's probably right."
+        },
+        {
+          "b": "speech",
+          "who": "Trader",
+          "text": "I hear three hundred are staying on at the valve factory. Three hundred, that's how many regulars I've got. Right on the nose. And now that I hear that's all who's staying, it looks like a small number, somehow. Three hundred regulars is a lot."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "You mentioned the bathhouse."
+        },
+        {
+          "b": "speech",
+          "who": "Trader",
+          "text": "Oh, the bathhouse. The water's good there. Fifty years it's been going. The old man put in to stay, I heard, and they told him no, it's not a worksite. If a bathhouse isn't a worksite, I'd like to know what it is."
+        },
+        {
+          "b": "speech",
+          "who": "Trader",
+          "text": "So yesterday he opened up for free. People weren't sure they'd get a towel, so everybody brought one from home. That's the kind of line it was. A line of people holding towels."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Trader",
+          "text": "Me, I still haven't settled on when to close the shop. If there's something left to sell, I ought to be open. If nobody's buying, then it's closed. Turns out I'm not the one who decides that."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0224",
+      "type": "LG",
+      "source": "Relocation inspection station · baggage inspection ledger (moving day 1)",
+      "time": "Day 132 18:00",
+      "provenance": "Collected Day 132 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Baggage inspection ledger (moving day 1)",
+          "rows": "Households inspected   412\nPassed within limit    289\nHandover on site       123\nItems handed over      boxes of books 41 · wardrobes (taken apart) 7 · sewing machines 5 · crocks 12 · toolboxes 9 · potted plants 22 · piano 1 · others on separate sheet",
+          "note": "17 requests for reweighing. All passed after reweighing.\nItems handed over were moved to the holding yard. Further handling under separate guidelines.\nScale 2 confirmed off by 0.2 kg. To be corrected from the next moving day."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0225",
+      "type": "FR",
+      "source": "Relocation inspection station · continuous recording",
+      "time": "Day 133 09:40",
+      "provenance": "Collected Day 134 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(An outdoor tent. A scale beeps. Shuffling feet in line.)"
+        },
+        {
+          "b": "speech",
+          "who": "Inspector",
+          "text": "Thirty-eight point six. That's a pass. Next, please."
+        },
+        {
+          "b": "cue",
+          "text": "(A bag is dragged. The scale.)"
+        },
+        {
+          "b": "speech",
+          "who": "Inspector",
+          "text": "Forty point two. You'll need to take out two hundred grams."
+        },
+        {
+          "b": "speech",
+          "who": "Voice",
+          "text": "Two hundred grams of what?"
+        },
+        {
+          "b": "speech",
+          "who": "Inspector",
+          "text": "Anything. I'm sorry. That's the limit."
+        },
+        {
+          "b": "cue",
+          "text": "(A zipper. Rustling. A short silence.)"
+        },
+        {
+          "b": "speech",
+          "who": "Voice",
+          "text": "…Okay. Weigh it again."
+        },
+        {
+          "b": "cue",
+          "text": "(The scale.)"
+        },
+        {
+          "b": "speech",
+          "who": "Inspector",
+          "text": "Thirty-nine point eight. That's a pass."
+        },
+        {
+          "b": "silence",
+          "sec": 14,
+          "note": "scale beeping, over and over"
+        },
+        {
+          "b": "speech",
+          "who": "Inspector",
+          "text": "(quietly, to the side) Hey, the one before, what'd they take out?"
+        },
+        {
+          "b": "speech",
+          "who": "Inspector 2",
+          "text": "(quietly) Didn't see. Don't look. You look, you won't last the day."
+        },
+        {
+          "b": "cue",
+          "text": "(The scale. The next person.)"
+        },
+        {
+          "b": "speech",
+          "who": "Inspector",
+          "text": "Twenty-eight point three. That's a pass."
+        },
+        {
+          "b": "speech",
+          "who": "Voice 2",
+          "text": "Excuse me, if there's weight left over, can somebody else's things go in? The old lady next door only comes to twelve kilos."
+        },
+        {
+          "b": "speech",
+          "who": "Inspector",
+          "text": "We can't add households together…"
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Inspector",
+          "text": "If it's in her bag and she's the one carrying it, that's fine."
+        },
+        {
+          "b": "speech",
+          "who": "Voice 2",
+          "text": "Oh. Thank you."
+        },
+        {
+          "b": "speech",
+          "who": "Inspector",
+          "text": "You didn't get that from me. That's what the rules say."
+        },
+        {
+          "b": "cue",
+          "text": "(The scale. A beep. A beep.)"
+        },
+        {
+          "b": "speech",
+          "who": "Inspector 2",
+          "text": "(quietly) Scale 3's still reading two hundred over. They didn't correct it today either."
+        },
+        {
+          "b": "speech",
+          "who": "Inspector",
+          "text": "(quietly) Then the one before…"
+        },
+        {
+          "b": "speech",
+          "who": "Inspector 2",
+          "text": "(quietly) Next, please."
+        },
+        {
+          "b": "cue",
+          "text": "(The scale goes on.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0226",
+      "type": "LG",
+      "source": "Transport roster · final",
+      "time": "Day 135 18:00",
+      "provenance": "Collected Day 135 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Transport roster (final)",
+          "rows": "Persons moved                7,912\nBuses                        198 (including return runs)\nCargo vehicles               31\nMedical vehicles             6\nRemaining (separate sheet)   306",
+          "note": "Did not board: 3. Reason: transferred to hospital 2 · whereabouts being confirmed 1.\nArrival at destination reported for all vehicles.\nRemaining 306 confirmed as moved into the worksite dormitory."
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "pair_of_chopsticks",
+        "B": "ink",
+        "C": "o_o"
+      },
+      "kind": "record",
+      "id": "0227",
+      "type": "WA",
+      "source": "Community information board · saved copy",
+      "time": "Day 136 21:00",
+      "provenance": "Collected Day 137 07:00 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0227.jpg",
+          "alt": "Things lined up along the sidewalk outside the inspection station. Panels from wardrobes that have been taken apart, boxes, potted plants. One tent pole cuts into the right side of the frame.",
+          "caption": "Attached to board post · Day 136"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "21:00",
+          "who": "A",
+          "text": "I was on the bridge today and saw the buses go by. I was counting, and I lost my place at sixty. They went by quietly. There was a face in every window, but nobody waved, and I couldn't either"
+        },
+        {
+          "b": "post",
+          "ts": "21:12",
+          "who": "B",
+          "text": "I walked past the inspection station. The things people left are lined up along the sidewalk. Here's a photo. I had no idea there were that many wardrobes. The potted plants are the worst. They're all still alive"
+        },
+        {
+          "b": "post",
+          "ts": "21:24",
+          "who": "C",
+          "text": "I heard some people from the valve factory took a few of the plants. They're going to keep them in the dormitory windows. What my mother left at the inspection station was a rubber tree. I don't know if that one went too",
+          "re": "B"
+        },
+        {
+          "b": "post",
+          "ts": "21:37",
+          "who": "A",
+          "text": "A good while after the last bus, I heard dogs barking over in that neighborhood. They say a lot of families took theirs, but I suppose not all of them did. It's darker than usual over there this evening. Already"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0228",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 138",
+      "provenance": "Collected Day 138 · C-2",
+      "attribution": {
+        "subject": "Worker at a remaining worksite",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: industrial operations",
+        "testimonyTime": "Day 138 15:00"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0228.jpg",
+          "alt": "By the window of a dormitory room. On a narrow shelf between two beds, a hand waters a potted plant from a plastic jug. The face is outside the frame.",
+          "caption": "Dormitory, remaining worksite · Day 138"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to start with your way to work, since the day of the move."
+        },
+        {
+          "b": "speech",
+          "who": "Factory worker",
+          "text": "It's twelve minutes' walk from the dorm to the factory. From home it used to be twenty by bus. So I'm closer now."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What do you see on the way?"
+        },
+        {
+          "b": "speech",
+          "who": "Factory worker",
+          "text": "I take the back road behind Complex 2. The first day I looked at every window. I know whose is whose. After that I stopped looking. If I look, I get to one I know. Now I just watch my feet. Twelve minutes."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What is it like inside the factory?"
+        },
+        {
+          "b": "speech",
+          "who": "Factory worker",
+          "text": "Same as ever. The machines run, the cafeteria's open, we eat at eleven thirty. When you're inside, it's like before. So I've been putting in for overtime. Not just me, everybody. It's only outside the door that's different, so you end up staying inside the door a long time."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask about life in the dormitory."
+        },
+        {
+          "b": "speech",
+          "who": "Factory worker",
+          "text": "It's two to a room. It's quiet. Everybody's asleep by nine. These are people who used to go out together after work, and they don't now. There's nowhere to go, and when you're done, you're all going back to the same building."
+        },
+        {
+          "b": "speech",
+          "who": "Factory worker",
+          "text": "I've got a plant in the window. I got it from the inspection station. I don't know whose it is. It had a name tag on it, and I left it on. It's somebody's name. It didn't seem right to take it off."
+        },
+        {
+          "b": "speech",
+          "who": "Factory worker",
+          "text": "I'm the one who waters it. Every other day. With a jug from the factory."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0229",
+      "type": "AN",
+      "source": "Adjustment of capacity at relocation destinations · public notice, posted copy",
+      "time": "Day 140 09:00",
+      "provenance": "Collected Day 140 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Adjustment of Capacity\n\nCapacity at relocation destinations will be adjusted owing to the state of the water supply.\n\n1. The adjustment applies to 1,512 persons. Households will be notified individually.\n2. Households notified will move to the new destination stated.\n3. Moving support is the same as before.\n4. Until the adjustment is complete, water at temporary housing will be supplied by water truck every other day."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0230",
+      "type": "AN",
+      "source": "Second relocation notice · recipient's copy",
+      "time": "Day 141 09:00",
+      "provenance": "Collected Day 143 14:00 · C-1",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "Notice of Relocation\n\nTo: (name of head of household withheld) and 2 others\nCurrent temporary housing: ○○ Lodging 3\nNew destination: ○○ Township (southern farming district)\nMoving date: Moving day 3 (see attached schedule)\nBelongings carried: 40 kg per person (same as before)\n\n1. The boarding point is in front of Lodging 3.\n2. Support is as stated on the attached sheet.\n3. This notice is sent household by household to the 1,512 persons subject to the adjustment."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0231",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 143",
+      "provenance": "Collected Day 143 · C-2",
+      "attribution": {
+        "subject": "Person subject to second relocation",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: residential relocation",
+        "testimonyTime": "Day 143 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "You've received a second notice."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "We've been here ten days. I only unpacked half, and it turns out half was right. The half I didn't unpack."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What were the ten days like?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "The water came every other day. By truck. That much I knew. It's a new place, so I figured, well, that's how it is. So?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask about when the notice came."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "They said this was the last place."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "Isn't it?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'll read you the notices. This is the first one. Moving date, destination, limit on belongings, support. This is the second one. Moving date, new destination, limit on belongings, support."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "It doesn't say that."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "No. It doesn't."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "I know. I know it doesn't. I say it that way anyway. It's the second time. If it's the third time, say it's the third time. That's the only thing I'm asking."
+        },
+        {
+          "b": "silence",
+          "sec": 8
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How are you getting ready for this move?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "I got hold of a scale this time. Last time I packed without weighing anything, and I had to take things out at the inspection station. The kid's blanket is four kilos. Do you know how much four is, out of forty? This time I weighed every single thing. Thirty-nine point six."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "They explained it to me. The water supply. And I understood it. So where's next?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The notice says ○○ Township."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "A township. And there's water there?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The notice doesn't say."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "Then I'll go and see. This time I'm only unpacking the toiletries."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0232",
+      "type": "FR",
+      "source": "○○ Valve, remaining worksite · night patrol recording",
+      "time": "Day 144 21:30",
+      "provenance": "Collected Day 145 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Outdoors. Two sets of footsteps. A flashlight switch. A bunch of keys.)"
+        },
+        {
+          "b": "speech",
+          "who": "Materials",
+          "text": "Back road behind Complex 2 first. Where that dog was yesterday."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "I've got the food. Two bags."
+        },
+        {
+          "b": "silence",
+          "sec": 20,
+          "note": "footsteps"
+        },
+        {
+          "b": "cue",
+          "text": "(Barking. Two dogs, a long way off.)"
+        },
+        {
+          "b": "speech",
+          "who": "Materials",
+          "text": "There. Behind Building 3. Two of them today."
+        },
+        {
+          "b": "cue",
+          "text": "(Plastic tearing. Dog food being poured.)"
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "Yesterday there was just the one."
+        },
+        {
+          "b": "speech",
+          "who": "Materials",
+          "text": "You put food out, they come. Write down two bags for the next patrol. If they bring one, it won't be enough."
+        },
+        {
+          "b": "cue",
+          "text": "(Writing. Footsteps.)"
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "The name's still up on this one. One of those stone plaques."
+        },
+        {
+          "b": "speech",
+          "who": "Materials",
+          "text": "It's heavy, that's why. Three kilos, easy. Some people did take theirs. The building next to ours, they took it down."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "These people left theirs."
+        },
+        {
+          "b": "speech",
+          "who": "Materials",
+          "text": "That's not for us to know. Come on."
+        },
+        {
+          "b": "silence",
+          "sec": 31,
+          "note": "footsteps; the flashlight swinging"
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "There's a window with a light on. Building 4."
+        },
+        {
+          "b": "speech",
+          "who": "Materials",
+          "text": "That's the security light in the glass. It did that yesterday too. Go up close and look."
+        },
+        {
+          "b": "cue",
+          "text": "(Footsteps. They stop.)"
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "…You're right. It's just the reflection."
+        },
+        {
+          "b": "speech",
+          "who": "Materials",
+          "text": "There's one every night. I went up there myself, the first time."
+        },
+        {
+          "b": "cue",
+          "text": "(Footsteps. Keys.)"
+        },
+        {
+          "b": "speech",
+          "who": "Materials",
+          "text": "Factory, back gate. Nine forty-eight. Write it down."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "Forty-eight."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0233",
+      "type": "AN",
+      "source": "Adjustment of power supply · public notice, posted copy",
+      "time": "Day 146 09:00",
+      "provenance": "Collected Day 146 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Adjustment of Power Supply\n\nPower supply to the closed zones will be adjusted as follows.\n\n1. Closed Zones 1 and 2: Only security light circuits and circuits to the remaining worksite will be maintained.\n2. Closed Zone 3: Power supply will end on all circuits. The time will be as entered in the operating ledger.\n3. Restoration of power will be subject to a separate public notice."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0234",
+      "type": "LG",
+      "source": "Regional power supply operating ledger · excerpt",
+      "time": "Day 147 22:00",
+      "provenance": "Collected Day 148 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Power supply operating ledger (excerpt)",
+          "rows": "Closed Zone 3      22:00   Power supply ended\nSystem faults      None\nAccidents          None\nRestoration date   (blank)",
+          "note": "End of supply confirmed: remote metering. On-site check omitted.\nSummary: Closed Zone 3, power supply ended. No accidents. Restoration date blank."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0235",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 148 21:30",
+      "provenance": "Collected Day 148 21:30 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0235.jpg",
+          "alt": "Night view across a river. The bridge divides it. On the left half, lit windows. On the right half, darkness. In the darkness, six dots.",
+          "caption": "From the riverside · Day 148"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Outdoors. Water.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) Riverside. 21:30."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Left of the bridge. Counting lit windows. Stopped at fifty. A lot."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Right of the bridge. Until the day before yesterday there was something to count. Black tonight. Security lights left, as dots. Four. Five. Six. End."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Only the factory is lit, a square. Counting windows. Twenty-two. Twenty-two windows, for three hundred and six people."
+        },
+        {
+          "b": "silence",
+          "sec": 8
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One light moving on the dark side. Headlights. Turns twice and is gone. Could be a patrol car. Not confirmed."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One photo. No tripod. Probably blurred."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Notebook. Right of the bridge, power supply ended. Time, see ledger. Restoration date, not in ledger."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One line. Today, one line."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends.)"
+        }
+      ]
+    }
+  ]
+}

@@ -12,7 +12,11 @@ interface Props {
   previousHref?: string;
   nextHref?: string;
   preview?: boolean;
+  lang?: ReaderLang;
+  otherLanguageHref?: string;
 }
+
+type ReaderLang = "ko" | "en";
 
 type PostBlock = Extract<ArchiveBlock, { b: "post" }>;
 
@@ -51,18 +55,75 @@ function lastPostInThread(node: ThreadPostNode): ThreadPostNode {
   }, node);
 }
 
-const attributionLabels = {
-  recorder: "기록자",
-  subject: "대상",
-  interviewer: "면담자",
-  purpose: "목적",
+const readerCopy = {
+  ko: {
+    attribution: {
+      recorder: "기록자",
+      subject: "대상",
+      interviewer: "면담자",
+      purpose: "목적",
+    },
+    testimony: (time: string) => `증언대상 ${time}`,
+    silence: (seconds: number) => `${seconds}초`,
+    cut: "이후 구간 소실",
+    gapLabel: (minutes: number) => `이전 대화 이후 ${minutes}분 경과`,
+    gap: (minutes: number) => `+${minutes}분`,
+    series: "30개월 / THE LAST DEPENDENCY",
+    records: "자료",
+    partial: "파일 손상 · 복구 가능",
+    lost: "파일 소실 · 복구 불가",
+    end: (label: string) => `${label} 끝`,
+    previous: "← 이전 회차",
+    index: "목록",
+    next: "다음 회차 →",
+    respond: "읽고 난 한 줄 남기기 →",
+    respondHref:
+      "mailto:eggplantiny@gmail.com?subject=30%EA%B0%9C%EC%9B%94%EC%9D%84%20%EC%9D%BD%EA%B3%A0",
+    notice: "일러두기",
+    noticeHref: "/30months/#notice",
+    otherLanguage: "EN",
+    otherLanguageLabel: "Read this part in English",
+  },
+  en: {
+    attribution: {
+      recorder: "Recorded by",
+      subject: "Subject",
+      interviewer: "Interviewer",
+      purpose: "Purpose",
+    },
+    testimony: (time: string) => `Testimony about ${time}`,
+    silence: (seconds: number) =>
+      `${seconds} ${seconds === 1 ? "second" : "seconds"}`,
+    cut: "Remainder lost",
+    gapLabel: (minutes: number) =>
+      `${minutes} minutes since the previous thread`,
+    gap: (minutes: number) => `+${minutes} min`,
+    series: "30 MONTHS / THE LAST DEPENDENCY",
+    records: "Records",
+    partial: "File damaged · recoverable",
+    lost: "File lost · not recoverable",
+    end: (label: string) => `End of ${label}`,
+    previous: "← Previous",
+    index: "Contents",
+    next: "Next →",
+    respond: "Leave a line after reading →",
+    respondHref:
+      "mailto:eggplantiny@gmail.com?subject=After%20reading%2030%20Months",
+    notice: "Reading notes",
+    noticeHref: "/en/fiction/#notice",
+    otherLanguage: "KO",
+    otherLanguageLabel: "이 회차를 한국어로 읽기",
+  },
 };
 
 // R-3/R-4에 의해 배치 기준이 되는 두 번째 시계. 헤더에 상시 노출한다 —
 // 배열 원칙이 공표되어 있어야 보존 번호와 시점의 어긋남이 읽힌다.
-function placementClock(record: ArchiveRecord): string | null {
+function placementClock(
+  record: ArchiveRecord,
+  lang: ReaderLang,
+): string | null {
   const testimony = record.attribution?.testimonyTime;
-  if (testimony) return `증언대상 ${testimony}`;
+  if (testimony) return readerCopy[lang].testimony(testimony);
   if (record.type === "DX" && record.provenance) {
     const collected = record.provenance.split("·")[0]?.trim();
     if (collected) return collected;
@@ -76,10 +137,12 @@ const silenceHeight = (seconds: number) =>
 function ArchiveBlockView({
   block,
   personas,
+  lang,
   depth = 0,
 }: {
   block: ArchiveBlock;
   personas?: Record<string, string>;
+  lang: ReaderLang;
   depth?: number;
 }) {
   switch (block.b) {
@@ -87,7 +150,9 @@ function ArchiveBlockView({
       {
         const speakerLength = Array.from(block.who.replace(/\s+/g, "")).length;
         const speechClass =
-          speakerLength > 5
+          // English names rarely fit the narrow speaker column, so every
+          // English label sits above its line instead of mixing both layouts.
+          lang === "en" || speakerLength > 5
             ? "archive-speech archive-speech-long-speaker"
             : "archive-speech";
       return (
@@ -108,7 +173,8 @@ function ArchiveBlockView({
           style={{ minHeight: `${silenceHeight(block.sec)}rem` }}
         >
           <div className="archive-silence-label">
-            {block.sec}초{block.note ? ` · ${block.note}` : ""}
+            {readerCopy[lang].silence(block.sec)}
+            {block.note ? ` · ${block.note}` : ""}
           </div>
         </div>
       );
@@ -192,7 +258,7 @@ function ArchiveBlockView({
     case "cut":
       return (
         <div className="archive-void" role="note">
-          이후 구간 소실
+          {readerCopy[lang].cut}
         </div>
       );
   }
@@ -201,21 +267,29 @@ function ArchiveBlockView({
 function ArchiveThreadNodeView({
   node,
   personas,
+  lang,
   depth = 0,
 }: {
   node: ThreadPostNode;
   personas?: Record<string, string>;
+  lang: ReaderLang;
   depth?: number;
 }) {
   return (
     <div className="archive-post-node" data-depth={depth}>
-      <ArchiveBlockView block={node.block} personas={personas} depth={depth} />
+      <ArchiveBlockView
+        block={node.block}
+        personas={personas}
+        lang={lang}
+        depth={depth}
+      />
       {node.children.length > 0 && (
         <div className="archive-post-children">
           {node.children.map((child) => (
             <ArchiveThreadNodeView
               node={child}
               personas={personas}
+              lang={lang}
               depth={depth + 1}
               key={`${child.index}-${child.block.ts}`}
             />
@@ -249,10 +323,13 @@ function RecordMedia({ record }: { record: ArchiveRecord }) {
 function RecordProvenance({
   record,
   visible,
+  lang,
 }: {
   record: ArchiveRecord;
   visible: boolean;
+  lang: ReaderLang;
 }) {
+  const attributionLabels = readerCopy[lang].attribution;
   const attribution = record.attribution
     ? Object.entries(record.attribution)
         .filter(([key]) => key in attributionLabels)
@@ -278,7 +355,10 @@ export default function ArchiveReader({
   previousHref,
   nextHref,
   preview = false,
+  lang = "ko",
+  otherLanguageHref,
 }: Props) {
+  const t = readerCopy[lang];
   const label = partLabel(document.part);
   const firstRecord = document.items.find((item) => item.kind === "record");
   const [currentId, setCurrentId] = useState(
@@ -394,12 +474,16 @@ export default function ArchiveReader({
             {showGap && (
               <div
                 className="archive-thread-gap"
-                aria-label={`이전 대화 이후 ${gapMinutes}분 경과`}
+                aria-label={t.gapLabel(gapMinutes)}
               >
-                +{gapMinutes}분
+                {t.gap(gapMinutes)}
               </div>
             )}
-            <ArchiveThreadNodeView node={root} personas={record.personas} />
+            <ArchiveThreadNodeView
+              node={root}
+              personas={record.personas}
+              lang={lang}
+            />
           </div>,
         );
       });
@@ -413,7 +497,12 @@ export default function ArchiveReader({
       }
       flushPostRun(`${key}-t`);
       segments.push(
-        <ArchiveBlockView block={block} personas={record.personas} key={key} />,
+        <ArchiveBlockView
+          block={block}
+          personas={record.personas}
+          lang={lang}
+          key={key}
+        />,
       );
     });
     flushPostRun(`${record.id}-tail`);
@@ -437,14 +526,25 @@ export default function ArchiveReader({
       <header className="archive-topbar">
         <a href={indexHref}>{label}</a>
         <b aria-live="polite">{currentId}</b>
+        {otherLanguageHref && (
+          <a
+            className="archive-language-link"
+            href={otherLanguageHref}
+            lang={lang === "ko" ? "en" : "ko"}
+            hrefLang={lang === "ko" ? "en" : "ko"}
+            aria-label={t.otherLanguageLabel}
+          >
+            {t.otherLanguage}
+          </a>
+        )}
       </header>
 
       <main className="archive-main">
         <header className="archive-parthead">
-          <div className="archive-series">30개월 / THE LAST DEPENDENCY</div>
+          <div className="archive-series">{t.series}</div>
           <h1>{label}</h1>
           <div className="archive-range">
-            자료 {document.range.from} – {document.range.to}
+            {t.records} {document.range.from} – {document.range.to}
             {preview && (
               <span className="archive-preview-label"> · DEV PREVIEW</span>
             )}
@@ -481,9 +581,9 @@ export default function ArchiveReader({
                   <h2>{item.id}</h2>
                   <div className="archive-source">{item.source}</div>
                   <div className="archive-time">{item.time}</div>
-                  {placementClock(item) && (
+                  {placementClock(item, lang) && (
                     <div className="archive-time-anchor">
-                      {placementClock(item)}
+                      {placementClock(item, lang)}
                     </div>
                   )}
                   {item.damage && (
@@ -492,18 +592,22 @@ export default function ArchiveReader({
                       {item.preservation === "partial" && (
                         <>
                           <br />
-                          파일 손상 · 복구 가능 {item.damage.recovered}
+                          {t.partial} {item.damage.recovered}
                         </>
                       )}
                       {item.preservation === "lost" && (
                         <>
                           <br />
-                          파일 소실 · 복구 불가
+                          {t.lost}
                         </>
                       )}
                     </div>
                   )}
-                  <RecordProvenance record={item} visible={showProvenance} />
+                  <RecordProvenance
+                    record={item}
+                    visible={showProvenance}
+                    lang={lang}
+                  />
                 </header>
                 <div
                   className={
@@ -522,28 +626,28 @@ export default function ArchiveReader({
 
         <footer className="archive-footer">
           <div>
-            <span className="archive-end">{label} 끝</span>
+            <span className="archive-end">{t.end(label)}</span>
             {previousHref ? (
-              <a href={previousHref}>← 이전 회차</a>
+              <a href={previousHref}>{t.previous}</a>
             ) : (
-              <span>← 이전 회차</span>
+              <span>{t.previous}</span>
             )}
           </div>
           <a className="archive-index-link" href={indexHref}>
-            목록
+            {t.index}
           </a>
           {nextHref ? (
-            <a href={nextHref}>다음 회차 →</a>
+            <a href={nextHref}>{t.next}</a>
           ) : document.part === "epilogue" ? (
-            <a href="mailto:eggplantiny@gmail.com?subject=30%EA%B0%9C%EC%9B%94%EC%9D%84%20%EC%9D%BD%EA%B3%A0">읽고 난 한 줄 남기기 →</a>
+            <a href={t.respondHref}>{t.respond}</a>
           ) : (
-            <span>다음 회차 →</span>
+            <span>{t.next}</span>
           )}
         </footer>
       </main>
 
-      <a className="archive-notice-link" href="/30months/#notice">
-        일러두기
+      <a className="archive-notice-link" href={t.noticeHref}>
+        {t.notice}
       </a>
     </div>
   );

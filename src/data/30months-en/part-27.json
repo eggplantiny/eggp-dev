@@ -1,0 +1,968 @@
+{
+  "schemaVersion": 1,
+  "part": 27,
+  "book": "IV",
+  "period": "Month 20 - Month 23",
+  "range": {
+    "from": "0431",
+    "to": "0448"
+  },
+  "items": [
+    {
+      "kind": "record",
+      "id": "0431",
+      "type": "AN",
+      "source": "Opening of restoration review, equipment and processes",
+      "time": "Day 605 09:00",
+      "provenance": "Collected Day 605 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Restoration Review: Idle Equipment and Processes\n\nOpen to: equipment and processes currently shut down\nDocuments to submit: status sheet, list of drawings, parts and materials secured, number of personnel able to work\nDeterminations: retained / excluded / on hold\n\nDo not send original drawings. Enter their present place of storage on the status sheet.\nWhen resubmitting an earlier status sheet, mark only the boxes that have changed."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0432",
+      "type": "LG",
+      "source": "Restoration review intake ledger · final page",
+      "time": "Day 610 17:00",
+      "provenance": "Collected Day 611 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Intake, final",
+          "rows": "Items under review                                   412\nDrawings, storage location entered                   412\nDrawings and equipment at different locations        86\n\nDeterminations, tally\nRetained                                             —\nExcluded                                             —\nOn hold                                              —",
+          "note": "Original drawings enclosed with 2 submissions were returned to sender. Only copies of the lists are filed."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0433",
+      "type": "FR",
+      "source": "East Asia joint technical check · recording, cross-check of precision process data",
+      "time": "Day 615 14:00",
+      "provenance": "Collected Day 616 10:00 · C-2",
+      "preservation": "partial",
+      "damage": {
+        "duration": "00:18:42",
+        "recovered": "06:11–09:28"
+      },
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recovered section begins. Pages turning)"
+        },
+        {
+          "b": "speech",
+          "who": "Connection staff",
+          "text": "The third attachment. The drawing isn't coming up on my screen."
+        },
+        {
+          "b": "speech",
+          "who": "Lin Weizhen / machine interpreter",
+          "text": "The drawing exists."
+        },
+        {
+          "b": "speech",
+          "who": "Connection staff",
+          "text": "I thought it was just the list that came. I'll open it again."
+        },
+        {
+          "b": "cue",
+          "text": "(A moment later)"
+        },
+        {
+          "b": "speech",
+          "who": "Connection staff",
+          "text": "There it is. And the box for whether it can be made?"
+        },
+        {
+          "b": "speech",
+          "who": "Lin Weizhen / machine interpreter",
+          "text": "It cannot be made."
+        },
+        {
+          "b": "speech",
+          "who": "Connection staff",
+          "text": "Should I put it down as incomplete data?"
+        },
+        {
+          "b": "speech",
+          "who": "Lin Weizhen / machine interpreter",
+          "text": "No. The data has been received. At the lower right of the drawing there is a reference equipment number."
+        },
+        {
+          "b": "speech",
+          "who": "Connection staff",
+          "text": "Okay."
+        },
+        {
+          "b": "speech",
+          "who": "Lin Weizhen / machine interpreter",
+          "text": "Please open the status sheet for that equipment as well."
+        },
+        {
+          "b": "cue",
+          "text": "(Keyboard)"
+        },
+        {
+          "b": "speech",
+          "who": "Connection staff",
+          "text": "The drive unit's been taken out. The removal slip is at the back."
+        },
+        {
+          "b": "speech",
+          "who": "Lin Weizhen / machine interpreter",
+          "text": "And the materials?"
+        },
+        {
+          "b": "speech",
+          "who": "Connection staff",
+          "text": "I wasn't sent anything on that. Hold on a moment. It could be in another folder."
+        },
+        {
+          "b": "cue",
+          "text": "(Part of interpreter audio unintelligible)"
+        },
+        {
+          "b": "speech",
+          "who": "Connection staff",
+          "text": "There's nothing. I'll put down none."
+        },
+        {
+          "b": "speech",
+          "who": "Lin Weizhen / machine interpreter",
+          "text": "Please confirm whether it was not received or cannot be supplied. At present it is unconfirmed."
+        },
+        {
+          "b": "speech",
+          "who": "Connection staff",
+          "text": "All right. Drawing confirmed, equipment confirmed, materials unconfirmed."
+        },
+        {
+          "b": "speech",
+          "who": "Lin Weizhen / machine interpreter",
+          "text": "For the equipment, please do not write only that it is confirmed. Please also write that there is no drive unit."
+        },
+        {
+          "b": "speech",
+          "who": "Connection staff",
+          "text": "It's a narrow box. I'll carry it over to remarks."
+        },
+        {
+          "b": "cue",
+          "text": "(End of recovered section)"
+        },
+        {
+          "b": "cut"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0434",
+      "type": "LG",
+      "source": "Ledger of conditions required for precision process restoration · supplementary submission",
+      "time": "Day 620 10:00",
+      "provenance": "Collected Day 621 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Required conditions, checked",
+          "rows": "For: precision process, intake 031\n\nDedicated equipment         · Removal slip for drive unit of equipment on hand, attached\nHigh-purity materials       · No reply from supplier. Quantity secured not entered\nSkilled process workers     · Confirmed: 0\nWork records                · Drawings, 1 binder. Condition tables, 2 binders\nCalibration work            · Training videos, 3 (hands out of frame)\n\nRemarks, video check\nFile 2, around 04:18: change in pressure gauge reading. Controls outside the frame.\nContact lookup completed for staff list. Box for confirmation that work was reproduced left blank.",
+          "note": "For checking required conditions. Original determination kept separately."
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "stripes",
+        "B": "udon_noodles"
+      },
+      "kind": "record",
+      "id": "0435",
+      "type": "WA",
+      "source": "Community board · repair inquiries, saved copy",
+      "time": "Day 625 21:00",
+      "provenance": "Collected Day 626 07:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "21:00",
+          "who": "A",
+          "text": "If I left something with you before the exclusion list came out, does that mean it can't be fixed either? It's a spin dryer. My repair ticket is number 62, but the paper got wet and the phone number washed off"
+        },
+        {
+          "b": "post",
+          "ts": "21:16",
+          "who": "B",
+          "text": "This is the repair room. Is that the number on the paper you were given when you dropped it off, and not the one on the back of the machine?"
+        },
+        {
+          "b": "post",
+          "ts": "21:19",
+          "who": "A",
+          "text": "Yes. I don't know the one on the back. It's over there with you"
+        },
+        {
+          "b": "post",
+          "ts": "21:27",
+          "who": "B",
+          "text": "The belt for number 62 is on order. That has nothing to do with the review list. Please ask here again before you come"
+        },
+        {
+          "b": "post",
+          "ts": "21:31",
+          "who": "A",
+          "text": "So I shouldn't come pick it up tomorrow, right?"
+        },
+        {
+          "b": "post",
+          "ts": "21:36",
+          "who": "B",
+          "text": "It hasn't come in yet"
+        },
+        {
+          "b": "post",
+          "ts": "21:41",
+          "who": "A",
+          "text": "All right. Please give me the phone number again, too"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0436",
+      "type": "AN",
+      "source": "Restoration exclusion list, first notice",
+      "time": "Day 630 09:00",
+      "provenance": "Collected Day 630 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Restoration Exclusion List\n\nOf the items under review, 147 are excluded from restoration.\n\nPrecision processes              31\nSpecial controllers              44\nHigh-precision-grade materials   39\nOther                            33\n\nDrawings and process records for excluded items will be transferred to the regional archive.\nEach storage location will be notified of its delivery date. For the sealing or dismantling of equipment, refer to the separate ledger."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0437",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 636 11:00",
+      "provenance": "Collected Day 636 12:00 · C-2",
+      "attribution": {
+        "subject": "Excluded item 112 · jig maker",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Checking history of use, transferred drawings",
+        "testimonyTime": "Day 636 11:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Was it you who corrected this line?"
+        },
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "This? It's not a dimension. I marked where you change tools. It's supposed to be on the next page, but I'd turn the page and miss it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "May I copy it over?"
+        },
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "Write it in alongside. Don't write over anything. Later on you won't know if it was done the regular way and then changed or if it was like that from the start."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "You gave us your determination notice as well."
+        },
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "I was told to send to both places. Drawings here, personnel over there. I ran off the two copies myself."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "You didn't file an objection?"
+        },
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "I'd have circled the same box."
+        },
+        {
+          "b": "cue",
+          "text": "(A short silence)"
+        },
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "That doesn't mean you can take this too, though."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Take what?"
+        },
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "That stand. You have to lay the drawings on it or they won't open all the way. Whoever came for the pickup put a tag on the stand, too, so I peeled it off. I said not until the boxes are packed."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Do you need any help getting the drawings in order?"
+        },
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "The tying I can manage. There's carbon paper in between these sheets. You could take that out. Your hands will get all black, is that okay?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Yes."
+        },
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "Put the recorder down over there first."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0438",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 640 15:30",
+      "provenance": "Collected Day 640 15:30 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Outdoors)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "East gate. Locked. Access instructions received yesterday say main gate."
+        },
+        {
+          "b": "cue",
+          "text": "(Paper being unfolded)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Contact's number, last digit a 6 or an 8. Ask again."
+        },
+        {
+          "b": "cue",
+          "text": "(Phone ringing at the other end. No answer)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "No signature today for receipt of drawings. Whether sealing is complete, not confirmed either."
+        },
+        {
+          "b": "cue",
+          "text": "(Footsteps)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Mark two gates on the map. Not the one vehicles go in by. The one people go in by."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0439",
+      "type": "LG",
+      "source": "Equipment sealing and preservation ledger · work order distribution page",
+      "time": "Day 645 17:00",
+      "provenance": "Collected Day 646 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Work orders, tally",
+          "rows": "Sealing complete     78\nTo be dismantled     12\n\nPreservation after sealing\nNameplates left in place / moving parts rustproofed / openings covered / entry keys handed over\nCondition check: 1 per year\n\nHandover not complete\nEast gate key, 1 · collection requested from on-site holder\nSignature of receipt: —",
+          "note": "Quantities brought into the archive are not added into this ledger."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0440",
+      "type": "FR",
+      "source": "Sealing work · recording for handover",
+      "time": "Day 650 10:20",
+      "provenance": "Collected Day 651 10:00 · C-2",
+      "preservation": "partial",
+      "damage": {
+        "duration": "00:26:15",
+        "recovered": "14:40–17:02"
+      },
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recovered section begins. Plastic sheeting rubbing)"
+        },
+        {
+          "b": "speech",
+          "who": "Mi-kyung",
+          "text": "Don't cover it. Nameplate first."
+        },
+        {
+          "b": "speech",
+          "who": "Assistant",
+          "text": "I've got it written down. This number."
+        },
+        {
+          "b": "speech",
+          "who": "Mi-kyung",
+          "text": "That's not a 7 at the end, that's a 1. If it's a 7, it's the next machine over."
+        },
+        {
+          "b": "speech",
+          "who": "Assistant",
+          "text": "Oh, it's flaked. That's why it looked like that."
+        },
+        {
+          "b": "cue",
+          "text": "(Scratching)"
+        },
+        {
+          "b": "speech",
+          "who": "Mi-kyung",
+          "text": "Don't scratch it. Shine the light on it from the side."
+        },
+        {
+          "b": "speech",
+          "who": "Assistant",
+          "text": "Okay. Yes, it's a 1."
+        },
+        {
+          "b": "speech",
+          "who": "Mi-kyung",
+          "text": "Fix the ledger, too."
+        },
+        {
+          "b": "cue",
+          "text": "(A cough. Footsteps)"
+        },
+        {
+          "b": "speech",
+          "who": "Assistant",
+          "text": "The cloth doesn't reach on this side."
+        },
+        {
+          "b": "speech",
+          "who": "Mi-kyung",
+          "text": "Don't pull from the back. There's a pipe sticking out there."
+        },
+        {
+          "b": "speech",
+          "who": "Assistant",
+          "text": "Then should I use another one?"
+        },
+        {
+          "b": "speech",
+          "who": "Mi-kyung",
+          "text": "Give me a small one, if there's any left."
+        },
+        {
+          "b": "cue",
+          "text": "(Voices overlap. Content unclear)"
+        },
+        {
+          "b": "speech",
+          "who": "Assistant",
+          "text": "What about the key? Do I take it to the office?"
+        },
+        {
+          "b": "speech",
+          "who": "Mi-kyung",
+          "text": "Put it in an envelope and write the name of the gate on it. While there's still somebody who knows which gate it is."
+        },
+        {
+          "b": "cue",
+          "text": "(End of recovered section)"
+        },
+        {
+          "b": "cut"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0441",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 655 14:00",
+      "provenance": "Collected Day 655 15:00 · C-2",
+      "attribution": {
+        "subject": "Intake clerk, restoration review documents",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Checking correction procedure for determination notices",
+        "testimonyTime": "Day 655 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "You said documents come back to you. Where do they come back from?"
+        },
+        {
+          "b": "speech",
+          "who": "Intake clerk",
+          "text": "From where we sent them. Some places, if you only put the name of the plant, it doesn't reach them. The people have moved, and the mail goes to where they used to be."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Then there must be people who never got their result."
+        },
+        {
+          "b": "speech",
+          "who": "Intake clerk",
+          "text": "Never got it, or got it and didn't answer. I don't know which. I redo the ones with a returned envelope first."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "That notice there, did it change the determination?"
+        },
+        {
+          "b": "speech",
+          "who": "Intake clerk",
+          "text": "No. The same piece of equipment came in under two names. It didn't get counted as two items. The notice went to both, that's all. And one side phoned to say theirs was still there, as it was."
+        },
+        {
+          "b": "cue",
+          "text": "(The phone on the desk rings)"
+        },
+        {
+          "b": "speech",
+          "who": "Intake clerk",
+          "text": "Just a second."
+        },
+        {
+          "b": "cue",
+          "text": "(Phone call. Voice at the other end unintelligible)"
+        },
+        {
+          "b": "speech",
+          "who": "Intake clerk",
+          "text": "No, don't sign it. The recipient's name first. …Yes. The name, please."
+        },
+        {
+          "b": "cue",
+          "text": "(Receiver being put down)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "May I go on?"
+        },
+        {
+          "b": "speech",
+          "who": "Intake clerk",
+          "text": "Where was I?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The equipment that came in under two names."
+        },
+        {
+          "b": "speech",
+          "who": "Intake clerk",
+          "text": "Oh. I have to fix the address on that one, too. Let me write it down now."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0442",
+      "type": "AN",
+      "source": "Restoration retention list",
+      "time": "Day 660 09:00",
+      "provenance": "Collected Day 660 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Restoration Retention List\n\n208 items are confirmed as retained.\nThe schedule for parts lineage records and training course assignments for retained items will be announced separately.\nThe 57 items on hold will be reviewed again each quarter.\n\nDo not request parts by the item name on the list alone.\nEnter both the equipment nameplate number and the place of installation."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0443",
+      "type": "FR",
+      "source": "Maintenance desk · recording, nameplate number check",
+      "time": "Day 665 16:30",
+      "provenance": "Collected Day 666 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Visitor",
+          "text": "It was on the list, so I came in. This is that one, right?"
+        },
+        {
+          "b": "speech",
+          "who": "Maintenance desk",
+          "text": "The name's the same, pump. I can't see the line at the bottom in this picture."
+        },
+        {
+          "b": "speech",
+          "who": "Visitor",
+          "text": "What's at the bottom?"
+        },
+        {
+          "b": "speech",
+          "who": "Maintenance desk",
+          "text": "The model number. Not the company name up top."
+        },
+        {
+          "b": "speech",
+          "who": "Visitor",
+          "text": "I have to go back and take another one?"
+        },
+        {
+          "b": "speech",
+          "who": "Maintenance desk",
+          "text": "Is it close by?"
+        },
+        {
+          "b": "speech",
+          "who": "Visitor",
+          "text": "I was just there yesterday."
+        },
+        {
+          "b": "cue",
+          "text": "(A short silence)"
+        },
+        {
+          "b": "speech",
+          "who": "Maintenance desk",
+          "text": "Is there another picture after this?"
+        },
+        {
+          "b": "speech",
+          "who": "Visitor",
+          "text": "One from the side. It's blurry. I was about to delete it."
+        },
+        {
+          "b": "speech",
+          "who": "Maintenance desk",
+          "text": "Wait. Don't swipe. Let me zoom in on this."
+        },
+        {
+          "b": "cue",
+          "text": "(A desk drawer opening and closing)"
+        },
+        {
+          "b": "speech",
+          "who": "Maintenance desk",
+          "text": "Did you only write down the last two characters? I can't make it out."
+        },
+        {
+          "b": "speech",
+          "who": "Visitor",
+          "text": "I wrote something in my notebook. Hang on. It's in with my shopping list."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0444",
+      "type": "LG",
+      "source": "Personnel reassignment ledger, excluded processes · notices sent",
+      "time": "Day 670 10:00",
+      "provenance": "Collected Day 670 11:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Reassignment notices",
+          "rows": "Total sent                      63\nStandard process training       54\nRecords preservation support    9\n\nRemarks\nOf the 9 for records preservation support, 2: reporting date to be reset once drawings at original plant are packed.\nDistinguish between notice sent and attendance confirmed."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0445",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 674 14:00",
+      "provenance": "Collected Day 674 15:00 · C-2",
+      "attribution": {
+        "subject": "Trainee in residence, standard process training",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Record of daily life, first week after reassignment",
+        "testimonyTime": "Day 674 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How many days have you been here now?"
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "This is the fourth. I handed in the wrong papers when I came, so the first day I was outside."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What kind of work did you do before?"
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "Process analysis. You look at the values coming in and find the place that needs another look. Not much of it was with my hands."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Are you able to follow the classes?"
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "I understand it when they explain. But I keep dropping things. Small things. If there's oil on your hands, you can't hold on to them. They say wipe it off first, and I wipe it off, and then it's on there again."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Did you hurt yourself?"
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "No. That's just tape. My finger was rubbing inside the glove."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Did you bring the materials you used to work with?"
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "One storage drive. There's no computer in the dorm, so I haven't been able to open it. The office here says I can borrow theirs once, but they're behind on some files they have to take in."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "If you leave it with our collection team, we can at least check whether it can be read."
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "I'd get it back, right?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Yes. We'd ask you before we copied anything."
+        },
+        {
+          "b": "speech",
+          "who": "Trainee",
+          "text": "Then I'll bring it. Not today, though. Today I want to go wash my hands."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0446",
+      "type": "LG",
+      "source": "Regional archive, drawings intake ledger · daily total",
+      "time": "Day 678 17:00",
+      "provenance": "Collected Day 679 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Drawings transfer · Day 678",
+          "rows": "Cumulative to previous day       320 boxes\nReceived today                   17 boxes\nCumulative                       337 boxes\n\nBox 337: quantity on cover, 26 sheets / actual, 27 sheets\nAdditional sheet, 1: correction slip folded in between drawings. Only the quantity on the cover changed.\nNo change to order of drawings.\n\nNotified, not yet received       4 boxes\nDelivery expected                Day 681"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0447",
+      "type": "FR",
+      "source": "Regional archive, receiving desk · recording of spoken handover",
+      "time": "Day 681 14:00",
+      "provenance": "Collected Day 682 09:00 · C-2",
+      "preservation": "partial",
+      "damage": {
+        "duration": "00:12:30",
+        "recovered": "02:05–05:40"
+      },
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recovered section begins. A box being dragged)"
+        },
+        {
+          "b": "speech",
+          "who": "Preservation staff",
+          "text": "Four, that's right. The list ends here."
+        },
+        {
+          "b": "speech",
+          "who": "Person handing over",
+          "text": "That thin box can't go on the bottom. The base of it's caved in."
+        },
+        {
+          "b": "speech",
+          "who": "Preservation staff",
+          "text": "I'll put it on top."
+        },
+        {
+          "b": "speech",
+          "who": "Person handing over",
+          "text": "And the long sheet inside, please don't fold it. It's got old creases, but it's been lying flat so long, if you fold it there again it'll come apart."
+        },
+        {
+          "b": "speech",
+          "who": "Preservation staff",
+          "text": "I'll put that in the handover instructions."
+        },
+        {
+          "b": "speech",
+          "who": "Person handing over",
+          "text": "I've told people, but it keeps getting forgotten. So I was going to write it all out and bring it, and then I left the paper at home."
+        },
+        {
+          "b": "speech",
+          "who": "Preservation staff",
+          "text": "It's recording right now. I'll copy it out from that."
+        },
+        {
+          "b": "speech",
+          "who": "Person handing over",
+          "text": "It is? Okay, the ones tied with blue string. Those are in the order they go in. There are small sheets in under the big ones. Don't go taking them out."
+        },
+        {
+          "b": "speech",
+          "who": "Preservation staff",
+          "text": "Blue string, keep order."
+        },
+        {
+          "b": "speech",
+          "who": "Person handing over",
+          "text": "And if there's no stamp on it, it was never used. You can't put down that somebody tried making it."
+        },
+        {
+          "b": "cue",
+          "text": "(Speech unintelligible)"
+        },
+        {
+          "b": "speech",
+          "who": "Preservation staff",
+          "text": "This box is for how to reach you."
+        },
+        {
+          "b": "speech",
+          "who": "Person handing over",
+          "text": "Can I put my home number?"
+        },
+        {
+          "b": "speech",
+          "who": "Preservation staff",
+          "text": "A number where you'll pick up."
+        },
+        {
+          "b": "speech",
+          "who": "Person handing over",
+          "text": "I'm only there in the evening. Guess it'd look strange to write that I'm here in the daytime."
+        },
+        {
+          "b": "speech",
+          "who": "Preservation staff",
+          "text": "Contact in the evening. That's how I'll put it."
+        },
+        {
+          "b": "cue",
+          "text": "(End of recovered section)"
+        },
+        {
+          "b": "cut"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0448",
+      "type": "LG",
+      "source": "Regional archive, drawings intake ledger · final page",
+      "time": "Day 685 16:00",
+      "provenance": "Collected Day 686 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Transfer of excluded process drawings, final",
+          "rows": "Day 678, cumulative              337 boxes\nDay 681, received                4 boxes\nCheck against list completed     Day 685\n\nHandover instructions, copied in\nBox 340 · Keep drawings in blue-string bundle in order.\nBox 341 · Unstamped drawings: never used, as stated by person handing over. Not carried into production record.\n\nShelf placement checked          Complete\nEmpty carrying boxes             1 · to be picked up by person handing over",
+          "note": "Boxes received, cumulative: 341. Intake closed."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+---
+import ArchiveReader from "../../../../components/30months/ArchiveReader";
+import ThirtyMonthsLayout from "../../../../layouts/ThirtyMonthsLayout.astro";
+import { loadEnglishDocuments } from "../../../../lib/thirty-months/content";
+import {
+  partAlternates,
+  partLabel,
+  partPath,
+  partSlug,
+  type ArchiveDocument,
+} from "../../../../lib/thirty-months/types";
+
+interface Props {
+  document: ArchiveDocument;
+  previousHref?: string;
+  nextHref?: string;
+}
+
+export async function getStaticPaths() {
+  const documents = await loadEnglishDocuments();
+  return documents.map((document, index) => ({
+    params: { part: partSlug(document.part) },
+    props: {
+      document,
+      previousHref:
+        index > 0 ? partPath(documents[index - 1].part, "en") : undefined,
+      nextHref:
+        index < documents.length - 1
+          ? partPath(documents[index + 1].part, "en")
+          : undefined,
+    },
+  }));
+}
+
+const { document, previousHref, nextHref } = Astro.props;
+const label = document.part === "epilogue" ? "Epilogue" : `Part ${document.part}`;
+---
+
+<ThirtyMonthsLayout
+  title={`30 Months — ${label}`}
+  description={`30 Months / The Last Dependency, ${partLabel(document.part)}. Records ${document.range.from} to ${document.range.to}.`}
+  lang="en"
+  alternates={partAlternates(document.part)}
+>
+  <ArchiveReader
+    document={document}
+    indexHref="/en/fiction/#contents"
+    previousHref={previousHref}
+    nextHref={nextHref}
+    lang="en"
+    otherLanguageHref={partPath(document.part, "ko")}
+    client:load
+  />
+</ThirtyMonthsLayout>

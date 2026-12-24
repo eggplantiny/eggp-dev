@@ -1,0 +1,1076 @@
+{
+  "schemaVersion": 1,
+  "part": 16,
+  "book": "II",
+  "period": "Month 6 - Month 7",
+  "range": {
+    "from": "0254",
+    "to": "0271"
+  },
+  "items": [
+    {
+      "kind": "record",
+      "id": "0254",
+      "type": "AN",
+      "source": "Corridor supply operations notice · posted copy",
+      "time": "Day 181 09:00",
+      "provenance": "Collected Day 181 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Corridor Supply Operations\n\n1. Scheduled arrivals: Supply Point NW-2, Tuesdays and Fridays. Supply Point S-1, Wednesdays. Supply Point I-3, every other Monday.\n2. Inspection will be completed on the day of unloading. Where the actual quantity differs from the manifest, it will be entered as is in the inspection ledger and a shortage report will be sent.\n3. Each supply point is asked to observe the quantity and grade standards in the Annex to the Supply Agreement.\n4. Ships will berth in order of arrival, with priority for refrigerated cargo ships."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0255",
+      "type": "FR",
+      "source": "Corridor cargo pier, office · continuous recording",
+      "time": "Day 183 06:10",
+      "provenance": "Collected Day 184 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(An office. Radio static. A kettle.)"
+        },
+        {
+          "b": "speech",
+          "who": "Receiving inspector",
+          "text": "(into radio) Pier office. Say again?"
+        },
+        {
+          "b": "speech",
+          "who": "Radio",
+          "text": "NW-2, scheduled ship. Expected to berth at seven twenty. Twenty-eight pallets. Eight catalyst, twelve filter media, eight valve boxes."
+        },
+        {
+          "b": "speech",
+          "who": "Receiving inspector",
+          "text": "Twenty-eight. Eight catalyst. Got it."
+        },
+        {
+          "b": "cue",
+          "text": "(The radio cuts off. A pen.)"
+        },
+        {
+          "b": "speech",
+          "who": "Signaler",
+          "text": "Twenty-eight's two hours. We'll be done before ten."
+        },
+        {
+          "b": "speech",
+          "who": "Receiving inspector",
+          "text": "If it matches the manifest."
+        },
+        {
+          "b": "speech",
+          "who": "Signaler",
+          "text": "Has it ever not matched?"
+        },
+        {
+          "b": "speech",
+          "who": "Receiving inspector",
+          "text": "Once, last month. Two pallets."
+        },
+        {
+          "b": "speech",
+          "who": "Signaler",
+          "text": "So what did you do?"
+        },
+        {
+          "b": "speech",
+          "who": "Receiving inspector",
+          "text": "Wrote down twenty-six. Writing it down's my job. (sets down a cup) You keep twenty-eight spaces open. If twenty-six show up, you've got two left over."
+        },
+        {
+          "b": "speech",
+          "who": "Signaler",
+          "text": "At my old terminal the container numbers came up on a screen. If it didn't come up, it wasn't there."
+        },
+        {
+          "b": "speech",
+          "who": "Receiving inspector",
+          "text": "Here, I'm the screen."
+        },
+        {
+          "b": "silence",
+          "sec": 6,
+          "note": "radio static"
+        },
+        {
+          "b": "speech",
+          "who": "Signaler",
+          "text": "We're on Crane 2 today. There's a strand sticking up on Crane 1's wire. I put in for maintenance."
+        },
+        {
+          "b": "speech",
+          "who": "Receiving inspector",
+          "text": "When?"
+        },
+        {
+          "b": "speech",
+          "who": "Signaler",
+          "text": "Thursday of last week. I haven't heard back."
+        },
+        {
+          "b": "speech",
+          "who": "Receiving inspector",
+          "text": "Crane 2, then. And get the two cold containers off first."
+        },
+        {
+          "b": "cue",
+          "text": "(A chair. The door opens.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0256",
+      "type": "FR",
+      "source": "Corridor cargo pier · continuous recording",
+      "time": "Day 183 08:30",
+      "provenance": "Collected Day 184 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(The pier. A crane running. Pallets being set down.)"
+        },
+        {
+          "b": "speech",
+          "who": "Signaler",
+          "text": "Twenty-four. (whistle) Twenty-five."
+        },
+        {
+          "b": "silence",
+          "sec": 11,
+          "note": "the crane"
+        },
+        {
+          "b": "speech",
+          "who": "Signaler",
+          "text": "Is that it?"
+        },
+        {
+          "b": "speech",
+          "who": "Deck",
+          "text": "That's it. No more."
+        },
+        {
+          "b": "speech",
+          "who": "Signaler",
+          "text": "The manifest says twenty-eight."
+        },
+        {
+          "b": "speech",
+          "who": "Deck",
+          "text": "That's what got loaded. We bring what they put on."
+        },
+        {
+          "b": "speech",
+          "who": "Signaler",
+          "text": "(into radio) Office. It stopped at twenty-five. All eight catalyst came, and there's nine filter media."
+        },
+        {
+          "b": "speech",
+          "who": "Receiving inspector",
+          "text": "(on radio) Twenty-five. Nine filter media. Take it off as is. I'll write up the shortage."
+        },
+        {
+          "b": "speech",
+          "who": "Signaler",
+          "text": "(into radio) Do you want me to ask the ship?"
+        },
+        {
+          "b": "speech",
+          "who": "Receiving inspector",
+          "text": "(on radio) Ask them and you'll get the same answer. They bring what gets put on. Take it off."
+        },
+        {
+          "b": "cue",
+          "text": "(The crane. A pallet being set down.)"
+        },
+        {
+          "b": "speech",
+          "who": "Deck",
+          "text": "Hey, the catalyst's going to look a little different. It's paler than last time. We noticed it when they were loading."
+        },
+        {
+          "b": "speech",
+          "who": "Signaler",
+          "text": "We don't look at color. Just the count."
+        },
+        {
+          "b": "speech",
+          "who": "Deck",
+          "text": "I'm just telling you. So nobody says it was us, later on."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Signaler",
+          "text": "(into radio) Office. The deck's saying the catalyst looks pale."
+        },
+        {
+          "b": "speech",
+          "who": "Receiving inspector",
+          "text": "(on radio) There's no box for color. Pull one bag as a sample and put it aside. I'll send it to the lab."
+        },
+        {
+          "b": "speech",
+          "who": "Signaler",
+          "text": "One sample. Okay."
+        },
+        {
+          "b": "cue",
+          "text": "(Pallets. A whistle.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0257",
+      "type": "LG",
+      "source": "Arrivals inspection ledger · weekly close",
+      "time": "Day 184 18:00",
+      "provenance": "Collected Day 184 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Arrivals inspection ledger (weekly)",
+          "rows": "Tue   NW-2   Manifest 28 · Actual 25 · Short 3 (filter media)   Shortage report sent\nWed   S-1    Manifest 14 · Actual 14                            Conforming\nFri   NW-2   Manifest 30 · Actual 30                            Conforming",
+          "note": "1 bag of sample catalyst from Tuesday's shipment transferred to lab.\nArrivals next week: Tue NW-2 · Wed S-1 · Fri NW-2. No change."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0258",
+      "type": "AN",
+      "source": "Notice of nonconformity · sender's copy",
+      "time": "Day 191 10:00",
+      "provenance": "Collected Day 191 10:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "Notice of Nonconformity\n\nTo: Shipping, Supply Point NW-2\nItem: Process catalyst (Supply Agreement Annex, Grade B)\nInspection result: Below grade (laboratory finding: equivalent to C)\n\n1. Please observe the grade in the Annex from the next shipment on.\n2. A reply is requested on the handling of the present shipment.\n3. Reply due: Within 7 days of the date of this notice."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0259",
+      "type": "LG",
+      "source": "Arrivals inspection ledger · weekly close",
+      "time": "Day 199 18:00",
+      "provenance": "Collected Day 199 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Arrivals inspection ledger (weekly)",
+          "rows": "Tue   NW-2   Manifest 32 · Actual 29 · Short 3 (valve boxes)   No prior notice · Shortage report sent\nWed   S-1    Manifest 12 · Actual 12                           Conforming\nFri   NW-2   Manifest 30 · Actual 30                           Conforming",
+          "note": "Reply to notice of nonconformity: not received (1 day overdue).\nArrivals next week: Tue NW-2 · Wed S-1 · Fri NW-2. No change.\nI-3, every other Mon: canceled. Reason box: (        )."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0260",
+      "type": "FR",
+      "source": "Corridor cargo pier, office · continuous recording",
+      "time": "Day 200 07:40",
+      "provenance": "Collected Day 201 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(An office. Radio static. Paper.)"
+        },
+        {
+          "b": "speech",
+          "who": "Receiving inspector",
+          "text": "Have you got a minute? It's this."
+        },
+        {
+          "b": "speech",
+          "who": "Corridor supply officer",
+          "text": "What is it?"
+        },
+        {
+          "b": "speech",
+          "who": "Receiving inspector",
+          "text": "Last week's ledger. Tuesday was three short. That makes three times. Quantity, grade, quantity."
+        },
+        {
+          "b": "speech",
+          "who": "Corridor supply officer",
+          "text": "I saw."
+        },
+        {
+          "b": "speech",
+          "who": "Receiving inspector",
+          "text": "And no reply. It's overdue."
+        },
+        {
+          "b": "speech",
+          "who": "Corridor supply officer",
+          "text": "Saw that, too."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Receiving inspector",
+          "text": "They've broken the agreement three times now. So why do the ships keep coming?"
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Corridor supply officer",
+          "text": "Because there is no one else to send one."
+        },
+        {
+          "b": "speech",
+          "who": "Receiving inspector",
+          "text": "…That's it?"
+        },
+        {
+          "b": "speech",
+          "who": "Corridor supply officer",
+          "text": "That's it. I can't say there's no one. Today there's no one. And tomorrow morning it's that ship again."
+        },
+        {
+          "b": "cue",
+          "text": "(Radio static.)"
+        },
+        {
+          "b": "speech",
+          "who": "Corridor supply officer",
+          "text": "Tomorrow, Tuesday. NW-2, scheduled ship, berths at seven. Ten catalyst, fourteen filter media, six valve boxes. Two cold containers, and those come first. Pull another sample for the lab."
+        },
+        {
+          "b": "speech",
+          "who": "Receiving inspector",
+          "text": "Can I ask you something?"
+        },
+        {
+          "b": "speech",
+          "who": "Corridor supply officer",
+          "text": "Yeah."
+        },
+        {
+          "b": "speech",
+          "who": "Receiving inspector",
+          "text": "The standards in the Annex. What are those, then?"
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Corridor supply officer",
+          "text": "There's talk of one more freezer ship from S-1 on Thursday. It's not confirmed. If it gets confirmed, keep a berth open."
+        },
+        {
+          "b": "cue",
+          "text": "(A chair.)"
+        },
+        {
+          "b": "speech",
+          "who": "Corridor supply officer",
+          "text": "The ledger, you write as is. When you write it down, you write it down the way it is. If it's the third time, say it's the third time."
+        },
+        {
+          "b": "cue",
+          "text": "(The door.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0261",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 201 14:00",
+      "provenance": "Collected Day 201 16:00 · C-2",
+      "attribution": {
+        "subject": "Corridor supply officer (Busan area)",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: supply operations",
+        "testimonyTime": "Day 201 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I've seen the inspection ledger. The same supply point has broken the standards three times. I'd like to ask why the ships keep coming."
+        },
+        {
+          "b": "speech",
+          "who": "Corridor supply officer",
+          "text": "Somebody in the office asked me that yesterday. You get the same answer. There's no one else to send one."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Who confirmed that there is no one?"
+        },
+        {
+          "b": "speech",
+          "who": "Corridor supply officer",
+          "text": "I'm in no position to confirm it. What I look at is the berthing board. If the ship's on the board, it comes. If it's not, it doesn't. Tuesdays and Fridays, it's been up there three years. It's up there this week."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Then why did you say there is no one?"
+        },
+        {
+          "b": "speech",
+          "who": "Corridor supply officer",
+          "text": "Because no other ship goes up on the board. I can't say there's no one. Today there's no one. That's as far as I can go."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How does sending the notices relate to the ships coming?"
+        },
+        {
+          "b": "speech",
+          "who": "Corridor supply officer",
+          "text": "Inspection sends the notices. Dispatch sends the ships. They're not on the same piece of paper. The inspection ledger says three times. The berthing board says Tuesday, Friday. They're both right."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Which paper do you look at?"
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Corridor supply officer",
+          "text": "The board. And the temperature on the freezer containers. Those two."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Why those two?"
+        },
+        {
+          "b": "speech",
+          "who": "Corridor supply officer",
+          "text": "If the catalyst's short, it can come on the next ship. With temperature there's no next. Past six hours, all you've got there is water."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What action can be taken against a supply point that breaks the agreement?"
+        },
+        {
+          "b": "speech",
+          "who": "Corridor supply officer",
+          "text": "That one's not my paper, so."
+        },
+        {
+          "b": "silence",
+          "sec": 7
+        },
+        {
+          "b": "speech",
+          "who": "Corridor supply officer",
+          "text": "Yesterday inspection asked me what the standards in the Annex are. I talked about a freezer ship on Thursday. I know that's not an answer. It's just, that was the next thing I knew about."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What is on the schedule for tomorrow?"
+        },
+        {
+          "b": "speech",
+          "who": "Corridor supply officer",
+          "text": "Tuesday. NW-2, seven o'clock. Thirty pallets. After that Friday, same ship. After that Tuesday, same ship."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What do you look for on that ship?"
+        },
+        {
+          "b": "speech",
+          "who": "Corridor supply officer",
+          "text": "How many turns of rope go around the bollard. Three turns, it's staying a while. Two, it's leaving soon. These days it's two."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0262",
+      "type": "LG",
+      "source": "Count of arrivals · 8-week cumulative",
+      "time": "Day 202 18:00",
+      "provenance": "Collected Day 202 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Count of arrivals (8-week cumulative)",
+          "rows": "NW-2   16 (2 per week · canceled 0)\nS-1    8 (1 per week · canceled 0)\nI-3    3 (every other week · canceled 1)",
+          "note": "NW-2: 2 shortage reports sent, 1 notice of nonconformity. 0 replies.\nChanges to schedule: None."
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "slow_mailbox",
+        "B": "radio_at_night",
+        "C": "grape_jelly"
+      },
+      "kind": "record",
+      "id": "0263",
+      "type": "WA",
+      "source": "Community information board · saved copy",
+      "time": "Day 202 21:00",
+      "provenance": "Collected Day 203 07:00 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0263.jpg",
+          "alt": "A cargo pier seen from the top of a hill. One ship at its berth, two cranes, and pallets in rows along the pier. Part of a railing covers the bottom of the frame.",
+          "caption": "Attached to board post · Day 202"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "21:00",
+          "who": "A",
+          "text": "If you go up the road behind my kid's school you can see the whole pier, so I took a picture. The Tuesday ship is still there. Usually it's gone before evening"
+        },
+        {
+          "b": "post",
+          "ts": "21:09",
+          "who": "B",
+          "text": "This is only what I saw standing in line at the ration center, but the shelves at the back of the warehouse look empty lately. Last month there were boxes all the way out into the aisle. And the ships keep coming in like that",
+          "reply": true
+        },
+        {
+          "b": "post",
+          "ts": "21:15",
+          "who": "A",
+          "text": "I can't see the warehouse from where I am. I only see the ships. The ships are the same as always",
+          "re": "B"
+        },
+        {
+          "b": "post",
+          "ts": "21:27",
+          "who": "C",
+          "text": "I count the ships by the day of the week. Big ship on Tuesday, small ship on Wednesday, big ship on Friday. Eight weeks now, I think. I couldn't tell you much else, but after all that counting I can tell you that"
+        },
+        {
+          "b": "post",
+          "ts": "21:40",
+          "who": "B",
+          "text": "What about the island ship, every other Monday? The days it came in I used to get a box of fish. I haven't had one this month",
+          "re": "C"
+        },
+        {
+          "b": "post",
+          "ts": "21:52",
+          "who": "C",
+          "text": "Monday has been blank on my chart since last month. The chart doesn't say why",
+          "re": "B"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0264",
+      "type": "DX",
+      "source": "Southern Corridor process bulletin · intercorridor transfer document",
+      "time": "Recorded Day 168 (est.)",
+      "provenance": "Collected Day 203 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "Southern Corridor Process Bulletin (No. 9)\n\n- The replacement interval for filter media in water purification systems has been changed to 6 weeks.\n- The alternative catalyst line has begun operating. We are grateful to all the staff involved for their hard work.\n- Intercorridor transfer documents will now be collected and sent once a month.\n- The next issue will appear as circumstances allow."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0265",
+      "type": "DX",
+      "source": "Cargo manifest · delayed arrival",
+      "time": "Recorded Day 175 (est.)",
+      "provenance": "Collected Day 203 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Cargo manifest (delayed arrival)",
+          "rows": "From: Southern Corridor collection yard · consolidated intercorridor shipment\nItems: Process catalyst, 2 pallets · filter media, 6 boxes · valves, 1 box\nRoute: 1 consolidated shipment · 1 transshipment\nRemarks: Next shipment undecided. Address inquiries to the cooperative at point of dispatch."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0266",
+      "type": "AN",
+      "source": "Supply adjustment notice · posted copy",
+      "time": "Day 203 09:00",
+      "provenance": "Collected Day 203 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Supply Adjustment\n\nThe allocation criteria for the following items will be adjusted from this week.\n\n1. Process catalyst: Allocation priority adjusted.\n2. Filter media: Changed from monthly allocation to allocation every other week.\n3. Cargo-handling supplies (wire, slings, spare pumps): Each request subject to review.\n\nReason: (        )"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0267",
+      "type": "FR",
+      "source": "Special cargo handling equipment, repair bay · continuous recording",
+      "time": "Day 204 10:20",
+      "provenance": "Collected Day 205 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(A repair bay. A hydraulic pump. A phone call on speaker.)"
+        },
+        {
+          "b": "speech",
+          "who": "Junior",
+          "text": "Hello? It's me. It's about Crane 3."
+        },
+        {
+          "b": "speech",
+          "who": "Senior hand",
+          "text": "(on phone) Yeah. How far did you get?"
+        },
+        {
+          "b": "speech",
+          "who": "Junior",
+          "text": "I changed the hydraulic line on the spreader. What do I set the pressure to? The manual says one-sixty."
+        },
+        {
+          "b": "speech",
+          "who": "Senior hand",
+          "text": "(on phone) One-sixty. That's right. Set it at one-sixty."
+        },
+        {
+          "b": "speech",
+          "who": "Junior",
+          "text": "Okay. (a valve) Done. Next is the order for the twistlocks, when I pick up a cold container. You said last time there's an order, front and back."
+        },
+        {
+          "b": "speech",
+          "who": "Senior hand",
+          "text": "(on phone) That's… well, see. That depends on the load that day, and where the container's center of gravity is, and which side the crane's coming from. It's different every time. I can't just say, start with this one. That's how it is out there. You watch, and you go."
+        },
+        {
+          "b": "speech",
+          "who": "Junior",
+          "text": "Watch what?"
+        },
+        {
+          "b": "speech",
+          "who": "Senior hand",
+          "text": "(on phone) That one you do when I'm next to you. I'll come out next week and we'll look at it together."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Junior",
+          "text": "There's two cold ones coming in next Tuesday. What do I do till then?"
+        },
+        {
+          "b": "speech",
+          "who": "Senior hand",
+          "text": "(on phone) Till then, use Crane 2. Leave Crane 3 parked."
+        },
+        {
+          "b": "speech",
+          "who": "Junior",
+          "text": "But I've got Crane 3 fixed."
+        },
+        {
+          "b": "speech",
+          "who": "Senior hand",
+          "text": "(on phone) Fixing it's one thing. Using it's another."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Senior hand",
+          "text": "(on phone) Say, listen. Did the ration cards come out today? The office didn't say anything?"
+        },
+        {
+          "b": "speech",
+          "who": "Junior",
+          "text": "Ration cards? No. Same as any other day."
+        },
+        {
+          "b": "speech",
+          "who": "Senior hand",
+          "text": "(on phone) Okay. That's fine, then. The hospital's at two today. I'll call you after."
+        },
+        {
+          "b": "speech",
+          "who": "Junior",
+          "text": "Okay."
+        },
+        {
+          "b": "cue",
+          "text": "(The call ends. The hydraulic pump. A wrench.)"
+        },
+        {
+          "b": "speech",
+          "who": "Junior",
+          "text": "(to self) You watch, and you go."
+        },
+        {
+          "b": "cue",
+          "text": "(The pages of a notebook.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0268",
+      "type": "LG",
+      "source": "Request fulfillment ledger · corridor cargo pier",
+      "time": "Day 205 18:00",
+      "provenance": "Collected Day 205 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Request fulfillment ledger (corridor cargo pier)",
+          "rows": "Last month   Requests 34   Approved 31   On hold 3\nThis month   Requests 36   Approved 23   On hold 13",
+          "note": "Reply on items on hold: Per allocation adjustment.\nItems on hold: wire 4 · slings 2 · spare pumps 1 · filter media 3 · catalyst 2 · other 1.\nRemarks: (blank)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0269",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 206 14:00",
+      "provenance": "Collected Day 206 16:00 · C-2",
+      "attribution": {
+        "subject": "Storekeeper, cargo-handling supplies",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: supply operations",
+        "testimonyTime": "Day 206 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask about how you submit requests."
+        },
+        {
+          "b": "speech",
+          "who": "Storekeeper",
+          "text": "On the twentieth, every month. Item, quantity, how much we used last month. Those three boxes. It's been the same form for nineteen years."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What became of this month's request?"
+        },
+        {
+          "b": "speech",
+          "who": "Storekeeper",
+          "text": "I put in for thirty-six and twenty-three came. I got half the wire, and the spare pump didn't come. They've always given us wire."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What does the reply say?"
+        },
+        {
+          "b": "speech",
+          "who": "Storekeeper",
+          "text": "Per allocation adjustment. That one line."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Since when has it been that way?"
+        },
+        {
+          "b": "speech",
+          "who": "Storekeeper",
+          "text": "Since this month. Up till last month I'd ask for thirty-four and get thirty-one. There's always been about three that dropped off. That was me filling out the form wrong, or they saw we had some in stock. This time it was thirteen."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Why do you think that is?"
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Storekeeper",
+          "text": "I don't know. Lately when we ask for things, they don't come through the way they used to. If we'd done something wrong, I'd know about it. We passed every inspection. We sent in every report. We haven't had an accident, either. If there'd been an accident, I could understand it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Did you ask them?"
+        },
+        {
+          "b": "speech",
+          "who": "Storekeeper",
+          "text": "I called Allocation, sure. It's an adjustment, they said. I said, why was it adjusted. That's how the notice came, they said. So they're just looking at a piece of paper over there. Same as me."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And how are things in the storeroom now?"
+        },
+        {
+          "b": "speech",
+          "who": "Storekeeper",
+          "text": "I can't replace the wire on Crane 1. That strand's been sticking up for three weeks. The signaler comes in every day and asks. They're running everything on Crane 2, and Crane 2's on wire, too."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How are you going to write next month's request?"
+        },
+        {
+          "b": "speech",
+          "who": "Storekeeper",
+          "text": "The storeroom at the next pier pads theirs, I hear. They figure in what's going to get cut. I haven't done that yet. For nineteen years I've put down what we need."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Storekeeper",
+          "text": "But next month, I don't know what I'm going to put."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0270",
+      "type": "IV",
+      "source": "Interview · machine interpreting",
+      "time": "Day 207 15:00",
+      "provenance": "Collected Day 207 17:00 · C-2",
+      "attribution": {
+        "subject": "Terminal operations specialist (assigned to Busan area)",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: supply operations",
+        "testimonyTime": "Day 207 15:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask about how the work moves on the pier."
+        },
+        {
+          "b": "speech",
+          "who": "Aisha",
+          "text": "I do not look at the crane. I look at what is in between. From the ship to the pier, from the pier to the warehouse door, from the warehouse door to the truck. There are three stages."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What has changed?"
+        },
+        {
+          "b": "speech",
+          "who": "Aisha",
+          "text": "Less goes to the warehouse, and more goes direct. When a pallet comes down on the pier and goes to the warehouse, it takes eleven minutes. When it goes straight to a truck, twenty-three. If the truck is late, forty. The average last week was twenty-nine minutes. Last month it was fourteen."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Why is more going direct?"
+        },
+        {
+          "b": "speech",
+          "who": "Aisha",
+          "text": "That does not come up on my screen. There is a code on the invoice, and the code determines warehouse or truck. The code is determined somewhere else."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Have you heard people say they are short of staff?"
+        },
+        {
+          "b": "speech",
+          "who": "Aisha",
+          "text": "I have heard it. I have no use for that statement. I need to know how many minutes, and at which stage, before I can change the order. From the pier to the warehouse, one more person still gives eleven minutes. What takes forty minutes is waiting for the truck."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Then what have you changed?"
+        },
+        {
+          "b": "speech",
+          "who": "Aisha",
+          "text": "I put the cold containers first. That was already the practice. Then I asked dispatch to match the arrival of the trucks to the start of unloading. I have not had a reply."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And if a reply doesn't come?"
+        },
+        {
+          "b": "speech",
+          "who": "Aisha",
+          "text": "Then the forty minutes stays forty minutes. Twenty-three minutes, forty minutes, one hour and ten minutes. The Tuesday ship is large, so Tuesday takes the longest."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Aisha",
+          "text": "At the terminal where I worked before, all of these numbers were on a screen. Here I time them with my wristwatch. Even so, a number is a number."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0271",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 208 15:00",
+      "provenance": "Collected Day 208 15:00 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0271.jpg",
+          "alt": "An empty berth. One bollard, with rope coiled on top of it, and behind it a railing and the berthing board. The writing on the board is blurred.",
+          "caption": "Corridor cargo pier · Day 208"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Outdoors. Waves.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) The pier. 15:00."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Berths, five. Ships, three. Empty, two."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One ship unloading. Crane 2 only. Crane 1 standing idle. Yellow marker on the wire."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Counted pallets. Ended at twenty-six. Haven't seen the manifest."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Empty berth, rope wound up on the bollard. Two turns."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Berthing board. Tuesday, Wednesday, Friday. Next week the same. Monday's box has been wiped. The marks are still there."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Supply officer, passing by, asked if there was anything here to photograph. Answered, the empty berth. One look at the empty berth, one look at the time, then walked on."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One photo. Toward the empty berth."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "That's all."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends.)"
+        }
+      ]
+    }
+  ]
+}

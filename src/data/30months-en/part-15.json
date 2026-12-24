@@ -1,0 +1,1186 @@
+{
+  "schemaVersion": 1,
+  "part": 15,
+  "book": "II",
+  "period": "Month 5 - Month 6",
+  "range": {
+    "from": "0236",
+    "to": "0253"
+  },
+  "items": [
+    {
+      "kind": "record",
+      "id": "0236",
+      "type": "AN",
+      "source": "Start of resource recovery in closed zones · public notice, posted copy",
+      "time": "Day 151 09:00",
+      "provenance": "Collected Day 151 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Start of Resource Recovery in Closed Zones\n\nRecovery of equipment and wiring in Closed Zones 1, 2 and 3 will begin this week.\n\n1. Items to be recovered: motors, transformers, pumps, control panels, wiring and cable, rail vehicle parts.\n2. Recovery will be carried out by designated crews. Entry to the zones is limited to crews and registered transport vehicles.\n3. Recovered items will be received at the parts warehouse and released according to allocation. Recipients will be entered by worksite code.\n4. Requests to remove personal belongings from former residences will not be accepted."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0237",
+      "type": "AN",
+      "source": "Guidelines for dismantling by building · copy distributed to crews",
+      "time": "Day 153 09:00",
+      "provenance": "Collected Day 153 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Guidelines for Dismantling by Building\n\n1. Order of dismantling: elevator motor → transformer → water supply pump → control panel → wiring.\n2. Removal will be done in pairs. Check whether lines are live before starting work.\n3. Attach a label to every item. To be entered: item · rating · original address (complex, building, unit) · date recovered · crew.\n4. Belongings left inside units will not be touched. Items in the path of the wiring will be moved and then put back in place.\n5. Transformers will be loaded after they have been checked for leaking insulating oil.\n6. Items with no label, or with the address box blank, will not be accepted at the parts warehouse."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0238",
+      "type": "FR",
+      "source": "Recovery Crew 3, assembly point · work recording",
+      "time": "Day 154 07:20",
+      "provenance": "Collected Day 155 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(An outdoor parking lot. Van doors. The footsteps of fifteen or so people.)"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Get into teams. Like I said yesterday. Anybody who's worked on building equipment, hands up."
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Four. You four are team leaders. Everybody else, two to a leader."
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Take a bundle of labels each. Item, rating, address, date, crew. For the address, go down to the building. If there's a unit number, put the unit."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "Why do we write the address?"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "That's how the form is."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "No, I mean, it all gets mixed up at the warehouse anyway."
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "It doesn't get mixed up. The warehouse won't take anything without an address. Then we have to load it up and bring it back. That's all there is to it."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "One more thing. When you go into a unit, ring the bell."
+        },
+        {
+          "b": "speech",
+          "who": "Electrical",
+          "text": "The power's dead. The bell's going to ring?"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "It won't ring. Press it anyway."
+        },
+        {
+          "b": "cue",
+          "text": "(A few laughs.)"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "You can laugh. Press it. I'm going to, so my team's going to."
+        },
+        {
+          "b": "speech",
+          "who": "Electrical",
+          "text": "I packed the tester. They can tell me it's dead all they want. Till I've checked it, it's live."
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "You do that. Today's Complex 1, Building 103. We're not doing the transformer. The drums for the oil aren't here yet."
+        },
+        {
+          "b": "cue",
+          "text": "(Footsteps. Van doors opening and closing.)"
+        },
+        {
+          "b": "speech",
+          "who": "Pumps",
+          "text": "(quietly) Are there any extra knee pads?"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "In the van. Two."
+        },
+        {
+          "b": "speech",
+          "who": "Pumps",
+          "text": "I only need one. The left."
+        },
+        {
+          "b": "cue",
+          "text": "(A van door. The engine starts.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0239",
+      "type": "LG",
+      "source": "Resource recovery daily report · week 1 close",
+      "time": "Day 156 18:00",
+      "provenance": "Collected Day 156 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Resource recovery daily report (week 1)",
+          "rows": "Elevator motors      11\nTransformers         5\nWater supply pumps   19 sets\nCopper and wiring    5,230 kg\nRecipients           worksite codes D-14 · D-07 · E-02 and others",
+          "note": "Labels confirmed attached. All items awaiting receipt at parts warehouse.\nOf 5 transformers, 2 loaded after insulating oil was drained."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0240",
+      "type": "FR",
+      "source": "○○ Complex 1, Building 103, elevator machine room · work recording",
+      "time": "Day 158 10:20",
+      "provenance": "Collected Day 159 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(The machine room. The echo of a small space. The tester beeps once.)"
+        },
+        {
+          "b": "speech",
+          "who": "Electrical",
+          "text": "Dead. It's dead, but once more."
+        },
+        {
+          "b": "cue",
+          "text": "(The tester beeps.)"
+        },
+        {
+          "b": "speech",
+          "who": "Electrical",
+          "text": "Okay. Loosen it."
+        },
+        {
+          "b": "cue",
+          "text": "(Bolts being loosened.)"
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "The nameplate says… twenty-three years. Since they put it in."
+        },
+        {
+          "b": "speech",
+          "who": "Electrical",
+          "text": "Same age as the building."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "(to self) Twenty-three years. How many times a day would it go up and down?"
+        },
+        {
+          "b": "speech",
+          "who": "Electrical",
+          "text": "No idea. Look at the brake lining. That was changed not long ago. Somebody was looking after it."
+        },
+        {
+          "b": "silence",
+          "sec": 9,
+          "note": "a chain hoist; a weight settling over"
+        },
+        {
+          "b": "speech",
+          "who": "Electrical",
+          "text": "Slow. Slow. Okay."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "I'm doing the label. Motor, seven point five kilowatts. The address… it's a machine room, there's no unit number."
+        },
+        {
+          "b": "speech",
+          "who": "Electrical",
+          "text": "Down to the building. Building 103. Don't leave a blank."
+        },
+        {
+          "b": "cue",
+          "text": "(A marker pen.)"
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "They said to write it neatly."
+        },
+        {
+          "b": "speech",
+          "who": "Electrical",
+          "text": "Who did?"
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "The warehouse. They sent some back last week, I heard. Couldn't read them."
+        },
+        {
+          "b": "speech",
+          "who": "Electrical",
+          "text": "Good. Next bolt."
+        },
+        {
+          "b": "silence",
+          "sec": 14,
+          "note": "tools"
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "(to self) All that time, how many…"
+        },
+        {
+          "b": "speech",
+          "who": "Electrical",
+          "text": "Don't count that. You'll be busy counting and you'll hurt your hand."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0241",
+      "type": "LG",
+      "source": "Itemized list of recovered goods · excerpt",
+      "time": "Day 160 18:00",
+      "provenance": "Collected Day 160 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Itemized list of recovered goods (excerpt)",
+          "rows": "Motor 7.5 kW                 ○○ Complex 1, Building 103\nMotor 7.5 kW                 ○○ Complex 1, Building 105\nTransformer 500 kVA          ○○ Complex 1, management building\nWater supply pumps, 2 sets   ○○ Complex 1, Building 103\nMotor 5.5 kW                 ○○ Complex 2, Building 201\nWiring 1,140 kg              ○○ Complex 2, Buildings 201–204",
+          "note": "Original addresses confirmed entered as required.\nFor shared equipment, every building concerned is entered."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0242",
+      "type": "FR",
+      "source": "○○ rail depot · work recording",
+      "time": "Day 162 09:40",
+      "provenance": "Collected Day 163 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Outdoors. Footsteps ringing on the tracks. A crane engine.)"
+        },
+        {
+          "b": "speech",
+          "who": "Inspection",
+          "text": "Train set 4. Two of the four traction motors. One from the front bogie, one from the rear."
+        },
+        {
+          "b": "speech",
+          "who": "Crane",
+          "text": "Only two? That's two hooks, then. I'll rig four meters of wire."
+        },
+        {
+          "b": "speech",
+          "who": "Inspection",
+          "text": "The other two are spares. That's what it says on the work order."
+        },
+        {
+          "b": "speech",
+          "who": "Crane",
+          "text": "Spares for where?"
+        },
+        {
+          "b": "speech",
+          "who": "Inspection",
+          "text": "It doesn't say. We just go by the numbers."
+        },
+        {
+          "b": "cue",
+          "text": "(The crane boom moving.)"
+        },
+        {
+          "b": "speech",
+          "who": "Crane",
+          "text": "Give me signals. Left… bit more… stop."
+        },
+        {
+          "b": "speech",
+          "who": "Inspection",
+          "text": "Four-two. Four-three. Those two."
+        },
+        {
+          "b": "speech",
+          "who": "Crane",
+          "text": "Four-two's hooked. Lifting."
+        },
+        {
+          "b": "silence",
+          "sec": 20,
+          "note": "wire pulling taut; metal knocking on metal"
+        },
+        {
+          "b": "speech",
+          "who": "Crane",
+          "text": "Coming down. On the pallet. Okay."
+        },
+        {
+          "b": "speech",
+          "who": "Inspection",
+          "text": "Label. Traction motor. ○○ depot. Train set 4, four-two."
+        },
+        {
+          "b": "speech",
+          "who": "Crane",
+          "text": "The depot's the address? This one doesn't have a home."
+        },
+        {
+          "b": "speech",
+          "who": "Inspection",
+          "text": "For rail cars, the depot is the address."
+        },
+        {
+          "b": "speech",
+          "who": "Crane",
+          "text": "Huh. Okay. Four-three, coming up."
+        },
+        {
+          "b": "cue",
+          "text": "(The crane. Footsteps still ringing.)"
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "whats_for_lunch",
+        "B": "dumpling_skin",
+        "C": "sunny_tomorrow"
+      },
+      "kind": "record",
+      "id": "0243",
+      "type": "WA",
+      "source": "Community information board · saved copy",
+      "time": "Day 164 21:00",
+      "provenance": "Collected Day 165 07:00 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0243.jpg",
+          "alt": "A line of trucks, taken from the side of the road. Every truck bed is covered, and only the taillights of the one in front are in focus.",
+          "caption": "Attached to board post · Day 164"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "21:00",
+          "who": "A",
+          "text": "I took this just now on the road under the ○○ Bridge. More than ten trucks, coming out from the closed zones. Every load was covered. Here's the photo"
+        },
+        {
+          "b": "post",
+          "ts": "21:07",
+          "who": "B",
+          "text": "I saw them earlier today at the checkpoint. They were taking the cover off every truck and going through the labels one at a time. That's why the line is so long",
+          "reply": true
+        },
+        {
+          "b": "post",
+          "ts": "21:15",
+          "who": "C",
+          "text": "Someone in my family works for the place those trucks go to. I don't know what's coming either. All I ever hear is \"running late\""
+        },
+        {
+          "b": "post",
+          "ts": "21:22",
+          "who": "A",
+          "text": "I wonder what they're checking. Whether it's the right item, or whether it's the right address",
+          "re": "B"
+        },
+        {
+          "b": "post",
+          "ts": "21:29",
+          "who": "B",
+          "text": "The address. The person at the checkpoint told me. If the address is wrong, it can't leave",
+          "re": "A"
+        },
+        {
+          "b": "post",
+          "ts": "21:41",
+          "who": "C",
+          "text": "The place where we used to live is in one of those zones. The trucks were going by, and I wasn't curious about what was under the covers. That was the stranger part"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0244",
+      "type": "FR",
+      "source": "Parts warehouse, receiving desk · continuous recording",
+      "time": "Day 166 16:00",
+      "provenance": "Collected Day 167 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(A warehouse. A forklift's backup alarm. Pages turning.)"
+        },
+        {
+          "b": "speech",
+          "who": "Warehouse",
+          "text": "Receiving slip, please. Six motors, one transformer, four sets of pumps. Is that right?"
+        },
+        {
+          "b": "speech",
+          "who": "Driver",
+          "text": "That's right. The oil from the transformer's in its own drum."
+        },
+        {
+          "b": "speech",
+          "who": "Warehouse",
+          "text": "Let me see the labels."
+        },
+        {
+          "b": "silence",
+          "sec": 12,
+          "note": "footsteps between pallets; pages turning"
+        },
+        {
+          "b": "speech",
+          "who": "Warehouse",
+          "text": "This one. The address box is blank. Motor, five point five."
+        },
+        {
+          "b": "speech",
+          "who": "Driver",
+          "text": "Oh, that. Two buildings share the machine room, so the team couldn't settle on one."
+        },
+        {
+          "b": "speech",
+          "who": "Warehouse",
+          "text": "Then put both buildings. I can't take it blank. It goes back."
+        },
+        {
+          "b": "speech",
+          "who": "Driver",
+          "text": "You want me to drive it back? I came all this way."
+        },
+        {
+          "b": "speech",
+          "who": "Warehouse",
+          "text": "I'm not saying drive it back. Leave it in the waiting area, ask the team, and fill it in. Once it's filled in, I'll take it."
+        },
+        {
+          "b": "speech",
+          "who": "Driver",
+          "text": "If the phones worked, sure."
+        },
+        {
+          "b": "speech",
+          "who": "Warehouse",
+          "text": "You've got a radio. So does the crew chief."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Driver",
+          "text": "(into radio) Team 3. Team 3. I'm at the warehouse. That motor 107 and 108 share, what do we put for the address?"
+        },
+        {
+          "b": "cue",
+          "text": "(Radio static. An answer that can't be made out.)"
+        },
+        {
+          "b": "speech",
+          "who": "Driver",
+          "text": "Put both, they say."
+        },
+        {
+          "b": "speech",
+          "who": "Warehouse",
+          "text": "Then put both. Here's a pen."
+        },
+        {
+          "b": "cue",
+          "text": "(A ballpoint pen.)"
+        },
+        {
+          "b": "speech",
+          "who": "Warehouse",
+          "text": "Okay. Shelf A-4. Transformer, B-1. Pumps on the floor."
+        },
+        {
+          "b": "speech",
+          "who": "Driver",
+          "text": "Why are you so strict about the address? Some of this is only going to get melted down."
+        },
+        {
+          "b": "speech",
+          "who": "Warehouse",
+          "text": "I go by the form. The form's got a box for the address, and if there's a box, it gets filled in. Nobody sends me the reason."
+        },
+        {
+          "b": "cue",
+          "text": "(The forklift.)"
+        },
+        {
+          "b": "speech",
+          "who": "Warehouse",
+          "text": "Next truck."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0245",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 168 14:00",
+      "provenance": "Collected Day 168 16:00 · C-2",
+      "attribution": {
+        "subject": "Crew chief, Recovery Crew 3",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: resource recovery operations",
+        "testimonyTime": "Day 168 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How many days does one building take?"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Three. First day the elevator, second day the pumps and the control panel, third day the wiring. The transformers we save up and do on the day the oil drums come."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Why is the wiring last?"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "It's in the walls. You've got to open the building up to get at it. The rest of it, you open a door and there it is."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Who are the people on your crew?"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Four who used to do building equipment, two electricians, six who've never done it before. The new ones are more careful. They take a thing apart the way you'd put it together. They write the neatest labels, too."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Which item are you most careful with?"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Transformers. They're heavy and they've got oil in them. If you rush, somebody gets hurt. After that, pumps. Two people can't lift a pump. It takes four."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'm told you ring the bell when you go into a unit."
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "I do."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Why is that?"
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "I worked in machine rooms for twenty-two years, and any time I had to go into somebody's unit, I rang. It's just habit. I know it's not going to ring."
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "But if you walk in without pressing it, from then on it's a warehouse in there. You press it, you wait one beat, you go in, and it's somebody's home. In somebody's home the crew doesn't get careless. Some of them take their shoes off. I never told them to."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What is difficult, inside the units?"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Fridges. The ones with kids' drawings on the door. If there's one standing where the wiring runs, we move it and get past. The guidelines say put things back in place. So for that one there's a guideline, and I'm glad."
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "What's not in the guidelines… photos. In frames. Those we don't touch. Our crew. I've never asked the other crews."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Why haven't you asked them?"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "If I ask, somebody has to decide. And once it's decided, it's a guideline. It's just how our crew does it."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0246",
+      "type": "LG",
+      "source": "Recovery transport dispatch record · weekly close",
+      "time": "Day 170 18:00",
+      "provenance": "Collected Day 170 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Recovery transport dispatch record (weekly)",
+          "rows": "Vehicle 3172   Runs 11\nVehicle 2054   Runs 8\nVehicle 4417   Runs 8\nVehicle 1130   Runs 6",
+          "note": "All runs confirmed unloaded at parts warehouse.\n3172 includes 2 night runs."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0247",
+      "type": "FR",
+      "source": "Parts loading yard · continuous recording",
+      "time": "Day 171 08:50",
+      "provenance": "Collected Day 172 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(An outdoor loading yard. A forklift's backup alarm. Tie-down straps being tightened.)"
+        },
+        {
+          "b": "speech",
+          "who": "Forklift",
+          "text": "That's all six motors on. Three pallets. You've got a light load today."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Sure, it's light. (pulls a strap) This one just hasn't been carrying this kind of thing very long."
+        },
+        {
+          "b": "speech",
+          "who": "Forklift",
+          "text": "Sorry?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "A motor starts rolling, there's nothing you can do. Go around once more on this side. Twice."
+        },
+        {
+          "b": "cue",
+          "text": "(A strap being tightened. A ratchet.)"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "(into radio) 3172. Loaded. Heading for the warehouse."
+        },
+        {
+          "b": "cue",
+          "text": "(Radio static. A short answer.)"
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "(to self) The people went out, and the things just keep on coming out."
+        },
+        {
+          "b": "speech",
+          "who": "Forklift",
+          "text": "What was that?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "No, the truck. The valve. I was checking if I'd shut the valve."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Two more runs this afternoon, right?"
+        },
+        {
+          "b": "speech",
+          "who": "Forklift",
+          "text": "Yeah. One o'clock and three."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "I made kimbap. Have one. I eat by myself, it sits in my stomach."
+        },
+        {
+          "b": "speech",
+          "who": "Forklift",
+          "text": "Oh… okay. Thank you."
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Long as you took it. (truck door) Hey, let's go."
+        },
+        {
+          "b": "cue",
+          "text": "(The engine starts. The truck pulls away.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0248",
+      "type": "LG",
+      "source": "Parts warehouse receiving ledger · weekly close",
+      "time": "Day 172 18:00",
+      "provenance": "Collected Day 172 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Parts warehouse receiving ledger (weekly)",
+          "rows": "Motors               25\nTransformers         12\nWater supply pumps   41 sets\nWiring and copper    12,110 kg\nShelves assigned     A-1 to A-9 · B-1 to B-4",
+          "note": "All labels checked. 2 items with no address entered were returned, then received once the address was filled in.\n4 traction motors stored separately in the yard."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0249",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 174 11:00",
+      "provenance": "Collected Day 174 12:30 · C-2",
+      "attribution": {
+        "subject": "Former resident, Closed Zone 2",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: residential relocation, follow-up",
+        "testimonyTime": "Day 174 11:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'm told you saw the trucks."
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "From the bridge. That's the bridge we came out on, too. By bus. This time it was trucks coming from over there."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How many did you see?"
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "I didn't count. I stood there till they'd all gone by. They had covers on, so I couldn't tell what it was. I couldn't tell, so I looked for a long time."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What were you hoping to see?"
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "If any of it was ours. That's all. We put in a new boiler three years back. The best one they had. It was when my husband was sick. That'd be on the list. There's a pump, too."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And if it was, how would you feel?"
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "What's there to feel. It goes where it goes."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "I hear they write the address down. On the label."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The original address is entered, yes."
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "Then that's fine. Somebody'll read it someday. Not that there's much to read, it's an address. But it's written down, at least."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How is the place where you are now?"
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "The water runs fine. The room's small. The boiler here's old as well, but it doesn't sound like ours did. That's how I know at night, from the sound. That this isn't our house."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0250",
+      "type": "AN",
+      "source": "Expansion of recovery area · public notice, posted copy",
+      "time": "Day 175 09:00",
+      "provenance": "Collected Day 175 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Expansion of Recovery Area\n\nThe recovery area will be expanded as follows.\n\n1. Areas added: All of Closed Zone 3 and the temporary facility site (including the exhibition hall and the reception building).\n2. Structures remaining on the temporary facility site will be demolished after recovery.\n3. Each crew will be notified of its assignment."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0251",
+      "type": "FR",
+      "source": "Former temporary facility, reception building · work recording",
+      "time": "Day 176 10:30",
+      "provenance": "Collected Day 177 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Indoors. The echo of a large space. Knocking on a partition wall.)"
+        },
+        {
+          "b": "speech",
+          "who": "Electrical",
+          "text": "This wall. The wiring goes behind it. From the distribution board to here."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "So we open it up starting here?"
+        },
+        {
+          "b": "cue",
+          "text": "(Tools being put down. Footsteps stop.)"
+        },
+        {
+          "b": "silence",
+          "sec": 7
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "Chief. There's names here."
+        },
+        {
+          "b": "silence",
+          "sec": 11
+        },
+        {
+          "b": "cue",
+          "text": "(Footsteps coming closer. They stop.)"
+        },
+        {
+          "b": "silence",
+          "sec": 9
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Let's get pictures, then take it down."
+        },
+        {
+          "b": "cue",
+          "text": "(A camera shutter. Six times, with gaps between.)"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "From the top. Slowly."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "(quietly) From the top."
+        },
+        {
+          "b": "cue",
+          "text": "(Demolition begins.)"
+        },
+        {
+          "b": "silence",
+          "sec": 240,
+          "note": "demolition"
+        },
+        {
+          "b": "cue",
+          "text": "(Demolition stops.)"
+        },
+        {
+          "b": "speech",
+          "who": "Electrical",
+          "text": "There's the wiring. The insulation's fine."
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Roll it up."
+        },
+        {
+          "b": "silence",
+          "sec": 30,
+          "note": "cable being rolled up"
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "What do I put for the address? There's no building number here."
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Reception building."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "And under remarks?"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Includes wall removal."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "Just that?"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Just that."
+        },
+        {
+          "b": "cue",
+          "text": "(A marker pen. The cable is still being rolled up.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0252",
+      "type": "LG",
+      "source": "Resource recovery daily report · excerpt",
+      "time": "Day 177 18:00",
+      "provenance": "Collected Day 177 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Resource recovery daily report (excerpt · temporary facility site)",
+          "rows": "Motor 5.5 kW                                         Exhibition hall, machine room\nWiring 340 kg                                        Exhibition hall, main building\nCopper wiring 41 kg · includes wall removal, 1 lot   Reception building\nWater supply pumps, 4 sets                           Exhibition hall, basement",
+          "note": "Recovery complete at temporary facility site. Schedule for demolition of structures to follow separately."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0253",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 178 15:00",
+      "provenance": "Collected Day 178 15:00 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0253.jpg",
+          "alt": "Shelves in Row A of the parts warehouse. Labeled motors sit on three levels. At this distance the writing on the labels can't be read.",
+          "caption": "Parts warehouse, Row A · Day 178"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Indoors. Warehouse echo. A forklift in the distance.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) Parts warehouse. 15:00."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Row A. Motors, twenty-five. Reading the labels from the top."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "○○ Complex 1, Building 103. ○○ Complex 1, Building 105. ○○ Complex 1, management building. Exhibition hall, machine room."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Row B. Rolls of wiring. ○○ Complex 2, Building 201. Exhibition hall, main building. Reception building."
+        },
+        {
+          "b": "silence",
+          "sec": 9
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Five. Six. Seven. Eight. Nine."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Fourteen. End."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One photo. All of Row A. From where the labels can't be read."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Warehouse clerk, in passing: the label ledger is kept ten years. The items go out, the ledger stays."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Every item has an address."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "That's all."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends.)"
+        }
+      ]
+    }
+  ]
+}

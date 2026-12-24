@@ -1,10 +1,15 @@
 ---
 import ArchiveReader from "../../../components/30months/ArchiveReader";
 import ThirtyMonthsLayout from "../../../layouts/ThirtyMonthsLayout.astro";
-import { loadArchiveDocuments } from "../../../lib/thirty-months/content";
+import {
+  loadArchiveDocuments,
+  loadEnglishDocuments,
+} from "../../../lib/thirty-months/content";
 import { previewArchiveDocument } from "../../../lib/thirty-months/preview";
 import {
+  partAlternates,
   partLabel,
+  partPath,
   partSlug,
   type ArchiveDocument,
 } from "../../../lib/thirty-months/types";
@@ -14,10 +19,14 @@ interface Props {
   previousHref?: string;
   nextHref?: string;
   preview: boolean;
+  hasEnglish: boolean;
 }
 
 export async function getStaticPaths() {
   const published = await loadArchiveDocuments();
+  const english = new Set(
+    (await loadEnglishDocuments()).map((document) => document.part),
+  );
   const preview = import.meta.env.DEV && published.length === 0;
   const documents = preview ? [previewArchiveDocument] : published;
 
@@ -34,11 +43,12 @@ export async function getStaticPaths() {
           ? `/30months/part/${partSlug(documents[index + 1].part)}/`
           : undefined,
       preview,
+      hasEnglish: english.has(document.part),
     },
   }));
 }
 
-const { document, previousHref, nextHref, preview } = Astro.props;
+const { document, previousHref, nextHref, preview, hasEnglish } = Astro.props;
 const label = partLabel(document.part);
 ---
 
@@ -46,6 +56,7 @@ const label = partLabel(document.part);
   title={`30개월 — ${label === "EPILOGUE" ? "Epilogue" : `Part ${document.part}`}`}
   description={`30개월 / The Last Dependency ${label}, 자료 ${document.range.from}부터 ${document.range.to}`}
   noindex={preview}
+  alternates={hasEnglish ? partAlternates(document.part) : []}
 >
   <ArchiveReader
     document={document}
@@ -53,6 +64,7 @@ const label = partLabel(document.part);
     previousHref={previousHref}
     nextHref={nextHref}
     preview={preview}
+    otherLanguageHref={hasEnglish ? partPath(document.part, "en") : undefined}
     client:load
   />
 </ThirtyMonthsLayout>

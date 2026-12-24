@@ -1,0 +1,1195 @@
+{
+  "schemaVersion": 1,
+  "part": 23,
+  "book": "III",
+  "period": "Month 15 - Month 16",
+  "range": {
+    "from": "0374",
+    "to": "0391"
+  },
+  "items": [
+    {
+      "kind": "record",
+      "id": "0374",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 455 10:00",
+      "provenance": "Collected Day 455 12:30 · C-2",
+      "attribution": {
+        "subject": "Han Ji-yeon · regional consolidated repository operations",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: storage network operations",
+        "testimonyTime": "Day 455 10:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What did you do that day?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "Which day?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The day the last of the containers came in."
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "Inspection. Five containers. Five numbers to check off. Five sheets of temperature history. Five seals. It took two days. Half a day for each one."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Is two days on the long side?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "It's not something you want done fast. One, two, three, four, …five. They all matched. That evening I wrote in the log that they matched. There isn't really a box for that, so I put it under remarks."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask what a day is like now."
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "Levels at eight. Four big tanks, five containers that came in. That's nine. It used to be four. I read nine gauges and write nine lines. Then I make the call."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Is the call still the same?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "Same number, same time. What day is the next truck? Now the answer's a date. So I write down the date. If it's in ten days, I write ten days."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "On the intake list, one entry is empty. One facility, not transferred. The reason box is blank."
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "Yes. It was blank when we got it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Who is in a position to fill in that box?"
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "It is not our place to answer that."
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "Our ledger only has what came. Five containers, five numbers. If something didn't come, it doesn't have a line. If it doesn't have a line, I can't count it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Then where is that facility written down?"
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "On the list. The list isn't ours. We're the ones who get sent the list."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "There were six places and five came. I counted the five. The one, …the one I didn't count. Nothing came to count."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0375",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 455 14:00",
+      "provenance": "Collected Day 455 16:00 · C-2",
+      "attribution": {
+        "subject": "Filling and gauges, regional consolidated repository",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: storage network operations",
+        "testimonyTime": "Day 455 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What did you do that day?"
+        },
+        {
+          "b": "speech",
+          "who": "Filling staff",
+          "text": "The 7th? Filling truck 4173 pulled in at 10:20. Hose on, valve, gauge. 1,800 went in. At eleven the level was 1,912. The driver signed and left. That's it. That day, that was all there was."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And since then?"
+        },
+        {
+          "b": "speech",
+          "who": "Filling staff",
+          "text": "Every ten days. The 17th, the 27th, the 7th of this month. They all came. It was 4173 all three times. Same driver, too. I go by truck numbers. I'm bad with people's names, but a truck number I see once and I've got it. I did that for eight years at a filling station."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask how the level is managed."
+        },
+        {
+          "b": "speech",
+          "who": "Filling staff",
+          "text": "I take it twice a day, morning and evening. There's a line for where it should be. I rule it across the log, and above the line gets a circle, below it gets a triangle. Since last month it's been all circles."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Do you remember when it was triangles?"
+        },
+        {
+          "b": "speech",
+          "who": "Filling staff",
+          "text": "I wasn't here then. I came the week after the containers did. I've seen it in the log, triangles all the way down. That's not my handwriting. That's the person in operations. What it was like for the hand that drew those, I don't know."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And the next filling?"
+        },
+        {
+          "b": "speech",
+          "who": "Filling staff",
+          "text": "The 17th. 4173. Ten o'clock. I confirmed it by phone. When I've confirmed something I write that I've confirmed it. If it doesn't come, I'll draw a triangle then."
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Filling staff",
+          "text": "A circle day is a day there's nothing to do. You read the gauge, write it down, lock the door and go home. Those days get written down too, right? It shouldn't be only the triangles."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0376",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 456 21:30",
+      "provenance": "Collected Day 456 21:30 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Indoors.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) 21:30."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Two written up. Recordings, forty-one minutes, twenty-six minutes. File numbers on."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Question sheets, two. Last question on both, the reason box. One answer. Not their place to answer."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Tomorrow, farm village. Leave 6:30. Bicycle. One hour. Question sheet as is."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "First question the same."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "That's all."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0377",
+      "type": "AN",
+      "source": "Notice, provisional allocation for rural resettlement · as posted, township office",
+      "time": "Day 457 09:00",
+      "provenance": "Collected Day 457 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Provisional Allocation for Rural Resettlement\n\nRepaired vacant houses and fallow farmland will be provisionally allocated to applicants.\n\n1. Applications will be received at town and township desks. There is no closing date.\n2. Households that farm for two seasons after allocation will have priority for extension.\n3. Farmland will be allocated according to the village cultivation ledger.\n4. Vacant houses will be allocated separately, after public notice of the number repaired."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0378",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 458",
+      "provenance": "Collected Day 458 · C-2",
+      "attribution": {
+        "subject": "Village head",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: rural life",
+        "testimonyTime": "Day 458 11:00"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0378.jpg",
+          "alt": "A stone well with a hand pump beside it. The pump handle is worn smooth only where hands grip it. The cover is closed.",
+          "caption": "Provided by interview subject · village common well · Day 458"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What did you do that day?"
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "What day would that be?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The day you opened the well again."
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "Let the bucket down. In the morning. Water came up. Smelled it. A little iron. Cold. Passed it around, a mouthful each. Twelve of us drank."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And the water test?"
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "Got that later on. A paper came, said it was fine. Dated the 8th."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How is the tap water?"
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "Comes and goes. If it comes and goes, that's not water. The well's always there."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask how the village is doing these days."
+        },
+        {
+          "b": "silence",
+          "sec": 7
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "We are, if anything, a little better off here than before."
+        },
+        {
+          "b": "silence",
+          "sec": 9
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "There's water. There's fields left. There's houses left."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Left, in what sense?"
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "Not many people, so."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "That's not a good thing to be saying."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "Three wells. Anmal, Saemgol, and in front of the hall. Water in all three. Two pumps. Put a new handle on one."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Do you write up the village ledger yourself?"
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "The clerk does. Households, fields, houses. Just those. Same way it was done last year."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Nothing else is written down?"
+        },
+        {
+          "b": "silence",
+          "sec": 8
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "Have a mouthful of water before you go. It's just been drawn."
+        },
+        {
+          "b": "cue",
+          "text": "(The well bucket. Water being poured.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0379",
+      "type": "LG",
+      "source": "Village well ledger",
+      "time": "Day 458 15:00",
+      "provenance": "Collected Day 458 16:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Village well ledger",
+          "rows": "Wells reopened         3 (Anmal · Saemgol · front of hall)\nHand pumps             2 (front of hall · handle replaced, 1)\nWater quality checked  8th · suitable\nNext check             8th of next month",
+          "note": "Close the cover after using the bucket.\nPump in front of hall: No more than twenty strokes in a row."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0380",
+      "type": "FR",
+      "source": "Potato field, Anmal · field recording",
+      "time": "Day 460 06:40",
+      "provenance": "Collected Day 461 10:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Outdoors. Birdsong. Several people digging.)"
+        },
+        {
+          "b": "speech",
+          "who": "Field owner",
+          "text": "That ridge, the ox opens it up. Keep your hands off it. When the ox has been by, you just pick up behind."
+        },
+        {
+          "b": "speech",
+          "who": "New hand",
+          "text": "What about this one?"
+        },
+        {
+          "b": "speech",
+          "who": "Field owner",
+          "text": "That one's been nicked. Put it to the side. We eat those today."
+        },
+        {
+          "b": "cue",
+          "text": "(Ox bell. A plow cutting through soil. Potatoes rolling out.)"
+        },
+        {
+          "b": "speech",
+          "who": "Ox driver",
+          "text": "Move. Don't stand there, move."
+        },
+        {
+          "b": "speech",
+          "who": "Field owner",
+          "text": "Pickers behind the ox. Never out in front."
+        },
+        {
+          "b": "silence",
+          "sec": 40,
+          "note": "potatoes being picked up and put into sacks"
+        },
+        {
+          "b": "speech",
+          "who": "New hand",
+          "text": "This sack's full."
+        },
+        {
+          "b": "speech",
+          "who": "Field owner",
+          "text": "Over there with it, then. Where we've dug, perilla seedlings go in this afternoon. Water it and then plant. Water first."
+        },
+        {
+          "b": "speech",
+          "who": "New hand",
+          "text": "Water from where?"
+        },
+        {
+          "b": "speech",
+          "who": "Field owner",
+          "text": "The Anmal well. No more than twenty strokes in a row. Count twenty, then rest."
+        },
+        {
+          "b": "speech",
+          "who": "Ox driver",
+          "text": "Next ridge."
+        },
+        {
+          "b": "cue",
+          "text": "(Ox bell. Soil being cut. A rooster far off.)"
+        },
+        {
+          "b": "speech",
+          "who": "Field owner",
+          "text": "We stop to eat at nine. They bring it over from the hall. Two ridges before then."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0381",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 461 13:00",
+      "provenance": "Collected Day 461 15:00 · C-2",
+      "attribution": {
+        "subject": "Village head",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: rural life",
+        "testimonyTime": "Day 461 13:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask about the work-exchange ledger."
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "Goes by half-days. Who, which field, how many. We don't put down money."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And the people who are new?"
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "Half credit. To begin with. After two months, full."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Does anyone take that badly?"
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "Some do."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "It's only two months. The count's got to come out right if it's going to last."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "When did the suppers at the hall begin?"
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "More and more houses eating alone, so. Cook in one big pot and you get more side dishes. Rice, everybody brings their own. The rest is whatever the fields give."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And the pot?"
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "From the restaurant days. Feeds forty. It's twelve, thirteen eating now. Not even half full. Still, that pot's the easy one to cook in."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How long did the restaurant stay open?"
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "Till the year before last."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "The pot came here. Nothing else did."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And the children?"
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "Homework, they do at the hall. Before supper. Two that used to be teachers have come down here. They look it over."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How do the new households and the old ones get along?"
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "Supper mixes them."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "Some of them eat like they're sorry about it. Don't be sorry, I say. They can pay it back in the fields, so. I have to say it twice. Say it once and they don't believe me."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0382",
+      "type": "LG",
+      "source": "Provisional farmland cultivation ledger",
+      "time": "Day 462 17:00",
+      "provenance": "Collected Day 463 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Cultivation allocation ledger",
+          "rows": "Fallow area          14.2 ha\nArea allocated       6.5 ha\nPersons allocated    11\nCrops                Perilla 3 · beans 3 · late potatoes 2 · vegetables 3",
+          "note": "Remaining fallow land, 7.7 ha, held for next allocation.\nOf persons allocated, incoming households 8."
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "blue_gate",
+        "B": "two_pencils",
+        "C": "cheese99"
+      },
+      "kind": "record",
+      "id": "0383",
+      "type": "WA",
+      "source": "Local board · saved copy",
+      "time": "Day 464 20:30",
+      "provenance": "Collected Day 465 07:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "20:30",
+          "who": "A",
+          "text": "I picked up the allocation notice at the town desk. Can you apply if you have no farming experience? I have two children, and I worked in an office"
+        },
+        {
+          "b": "post",
+          "ts": "20:41",
+          "who": "B",
+          "text": "I came down here in the last allocation. I got my land with no experience. The catch is that you have to last two seasons to get the extension. The first season my palms were nothing but blisters",
+          "reply": true
+        },
+        {
+          "b": "post",
+          "ts": "20:47",
+          "who": "A",
+          "text": "What comes after the blisters?",
+          "re": "B"
+        },
+        {
+          "b": "post",
+          "ts": "20:55",
+          "who": "B",
+          "text": "The day you dig. Put potatoes you dug with your own hands into a sack and you'll see. That was the first day I thought I'd done the right thing, filling out that application",
+          "re": "A"
+        },
+        {
+          "b": "post",
+          "ts": "21:04",
+          "who": "C",
+          "text": "The children's schooling worries me the most. I've heard there isn't a school"
+        },
+        {
+          "b": "post",
+          "ts": "21:12",
+          "who": "B",
+          "text": "They get them together at the hall. There are two people here who used to teach. Our kid says it's good because the fields are so big. I still have no idea if it's a good thing",
+          "re": "C"
+        },
+        {
+          "b": "post",
+          "ts": "21:20",
+          "who": "A",
+          "text": "Thank you, all of you. I'll go to the desk tomorrow"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0384",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 466 11:00",
+      "provenance": "Collected Day 466 13:00 · C-2",
+      "attribution": {
+        "subject": "Yoon Hae-won · incoming household",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: life after relocation",
+        "testimonyTime": "Day 466 11:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How many times have you moved, to get here?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "This is the third. Once from the apartment complex, once more from there, and then here. If it's the third time, say it's the third time. This time somebody did. The clerk at the town desk. It turns out the form has a box for number of moves."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And your belongings?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "Forty kilos. All three times. I still have the scale. The scale is 1.2 kilos, and that comes out of the forty. So nobody brings a scale. I did. The third time, the scale was the first thing I packed."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What are you doing here?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "I have a bean field. One plot, they allocated it to me. And in the mornings, arithmetic with the kids at the hall. That I know how to do. The field I don't, so I'm learning."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How is the learning?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "You ask and you get an answer. That's what's different. Before, you'd ask and you'd get a notice. Here a person comes over and takes your hands and says, do it like this. And if your hands hurt, you can just say they hurt."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And about where you'll live next?"
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "I didn't ask this time. Whether this is the last one. I know there's no answer to that. I asked something else. When do the two seasons end? They had an answer for that. An actual date."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And until that date?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "Until that date, I'm here. After that, I'll ask when I get there. The scale's staying right where it is."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "The kid's blanket is four kilos. That went in all three times. I never took that out."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0385",
+      "type": "AN",
+      "source": "Public notice, repair and allocation of vacant houses · as posted, township office",
+      "time": "Day 470 09:00",
+      "provenance": "Collected Day 470 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Public Notice: Repair and Allocation of Vacant Houses\n\nThe 9 houses on which repairs are complete are open for allocation.\n\n1. Houses will be allocated on the basis of household composition and farmland allocation, not in order of application.\n2. Fuel for the first year of occupancy will be supplied from village common stock.\n3. Houses classified as unfit to preserve will be demolished after materials are recovered.\n4. The results of allocation will be posted on the notice board at the village hall."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0386",
+      "type": "LG",
+      "source": "Vacant house ledger · township",
+      "time": "Day 472 16:00",
+      "provenance": "Collected Day 473 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Vacant houses",
+          "rows": "Vacant               23 houses\nRepaired             9 houses\nTo be repaired       6 houses\nUnfit to preserve    8 houses",
+          "note": "Of 9 repaired, allocation applications received 7.\n8 unfit to preserve transferred to materials recovery ledger."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0387",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 475 14:00",
+      "provenance": "Collected Day 475 16:00 · C-2",
+      "attribution": {
+        "subject": "Farm tool repair · Anmal",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: rural skills",
+        "testimonyTime": "Day 475 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask what you repair these days."
+        },
+        {
+          "b": "speech",
+          "who": "Repairer",
+          "text": "Hoes, plow blades, cart wheels, pumps. Tillers I don't fix. There's no fuel. Fix them for what?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Was this always your work?"
+        },
+        {
+          "b": "speech",
+          "who": "Repairer",
+          "text": "The old man did it. I watched. Fifty years. It's not the hands that remember, it's the eyes. Where the old man's hands went first."
+        },
+        {
+          "b": "cue",
+          "text": "(A tool being picked up.)"
+        },
+        {
+          "b": "speech",
+          "who": "Repairer",
+          "text": "This. A plow blade, you grind from here. Start from the tip and you kill the edge. Young woman from the city ground hers from the tip for three days. Half of it was gone."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And after that?"
+        },
+        {
+          "b": "speech",
+          "who": "Repairer",
+          "text": "Showed her again. She's better than me now. Young arms, so."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What can't be repaired?"
+        },
+        {
+          "b": "speech",
+          "who": "Repairer",
+          "text": "Springs. There's one in the pump. It's a different steel, can't be made here. When that goes, the pump's done. That's why there's a sign up. No more than twenty strokes in a row. I wrote that one."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And the ox?"
+        },
+        {
+          "b": "speech",
+          "who": "Repairer",
+          "text": "You don't fix an ox. An ox doesn't break. It gets hungry and it gets sick, that's all. Hungry, you feed it. Sick, you rest it."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Repairer",
+          "text": "The old man's tools are out in the shed, as they were. I take them out one at a time and use them. Once they're all out, that's the end of it. There's half left yet."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0388",
+      "type": "FR",
+      "source": "Village hall · evening recording",
+      "time": "Day 478 18:30",
+      "provenance": "Collected Day 479 10:00 · C-2",
+      "preservation": "partial",
+      "damage": {
+        "duration": "00:42:10",
+        "recovered": "07:12–31:40"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0388.jpg",
+          "alt": "The hall's big pot and twelve bowls, no two alike. At one end of the table, children's notebooks are stacked. Of the people, only backs and arms are in the frame.",
+          "caption": "Photographed on collection visit · village hall · Day 478"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recovered section begins. Indoors. A pot lid.)"
+        },
+        {
+          "b": "speech",
+          "who": "Hall steward",
+          "text": "Twelve tonight. One more table."
+        },
+        {
+          "b": "speech",
+          "who": "Parent",
+          "text": "Push the notebooks down that way. Finish after you eat."
+        },
+        {
+          "b": "cue",
+          "text": "(Children's voices. Notebooks sliding.)"
+        },
+        {
+          "b": "speech",
+          "who": "Hall steward",
+          "text": "The squash is from the Saemgol field. The soybean paste is the last of last year's. We'll have to make new when the beans are in."
+        },
+        {
+          "b": "speech",
+          "who": "Parent",
+          "text": "How many houses planted beans this time?"
+        },
+        {
+          "b": "speech",
+          "who": "Hall steward",
+          "text": "Three. That's with one of the new ones."
+        },
+        {
+          "b": "cue",
+          "text": "(Bowls set down. Spoons.)"
+        },
+        {
+          "b": "speech",
+          "who": "Parent",
+          "text": "That roof next week. Three more people and they'd be done in a day."
+        },
+        {
+          "b": "speech",
+          "who": "Hall steward",
+          "text": "Two from our house. Put us down for a half-day each."
+        },
+        {
+          "b": "speech",
+          "who": "Parent",
+          "text": "Not half credit?"
+        },
+        {
+          "b": "speech",
+          "who": "Hall steward",
+          "text": "The two months are up. It's full."
+        },
+        {
+          "b": "cue",
+          "text": "(Laughter. A child shouting.)"
+        },
+        {
+          "b": "speech",
+          "who": "Parent",
+          "text": "No running. Eat first, then run."
+        },
+        {
+          "b": "silence",
+          "sec": 30,
+          "note": "spoons; children's voices"
+        },
+        {
+          "b": "speech",
+          "who": "Hall steward",
+          "text": "I put the next health center visit up on the board. Ten days from now."
+        },
+        {
+          "b": "cue",
+          "text": "(End of recovered section.)"
+        },
+        {
+          "b": "cut"
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "laundry_in_progress",
+        "B": "barley_tea",
+        "C": "abc24"
+      },
+      "kind": "record",
+      "id": "0389",
+      "type": "WA",
+      "source": "Local board · saved copy",
+      "time": "Day 482 21:00",
+      "provenance": "Collected Day 483 07:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "21:00",
+          "who": "A",
+          "text": "I have two boxes of late seed potatoes to spare. I'll leave them in front of the hall. Please help yourselves and just write down your name"
+        },
+        {
+          "b": "post",
+          "ts": "21:09",
+          "who": "B",
+          "text": "I'm giving away thirty cabbage seedlings. They're on the porch at our house. There's a little radish seed as well"
+        },
+        {
+          "b": "post",
+          "ts": "21:15",
+          "who": "C",
+          "text": "I'm taking one box. When I dig them up I'll pay you back with two",
+          "re": "A"
+        },
+        {
+          "b": "post",
+          "ts": "21:22",
+          "who": "A",
+          "text": "Please don't write down anything about paying back. Just plant them. Seed goes around",
+          "re": "C"
+        },
+        {
+          "b": "post",
+          "ts": "21:31",
+          "who": "C",
+          "text": "Could I have ten of the seedlings too, please? It's my first time planting. May I ask how far apart they should go?",
+          "re": "B"
+        },
+        {
+          "b": "post",
+          "ts": "21:38",
+          "who": "B",
+          "text": "A handspan and a half. I'll show you with my hands at the hall tomorrow evening",
+          "re": "C"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0390",
+      "type": "LG",
+      "source": "Village ledger · excerpt",
+      "time": "Day 484 10:00",
+      "provenance": "Collected Day 484 11:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Village ledger (excerpt)",
+          "rows": "Households           48\nPopulation           87\nVacant houses        23 (allocation in progress, 9)\nMoved in this year   6 households, 12 persons",
+          "note": "Incoming households formally registered after farming two seasons.\nLast year's form used as is."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0391",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 485 20:00",
+      "provenance": "Collected Day 485 20:00 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0391.jpg",
+          "alt": "The yard of a vacant house. A low wooden platform under a persimmon tree. Sunlight slants in across the porch. The door is open and there is nothing inside.",
+          "caption": "Vacant house due for allocation · Day 485"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Outdoors. Birdsong.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) 20:00. Vacant house due for allocation. One photo. Persimmon tree. Platform. Porch."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Taken down. Wells, three. Pumps, two. Half-days, half credit, two months. Households, forty-eight. Population, eighty-seven. Forty kilos, three times. Blanket, four kilos."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Six sets of questions. First question the same. Last questions all different."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One mouthful of water. Iron. Cold."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Back tomorrow. Bicycle. One hour."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Next site. Undecided."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "That's all."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends.)"
+        }
+      ]
+    }
+  ]
+}

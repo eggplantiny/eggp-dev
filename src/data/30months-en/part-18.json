@@ -1,0 +1,1159 @@
+{
+  "schemaVersion": 1,
+  "part": 18,
+  "book": "II",
+  "period": "Month 9 - Month 10.5",
+  "range": {
+    "from": "0284",
+    "to": "0301"
+  },
+  "items": [
+    {
+      "kind": "record",
+      "id": "0284",
+      "type": "AN",
+      "source": "Authority to correct site procedures · posted copy, worksite",
+      "time": "Day 271 09:00",
+      "provenance": "Collected Day 271 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Authority to Correct Site Procedures\n\nEffective today, authority to correct site procedures is assigned as follows.\n\n1. Where a procedure document does not match the site, the crew chief may correct the item concerned.\n2. A correction will be entered with its reason as a correction record, and applies as soon as it is entered.\n3. Where a correction differs from a returned questionnaire, the correction takes precedence.\n4. Correction records will be transferred by crew and incorporated into training materials."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0285",
+      "type": "FR",
+      "source": "○○ Reactor Building, Maintenance Crew 1 control room · continuous recording",
+      "time": "Day 274 05:50",
+      "provenance": "Collected Day 275 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Control room. Ventilation. Two chairs. A paper cup being set down.)"
+        },
+        {
+          "b": "speech",
+          "who": "Night shift",
+          "text": "Handover. 23:10, Unit 3 pressure normal. 00:40, normal. 2:00, normal. 3:32, pressure dipped a little, back by 3:40. That's it."
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "What did you do at 3:32?"
+        },
+        {
+          "b": "speech",
+          "who": "Night shift",
+          "text": "Nothing. Didn't touch it. It gave this low hum and then it came back. I wrote it in next to the log entry. \"Hum.\""
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Hum. Fine. What about the seal?"
+        },
+        {
+          "b": "speech",
+          "who": "Night shift",
+          "text": "Squealed twice and went quiet. Around 1:30."
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Twice means it's seated. Three, you shut it down."
+        },
+        {
+          "b": "cue",
+          "text": "(Pages turning.)"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Checks for today. Unit 3 pressure trend. Then the reconditioned seals, by eye. Then cooling water. Then the spares rack, third shelf, how many seals we've got left."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "The procedure has cooling water first."
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "I know. Today we go in the order I call it. Start with the third shelf. I need to know how many seals are left before I can say what we do at the next maintenance."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "Okay."
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "And when you count, count twice. I counted stock in a warehouse for twenty years, and if I only count once I still get it wrong."
+        },
+        {
+          "b": "speech",
+          "who": "Night shift",
+          "text": "(yawning) I'm heading out. The seal sounded just the way you said, Chief. It really was twice."
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Go get some sleep. Eat first."
+        },
+        {
+          "b": "cue",
+          "text": "(Footsteps. A door. Ventilation.)"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "(to newcomer) Third shelf. Come on."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0286",
+      "type": "KR",
+      "source": "Correction record · ○○ Reactor Building, cooling water system",
+      "time": "Day 277 10:00",
+      "provenance": "Collected Day 284 · C-3",
+      "preservation": "partial",
+      "damage": {
+        "duration": "00:41:12",
+        "recovered": "00:00–05:22"
+      },
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Outdoors. Noise from the pipes. Tapping on gauge glass.)"
+        },
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "Item 37 in the procedure. I'll read it. \"After opening valve, wait five minutes.\" Out here it isn't five minutes."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "Please give the value on site."
+        },
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "Damp days, eight minutes. Dry days, five is right. But you don't go by the clock when you open it. You watch for the needle to settle, and then you open it."
+        },
+        {
+          "b": "cue",
+          "text": "(Tapping on gauge glass.)"
+        },
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "This needle. It shakes, and when it stops shaking, that's when."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "Correction recorded. Item 37, waiting time changed to confirmation that the gauge is steady. Please state your grounds."
+        },
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "Grounds. On the 12th of last month I opened it at five minutes and the pressure jumped. It's in the log. I'm the one who opened it that day. Those are my grounds."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "Recorded. We will move on to item 38."
+        },
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "38 stays as is. That one's right."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "As is. Item 39."
+        },
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "Item 39. I'll read it. \"Close discharge valve and check circulation.\" The order's backwards. You check the circulation first, then you close it. If you close it and then check, it's too late."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "What happens if it is too late?"
+        },
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "That needle starts shaking again. Then you're back to the beginning. There goes your day."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "Correction recorded. Item 39, order reversed. Please state your grounds."
+        },
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "My grounds are… I've lost a day to it three times. Those are my grounds. The log's only got two. One I didn't write down. Back then I didn't know you were supposed to."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "I will record it as three. Grounds will be entered as two log entries and one statement."
+        },
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "Put it down like that. One statement."
+        },
+        {
+          "b": "cue",
+          "text": "(End of recovered section.)"
+        },
+        {
+          "b": "cut"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0287",
+      "type": "LG",
+      "source": "Correction record intake ledger · monthly close",
+      "time": "Day 280 18:00",
+      "provenance": "Collected Day 280 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Correction record intake ledger (monthly)",
+          "rows": "Received                               12\nAdopted                                12\nRejected                               0\nBy crew                                Maintenance Crew 3: 7 · Maintenance Crew 1: 3 · Operations Crew: 2\nIncorporated into training materials   9\nIn progress                            3",
+          "note": "Reason for rejection box: not used.\nOf those received, 4 rest on a statement only. All adopted."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0288",
+      "type": "FR",
+      "source": "○○ Reactor Building, Maintenance Crew 3 control room · continuous recording",
+      "time": "Day 283 14:20",
+      "provenance": "Collected Day 284 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Control room. Voice guidance.)"
+        },
+        {
+          "b": "speech",
+          "who": "System",
+          "text": "Beginning the Unit 3 cleaning procedure. Start the circulating pump first."
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "No. You can't do it that way here."
+        },
+        {
+          "b": "speech",
+          "who": "System",
+          "text": "Explain the reason."
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "That's a reconditioned seal in there now. Go by what a new one can take, run the pump first, and it won't hold the pressure early on. You open the bypass first, bring the pressure down to half, start it there, listen for the seal to seat, and then take it up to full."
+        },
+        {
+          "b": "speech",
+          "who": "System",
+          "text": "Explain the criterion for confirming the sound."
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "If it squeals twice and stops, it's seated. If it keeps on past three, shut it down."
+        },
+        {
+          "b": "speech",
+          "who": "System",
+          "text": "Recorded. The Unit 3 cleaning procedure has been updated. Do you want to proceed with the updated procedure?"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Go ahead."
+        },
+        {
+          "b": "speech",
+          "who": "System",
+          "text": "Proceeding with the updated procedure. Opening bypass."
+        },
+        {
+          "b": "cue",
+          "text": "(A valve. The pump starting up. Two squeals. They stop.)"
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "(quietly) There we go."
+        },
+        {
+          "b": "speech",
+          "who": "System",
+          "text": "Raising to full pressure."
+        },
+        {
+          "b": "cue",
+          "text": "(The pump gets louder.)"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "(to someone else) You heard that just now, right? Twice. There was no third one."
+        },
+        {
+          "b": "cue",
+          "text": "(A short answer from a distance. Cannot be made out.)"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "That's the one to memorize."
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "kiki_17",
+        "B": "one_latte",
+        "C": "gray_socks"
+      },
+      "kind": "record",
+      "id": "0289",
+      "type": "WA",
+      "source": "Community information board · saved copy",
+      "time": "Day 286 21:00",
+      "provenance": "Collected Day 287 07:00 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0289.jpg",
+          "alt": "A thermos and a worn lunch bag on a kitchen counter, with kimchi packed in its own container. Only the hands of two people are in the frame.",
+          "caption": "Attached to board post · Day 286"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "21:00",
+          "who": "A",
+          "text": "To those of you who pack lunches for the early shift, what do you use for a thermos? My soup is lukewarm by lunchtime. I pack it and I eat it, so there's nobody to ask"
+        },
+        {
+          "b": "post",
+          "ts": "21:07",
+          "who": "B",
+          "text": "A double-walled stainless one. Before you fill it, pour in boiling water, let it warm up, and pour that out. That alone makes a difference. My wife is on the early shift, and I've been packing hers for half a year now. The kimchi goes in separately. If the juice gets into anything, she won't eat it. Here's a photo",
+          "reply": true
+        },
+        {
+          "b": "post",
+          "ts": "21:15",
+          "who": "C",
+          "text": "I pack my mother's. She's on nights. I make soup so it's there for her when she gets home in the morning, and the radish softens faster if you slice it thin. That's the only thing I know"
+        },
+        {
+          "b": "post",
+          "ts": "21:24",
+          "who": "A",
+          "text": "Kimchi separate. I hadn't thought of that. I've written it down",
+          "re": "B"
+        },
+        {
+          "b": "post",
+          "ts": "21:40",
+          "who": "B",
+          "text": "My wife was just made crew chief. She didn't say much about it, so I didn't either, and I grilled some meat. I thought I'd at least put it down here"
+        },
+        {
+          "b": "post",
+          "ts": "21:58",
+          "who": "C",
+          "text": "My mother was made one last month. I couldn't manage meat, so I fried two eggs. She ate one and said the other was mine",
+          "re": "B"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0290",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 288 16:00",
+      "provenance": "Collected Day 288 16:00 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0290.jpg",
+          "alt": "Two stacks of record sheets side by side on a desk. One is thin, the other about three times as thick. A ruler lies in front of them.",
+          "caption": "Correction records for preservation, before transfer · Day 288"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Indoors. A stack of paper being set down. Twice.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) Check before transfer. Correction records, for preservation."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Left. Stack from three months ago. Eleven sheets. Right. This month's stack. Thirty-four sheets."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Ruler. Four millimeters. Thirteen millimeters."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Same form. Same paper. One photo, side by side."
+        },
+        {
+          "b": "cue",
+          "text": "(Shutter, once.)"
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Signature boxes. Left stack, signed in the collector's box. Site box blank. Right stack, signed in the site box. In the collector's box, one word. Received."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Writing on the right is pressed in hard. A gloved hand."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Eleven sheets, thirty-four sheets. Transfer."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0291",
+      "type": "FR",
+      "source": "○○ Power Plant, Unit 3 control room · shift handover, continuous recording",
+      "time": "Day 291 06:10",
+      "provenance": "Collected Day 292 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Control room. Pages of the handover log turning. Coffee being poured.)"
+        },
+        {
+          "b": "speech",
+          "who": "Night shift",
+          "text": "There she is. Sit down. Not much of a night. Switched over one of the feed pumps at four, and that's about it."
+        },
+        {
+          "b": "speech",
+          "who": "Lee Soo-yeon",
+          "text": "At four. Which one?"
+        },
+        {
+          "b": "speech",
+          "who": "Night shift",
+          "text": "Number 2's on. Giving number 1 a rest. It's in the handover log."
+        },
+        {
+          "b": "speech",
+          "who": "Lee Soo-yeon",
+          "text": "Hang on a second."
+        },
+        {
+          "b": "cue",
+          "text": "(Dialing. Ringing.)"
+        },
+        {
+          "b": "speech",
+          "who": "Lee Soo-yeon",
+          "text": "Mom. It's me. Did you take your 6:30? …Not yet? Take it now. With the whole glass of water. And the nine o'clock one, I put that up on the fridge door, so look there. …Yes. I'm coming for lunch. 12:30. Bye."
+        },
+        {
+          "b": "cue",
+          "text": "(Receiver being put down.)"
+        },
+        {
+          "b": "speech",
+          "who": "Lee Soo-yeon",
+          "text": "Sorry. Go on."
+        },
+        {
+          "b": "speech",
+          "who": "Night shift",
+          "text": "I told you, there's nothing. Oh, one of the cooling tower fans sounds a little different. Number 3. Since yesterday. I wrote it up."
+        },
+        {
+          "b": "speech",
+          "who": "Lee Soo-yeon",
+          "text": "Fan number 3. I'll take a walk around at ten. Ten, fan. 12:30, home. Two, training on the start-up order."
+        },
+        {
+          "b": "speech",
+          "who": "Night shift",
+          "text": "You put all that in the one notebook?"
+        },
+        {
+          "b": "speech",
+          "who": "Lee Soo-yeon",
+          "text": "I've only got the one. The front's for here, the back's for home. Lately they've been meeting in the middle."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Night shift",
+          "text": "If you're going home at lunch, two's going to be tight."
+        },
+        {
+          "b": "speech",
+          "who": "Lee Soo-yeon",
+          "text": "It's fine if the bus is on time. If it isn't, I push the two o'clock to 2:30. I'm the one teaching it."
+        },
+        {
+          "b": "speech",
+          "who": "Night shift",
+          "text": "But you can't push the home ones."
+        },
+        {
+          "b": "speech",
+          "who": "Lee Soo-yeon",
+          "text": "The home ones are medicine."
+        },
+        {
+          "b": "cue",
+          "text": "(The handover log being signed.)"
+        },
+        {
+          "b": "speech",
+          "who": "Lee Soo-yeon",
+          "text": "Okay, I've got it. Go home and sleep."
+        },
+        {
+          "b": "speech",
+          "who": "Night shift",
+          "text": "I will. You eat something too."
+        },
+        {
+          "b": "cue",
+          "text": "(A door. Control room noise.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0292",
+      "type": "AN",
+      "source": "Changes to industrial training program · posted copy",
+      "time": "Day 294 09:00",
+      "provenance": "Collected Day 294 09:30 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "■ Changes to Industrial Training Program\n\nStarting with the next class, the training program will change as follows.\n\n1. Training materials will incorporate site correction records.\n2. The teaching staff will include a category for site crew chiefs. Appointment is by recommendation of each crew.\n3. Length of service as crew chief is not a requirement for appointment.\n4. Worksites with no correction records may consult the records of other worksites."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0293",
+      "type": "DX",
+      "source": "Technical and safety training schedule, another corridor · updated copy",
+      "time": "Day 285",
+      "provenance": "Collected Day 297 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Technical and safety training schedule (3rd update)",
+          "rows": "Course          Equipment handover Q&A · 32 questions\nSession         1\nTraining date   Not set\nSubjects        0\nInstructor      Not set\nQuestionnaire   Complete",
+          "note": "1st update: subjects 3 → 1.\n2nd update: subjects 1 → 0.\n3rd update: subjects 0. Schedule retained. Next update planned."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0294",
+      "type": "FR",
+      "source": "○○ Reactor Building, rules board at Building B entrance · continuous recording",
+      "time": "Day 300 09:10",
+      "provenance": "Collected Day 301 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Outdoors. Paper flapping in the wind. Two sets of footsteps.)"
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "Do I just read it out? (reading) One. Watch the third step on the Building B stairs, on days they've hosed it down."
+        },
+        {
+          "b": "speech",
+          "who": "Senior coworker",
+          "text": "Yeah. It's slippery. They've painted it I don't know how many times and it's still like that. Just the third one."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "Two. Gauge 6 reads half a mark high at night."
+        },
+        {
+          "b": "speech",
+          "who": "Senior coworker",
+          "text": "Under that light it does. It isn't really high. Somebody didn't know that once, got spooked and shut the thing down."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "Three. Reconditioned seals, twice."
+        },
+        {
+          "b": "speech",
+          "who": "Senior coworker",
+          "text": "That's a newer one. Look at the writing. That's somebody else's."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "None of this is in the procedure, right?"
+        },
+        {
+          "b": "speech",
+          "who": "Senior coworker",
+          "text": "Nope. It's not on paper. It's only on the wall."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "Who started writing it?"
+        },
+        {
+          "b": "speech",
+          "who": "Senior coworker",
+          "text": "No idea. It was here when I got here. I've put up two myself."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "Doesn't it wash off, being on a wall?"
+        },
+        {
+          "b": "speech",
+          "who": "Senior coworker",
+          "text": "Sure it does, when the rain blows in. So everybody copies it into their notebook before it goes. The wall's just the bulletin board. The notebooks are the original."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "So if there's a bunch of notebooks, there's a bunch of originals?"
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Senior coworker",
+          "text": "Back when I did deliveries, there was one original. It doesn't work that way here. Just copy it down for now. Start with the third step."
+        },
+        {
+          "b": "cue",
+          "text": "(A pencil. The paper goes on flapping.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0295",
+      "type": "LG",
+      "source": "Crew headcount ledger · weekly close",
+      "time": "Day 303 18:00",
+      "provenance": "Collected Day 303 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Crew headcount ledger",
+          "rows": "Maintenance Crew 3   9 (4 new)    Crew chief experience 7 months\nMaintenance Crew 1   8 (3 new)    Crew chief experience 11 months\nOperations Crew      11 (5 new)   Crew chief experience 9 months",
+          "note": "All crew chiefs appointed instructors for this class.\nLength of service column, instructor requirements: deleted."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0296",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 306 14:00",
+      "provenance": "Collected Day 306 16:00 · C-2",
+      "attribution": {
+        "subject": "Technical and safety training officer, another corridor",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: collection operations",
+        "testimonyTime": "Day 306 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to start with when collection began on your side."
+        },
+        {
+          "b": "speech",
+          "who": "Training officer",
+          "text": "Five months later than here. It was water first for us, back then. After water it was rations. Training wasn't next. It was the one after that."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "When was the questionnaire completed?"
+        },
+        {
+          "b": "speech",
+          "who": "Training officer",
+          "text": "The thirty-two questions. We did complete it. The way it worked, you read the last answer and wrote the next question from that, so it was a good questionnaire. A single question could take three days."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Why was it done then?"
+        },
+        {
+          "b": "speech",
+          "who": "Training officer",
+          "text": "Because that's when we had the hands. Before that we didn't have any to spare."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Training officer",
+          "text": "There were people to ask, though."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Yes."
+        },
+        {
+          "b": "speech",
+          "who": "Training officer",
+          "text": "By the time we'd made the questionnaire, there weren't."
+        },
+        {
+          "b": "silence",
+          "sec": 8
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What does the list of subjects look like now?"
+        },
+        {
+          "b": "speech",
+          "who": "Training officer",
+          "text": "Three to one, one to zero. We keep updating the schedule. Even with zero subjects. If we didn't, the course would be dropped, and once it's dropped there's nothing to show who's missing."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Then what do you use for training now?"
+        },
+        {
+          "b": "speech",
+          "who": "Training officer",
+          "text": "We take your correction records back with us. They're for other people's equipment, so a lot of it doesn't fit ours, but it turns out you need the records just to find out what doesn't fit."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And what do you give us in return?"
+        },
+        {
+          "b": "speech",
+          "who": "Training officer",
+          "text": "Records of what we didn't do. We didn't do this, and here's what happened. Nobody has that in more detail than we do. And there are people who want it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Who do you think you should have asked?"
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Training officer",
+          "text": "Their names are on the list. I've got the list. Does that answer it?"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0297",
+      "type": "KR",
+      "source": "Records Collection Team 4 interview · newcomer, ○○ Reactor Building, Maintenance Crew 3",
+      "time": "Day 309 15:00",
+      "provenance": "Collected Day 309 16:00 · C-2",
+      "preservation": "full",
+      "damage": {
+        "duration": "00:18:40"
+      },
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Training room. A chair.)"
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "Please begin with what has stayed with you from your training."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "So the chief says you listen to a pump with your feet, too. Through the floor. At first I had no idea what that meant, but now I sort of get it. You hear it better with your shoes off."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "When the procedure document and the crew chief's instructions differ, which do you follow?"
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "The chief."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "May I ask the reason?"
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "If the chief gets something wrong, the chief fixes it. Just last week it was, I taught you one thing wrong, and that got fixed first thing in the morning. The seal, it's not three squeals, it's two. The manual never gets fixed."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "No, wait. I guess these days the manual does get fixed. Because the chief fixes it."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "Where do you see the corrected manual?"
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "The training materials. Item 37's different in last month's and this month's. I put them side by side. Nobody told me to or anything."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "Why did you compare them?"
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "I have to know which one to memorize. If I memorize both I'll mix them up."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "Do you plan to stay in this work?"
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "Yeah. I only came because I got assigned here. But lately I can hear it. Just walking past. If a pump's okay or not. Once you start hearing it, that's it, this is what you do. The chief says."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "You have said \"the chief\" eight times today."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "You were counting?"
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "Keeping records is my job."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "Nine. Just now."
+        },
+        {
+          "b": "cue",
+          "text": "(A chair.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0298",
+      "type": "KR",
+      "source": "Correction record · ○○ Compressor Building",
+      "time": "Day 311 10:00",
+      "provenance": "Collected Day 315 · C-3",
+      "preservation": "lost",
+      "damage": {
+        "duration": "00:29:18"
+      },
+      "media": null,
+      "blocks": []
+    },
+    {
+      "kind": "record",
+      "id": "0299",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 313 16:30",
+      "provenance": "Collected Day 313 16:30 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0299.jpg",
+          "alt": "The same pier, the same spot. In the foreground a black bollard and a coiled line, then a railing. Beyond it one freighter and two cranes, with a mountain ridge behind. The ship at berth is not the one from last time.",
+          "caption": "Pier 7, Port of Busan, second visit · Day 313"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Outdoors. Waves. A crane in the distance.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) Pier 7. 16:30. Second time."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Same spot. Bollard. Railing. Two cranes. Mountains."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Different. Direction of the shadows. It was evening then, it's daytime now. No pallets stacked. Ship is a different ship. Smaller than that one."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Same. Line marks on the bollard. Rust on the third post of the railing. Rust a little wider."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One photo. Same angle. Last time's photo out, held up, lined up."
+        },
+        {
+          "b": "cue",
+          "text": "(Shutter, once.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Asked at the cargo yard if today was a day for the truck from last time. Not today, they said. Next time."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Line marks. Rust. Ship. Next time."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0300",
+      "type": "LG",
+      "source": "Night shift crew list · weekly close",
+      "time": "Day 314 18:00",
+      "provenance": "Collected Day 314 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Night shift crew list (weekly)",
+          "rows": "Mon   (name withheld) and 2 others — 2 women · 1 man\nTue   (name withheld) and 2 others — 3 women\nWed   (name withheld) and 2 others — 1 woman · 2 men\nThu   (name withheld) and 2 others — 2 women · 1 man\nFri   (name withheld) and 2 others — 2 women · 1 man",
+          "note": "Remarks: no change."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0301",
+      "type": "FR",
+      "source": "○○ Reactor Building, Maintenance Crew 3 training room · continuous recording",
+      "time": "Day 315 10:20",
+      "provenance": "Collected Day 315 11:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Training room. Chalk.)"
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "(reciting) Checks before start-up. One, lubricant level. Two, cooling water. Three, belt tension. Four…"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Hold on. There's one more between two and three."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "In the procedure, three's the belt."
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Put the back of your hand on the motor housing. If it ran yesterday, it's lukewarm. If it's cold, it's been sitting a good while, so you bring it up slow."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "That's not in the manual."
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "It's not in the manual."
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Write it down. Write it down, then memorize it."
+        },
+        {
+          "b": "cue",
+          "text": "(A pencil.)"
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "Back of the hand, or the palm?"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "The back. The palm's all callus, it won't tell you anything."
+        },
+        {
+          "b": "cue",
+          "text": "(The chalk goes on.)"
+        }
+      ]
+    }
+  ]
+}

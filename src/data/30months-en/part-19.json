@@ -1,0 +1,1130 @@
+{
+  "schemaVersion": 1,
+  "part": 19,
+  "book": "II",
+  "period": "Month 10.5 - Month 12",
+  "range": {
+    "from": "0302",
+    "to": "0319"
+  },
+  "items": [
+    {
+      "kind": "record",
+      "id": "0302",
+      "type": "LG",
+      "source": "Bearing supply ledger · monthly close",
+      "time": "Day 316 18:00",
+      "provenance": "Collected Day 316 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Bearing supply ledger (monthly close)",
+          "rows": "Deliveries pending              102\nLongest pending                 74 days\nReceived this month             11\nRequired this month             29\nSubstitute specs under review   7",
+          "note": "Of those pending, rotating equipment 88.\nOrder replies with an arrival date entered: 3. None entered on the rest."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0303",
+      "type": "FR",
+      "source": "Ulsan ○○ Process, Unit 2 control room · continuous recording",
+      "time": "Day 318 07:30",
+      "provenance": "Collected Day 318 18:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Control room. Ventilation. A door opening. Two sets of footsteps.)"
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "Top of the hour. I'm going out, be right back. Watch the screen."
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "The procedure says every thirty minutes. For the reading on 204."
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "204's not coming up on the screen right now. You read it off the gauge out there. Once an hour."
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "Not every thirty minutes?"
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "It's twelve minutes there and back. Go every thirty and you spend half the day walking. Once an hour. That's what the crew settled on."
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "Where is that in the procedure, what the crew settled on?"
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "It's not. It's up on the wall. There."
+        },
+        {
+          "b": "cue",
+          "text": "(Pages turning. Writing.)"
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "Come with me. I'll show you how to read it."
+        },
+        {
+          "b": "cue",
+          "text": "(A door. Footsteps. Echo between the pipes. Metal being tapped twice.)"
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "Why did you tap it just now?"
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "Needle sticks. Tap it and it goes back where it belongs."
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "The procedure doesn't say anything about tapping the gauge."
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "Whoever wrote the procedure never saw this gauge. It's an old one. New ones don't stick. There aren't any new ones, so we use this."
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "What if the reading's different before you tap it and after?"
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "After. Always."
+        },
+        {
+          "b": "cue",
+          "text": "(Writing.)"
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "Okay, wrote it down. After tapping. Always."
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "What do you want to write that down for?"
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "It's not in the procedure. If it's not in there, I write it down."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "Okay. Then here's another one. When you read it, get your eyes level with the needle. Look down at it from above and you're half a mark off."
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "Why?"
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "The glass is thick."
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "I'll write that down too."
+        },
+        {
+          "b": "cue",
+          "text": "(Footsteps. A door. Control room ventilation.)"
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "What did it read?"
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "11.4."
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "Write it down. With the time. And next to 204 put \"field.\" Later on, when there's a sensor and the numbers don't match, they'll have to know who took this one."
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "When does the sensor get here?"
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "Don't know. It's on order."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "If it's on order, does that mean it's coming?"
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "Coming is coming. On order is on order."
+        },
+        {
+          "b": "cue",
+          "text": "(Writing. The ventilation goes on.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0304",
+      "type": "LG",
+      "source": "Seal stock report · monthly close",
+      "time": "Day 321 18:00",
+      "provenance": "Collected Day 321 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Seal stock report (monthly close)",
+          "rows": "Stock index     61   (base 100)\nNew             44%\nReconditioned   56%",
+          "note": "Marking begun of seals in use after 2nd reconditioning.\nRuled beyond reconditioning and removed: 9."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0305",
+      "type": "LG",
+      "source": "Ledger of equipment converted for parts removal",
+      "time": "Day 324 18:00",
+      "provenance": "Collected Day 324 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Ledger of equipment converted for parts removal",
+          "rows": "Converted, cumulative   12 units\nConverted this month    3 units\nReason for conversion   Securing parts 3",
+          "note": "Items removed: see attached sheet.\nPlan to restart converted equipment: none."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0306",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 327 14:00",
+      "provenance": "Collected Day 327 16:00 · C-2",
+      "attribution": {
+        "subject": "Skilled worker, industrial gas compressors (Yeosu area)",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: equipment operations",
+        "testimonyTime": "Day 327 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to start with how the compressor has been lately."
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "Unit 3's running on a reconditioned seal. Reconditioned twice. The one that had been done once lasted four months. This one's in its second month and it already sounds different."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Why do you use a reconditioned seal a second time?"
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "Because they don't give me new ones. It's not that they won't give me one, they say there aren't any. If there aren't any, there aren't any. So you run it on what there is. That's the condition, for now."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How is your successor doing?"
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "The kid does the start-up alone now. Twice last week. I stood off to the side and watched the hands, that's all. They don't make mistakes. Whatever I could say in words, that's all been handed over. The hands, about half. Setting the angle when you change a seal, that still has to be my hands. That's the one thing left."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Why haven't you handed over that one thing yet?"
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "It's not that I haven't. A new seal has to come in, then I can teach it while we change it. No new seal comes in, so there's never a chance to teach it. A reconditioned one already has the angle in it. You can't teach on that."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "The drug comes every Thursday. We're up to the thirty-second. The next one's the day after tomorrow. That's not late. It's never once been late."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Have they told you the conditions for that drug?"
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "They still won't. The record, I've done all of it. Nine sheets out of ten. The last sheet is setting that angle. It's something you do with your hands, so it won't go on paper."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Have you heard anything about what happens when the record is finished?"
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "No. I asked. When it's finished it's finished, that's all they'll say. Whether the drug comes after that or it doesn't, they say that isn't in the conditions. If it isn't in the conditions, there's no knowing if it's there or it isn't."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Have you talked to your successor about that?"
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "No. All the kid has to learn is the start-up. The business with my drug, that's my condition."
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "When a seal comes. When one comes, I'll have the kid's hands put it in and I'll be standing behind. Then that's all ten sheets. What comes after that, I suppose I'll find out after that."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0307",
+      "type": "LG",
+      "source": "Sensor replacement delay ledger",
+      "time": "Day 330 18:00",
+      "provenance": "Collected Day 330 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Sensor replacement delay ledger",
+          "rows": "Replacements pending   47 points\nAverage delay          19 days\nAlso read by hand      31 points",
+          "note": "Hand reading sheets collected: 1 time daily.\nField gauge calibration requests received: 12. Calibration schedule not set."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0308",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 333 14:00",
+      "provenance": "Collected Day 333 16:30 · C-2",
+      "attribution": {
+        "subject": "Special cargo handling equipment operator (Port of Busan)",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: port operations",
+        "testimonyTime": "Day 333 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I'd like to ask how the equipment has been lately."
+        },
+        {
+          "b": "speech",
+          "who": "Cargo handler",
+          "text": "I only run Unit 1. Unit 2's down. Last month we took the inverter board out of Unit 2 and put it in Unit 1. So Unit 2 can't run now. There's no board in it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Why did you decide to take it out of Unit 2?"
+        },
+        {
+          "b": "speech",
+          "who": "Cargo handler",
+          "text": "I didn't decide it. That was the maintenance crew. Let's keep at least one going, they said. Better one that works than two that are half broken. And they're right. It's just, whenever I walk past Unit 2 I feel kind of bad. Most of that one still works too."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Do you operate Unit 1 on your own?"
+        },
+        {
+          "b": "speech",
+          "who": "Cargo handler",
+          "text": "Yes. When my predecessor was here, there were two of us. A machine each. Now it's just me on the one."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "May I ask about your predecessor?"
+        },
+        {
+          "b": "speech",
+          "who": "Cargo handler",
+          "text": "Isn't with us now. I'm going to keep that part short."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Cargo handler",
+          "text": "I did get taught. But only as far as doing it with somebody next to me. When you're inching in a hazardous container, there's this thing where you stop for half a beat right before the hook catches. That one you do when I'm next to you, that's what I was told. Don't do it by yourself. So I never did it by myself, not once. And then I didn't have anyone next to me."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How do you do it now?"
+        },
+        {
+          "b": "speech",
+          "who": "Cargo handler",
+          "text": "By myself. At first my hands shook. I didn't know how long half a beat was. Whenever I asked, how long is it, I'd get, depends on the wind that day, and the load. I knew that wasn't an answer and I asked anyway. My predecessor knew it wasn't an answer and gave it to me anyway. Now I've decided for myself. One count, before the hook makes its sound. That's my half a beat. I don't know if it's right. I haven't dropped anything yet."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Has anything changed since there was no one left to ask?"
+        },
+        {
+          "b": "speech",
+          "who": "Cargo handler",
+          "text": "I write things down. The things I never got told, I try them out and I write them down. And I'm not going to tell the next person, only do it when I'm next to you. That's a scary thing to say to somebody. I don't think my predecessor knew how scary. Or maybe I'm wrong. I don't know."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Cargo handler",
+          "text": "If the board for Unit 2 comes back, we can run the two of them. Is it coming? They say it's on order. I've heard that three times now."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0309",
+      "type": "LG",
+      "source": "Lubricant substitution record · monthly close",
+      "time": "Day 336 18:00",
+      "provenance": "Collected Day 336 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Lubricant substitution record (monthly close)",
+          "rows": "Specified product, usage   73%\nSubstitute, usage          27%",
+          "note": "Remarks on difference in viscosity of substitute: heat before filling.\nShortened change interval applied at 4 points.\nTags prohibiting mixing with substitute: all attached."
+        }
+      ]
+    },
+    {
+      "personas": {
+        "A": "somehow_ended_up_here",
+        "B": "small_tangerine",
+        "C": "furball"
+      },
+      "kind": "record",
+      "id": "0310",
+      "type": "WA",
+      "source": "Community information board · saved copy",
+      "time": "Day 338 21:00",
+      "provenance": "Collected Day 339 07:00 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0310.jpg",
+          "alt": "The steel door of the pump room in an apartment complex. Light from inside shows through the gap in a single line. The sign on the wall beside the door is out of focus and cannot be read.",
+          "caption": "Attached to board post · Day 338"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "post",
+          "ts": "21:00",
+          "who": "A",
+          "text": "I was on my way home from the night shift, walking past the pump room, and it sounds different. It used to just hum, and now there's a rattle in it. I only took a picture of the door, since we can't go in"
+        },
+        {
+          "b": "post",
+          "ts": "21:09",
+          "who": "B",
+          "text": "I've noticed it too. I can hear it if the window's open when I'm putting my kid to bed, and lately my kid wakes up from it. During the day I can't really tell",
+          "reply": true
+        },
+        {
+          "b": "post",
+          "ts": "21:16",
+          "who": "C",
+          "text": "I went to the management office today. They said it's been inspected and it's within the normal range. One part was changed, and that's why it sounds that way. I didn't ask what part"
+        },
+        {
+          "b": "post",
+          "ts": "21:24",
+          "who": "A",
+          "text": "Well, if it's in the normal range, that's fine. I still find myself listening for it at night, though. When did we all get to know what the pump sounds like?",
+          "re": "C"
+        },
+        {
+          "b": "post",
+          "ts": "21:41",
+          "who": "B",
+          "text": "I only know because my kid woke up. Before that I didn't even know where the pump room was",
+          "re": "A"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0311",
+      "type": "AN",
+      "source": "Reply to purchase order · recipient's copy",
+      "time": "Day 341 10:00",
+      "provenance": "Collected Day 346 16:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "notice",
+          "text": "Reply to Purchase Order\n\nItem: Mechanical seal for large pump (specifications attached)\nOrder no.: MAINT-PO-1187\n\nStock confirmed (another corridor).\nShipping schedule not set."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0312",
+      "type": "LG",
+      "source": "Bearing supply ledger · monthly close",
+      "time": "Day 344 18:00",
+      "provenance": "Collected Day 344 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Bearing supply ledger (monthly close)",
+          "rows": "Deliveries pending              148\nLongest pending                 102 days\nReceived this month             6\nRequired this month             33\nSubstitute specs under review   15",
+          "note": "4 recovered from urban mine, judged fit for use and applied.\nOrder replies with an arrival date entered: 1. None entered on the rest."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0313",
+      "type": "IV",
+      "source": "Interview",
+      "time": "Day 346 14:00",
+      "provenance": "Collected Day 346 16:00 · C-2",
+      "attribution": {
+        "subject": "Purchasing, regional maintenance materials",
+        "interviewer": "Yoon Jae-kyung",
+        "purpose": "Records collection: materials operations",
+        "testimonyTime": "Day 346 14:00"
+      },
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Thank you for giving us a copy of the reply. I'd like to start with the day you received it."
+        },
+        {
+          "b": "speech",
+          "who": "Purchasing",
+          "text": "It came up on the screen first. With a green light. Stock exists. And then the box for the arrival date was empty. The paper came two days later. It's the same on paper. Two lines."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How did you read those two lines?"
+        },
+        {
+          "b": "speech",
+          "who": "Purchasing",
+          "text": "I thought, okay, this one exists, it isn't arriving. That's what we call them around here. Exists and arriving. It's the first thing we teach anybody new. Don't trust a green light. Only trust it if there's an arrival date."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How did that distinction come about?"
+        },
+        {
+          "b": "speech",
+          "who": "Purchasing",
+          "text": "You get one that's green and doesn't come. Then you get two. At first I thought the screen was wrong, so I put in an inquiry. It's not wrong, they said. The stock really does exist. It's just a long way off. So after that I quit asking. You ask, you get the same answer."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Where do they say it is?"
+        },
+        {
+          "b": "speech",
+          "who": "Purchasing",
+          "text": "Another corridor. That's all they put in the reply. They don't say which one. If you ask, they tell you it's two ships to get here. Well, that's enough for me. Wherever it is, it's not here."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Do you ever get angry?"
+        },
+        {
+          "b": "speech",
+          "who": "Purchasing",
+          "text": "There's nobody to get angry at. The screen? The screen didn't lie. It said it exists, and it does. I used to do customer service for an online store. Back then it was the customers getting angry at me. Why isn't my order here. And I'd tell them, it's in the warehouse. Now I'm the customer. But I don't get angry. I know what that answer means."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What do you do when an arrival date comes up?"
+        },
+        {
+          "b": "speech",
+          "who": "Purchasing",
+          "text": "I print it out. On paper. I put it up on the wall. We've got a wall that's only for the ones with a date. We call it the arriving wall. When the thing gets here, you take the sheet down. Those are the best days, when you take one down. We took down one this month. I made fresh coffee that day."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Purchasing",
+          "text": "The arriving wall's pretty bare lately. That… go ahead and write that down. It's bare, and that's a fact too."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What will you do about this seal?"
+        },
+        {
+          "b": "speech",
+          "who": "Purchasing",
+          "text": "I put the reply in the file. The file for the ones with no arrival date. It's a thick file. I don't measure it. If you measure it once, you keep on measuring."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0314",
+      "type": "LG",
+      "source": "Overhaul schedule · quarterly close",
+      "time": "Day 349 18:00",
+      "provenance": "Collected Day 349 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Overhaul schedule (quarterly close)",
+          "rows": "Due                   26\nStarted               7\nDeferred              19\nReason for deferral   Parts pending 17 · staff 2",
+          "note": "Deferred overhauls carried to next quarter.\nOf 7 started, 5 using reconditioned parts."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0315",
+      "type": "FR",
+      "source": "○○ Mine, manned operator's cab · continuous recording",
+      "time": "Day 351 10:20",
+      "provenance": "Collected Day 351 11:00 · C-2",
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0315.jpg",
+          "alt": "An old manned operator's cab. One gloved hand is on a lever, and the seat beside it is empty. There is nothing on the seat but a hard hat. On the wall by the instrument panel, handwritten record sheets hang from a clip.",
+          "caption": "Taken on collection visit · manned operator's cab, mine · Day 351"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Operator's cab. Low drone of the drive. A lever.)"
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "(on radio) Shaft 3, nothing abnormal. Half loaded."
+        },
+        {
+          "b": "speech",
+          "who": "Radio",
+          "text": "Copy. Hold your speed. Collection team's on its way up to you. They want to take pictures."
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "(on radio) Copy. I cleared off the other seat."
+        },
+        {
+          "b": "cue",
+          "text": "(A door. Shutter, twice. A door.)"
+        },
+        {
+          "b": "silence",
+          "sec": 30,
+          "note": "drive running"
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "(to self) 10:20. Vibration normal. Temperature normal."
+        },
+        {
+          "b": "cue",
+          "text": "(A pencil. A record sheet being turned.)"
+        },
+        {
+          "b": "silence",
+          "sec": 25,
+          "note": "drive running"
+        },
+        {
+          "b": "cue",
+          "text": "(A door. One set of footsteps.)"
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "Hello. They told me afternoon, but I came early."
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "Have a seat. Hard hat on. And don't put your hands on anything yet."
+        },
+        {
+          "b": "cue",
+          "text": "(A chair.)"
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "See that paper? Once an hour we fill that in. Vibration, temperature, sound. There's no column for sound, so it goes in the margin. Good, normal, abnormal."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "What about the screens?"
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "Those are all we've got. Only one of the three comes on."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "I heard this used to be remote. That they ran it off a screen in the office."
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "They did. I was in the office too. Ten years."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "So how come there's a person in here again?"
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "It's not that they needed people again. They ran out of parts."
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "Things kept dropping out of the control panel, one at a time, and then one day the remote wouldn't connect. So I came out to this seat. Nobody called us back. There just wasn't any other way left to run the machine. You ought to know that, sitting here. It's nothing to feel good about, and nothing to feel bad about."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "Okay."
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "I hadn't held one of these in ten years. The hands remember. My head had to go back through the procedure, but my hands didn't. So let your hands learn it first. Today you just sit there and watch."
+        },
+        {
+          "b": "cue",
+          "text": "(A lever. The drive climbs in pitch.)"
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "(on radio) Shaft 3, loading complete. Bringing it up."
+        },
+        {
+          "b": "speech",
+          "who": "Radio",
+          "text": "Copy."
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "Listen to the sound now. Going up, this is normal. If it's lower than this, kind of grinding, that's abnormal. That's when you tell me."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "What does that sound like?"
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "You'll know when you hear it. You don't have to know it yet. Ride in here three months and you'll know. I did."
+        },
+        {
+          "b": "silence",
+          "sec": 20,
+          "note": "drive running"
+        },
+        {
+          "b": "cue",
+          "text": "(A few bars of humming, mixed in with the drive.)"
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "What song is that?"
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "No idea. It's one my hands remember. I used to sing it in here, ten years ago."
+        },
+        {
+          "b": "cue",
+          "text": "(The drive goes on.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0316",
+      "type": "LG",
+      "source": "Seal stock report · monthly close",
+      "time": "Day 353 18:00",
+      "provenance": "Collected Day 353 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Seal stock report (monthly close)",
+          "rows": "Stock index     40   (base 100)\nNew             28%\nReconditioned   72%",
+          "note": "Marking begun of seals in use after 3rd reconditioning.\nRuled beyond reconditioning and removed: 14."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0317",
+      "type": "FR",
+      "source": "Regional Public Production Line 2, anteroom · continuous recording",
+      "time": "Day 355 09:40",
+      "provenance": "Collected Day 356 09:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Cleanroom anteroom. Air shower. A door opening. Two sets of footsteps.)"
+        },
+        {
+          "b": "speech",
+          "who": "Line chief",
+          "text": "Let's do the filters first. The last lot of spec filters runs out with this batch. There aren't any for the next one."
+        },
+        {
+          "b": "speech",
+          "who": "Process",
+          "text": "Read me the lot number, please."
+        },
+        {
+          "b": "speech",
+          "who": "Line chief",
+          "text": "203, 417. You just saw it on the screen."
+        },
+        {
+          "b": "speech",
+          "who": "Process",
+          "text": "I know. Once more. 203, 417. And the expiration date?"
+        },
+        {
+          "b": "speech",
+          "who": "Line chief",
+          "text": "The first of next month."
+        },
+        {
+          "b": "speech",
+          "who": "Process",
+          "text": "The first. All right, this batch we run on those. The next batch is the problem. What do we have for substitute filters?"
+        },
+        {
+          "b": "speech",
+          "who": "Line chief",
+          "text": "There's one that's a grade coarser. Two boxes in the storeroom. I say we run it on those. If we don't, the line stops."
+        },
+        {
+          "b": "speech",
+          "who": "Process",
+          "text": "We'll run it. But one run on those isn't production. Getting it to match once isn't reproducing it. The second has to come out the same as the first before I'll call it production. Until then it gets labeled a test batch."
+        },
+        {
+          "b": "speech",
+          "who": "Line chief",
+          "text": "They'll take it the minute it comes out, you know, the people upstairs. They did last time."
+        },
+        {
+          "b": "speech",
+          "who": "Process",
+          "text": "Taking it is up to them. The label is up to us. If it goes out of here marked \"test,\" whoever gets it will know."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Line chief",
+          "text": "You're not going to ask me for the substitute lot?"
+        },
+        {
+          "b": "speech",
+          "who": "Process",
+          "text": "I am. Go ahead."
+        },
+        {
+          "b": "speech",
+          "who": "Line chief",
+          "text": "811, 026. Both boxes, same lot."
+        },
+        {
+          "b": "speech",
+          "who": "Process",
+          "text": "811, 026. Two boxes, same lot. Good. Then the first test batch is this afternoon and the second is next week. In between, if there are any spec filters left over, we do one more run on those and compare."
+        },
+        {
+          "b": "speech",
+          "who": "Line chief",
+          "text": "I told you, spec's done after this batch."
+        },
+        {
+          "b": "speech",
+          "who": "Process",
+          "text": "I know. That's why I want this batch properly recorded. It's what we'll be comparing to. And if spec filters come in again, we compare again."
+        },
+        {
+          "b": "speech",
+          "who": "Line chief",
+          "text": "Are they coming in again?"
+        },
+        {
+          "b": "speech",
+          "who": "Process",
+          "text": "I don't know. They're on order."
+        },
+        {
+          "b": "cue",
+          "text": "(Pages turning.)"
+        },
+        {
+          "b": "speech",
+          "who": "Process",
+          "text": "The spec filter lot. One last time."
+        },
+        {
+          "b": "speech",
+          "who": "Line chief",
+          "text": "…203, 417."
+        },
+        {
+          "b": "speech",
+          "who": "Process",
+          "text": "Good. Let's go in."
+        },
+        {
+          "b": "cue",
+          "text": "(Air shower. A door closing.)"
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0318",
+      "type": "LG",
+      "source": "Projected overhauls, next quarter",
+      "time": "Day 357 18:00",
+      "provenance": "Collected Day 357 19:00 · C-2",
+      "preservation": "full",
+      "media": null,
+      "blocks": [
+        {
+          "b": "ledger",
+          "name": "Projected overhauls, next quarter",
+          "rows": "Due next quarter 41 · originally projected 23\n  Deferred from this quarter     19\n  Newly due                      22\nStart plan                       Not set",
+          "note": "Reason for exceeding projection: (blank)\nPlan to secure parts: ordering in progress."
+        }
+      ]
+    },
+    {
+      "kind": "record",
+      "id": "0319",
+      "type": "PV",
+      "source": "Personal voice memo",
+      "time": "Day 358 22:00",
+      "provenance": "Collected Day 358 22:00 · C-1",
+      "attribution": {
+        "recorder": "Yoon Jae-kyung"
+      },
+      "preservation": "full",
+      "media": [
+        {
+          "type": "image",
+          "src": "/30months/m/0319.jpg",
+          "alt": "Nine ledgers stacked on a desk. The top one lies open, and the last line of the open page is blank.",
+          "caption": "Sorting materials for transfer · Day 358"
+        }
+      ],
+      "blocks": [
+        {
+          "b": "cue",
+          "text": "(Recording starts. Indoors. Papers being sorted.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) Sorting this month's transfer. Eighteen items."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Ledgers, nine. Interviews, three. Field recordings, three. Board, one. Reply, one. This, one."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "First month that's been half ledgers. Goes on the classification label. The month of ledgers."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "All nine stacked, one photo. Thickness, two joints of a finger."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Counting ledgers with the last box blank. Six of nine. A remarks box, and nothing in it. Counted, that's all."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Opened last month's box and counted that month's. Three of twelve were ledgers. The month before, two of eighteen. The month of what. That changes from month to month."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Thursday call, three minutes. Next week, Thursday again."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "That's all."
+        },
+        {
+          "b": "cue",
+          "text": "(Recording ends)"
+        }
+      ]
+    }
+  ]
+}

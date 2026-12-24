@@ -80,6 +80,15 @@ body.archive-site :focus-visible {
   font-variant-numeric: tabular-nums;
 }
 
+.archive-language-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-width: 44px;
+  height: 100%;
+  color: var(--archive-ink-2);
+}
+
 .archive-main {
   width: 100%;
   max-width: var(--archive-measure);
@@ -1021,4 +1030,15 @@ body.archive-site :focus-visible {
 
 .archive-notice-body {
   white-space: pre-line;
+}
+
+/* English ledger keys run longer than Korean ones; let them wrap. */
+@media (max-width: 700px) {
+  html[lang="en"] .archive-ledger-table td.archive-ledger-key {
+    padding-right: 1.1rem;
+    white-space: normal;
+  }
+  html[lang="en"] .archive-ledger-table td.archive-ledger-value {
+    width: auto;
+  }
 }

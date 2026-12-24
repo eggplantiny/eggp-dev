@@ -144,6 +144,27 @@ test("every published reader retains its URL and returns directly to the content
   }
 });
 
+test("every part has an English edition that links back to its original", async () => {
+  for (const document of published) {
+    const route = `30months/part/${document.part}`;
+    const korean = await readPage(route);
+    const english = await readPage(`en/${route}`);
+    assert.match(english, /<html[^>]+lang="en"/);
+    assert.ok(english.includes('href="/en/fiction/#contents"'));
+    assert.ok(english.includes('href="/en/fiction/#notice"'));
+    assert.ok(english.includes(`href="/${route}/"`));
+    assert.ok(korean.includes(`href="/en/${route}/"`));
+    for (const html of [korean, english]) {
+      assert.ok(html.includes(`hreflang="ko" href="https://eggp.dev/${route}/"`));
+      assert.ok(
+        html.includes(`hreflang="en" href="https://eggp.dev/en/${route}/"`),
+      );
+    }
+    const main = english.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1];
+    assert.ok(main && !/[\uac00-\ud7a3]/.test(main), `Korean left in ${route}`);
+  }
+});
+
 test("GA Arguments queue, Vercel analytics, canonical URLs, and indexability survive", async () => {
   const routes = [
     "",
@@ -153,6 +174,7 @@ test("GA Arguments queue, Vercel analytics, canonical URLs, and indexability sur
     "en/projects",
     "en/fiction",
     ...published.map((document) => `30months/part/${document.part}`),
+    ...published.map((document) => `en/30months/part/${document.part}`),
     "essays/ko/compiling-a-novel",
     "essays/en/compiling-a-novel",
     "essays/ko/superintelligence-in-my-hands",
@@ -258,12 +280,12 @@ test("English pages render actual English content and keep readers in their loca
   assert.ok(!englishHome.includes("AI, 소프트웨어, 창작에 관해"));
   assert.match(englishProjects, /A terminal you share with AI agents/);
   assert.ok(englishProjects.includes('href="https://conn.eggp.dev/"'));
-  assert.match(englishFiction, /Novel text in Korean/);
-  assert.match(englishFiction, /Read in Korean/);
+  assert.match(englishFiction, /English edition/);
+  assert.match(englishFiction, /Start reading/);
   assert.match(englishFiction, /<h1>30 Months<\/h1>/);
   for (const document of published)
     assert.ok(
-      englishFiction.includes(`href="/30months/part/${document.part}/"`),
+      englishFiction.includes(`href="/en/30months/part/${document.part}/"`),
     );
   const essay = await readPage("essays/en/compiling-a-novel");
   assert.ok(essay.includes('href="/en/#essays"'));
