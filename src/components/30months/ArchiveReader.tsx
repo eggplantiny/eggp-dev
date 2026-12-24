@@ -534,6 +534,8 @@ export default function ArchiveReader({
           </a>
           {nextHref ? (
             <a href={nextHref}>다음 회차 →</a>
+          ) : document.part === "epilogue" ? (
+            <a href="mailto:eggplantiny@gmail.com?subject=30%EA%B0%9C%EC%9B%94%EC%9D%84%20%EC%9D%BD%EA%B3%A0">읽고 난 한 줄 남기기 →</a>
           ) : (
             <span>다음 회차 →</span>
           )}
