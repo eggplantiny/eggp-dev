@@ -165,6 +165,10 @@ test("every part has an English edition that links back to its original", async 
   }
 });
 
+test("the trimmed English part address leads to the English contents", async () => {
+  assert.match(await readPage("en/30months"), /url=\/en\/fiction\//);
+});
+
 test("GA Arguments queue, Vercel analytics, canonical URLs, and indexability survive", async () => {
   const routes = [
     "",
