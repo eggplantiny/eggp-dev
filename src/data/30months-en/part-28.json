@@ -20,7 +20,7 @@
       "blocks": [
         {
           "b": "notice",
-          "text": "■ Standard Controller Series Finalized\n\n1. Standard Series 8 for controllers is finalized.\n2. New production of existing series will stop. Existing series now in operation will be kept until the end of their service life.\n3. Replacement requests will state both the equipment number and the existing series number. Where the series number cannot be read, the nameplate will be attached.\n4. Drawings and training courses for the standard series will be kept open to the public.\n\n* This notice is not an instruction to withdraw existing controllers now in operation."
+          "text": "■ Standard Controller Series Finalized\n\n1. The 8 standard series for controllers are finalized.\n2. New production of existing series will stop. Existing series now in operation will be kept until the end of their service life.\n3. Replacement requests will state both the equipment number and the existing series number. Where the series number cannot be read, the nameplate will be attached.\n4. Drawings and training courses for the standard series will be kept open to the public.\n\n* This notice is not an instruction to withdraw existing controllers now in operation."
         }
       ]
     },
@@ -742,7 +742,7 @@
       "kind": "record",
       "id": "0461",
       "type": "LG",
-      "source": "Standard Series 8 failure and repair ledger · first quarter final",
+      "source": "Eight standard series: failure and repair ledger · first quarter final",
       "time": "Day 734 17:00",
       "provenance": "Collected Day 735 09:00 · C-2",
       "preservation": "full",
@@ -876,7 +876,7 @@
       "blocks": [
         {
           "b": "notice",
-          "text": "■ Check Before Requesting Standard Parts\n\n1. Parts for Standard Series 8 are subject to the cross-series compatibility table.\n2. The specification number will not be omitted, even for parts marked as common.\n3. Parts will not be used in place of parts from old equipment on the grounds that they look the same.\n4. When a removed part is brought in, the number of the equipment it came from will be written down as well.\n\n* Samples left at the counter can be collected with the receipt."
+          "text": "■ Check Before Requesting Standard Parts\n\n1. Parts for the 8 standard series are subject to the cross-series compatibility table.\n2. The specification number will not be omitted, even for parts marked as common.\n3. Parts will not be used in place of parts from old equipment on the grounds that they look the same.\n4. When a removed part is brought in, the number of the equipment it came from will be written down as well.\n\n* Samples left at the counter can be collected with the receipt."
         }
       ]
     },

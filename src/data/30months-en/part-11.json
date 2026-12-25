@@ -683,7 +683,16 @@
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "Fewer calls. Twenty-three last month, nine this month. Out of those, the ones who actually came in, four, three, …I'll leave it there. It's in the ledger."
+          "text": "Fewer calls. Twenty-three last month, nine this month. Out of those, the ones who actually came in, four, three,"
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "…I'll leave it there. It's in the ledger."
         }
       ]
     },

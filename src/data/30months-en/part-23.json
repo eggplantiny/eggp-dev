@@ -52,7 +52,16 @@
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "It's not something you want done fast. One, two, three, four, …five. They all matched. That evening I wrote in the log that they matched. There isn't really a box for that, so I put it under remarks."
+          "text": "It's not something you want done fast. One, two, three, four,"
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "…five. They all matched. That evening I wrote in the log that they matched. There isn't really a box for that, so I put it under remarks."
         },
         {
           "b": "speech",
@@ -120,7 +129,16 @@
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "There were six places and five came. I counted the five. The one, …the one I didn't count. Nothing came to count."
+          "text": "There were six places and five came. I counted the five. The one,"
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "…the one I didn't count. Nothing came to count."
         }
       ]
     },
@@ -148,7 +166,7 @@
         {
           "b": "speech",
           "who": "Filling staff",
-          "text": "The 7th? Filling truck 4173 pulled in at 10:20. Hose on, valve, gauge. 1,800 went in. At eleven the level was 1,912. The driver signed and left. That's it. That day, that was all there was."
+          "text": "The 7th? Filling truck 4173 pulled in at 10:20. Hose on, valve, gauge. 1,800 went in. At eleven the level was 1,844. The driver signed and left. That's it. That day, that was all there was."
         },
         {
           "b": "speech",

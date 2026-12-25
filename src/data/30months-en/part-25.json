@@ -217,7 +217,7 @@
         {
           "b": "speech",
           "who": "Moon Tae-ho",
-          "text": "I don't understand it. I count. I've had thirty-nine, and the next is Monday at ten. That's not a condition, but it's something I know. I only count what I know."
+          "text": "I don't understand it. I count. I've had sixty-four, and the next is Monday at ten. That's not a condition, but it's something I know. I only count what I know."
         },
         {
           "b": "speech",
@@ -414,7 +414,7 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Next. Crew chief interview, Thursday, three o'clock. One thing taken off the question sheet. Home."
+          "text": "Next. Crew chief interview, Friday, three o'clock. One thing taken off the question sheet. Home."
         },
         {
           "b": "speech",
@@ -987,7 +987,7 @@
           "b": "post",
           "ts": "21:30",
           "who": "A",
-          "text": "I took my child to the market today and we went past the line at the counter. My child pointed at one of the men and asked me, where does that man belong? I said I don't know. It was asked just the way you'd ask what school somebody goes to"
+          "text": "I took my child to the market yesterday and we went past the line at the counter. My child pointed at one of the men and asked me, where does that man belong? I said I don't know. It was asked just the way you'd ask what school somebody goes to"
         },
         {
           "b": "post",
@@ -1058,7 +1058,7 @@
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "All eight are here. That's with the ones that were moved in. I measure the levels in the morning. The lowest this morning was 62. At that level I don't sleep here."
+          "text": "All nine are here. That's with the ones that were moved in. I measure the levels in the morning. The lowest this morning was 62. At that level I don't sleep here."
         },
         {
           "b": "speech",
@@ -1107,7 +1107,16 @@
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "Three this month. Two last month. The month before that, …That's in the ledger. I'll stop counting there for today."
+          "text": "Three this month. Two last month. The month before that,"
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "…That's in the ledger. I'll stop counting there for today."
         }
       ]
     },

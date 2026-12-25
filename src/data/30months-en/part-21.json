@@ -253,7 +253,7 @@
         {
           "b": "speech",
           "who": "Moon Tae-ho",
-          "text": "I watch them take it apart. I watch them measure. I watch my successor write it down. And on Thursdays I have something of my own. Number nineteen was last Thursday, and the next is the day after tomorrow. That much I know. The notice has a date on it."
+          "text": "I watch them take it apart. I watch them measure. I watch my successor write it down. And on Thursdays I have something of my own. Number forty-three was last Thursday, and the next is in three days. That much I know. The notice has a date on it."
         },
         {
           "b": "speech",
@@ -463,7 +463,16 @@
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "Last month we took in three. Two from the capital area, one from the southeast. None so far this month. There were six calls, and the ones who actually came in, …I'll leave it there. It's in the ledger."
+          "text": "Last month we took in three. Two from the capital area, one from the southeast. None so far this month. There were six calls, and the ones who actually came in,"
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Han Ji-yeon",
+          "text": "…I'll leave it there. It's in the ledger."
         },
         {
           "b": "speech",
@@ -680,7 +689,16 @@
         {
           "b": "speech",
           "who": "Person in charge",
-          "text": "That's not up to me. If it were me. If it were me, I'm not even sure I'd want to know. Say they tell me six hours. I wouldn't know what to ask next."
+          "text": "That's not up to me."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Person in charge",
+          "text": "If it were me. If it were me, I'm not even sure I'd want to know. Say they tell me six hours. I wouldn't know what to ask next."
         }
       ]
     },
@@ -1140,7 +1158,7 @@
         {
           "b": "ledger",
           "name": "Tank level log (L · excerpt)",
-          "rows": "26th         660\n30th         588   Partial fill +200 (from passing medical support truck)\n3rd          316\n6th          112\n7th  10:20  Filling complete  +1,800\n7th  11:00  Level             1,912",
+          "rows": "26th         660\n30th         588   Partial fill +200 (from passing medical support truck)\n3rd          316\n6th          112\n7th  10:20  Filling complete  +1,800\n7th  11:00  Level             1,844",
           "note": "Containers brought in, 5 (from small facilities). Measured separately from storage tank.\nNext expected filling date box: to be entered later."
         }
       ]
