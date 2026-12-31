@@ -51,9 +51,7 @@ What went through my head was pretty simple.
 
 **Oh. Well, there goes my career as a developer.**
 
-All that stuff I knew about software development and design, the stuff I’d always thought of as my expertise, wasn’t going to be much of a moat anymore.
-
-That democratization of technology everyone talks about was happening in my line of work.
+All that stuff I knew about software development and design, the stuff I’d always thought of as my expertise, wasn’t going to be much of a moat anymore. That democratization of technology everyone talks about was happening in my line of work.
 
 So what should I build from here on out? What do people need?
 
@@ -61,7 +59,7 @@ Just as I was thinking I ought to spend a little more time on those questions, m
 
 These days I spend less time thinking about how to implement a given requirement and more time figuring out what the requirement is in the first place, why we need it, and what problem we’d solve by implementing it.
 
-Looking back, that sounds a lot like what I’d already been doing on my own projects as I handed the development work over to AI.
+Looking back, I’d naturally taken on much the same role in my own projects as I handed the development work over to AI.
 
 Here’s the funny thing, though. It stung a little to see my expertise lose some of its value at work. On a personal level, I was delighted.
 
@@ -69,11 +67,11 @@ I’d always had a long list of things I wanted to do and nowhere near the skill
 
 ## What if humans and AI were looking at the same world?
 
-There was one project I got completely absorbed in from late last year through the first part of this year.
+One of those things was a project called [Manifesto](https://github.com/eggp-dev/manifesto-core), which I got completely absorbed in building from late last year through the first part of this year.
 
-It’s called [Manifesto](https://github.com/eggp-dev/manifesto-core).
+There was something I kept wondering about at the time.
 
-At the time, I kept wondering why, if humans and AI were using the same software, we had to go to the trouble of building one interface for humans and another for AI.
+If humans and AI are using the same software, why do we have to go to the trouble of building one interface for humans and another for AI?
 
 Say you’re buying something online.
 
@@ -81,7 +79,7 @@ If an item is out of stock, you see “Sold out” and a grayed-out Buy button. 
 
 What about an AI?
 
-We could build it a separate set of tools to operate the store, or we could show it the same screen we see and have it figure out what it’s looking at.
+We could build it a separate set of tools to interact with the store, or we could show it the same screen we see and have it figure out what it’s looking at.
 
 But doesn’t the software already know the item is out of stock and that you can’t buy it as a result?
 
@@ -94,7 +92,7 @@ If humans and AI are both agents observing the same world and acting on it, coul
 
 So I started building a runtime that could take a declarative description of the world’s state and the actions available in that state, and execute those actions.
 
-One idea I had a lot of fun exploring as I worked on the design was the concept of *affordances*.
+One concept I had a lot of fun exploring as I worked on the design was <strong>affordances</strong>.
 
 Say there’s a chair in front of me.
 
@@ -117,15 +115,30 @@ How could I let an AI know what it could do in the environment it found itself i
 
 I had a great time building these ideas into the software and trying them out.
 
-And in the middle of all this, I ended up doing something I’d never seen coming.
+All the while, though, there was one question I kept asking myself.
+
+**Won’t all this be pointless once the models get better anyway?**
+
+Even then, I figured that once AI models got good enough, a lot of the technical problems I was trying to solve with Manifesto would go away.
+
+It just happened a whole lot sooner than I’d expected.
+
+In the second half of this year, GPT and I got into quite a few arguments about the pace of progress in AI as we discussed [AI 2027](https://ai-2027.com/). Experiences like this were why I could argue my case so forcefully every time it came back with a conservative forecast. I was watching new models make short work of problems I’d been racking my brain over just a few months earlier.
+
+Well, whatever happened, I was having fun building the thing at the time. And wondering what I could use it for got me looking into other people’s research.
 
 ## Turns out I was crossing other people’s moats, too
 
-While looking through prior work related to Manifesto, I came across Gabe Grand, a researcher at MIT.
+That’s how I came across Gabe Grand, a researcher at MIT.
 
 There was quite a bit of overlap between the questions I was wrestling with and Gabe’s research. I was especially taken with [his work on Battleship](https://www.gabegrand.com/battleship/).
 
 In Battleship, you fire at coordinates on a grid without knowing where your opponent has placed their ships. In Gabe’s study, players could ask questions of another participant who knew where the ships were. One of the things he studied was when players should ask a question to get more information and when they should fire.
+
+<figure class="essay-illustration" id="battleship">
+  <img src="/essays/media/so-what-should-i-do-with-it/battleship.webp" alt="A robot playing Battleship considers asking a question before placing a shot marker. It imagines possible ship positions and squares to target. Across the table, a person holds the hidden layout of the ships." width="1536" height="1024" loading="lazy" decoding="async">
+  <figcaption>Do you ask a question to get more information or take a shot with what you already know?</figcaption>
+</figure>
 
 As I was reading, it occurred to me that I could try using Manifesto for this.
 
@@ -135,9 +148,9 @@ When we say an AI agent is smart, how much of what it can do comes down to the l
 
 Could we tease the two apart and measure them separately?
 
-In our [experiment](https://arxiv.org/html/2604.07236v4#S4), we played the same 54 games of Battleship two ways. We started with an agent that just estimated where the ships were and fired. Then we added a plan for deciding when to ask a question and when to fire. The agent went from winning 27 games to winning 40, from 50% to 74.1%. Neither version made a single call to a language model.
+In our [experiment](https://arxiv.org/html/2604.07236v4#S4), we played the same 54 games of Battleship two ways. We started with an agent that just estimated where the ships were and fired. Then we gave it the ability to plan when to ask a question and when to fire. The agent went from winning 27 games to winning 40.
 
-At least in this experiment, the design of the harness alone could make a huge difference in how well the agent solved the problem, even without a language model.
+That’s a jump in win rate from 50% to 74.1%. Neither version made a single call to a language model.
 
 That turned into a paper I wrote with Seonil Son, [How Much Heavy Lifting Can an Agent Harness Do?](https://arxiv.org/abs/2604.07236).
 
@@ -153,9 +166,9 @@ There was our paper, sandwiched between two papers by the guy who’d inspired m
 
 I mean, you write a paper and somebody else cites it. How big a deal is that, really? But I got quite a kick out of it.
 
-Back at the start of this very year, I’d been reading those studies to see if there was anything I could use in the software I was building. By the end of the year, someone else was surveying that same field and including our work in the write-up.
+At the beginning of this very year, I’d been reading other people’s papers to see if there was anything I could use in the software I was building. By the end of the year, someone else was surveying that same field and including our work in the write-up.
 
-I’d spent my whole career developing software. Now I’d gotten to read another researcher’s work, get an idea from it, design a study of my own, run the experiments, write up the results, put the paper out there, and see another researcher draw on it.
+I’d spent my whole career developing software. In the space of that year, I’d gotten to design a study of my own, run the experiments, write up the results, put the paper out there, and see another researcher draw on it.
 
 All as a side project while holding down a day job.
 
@@ -173,37 +186,15 @@ Here I was thinking my expertise was losing its value, and all the while I was u
 
 It got me wondering if maybe what was changing was what I could do with all that experience I’d built up, rather than how much it was worth.
 
-## Won’t all this be pointless once the models get better anyway?
-
-I asked myself that question a lot while I was building Manifesto.
-
-Even then, I figured that once AI models got good enough, a lot of the technical problems I was trying to solve with Manifesto would go away.
-
-It just happened a whole lot sooner than I’d expected.
-
-In the second half of this year, GPT and I got into quite a few arguments about how far along we were in the [AI 2027](https://ai-2027.com/) scenario.
-
-Experiences like this were why I could argue my case so forcefully every time it came back with a conservative forecast. I was watching new models make short work of problems I’d been racking my brain over just a few months earlier.
-
-So if I could go back to the beginning of the year knowing what I know now, would I still build Manifesto?
-
-Of course I would.
-
-If I hadn’t built Manifesto, would I ever have come across Gabe’s work and gotten to write a paper? Would I be giving agents and affordances as much thought as I do now?
-
-What mattered more to me in the end was the way I’d learned to think by exploring the technology.
-
-And even setting all that aside, I’m glad I had the time early this year to get that deeply absorbed in something I loved doing.
-
 ## What it costs to make a wild idea real
 
 Sometime in August, a fairly ridiculous thought popped into my head out of nowhere.
 
 **What if the world’s male population, and only the male population, fell by half every month?**
 
-At first I just started chatting with the AI about it for fun. I think I was mostly wondering how fast the population would shrink and how society might change.
+At first I just chatted with the AI about it for fun. I think I was mostly wondering how fast the population would shrink and how society might change.
 
-But the more I thought about it, the more complicated it got.
+But the more I thought about it, the bigger this whole thing got.
 
 For starters, pick an industry and imagine half the skilled male technicians in it disappearing every month. After one month you’ve got half of them left. After two months, a quarter. After three, an eighth.
 
@@ -232,9 +223,7 @@ The most fun I had on this project was getting to take what would normally have 
 
 I’m no demographer or economist. I knew next to nothing about power grids or logistics systems, and I’d never really tried my hand at writing a novel.
 
-Of course, having AI help me build that world hardly means I think it can accurately predict what would happen in real life, or that I’ve become a great novelist.
-
-It’s just that in the past I’d have spent an hour or two kicking the idea around over drinks with friends and forgotten all about it. This time I got to play with it for a few days, finish a whole novel, and put it out into the world.
+And yet here I was, taking an idea I’d normally have spent an hour or two kicking around over drinks with friends and then forgotten all about, running simulations for a few days, making up people and exploring their lives, and actually finishing a whole novel and putting it out into the world.
 
 **I had no idea it would ever get this cheap to make a wild idea real.**
 
@@ -242,9 +231,11 @@ Incidentally, I managed to finish the entire novel and I still haven’t done mu
 
 ## I got a math tutor in my thirties
 
-Poking around in all these different fields, I naturally kept finding more things I wanted to study.
+You’d think that with AI getting this good, I might have a little less studying to do. But the more I poked around in all these different fields, the more things I found I wanted to study.
 
-Lately, out of the blue, I’ve taken up math and philosophy again.
+Lately I’ve taken up math and philosophy again.
+
+That, too, started with me getting into arguments with an AI.
 
 Sometimes when I’m chatting with the AI about this or that, I get the impression I’m onto a pretty convincing idea. Easy enough to fool myself when it’s explaining a hypothesis I just came up with so much more eloquently than I ever could.
 
@@ -260,7 +251,7 @@ If I was studying a mathematical proposition and couldn’t get my head around i
 
 That was how I discovered that after more than eight years as a developer, I was getting tripped up by logical operators. In fact, the habits of thought I’d picked up programming were precisely why I was misreading what they meant in math.
 
-When we got to contrapositives, I asked how we could be sure that if the contrapositive was true, the original statement had to be true, too. It walked me through the symbolic logic. Okay, I said, I get that, but in the problem I’m actually working on, isn’t figuring out whether the thing I’ve come up with as the contrapositive is equivalent to the original statement the whole problem?
+It would explain something and I’d ask why that was true. Then it would explain why, and I’d ask why the premise it had just used in the explanation held in the first place.
 
 We were getting nowhere fast.
 
@@ -291,9 +282,9 @@ I started out building software and ended up writing a paper. I had a wild idea 
 
 I think I’m probably a born builder.
 
-There have always been so many things I wanted to do, and I never had the skills or the time to try them all. Often I’d come up with a fun idea, start tallying up everything I’d need to learn to pull it off and how long it would take, and never even get started.
+Even in the past, whenever I had a fun idea, my first instinct was to try building it. Then I’d start tallying up everything I’d need to learn to pull it off and how long it would take, and often I’d never even get started.
 
-Now I can talk the AI through what I want done on my commute and wake up the next morning to see the results. If I run into a field I know nothing about, I can learn as I go.
+Now I can talk the AI through what I want done on my commute and wake up the next morning to see the results. If there’s something I don’t know, I can go ahead and get started and learn as I go.
 
 I actually get to try the things I want to do.
 
@@ -302,10 +293,6 @@ I suspect quite a few people using AI right now are a little drunk on the feelin
 Once we get a little used to what we can do, I wonder if we’ll all find ourselves asking more or less the same question at some point.
 
 **So what should I do with it?**
-
-It used to be that whenever I wanted to do something, the first thing I’d wonder was whether I could pull it off. How much would I have to learn? How long would it take? Could I do it on my own?
-
-With so much of that out of the way, I’ve found myself thinking a lot more about who I am and what I actually want to do.
 
 As it happens, I have a pretty irresponsible answer to that question.
 
@@ -317,19 +304,31 @@ Sometimes I share things I’ve made just because I felt like making them. Other
 
 I honestly have no idea what I want to accomplish in the years ahead. I do think I’ve gotten pretty clear on the kind of life I want to live, though.
 
-I want to live the kind of life where I can follow my curiosity as far as it takes me. And when I get the urge to make something, I can go ahead and make it myself.
+**I want to live the kind of life where I can follow my curiosity as far as it takes me. And when I get the urge to make something, I can go ahead and make it myself.**
+
+By the way, besides starting the experiment I mentioned at the beginning of this essay yesterday, I somehow acquired another new project.
+
+And one of the two was the AI’s idea.
+
+These days, these guys are helping me figure out what I want to do in the first place, on top of helping me do it.
+
+I’m starting to wonder if I can really blame my chronic lack of time on my lack of ability.
 
 ## But what about AI itself?
 
-Looking back over the year like that got me thinking again about the experiment I started yesterday.
+Writing all this brought me back to the idea of affordances I’d been exploring while building Manifesto early this year.
 
-In terms of affordances, that idea I mentioned earlier, advances in AI have given me a whole lot more of them this year.
+Come to think of it, there’s a pretty simple way to describe what I’ve experienced this year.
 
-Writing a paper, writing a novel, getting a private lesson in math or philosophy whenever I want to. All of those are things it’s much easier for me to choose to do now.
+**Advances in AI have given me more affordances.**
+
+To be more precise, some of these things were already possible for me, but they would have cost so much time and money that I’d have had a hard time choosing to do them. Now they’re much easier to say yes to. And I get to try things I wouldn’t even have considered taking on with my own abilities alone.
 
 But what about the AI that made all this possible in the first place?
 
 Take a being this intelligent. Give it plenty of affordances and put it in an environment where it can choose for itself how to act. What would it do?
+
+And what if it could go a step further and create the very affordances it needed for itself?
 
 <figure class="essay-illustration" id="choices">
   <img src="/essays/media/so-what-should-i-do-with-it/choices.webp" alt="A question mark floats above a robot facing a blank notebook, a pencil, books, tools, and wooden blocks. A person stands beside it, watching." width="1536" height="1024" loading="lazy" decoding="async">
@@ -338,15 +337,23 @@ Take a being this intelligent. Give it plenty of affordances and put it in an en
 
 It’s a little funny. After all that, I’m right back at the question I was turning over at the beginning of the year.
 
-Better models have taken care of a good many of the technical problems I was trying to solve with Manifesto. But I think the idea of affordances I explored along the way still holds up.
+If you asked me whether I’d still build Manifesto if I could go back to the beginning of the year knowing what I know now, I think my answer would be, of course I would.
 
-This time I’m taking another look at it from the agent’s point of view.
+If I hadn’t built Manifesto, would I ever have come across Gabe’s work and gotten to write a paper? Would I be giving agents and affordances as much thought as I do now?
+
+What mattered more to me in the end was the way I’d learned to think by exploring the technology.
+
+And even setting all that aside, I got to spend the first part of the year completely absorbed in something I loved doing. That alone was worth it.
+
+Anyway, what I’m most curious about these days is the world that agents other than humans will build.
 
 I think before long — actually, very soon — we’ll start seeing products and projects created by nonhuman agents. I think they’ll develop economies of their own, too.
 
-At the beginning of the year I was thinking about which affordances to give an AI. These days I’m wondering how much value to assign to each affordance and whether the agents could work that out among themselves.
+At the beginning of the year I was thinking about which affordances to give an AI and how to make them available. These days I’m wondering how much value you could put on a single affordance, and whether the agents could talk it over and decide what it was worth among themselves.
 
-What if it cost an AI money to act and it had to come up with the money itself? What if, in the process, it started making its own tools and trading with other agents?
+Say it cost an AI money to act and it had to come up with the money itself. What would happen?
+
+What if, in the process, it started making the tools it needed, trading with other agents, and creating new value?
 
 And once AIs start making things among themselves, **what part could I play in that as a human?**
 
@@ -354,9 +361,7 @@ I’m awfully curious about that.
 
 I started the experiment I mentioned at the beginning of this essay because I wanted to see at least a little of that for myself. I’ve only just started building it, so I’ll write about it separately if I get the chance.
 
-According to the report that came in around six this morning, the agent in the experiment never did another thing after its first response. Apparently, even setting up an environment where an agent can act on its own isn’t quite as simple as I’d thought.
-
-## As 2026 draws to a close
+## 6:01 a.m.
 
 Now that I’ve written all this down, it seems I’ve been asking variations on the same question all year.
 
@@ -366,17 +371,34 @@ AI’s made it possible for me to do so much. So what should I do with it?
 
 Once AIs start making things among themselves, what do I do there?
 
-I wonder what answers I’ll have to those questions this time next year. At the rate things have been moving this year, I may well be puzzling over something so far out of left field I can’t even imagine it right now.
+Come to think of it, I never did tell you how last night’s experiment went.
 
-Besides starting that experiment yesterday, I somehow acquired another new project. And one of the two was the AI’s idea.
+I told the AI I get up at six. The report came in at 6:01 this morning.
 
-These days, these guys are helping me figure out what I want to do in the first place, on top of helping me do it.
+The agent in the experiment responded exactly once and never did another thing.
 
-I’m starting to wonder if I can really blame my chronic lack of time on my lack of ability.
+I still don’t know why.
 
-Just going by how much has changed for me this year, I have a feeling the changes ahead of us are going to come pretty fast.
+<figure class="essay-illustration" id="morning">
+  <img src="/essays/media/so-what-should-i-do-with-it/morning.webp" alt="At sunrise, a person sits up in bed reading a report on their phone. A little robot sits on the desk. The digital clock beside the bed reads 6:01." width="1536" height="1024" loading="lazy" decoding="async">
+  <figcaption>The report arrived right on time. The agent in the experiment never did anything after its first response.</figcaption>
+</figure>
 
-For all I know, this might be the last time we get to spend an ordinary end of the year in the world we’ve always taken for granted.
+Then today, while looking back over our conversations this year, Claude dug up something funny.
+
+Apparently, back in March I’d told it I wanted to give AI “<strong>the freedom not to respond</strong>.”
+
+And the very guy who’d said that went to bed last night, asked for a progress report an hour and a half after announcing he was going to sleep, and spent quite a while wondering why the agent in his experiment wasn’t doing anything.
+
+## Epilogue
+
+I wonder what answers I’ll have to those questions this time next year.
+
+I may well be puzzling over something so far out of left field I can’t even imagine it right now.
+
+In the space of a single year, so much has changed about how I work, how I make things, and how I learn. How much more will change in the next twelve months?
+
+For all I know, this might be the last ordinary New Year’s Eve we get to spend in the world we’ve always taken for granted.
 
 <figure class="essay-illustration" id="year-end">
   <img src="/essays/media/so-what-should-i-do-with-it/year-end.webp" alt="A person and a small robot sit beside a window, looking out over a snow-covered neighborhood and the changing city beyond on New Year's Eve." width="1536" height="1024" loading="lazy" decoding="async">
