@@ -132,6 +132,8 @@ Could we tease the two apart and measure them separately?
 
 In our [experiment](https://arxiv.org/html/2604.07236v4#S4), we played the same 54 games of Battleship two ways. We started with an agent that just estimated where the ships were and fired. Then we added a plan for deciding when to ask a question and when to fire. The agent went from winning 27 games to winning 40, from 50% to 74.1%. Neither version made a single call to a language model.
 
+At least in this experiment, the design of the harness alone could make a huge difference in how well the agent solved the problem, even without a language model.
+
 That turned into a paper I wrote with Seonil Son, [How Much Heavy Lifting Can an Agent Harness Do?](https://arxiv.org/abs/2604.07236).
 
 And a few days ago I found out that a research team in Brazil had cited our paper in [a review of the literature on Battleship](https://proceedings.science/proceedings/sbpo-2026/paper/232888?lang=pt-br).
@@ -163,6 +165,8 @@ Of course I don’t think writing one paper puts me in the same league as those 
 Still, there’s something funny about it when you think about it.
 
 Here I was thinking my expertise was losing its value, and all the while I was using that very expertise to cross other people’s moats.
+
+It got me wondering if maybe what was changing was what I could do with all that experience I’d built up, rather than how much it was worth.
 
 ## Won’t all this be pointless once the models get better anyway?
 
@@ -312,9 +316,9 @@ I want to live the kind of life where I can follow my curiosity as far as it tak
 
 ## But what about AI itself?
 
-Something interesting occurred to me as I was writing this.
+Looking back over the year like that got me thinking again about the experiment I started yesterday.
 
-If I look back on the year in terms of affordances, that idea I mentioned earlier, advances in AI have given me a whole lot more of them.
+In terms of affordances, that idea I mentioned earlier, advances in AI have given me a whole lot more of them this year.
 
 Writing a paper, writing a novel, getting a private lesson in math or philosophy whenever I want to. All of those are things it’s much easier for me to choose to do now.
 
@@ -345,6 +349,8 @@ I’m awfully curious about that.
 
 I started the experiment I mentioned at the beginning of this essay because I wanted to see at least a little of that for myself. I’ve only just started building it, so I’ll write about it separately if I get the chance.
 
+According to the report that came in around six this morning, the agent in the experiment never did another thing after its first response. Apparently, even setting up an environment where an agent can act on its own isn’t quite as simple as I’d thought.
+
 ## As 2026 draws to a close
 
 Now that I’ve written all this down, it seems I’ve been asking variations on the same question all year.
@@ -357,7 +363,9 @@ Once AIs start making things among themselves, what do I do there?
 
 I wonder what answers I’ll have to those questions this time next year. At the rate things have been moving this year, I may well be puzzling over something so far out of left field I can’t even imagine it right now.
 
-By the way, besides starting that experiment yesterday, I somehow acquired another new project. And one of the two was the AI’s idea.
+Besides starting that experiment yesterday, I somehow acquired another new project. And one of the two was the AI’s idea.
+
+These days, these guys are helping me figure out what I want to do in the first place, on top of helping me do it.
 
 I’m starting to wonder if I can really blame my chronic lack of time on my lack of ability.
 
