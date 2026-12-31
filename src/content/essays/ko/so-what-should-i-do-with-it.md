@@ -135,6 +135,11 @@ IDE를 열고 내가 코드를 작성하다가 모르는 게 생기면 인공지
 
 배틀십은 상대방의 함선이 어디에 배치되어 있는지 모르는 상태에서 좌표를 지정해 공격하는 게임이다. Gabe의 연구에서는 함선의 위치를 알고 있는 다른 참여자에게 질문을 할 수 있도록 해두고, 언제 질문을 통해 정보를 더 얻어야 하는지, 언제 공격을 해야 하는지 등을 연구했다.
 
+<figure class="essay-illustration" id="battleship">
+  <img src="/essays/media/so-what-should-i-do-with-it/battleship.webp" alt="배틀십 보드게임을 하는 로봇이 공격 표시를 놓기 전에 질문을 던질지 고민하고 있다. 생각 속에는 예상되는 함선 위치와 공격 후보 칸이 있고, 맞은편의 사람은 숨겨진 배치도를 들고 있다." width="1536" height="1024" loading="lazy" decoding="async">
+  <figcaption>질문을 던져 정보를 더 얻을지, 지금 가진 정보로 공격할지를 결정한다.</figcaption>
+</figure>
+
 이걸 보다가 문득 내가 만들고 있는 Manifesto를 여기에 적용해 보면 어떨까 싶었다.
 
 그렇게 실험을 시작했고 이런저런 시도를 하다 보니 또 다른 의문이 생겼다.
