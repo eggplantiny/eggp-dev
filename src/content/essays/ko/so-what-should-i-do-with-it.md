@@ -5,8 +5,8 @@ date: 2026-12-31
 description: "개발자에서 PM/BA로, 논문과 소설, 그리고 다시 시작한 수학 공부까지. 인공지능과 함께한 2026년을 돌아본다."
 seoDescription: "인공지능과 함께 개발하고 연구하고 소설을 쓰고 수학을 공부하며, 엔지니어에서 PM/BA로 바뀐 2026년의 경험과 행위자에 관한 고민을 돌아본다."
 tags: ["AI", "소프트웨어", "행위자", "어포던스", "회고"]
-ogImage: "/og/essays/so-what-should-i-do-with-it.png"
-ogImageAlt: "빈 노트와 책, 공구 앞에서 무엇을 할지 고민하는 작은 로봇과 이를 지켜보는 사람"
+ogImage: "/og/essays/so-what-should-i-do-with-it-year-end.jpg"
+ogImageAlt: "사람과 작은 로봇이 함께 창가에서 연말의 겨울 도시를 바라보는 모습"
 draft: false
 ---
 

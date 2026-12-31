@@ -5,8 +5,8 @@ date: 2026-12-31
 description: "From developer to PM/BA, a research paper, a novel, and a return to studying math. A look back at my year with AI."
 seoDescription: "In 2026 I went from software engineer to PM/BA. I look back on building software, doing research, writing a novel, and studying math with AI, and on the questions I keep coming back to about agents."
 tags: ["AI", "software", "agents", "affordances", "year in review"]
-ogImage: "/og/essays/so-what-should-i-do-with-it.png"
-ogImageAlt: "A person watches as a little robot ponders what to do with a blank notebook, some books, and a set of tools."
+ogImage: "/og/essays/so-what-should-i-do-with-it-year-end.jpg"
+ogImageAlt: "A person and a small robot look out over a winter city on New Year’s Eve."
 draft: false
 ---
 
