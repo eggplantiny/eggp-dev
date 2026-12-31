@@ -87,6 +87,11 @@ IDE를 열고 내가 코드를 작성하다가 모르는 게 생기면 인공지
 
 어차피 인간과 인공지능 모두 같은 세계를 관찰하고 그 세계에 영향을 미치는 행위자라면, 소프트웨어가 가지고 있는 정보를 각자가 이해할 수 있는 형태로 제공해 주면 되지 않을까?
 
+<figure class="essay-illustration" id="shop">
+  <img src="/essays/media/so-what-should-i-do-with-it/shop.webp" alt="텅 빈 상품 진열대 앞에서 사람은 노트북의 비활성화된 구매 버튼을 보고, 로봇은 재고가 0이고 구매할 수 없다는 정보를 확인하고 있다." width="1536" height="1024" loading="lazy" decoding="async">
+  <figcaption>사람은 비활성화된 구매 버튼으로, 인공지능은 재고와 구매 가능 여부를 통해 같은 상태를 알 수 있다.</figcaption>
+</figure>
+
 이런 고민에서 출발해 세계의 상태와 그 상태에서 가능한 행동들을 선언적으로 정의하고 실행할 수 있는 런타임을 만들기 시작했다.
 
 이걸 설계하면서 재미있게 탐구했던 개념이 어포던스(Affordance)였다.

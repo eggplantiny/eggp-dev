@@ -87,6 +87,11 @@ But doesn’t the software already know the item is out of stock and that you ca
 
 If humans and AI are both agents observing the same world and acting on it, couldn’t the software just give each of them the information it already has in a form they can understand?
 
+<figure class="essay-illustration" id="shop">
+  <img src="/essays/media/so-what-should-i-do-with-it/shop.webp" alt="A person sees the grayed-out purchase button on a laptop while a small robot understands that the shop has zero stock and cannot offer the item for purchase." width="1536" height="1024" loading="lazy" decoding="async">
+  <figcaption>A person sees a grayed-out Buy button. An AI sees the stock count and whether it can buy the item. Both tell them the same thing.</figcaption>
+</figure>
+
 So I started building a runtime that could take a declarative description of the world’s state and the actions available in that state, and execute those actions.
 
 One idea I had a lot of fun exploring as I worked on the design was the concept of *affordances*.
