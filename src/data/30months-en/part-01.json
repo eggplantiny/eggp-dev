@@ -25,51 +25,55 @@
         {
           "b": "speech",
           "who": "Anchor (woman)",
-          "text": "Polls have closed, and 4.2 percent of the vote has now been counted nationwide. These are still early figures."
+          "text": "And the two candidates on your screen have just traded places again."
         },
         {
           "b": "speech",
           "who": "Anchor (man)",
-          "text": "That's right, and early on the lead will change hands a few times. Just in the regions on your screen now, it's flipped three times since eight o'clock."
+          "text": "Third time already, isn't it? They've only opened a handful of ballot boxes here. Every time a big batch of votes comes in from one precinct, the names switch sides."
         },
         {
           "b": "speech",
           "who": "Anchor (woman)",
-          "text": "Final turnout stands, provisionally, at 67.4 percent."
+          "text": "And nationwide we're still at just 4.2 percent counted. The polls have closed across the country. The preliminary figure for final turnout is 67.4 percent."
         },
         {
           "b": "speech",
           "who": "Anchor (man)",
-          "text": "That's slightly up on the last general election. We'll also be going live to the counting centers, and to each candidate's headquarters in turn."
+          "text": "Up slightly on the last general election. Tonight we have crews out at campaign headquarters as well as at the counting centers."
         },
         {
           "b": "cue",
-          "text": "(Standby screen for live remote. Test slate. Camera: Lee Hyung-gyu)"
+          "text": "(Test slate. Camera: Lee Hyung-gyu)"
         },
         {
           "b": "speech",
           "who": "Lee Hyung-gyu",
-          "text": "(audio bleed) Can you check my level a second? One, two, three. How many minutes till we're on?"
+          "text": "(over the feed) One, two. Still getting me with it down this low? It keeps peaking when they clap back there. How long have we got?"
         },
         {
           "b": "speech",
           "who": "Unidentified (studio line)",
-          "text": "Four. We're coming to you in four."
+          "text": "Four minutes. We're coming to you in four."
         },
         {
           "b": "speech",
           "who": "Lee Hyung-gyu",
-          "text": "Got it. Oh, and it looks like tonight's going to run long, so if there's any cup ramyeon left in the van, could somebody stash me one?"
+          "text": "Four. Won't have time to go down, then. Hey, if there's any cup noodles in the van, save me one. It's going to be a long night."
+        },
+        {
+          "b": "cue",
+          "text": "(Back in the studio)"
         },
         {
           "b": "speech",
           "who": "Anchor (man)",
-          "text": "You were getting picture and sound from one of our crews setting up there for a moment. Our apologies."
+          "text": "Our apologies. You just saw and heard part of a routine check on one of our feeds."
         },
         {
           "b": "speech",
           "who": "Anchor (woman)",
-          "text": "We'll have that live report for you shortly. Let's turn to the count in our next region."
+          "text": "Before we go live there, let's take a look at the district next door."
         }
       ]
     },
@@ -85,26 +89,36 @@
       "blocks": [
         {
           "b": "cue",
-          "text": "(Remote link to campaign headquarters. Applause and chanting overlap.)"
+          "text": "(Campaign office. Applause. The sound breaks up intermittently.)"
         },
         {
           "b": "speech",
           "who": "Election anchor",
-          "text": "We're joined now by candidate Lim Tae-seop. Can you hear us all right? How does the count look from where you are?"
+          "text": "Mr. Lim Tae-seop, can you hear us?"
         },
         {
           "b": "speech",
           "who": "Lim Tae-seop",
-          "text": "Yes, I can hear you fine. It's early yet, and we'll have to watch it through to the end. But before any of that, to everyone who came out here tonight, let me first—"
+          "text": "Oh, yes. They were telling me to look over here. I can hear you now."
+        },
+        {
+          "b": "speech",
+          "who": "Election anchor",
+          "text": "That gap's opening up a little. What do you make of it?"
+        },
+        {
+          "b": "speech",
+          "who": "Lim Tae-seop",
+          "text": "Well, we'll have to see it through to the end. We need every vote we can get. Before I get into that, the people standing behind me here, they've been here since this morning, and I'd like to thank—"
         },
         {
           "b": "cue",
-          "text": "(Contact noise on the microphone)"
+          "text": "(Something strikes the microphone hard.)"
         },
         {
           "b": "silence",
           "sec": 6,
-          "note": "chanting stops; a chair is dragged"
+          "note": "The chanting stops. A chair scrapes across the floor."
         },
         {
           "b": "speech",
@@ -114,16 +128,16 @@
         {
           "b": "speech",
           "who": "Election anchor",
-          "text": "All right, …all right. We seem to be having some trouble with that connection."
+          "text": "Mr. Lim?"
         },
         {
           "b": "cue",
-          "text": "(Studio transition sound)"
+          "text": "(Cut to the studio.)"
         },
         {
           "b": "speech",
           "who": "Election anchor",
-          "text": "We'll go back as soon as the link is restored. On to our next district."
+          "text": "Well, we're having some trouble with that feed. We'll try them again as soon as they're ready. On to our next district."
         }
       ]
     },
@@ -145,20 +159,20 @@
           "b": "post",
           "ts": "20:31",
           "who": "A",
-          "text": "anyone else just see that Lim Tae-seop interview?"
+          "text": "anyone catch what Lim Tae-seop said at the end"
         },
         {
           "b": "post",
           "ts": "20:32",
           "who": "B",
-          "text": "what about it",
+          "text": "didn't they cut him off halfway through his thank yous?",
           "reply": true
         },
         {
           "b": "post",
           "ts": "20:32",
           "who": "A",
-          "text": "cuts off dead in the middle of a sentence. somebody in back asked for a chair. around 2:41:00",
+          "text": "after that. someone asking for a chair. go to 2:41:00 on the replay",
           "re": "B"
         }
       ]
@@ -178,22 +192,22 @@
       "blocks": [
         {
           "b": "cue",
-          "text": "(Recording starts. Beginning of first sentence cut off.)"
+          "text": "(Recording starts mid-call. Opening cut off.)"
         },
         {
           "b": "speech",
           "who": "Kim Sang-jin",
-          "text": "—none of that. Don't summarize. Don't comment. What came in stays the way it came in. Put the time and the source on it, that's all."
+          "text": "—don't attach anything. No summary, no commentary. Just put down when you got it and where from."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What about the live links?"
+          "text": "So the live feed and the stuff people posted underneath, in one file—"
         },
         {
           "b": "speech",
           "who": "Kim Sang-jin",
-          "text": "Live links go in as live links. The comments, screenshot the whole page. We'll talk again in the morning."
+          "text": "Leave the feed alone. Get screenshots of the comments. Exactly the way they are now. See you in the morning."
         },
         {
           "b": "cue",
@@ -202,32 +216,74 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Desk chief's instructions. Doing it just as told."
+          "text": "Instructions from the desk. Source and time only."
+        },
+        {
+          "b": "cue",
+          "text": "(Refrigerator opens.)"
         },
         {
           "b": "silence",
-          "sec": 4,
-          "note": "refrigerator door opening and closing"
+          "sec": 4
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Saved today. Live links, one, the 20:17. Comments, eight screens. Got the original clip before whoever posted it took it down."
+          "text": "Today. One live feed, 20:17. Eight screenshots of comments. Got the clip before they took it down, too."
+        },
+        {
+          "b": "cue",
+          "text": "(Refrigerator closes.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "With Lim Tae-seop it looks like campaign fatigue. There were people to meet right up to this evening, and that was no collapse, just someone sitting down in a chair. Just need to check with the campaign tomorrow."
+          "text": "I think Lim Tae-seop's just worn out from campaigning. He was out meeting people right up till this evening. Watch it again, all he's doing is sitting down in a chair. Call his office tomorrow to check."
+        },
+        {
+          "b": "silence",
+          "sec": 3
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Texted Jun-seo not to meet up with anyone and to come straight home. Got an answer. Ramyeon first, then home."
+          "text": "Texted Jun-seo to come straight home. Don't meet up with anybody."
+        },
+        {
+          "b": "cue",
+          "text": "(Brief buzz.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "As long as we keep contact down, we should be fine."
+          "text": "Oh, here we go."
+        },
+        {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "He's getting ramyeon first."
+        },
+        {
+          "b": "cue",
+          "text": "(Taps on the screen.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "We've got ramyeon here."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "For now I think we'll be all right if we just cut down on the number of people we see."
         },
         {
           "b": "cue",
@@ -247,11 +303,11 @@
       "blocks": [
         {
           "b": "notice",
-          "text": "■ Emergency Room: Restricted Services\n\nBecause of a sharp increase in emergency room arrivals, treatment and waiting areas have reached capacity.\n\n- Patients who are able to walk will be screened first at the temporary reception desk outside the building.\n- New entry is limited to one family member per patient.\n- Patients with outpatient appointments should confirm that they can be seen before coming to the hospital.\n- Before transporting a patient by ambulance, please confirm capacity with the emergency room duty desk.\n\nRegistered patients may be called in a different order as conditions on site change."
+          "text": "■ Restrictions on emergency care\n\nA surge in arrivals has left no space in the emergency department or waiting area.\n\nIf you can walk, please go to the temporary intake desk outside the hospital for initial screening. Patients may be seen out of order depending on their condition.\n\n- New arrivals may bring one accompanying person per patient\n- Outpatients with appointments should check before coming in to confirm that they can be seen\n- Before transporting a patient by ambulance, check availability with the emergency department duty coordinator"
         },
         {
           "b": "hand",
-          "text": "* The outside desk is the tent in the parking lot. Not the white tent, the blue one."
+          "text": "※ There are two tents in the parking lot. Come to the blue one, not the white one."
         }
       ]
     },
@@ -272,37 +328,36 @@
         {
           "b": "speech",
           "who": "Anchor (woman)",
-          "text": "We are interrupting our regular programming to begin disaster coverage. Since the early hours of this morning, emergency rooms in several regions have seen a sudden surge of patients with acute symptoms of unknown cause. We go now to our reporter."
+          "text": "We interrupt our regular programming. Since early this morning, emergency departments in several regions have seen a sharp rise in patients with acute symptoms of unknown origin. Let's go to our reporter on the scene. Are they restricting care where you are, too?"
         },
         {
           "b": "speech",
           "who": "Reporter",
-          "text": "(phone-line audio) I'm outside the regional emergency medical center. Counting only the hospitals we've confirmed for ourselves, that's three— four. One more was confirmed just now. At all four, there are more patients arriving and waiting than the hospital can take."
+          "text": "(by phone) Yes, I'm at the Regional Emergency Medical Center. They're taking patients' details out in the parking lot. People keep asking me where the line ends. I can't see the end from here. Including this one, we've now confirmed that three emergency departments are over capacity—"
         },
         {
-          "b": "speech",
-          "who": "Anchor (woman)",
-          "text": "Do these patients have anything in common?"
-        },
-        {
-          "b": "speech",
-          "who": "Reporter",
-          "text": "Most of the patients who've been admitted or are waiting for a transfer are men. But every hospital counts differently, so at this stage it's hard to give you overall figures."
-        },
-        {
-          "b": "speech",
-          "who": "Anchor (woman)",
-          "text": "What are you seeing there?"
+          "b": "silence",
+          "sec": 2
         },
         {
           "b": "speech",
           "who": "Reporter",
-          "text": "The reception desk has been moved outside the building, and the line is still growing behind me. The hospital will say only that it is bringing in more staff."
+          "text": "Four. We just got confirmation from a fourth."
         },
         {
           "b": "speech",
           "who": "Anchor (woman)",
-          "text": "Health authorities say they are gathering reports of cases region by region. The cause and the route of transmission have not yet been confirmed. We'll bring you more as it's confirmed."
+          "text": "Anything the patients at those four hospitals have in common?"
+        },
+        {
+          "b": "speech",
+          "who": "Reporter",
+          "text": "Most of the people who've been admitted, and those waiting for transfers, are men. Some hospitals are counting the people waiting and some aren't, so it's hard to give you a reliable figure. All the hospital here will say is that they're bringing in more staff."
+        },
+        {
+          "b": "speech",
+          "who": "Anchor (woman)",
+          "text": "Health authorities are also gathering case reports by region. Neither the cause nor the route of transmission has been established. We'll bring you more as it comes in."
         }
       ]
     },
@@ -331,71 +386,86 @@
       "blocks": [
         {
           "b": "cue",
-          "text": "(Parking lot. The tent canvas snaps again and again in the wind. Numbers are called over a handheld megaphone.)"
+          "text": "(Parking lot. A gust rattles the tent. Portable loudspeaker.)"
         },
         {
           "b": "speech",
           "who": "Reception",
-          "text": "Number 131. One family member only, please. 131."
+          "text": "One thirty-one. Just one family member over here, please. One thirty-one."
         },
         {
           "b": "speech",
           "who": "Family of No. 187",
-          "text": "Excuse me. My father can't get up. I can't move him by myself."
+          "text": "Excuse me, could you hold this for me?"
         },
         {
           "b": "speech",
           "who": "Reception",
-          "text": "What number are you?"
+          "text": "Hold what?"
         },
         {
           "b": "speech",
           "who": "Family of No. 187",
-          "text": "187. I got it at seven this morning."
+          "text": "My place. I've got to go get Dad up. I've been trying on my own and I can't do it."
         },
         {
           "b": "speech",
           "who": "Reception",
-          "text": "You've got a while to go yet. Let me get you a wheelchair first. Where's the patient?"
+          "text": "Let me see your ticket. One eighty-seven."
         },
         {
           "b": "speech",
           "who": "Family of No. 187",
-          "text": "Next to the white tent, where we parked. You won't find him unless I come with you."
+          "text": "I got that at seven. This morning."
         },
         {
           "b": "speech",
           "who": "Reception",
-          "text": "If you step out of the line, getting you back in is— Hang on. Blue vest, over here, please!"
+          "text": "You've still got quite a wait. Tell you what, I'll send a wheelchair over. Where is he?"
+        },
+        {
+          "b": "speech",
+          "who": "Family of No. 187",
+          "text": "Where the cars are parked by the white tent. I'll have to go show you. I can find him right away if I go."
+        },
+        {
+          "b": "speech",
+          "who": "Reception",
+          "text": "Oh, you need to go along? You there in the blue vest! Can you go with this person a minute?"
         },
         {
           "b": "silence",
           "sec": 5,
-          "note": "megaphone calling number 132"
+          "note": "One thirty-two is called twice over the loudspeaker."
         },
         {
           "b": "speech",
           "who": "Unidentified",
-          "text": "We're 214. They're in the 130s now, right?"
+          "text": "I'm two fourteen. Was that one thirty-two? Not two hundred?"
         },
         {
           "b": "speech",
           "who": "Reception",
-          "text": "Don't throw away your ticket, and stay in this line right where you are."
+          "text": "One, yes. Just keep your ticket and stay in line."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Where are the wheelchairs coming from?"
+          "text": "Where's that wheelchair you mentioned coming from?"
         },
         {
           "b": "speech",
           "who": "Reception",
-          "text": "If you're press, please clear the aisle first. There's one coming through now."
+          "text": "You're with the press, right? Look behind you. Give us a little room, please."
         },
         {
           "b": "cue",
-          "text": "(Metal footrests knock twice against the lip of the asphalt.)"
+          "text": "(A metal footrest catches twice on the lip of the asphalt.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Oh, sorry. Is this enough?"
         }
       ]
     },
@@ -434,59 +504,63 @@
       "blocks": [
         {
           "b": "cue",
-          "text": "(Shot on a phone. For some time the picture shows the floor.)"
+          "text": "(The phone camera shows a workbench leg and the floor.)"
         },
         {
           "b": "speech",
           "who": "Cho Seong-man",
-          "text": "This thing on? …It's on."
+          "text": "That red thing. Oh, there it goes. Clock's running."
         },
         {
           "b": "cue",
-          "text": "(On the workbench, a spare spool piece, isolated and unpressurized. Nameplate: DN150 / PN16 / EPDM)"
+          "text": "(Spare spool on the bench. Tag: ISOLATED · DEPRESSURIZED. Nameplate: DN150 / PN16 / EPDM)"
         },
         {
           "b": "speech",
           "who": "Cho Seong-man",
-          "text": "All right. Names first, today."
+          "text": "You lot always head straight for the big line when I send you looking for this. You've got the right pump, Unit 4 feedwater. But you want the auxiliary cooling water on it. Runs in its own loop. Low pressure."
         },
         {
           "b": "speech",
           "who": "Cho Seong-man",
-          "text": "What we've got here is auxiliary cooling water, over by the Unit 4 feed pump. Not the main line. Separate water, goes around on its own, low pressure. And this goes on the B train, discharge side of the circulating pump."
+          "text": "Coming out of the circulating pump on train B. Rubber expansion joint goes in there. This one's out, see."
         },
         {
           "b": "cue",
-          "text": "(The camera passes over the rubber arch, the split retaining ring, the tie rods. Focus is lost twice.)"
+          "text": "(A finger touches the rubber arch. Split retaining ring, control rods. Focus shifts to the back of his hand and back again.)"
         },
         {
           "b": "speech",
           "who": "Cho Seong-man",
-          "text": "Ah, this damn focus."
+          "text": "Have to get my hand out of the way for you to see."
         },
         {
           "b": "silence",
           "sec": 2,
-          "note": "Cho Seong-man laughs briefly"
+          "note": "Laughter"
         },
         {
           "b": "speech",
           "who": "Cho Seong-man",
-          "text": "Full-face type. The rubber sits flat, face to face, and that's your seal. This arch here, it's got to have life in it."
+          "text": "See how it bulges out here? You want some spring left in that arch. Rubber right out to the edge here, see? Full face. It's that rubber face pressing up against it that keeps the water in."
         },
         {
           "b": "cue",
-          "text": "(Chalk numbers are visible beside the eight bolt positions.)"
+          "text": "(The view turns a full circle. White chalk marks by the holes.)"
         },
         {
           "b": "speech",
           "who": "Cho Seong-man",
-          "text": "Eight places to bolt. Those numbers are mine. So you don't mix up the positions."
+          "text": "One, two, three, four, five, six, seven… there's my hand again."
+        },
+        {
+          "b": "cue",
+          "text": "(He moves his hand. An 8 in chalk beside a hole.)"
         },
         {
           "b": "speech",
           "who": "Cho Seong-man",
-          "text": "You've got to hear the sound, though, and you can't get that by filming."
+          "text": "Eight places. Wrote it on there in case you got mixed up. It'll wipe right off."
         },
         {
           "b": "silence",
@@ -495,12 +569,16 @@
         {
           "b": "speech",
           "who": "Cho Seong-man",
-          "text": "Never mind. Just get the names today, and what it looks like."
+          "text": "Ought to let you hear it running sometime."
+        },
+        {
+          "b": "cue",
+          "text": "(Sets the phone down.)"
         },
         {
           "b": "speech",
           "who": "Cho Seong-man",
-          "text": "The kids might watch this later on, so."
+          "text": "Just learn the name today. Hey, don't go erasing this. Let the kids see it."
         },
         {
           "b": "cue",
@@ -520,56 +598,71 @@
       "blocks": [
         {
           "b": "cue",
-          "text": "(Motion-triggered recording from a camera just inside the front door. The hallway light is on.)"
+          "text": "(Inside the front door of an apartment. Motion-activated video. A rolled towel under the door of the small room at the end of the hall.)"
         },
         {
           "b": "speech",
           "who": "Unidentified (woman)",
-          "text": "It's right outside your door. There's a lid on the soup."
+          "text": "I brought you soup. Watch the lid when you take it off, it's hot."
         },
         {
           "b": "speech",
           "who": "Unidentified (man, behind door)",
-          "text": "Any word from the shelter?"
+          "text": "Heard anything?"
         },
         {
           "b": "speech",
           "who": "Unidentified (woman)",
-          "text": "Not yet. Just that we're on standby."
+          "text": "Still on the waiting list. Nothing since that last message."
         },
         {
           "b": "cue",
-          "text": "(A dish touches the floor. The towel rolled up under the door moves a little.)"
-        },
-        {
-          "b": "speech",
-          "who": "Unidentified (man, behind door)",
-          "text": "Should I put yesterday's cup out?"
+          "text": "(A dish is set down on the floor. One end of the towel slips under the door.)"
         },
         {
           "b": "speech",
           "who": "Unidentified (woman)",
-          "text": "Wait till I'm out of the hallway. Don't open it before then."
+          "text": "Wait, wait. Let me get over there first."
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified (man, behind door)",
+          "text": "I'll put yesterday's cup out here. You'll take it, right?"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified (woman)",
+          "text": "Uh-huh. Wait till I'm away from the door to open it."
         },
         {
           "b": "speech",
           "who": "Unidentified (child)",
-          "text": "Daddy, aren't you coming out today?"
+          "text": "Daddy, I'm here for your cup."
         },
         {
           "b": "speech",
           "who": "Unidentified (woman)",
-          "text": "Go wait in your room. Wash your hands."
+          "text": "You come here."
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified (child)",
+          "text": "Daddy, aren't you coming out today either?"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified (woman)",
+          "text": "Go wash your hands and stay in your room. Mommy'll get it."
         },
         {
           "b": "silence",
           "sec": 7,
-          "note": "one cough from inside the small room; near the front door, water running"
+          "note": "Running water. A single cough from inside the small room."
         },
         {
           "b": "speech",
           "who": "Unidentified (man, behind door)",
-          "text": "I guess this is the right thing to do."
+          "text": "We are doing this right, aren't we?"
         },
         {
           "b": "speech",
@@ -578,7 +671,7 @@
         },
         {
           "b": "cue",
-          "text": "(The entry sensor light goes off and the video ends.)"
+          "text": "(The light by the front door goes out. Recording ends.)"
         }
       ]
     },
@@ -595,47 +688,56 @@
         {
           "b": "speech",
           "who": "Moderator",
-          "text": "We'll begin the regular briefing. We'll take questions after the statement."
+          "text": "We'll begin our regular briefing. Questions after the statement, please."
         },
         {
           "b": "speech",
           "who": "Official",
-          "text": "I'll go over the cases confirmed so far. The cases of acute deterioration reported by medical institutions and temporary shelters are markedly concentrated in men. The same tendency is observed when they are broken down by age group and by region, and new cases of deterioration continue to be reported. Daily changes and common factors are being analyzed."
+          "text": "Once again today, both medical institutions and temporary shelters reported cases of rapid deterioration. We've broken down the reports received to date by age and by region. Either way, we see a pronounced concentration among men. We're examining day-to-day changes in the figures and looking for common factors among patients."
         },
         {
           "b": "speech",
           "who": "Reporter 1",
-          "text": "Have any severe cases of the same kind been confirmed in women?"
+          "text": "Does that count include any women who've become critically ill with the same symptoms?"
         },
         {
           "b": "speech",
           "who": "Official",
-          "text": "At present, no severe cases in women meeting the same classification criteria have been confirmed."
+          "text": "We have yet to confirm a severe case in a woman that meets the criteria I've just described."
         },
         {
           "b": "speech",
           "who": "Reporter 2",
-          "text": "So this is a disease only men get?"
+          "text": "Can we say only men get it?"
         },
         {
           "b": "speech",
           "who": "Official",
-          "text": "I'd ask you to be careful how you phrase that. What has been observed is a concentration, and we have said nothing beyond that. A clear association with sex is observed, but we have not reached a conclusion on the mechanism."
+          "text": "No, you can't write that."
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Official",
+          "text": "The reports we're getting are about people whose condition is deteriorating rapidly. We can't tell you yet who's susceptible or why we're seeing this difference between the sexes."
         },
         {
           "b": "speech",
           "who": "Reporter 3",
-          "text": "Do the existing isolation guidelines still stand?"
+          "text": "Same instructions for people going into isolation today?"
         },
         {
           "b": "speech",
           "who": "Official",
-          "text": "The current guidance remains in place. Any confirmed change will be announced separately."
+          "text": "Yes. We'll issue a separate notice if that changes."
         },
         {
           "b": "speech",
           "who": "Moderator",
-          "text": "The next briefing is tomorrow at the same time."
+          "text": "We'll see you at the same time tomorrow."
         }
       ]
     },
@@ -660,7 +762,7 @@
           "b": "ledger",
           "name": "North Gymnasium",
           "rows": "Initial roster              73\nNow under observation       67\nDeteriorated, cumulative    6\nNight rounds                2\nMeals (lunch/dinner)        67 / 66",
-          "note": "One shift handover sheet missing.\nFigures are for the 18:00 report. The handover sheet used is marked 15:30.\nDifference of one dinner not confirmed."
+          "note": "One shift handover sheet missing.\nFigures are for the 18:00 report. The handover sheet used is marked 15:30.\nDiscrepancy of one evening meal unverified."
         },
         {
           "b": "ledger",
@@ -706,12 +808,32 @@
       "blocks": [
         {
           "b": "cue",
-          "text": "(Drop-off table, shutter half down. One strip of fluorescent light and one portable lamp are on. The intake slip is stamped 16:47.)"
+          "text": "(Shutter halfway down over the drop-off counter. One row of fluorescent lights. A desk lamp illuminates an intake slip stamped 16:47.)"
         },
         {
           "b": "speech",
           "who": "Family member",
-          "text": "My father's on the roster. But you said the evening handover sheet doesn't have a section for him."
+          "text": "Just read down to here for me. Under the name."
+        },
+        {
+          "b": "speech",
+          "who": "Drop-off staff",
+          "text": "Morning, evening."
+        },
+        {
+          "b": "speech",
+          "who": "Family member",
+          "text": "He's due for the evening ones now. I put the morning ones in with them. If that whole bag goes in, Dad'll get mixed up."
+        },
+        {
+          "b": "speech",
+          "who": "Drop-off staff",
+          "text": "Does any of it need refrigeration?"
+        },
+        {
+          "b": "speech",
+          "who": "Family member",
+          "text": "No. So if you could just get the evening ones in first."
         },
         {
           "b": "speech",
@@ -721,41 +843,31 @@
         {
           "b": "speech",
           "who": "Family member",
-          "text": "I already did. Here, on this one."
+          "text": "The one I wrote was right on top. There, under the lamp."
         },
         {
           "b": "cue",
-          "text": "(Two sheets of paper being turned over)"
+          "text": "(Two pages turn.)"
         },
         {
           "b": "speech",
           "who": "Drop-off staff",
-          "text": "There's a roster number, but the box for the room is blank. I'll ask inside one more time."
+          "text": "Here he is. He's got a number on the register."
         },
         {
           "b": "speech",
           "who": "Family member",
-          "text": "This medicine has to go in today. It's the evening dose."
+          "text": "Yes. That's as far as we got last time, too."
         },
         {
           "b": "speech",
           "who": "Drop-off staff",
-          "text": "Does it need to be refrigerated?"
+          "text": "There's no room listed for him on the evening drop-off sheet. I need them to confirm his name inside before I can take these. I'll call again. Just step to the side for a minute."
         },
         {
           "b": "speech",
           "who": "Family member",
-          "text": "No. Morning and evening, it's written on the bag."
-        },
-        {
-          "b": "speech",
-          "who": "Drop-off staff",
-          "text": "We can't take any items until the name is confirmed. Just wait over here to the side for a moment."
-        },
-        {
-          "b": "speech",
-          "who": "Family member",
-          "text": "Until when?"
+          "text": "How long do I wait?"
         },
         {
           "b": "speech",
@@ -765,7 +877,7 @@
         {
           "b": "silence",
           "sec": 8,
-          "note": "radio call from behind the shutter; no reply recorded"
+          "note": "A radio call goes out behind the shutter. No reply audible."
         }
       ]
     },
@@ -786,26 +898,26 @@
         {
           "b": "speech",
           "who": "Interviewer",
-          "text": "Session subject, Cho Seong-man, Unit 4, Maintenance Crew 1. The original video shot on Day 2 at 06:50 is entered as an attachment."
+          "text": "Unit 4, Maintenance Crew 1, Cho Seong-man. I'll attach the original you sent us, recorded at 6:50 a.m. on Day 2."
         },
         {
           "b": "cue",
-          "text": "(Part of the original video is played)"
+          "text": "(Playback from phone. A brief laugh, then stop.)"
         },
         {
           "b": "speech",
           "who": "Interviewer",
-          "text": "The EPDM rubber expansion joint on the screen is installed in the auxiliary cooling water system, an independent closed loop for the Unit 4 feed pump set, on the discharge side of the Train B circulating pump. Is that correct?"
+          "text": "Let's make sure we have the equipment right. Unit 4 feedwater pump set, independent closed-loop auxiliary cooling water. EPDM rubber expansion joint on the discharge side of the train B circulating pump."
         },
         {
           "b": "speech",
           "who": "Cho Seong-man",
-          "text": "Yes. That's separate water from the feedwater main."
+          "text": "Right. Different water from the main feed line."
         },
         {
           "b": "speech",
           "who": "Interviewer",
-          "text": "The written procedure we have says to check the pipe alignment, the supports and the anchors, hand-tighten all the bolts, and then tighten them in order, opposite pairs, over several passes. Is that procedure sufficient?"
+          "text": "The procedure says check pipe alignment, supports and anchors. Hand-tighten all bolts. Then tighten in opposing pairs over several passes. That's where it ends. Can we give them that as it stands?"
         },
         {
           "b": "speech",
@@ -813,14 +925,28 @@
           "text": "That'll do."
         },
         {
+          "b": "cue",
+          "text": "(Playback. “Eight places.”)"
+        },
+        {
           "b": "speech",
           "who": "Interviewer",
-          "text": "On the job, do you ever start in a different order from this one?"
+          "text": "Those numbers you chalked on. They're position marks, right?"
+        },
+        {
+          "b": "speech",
+          "who": "Cho Seong-man",
+          "text": "Yes."
+        },
+        {
+          "b": "speech",
+          "who": "Interviewer",
+          "text": "When you actually go to tighten them, do you ever start somewhere other than where the procedure says to?"
         },
         {
           "b": "silence",
           "sec": 12,
-          "note": "only the ventilation fan is recorded"
+          "note": "Ventilation fan"
         },
         {
           "b": "speech",
@@ -830,7 +956,7 @@
         {
           "b": "speech",
           "who": "Interviewer",
-          "text": "I'll record that as the same answer. Next item."
+          "text": "All right. I'll put that down as the same answer as above."
         },
         {
           "b": "cue",
@@ -854,7 +980,7 @@
         },
         {
           "b": "para",
-          "text": "Forwarding note: No idea if it's a good thing. Pretty sure it's a needed one."
+          "text": "Forwarding note: Can't tell if this is good news. Pretty sure they need me."
         }
       ]
     },
@@ -862,7 +988,7 @@
       "kind": "record",
       "id": "0016",
       "type": "DX",
-      "source": "Coastal receiving network recording · Japanese-language transmission",
+      "source": "Coastal receiving network recording · transmission primarily in Japanese",
       "time": "Recorded Day 2 04:10 (est.)",
       "provenance": "Collected Day 6 04:35 · C-2",
       "preservation": "partial",
@@ -874,12 +1000,12 @@
       "blocks": [
         {
           "b": "cue",
-          "text": "(Recording of original transmission in Japanese. Call sign and place names cannot be identified.)"
+          "text": "(Original transmission primarily in Japanese. Call sign and place names unintelligible.)"
         },
         {
           "b": "speech",
           "who": "Originating station (translated)",
-          "text": "This is a temporary coastal station. Time of record, the 2nd, 04:10."
+          "text": "This is the temporary coastal transmitting station. It is now Day 2, 04:10. Logging the transmission at this time."
         },
         {
           "b": "silence",
@@ -889,12 +1015,12 @@
         {
           "b": "speech",
           "who": "Originating station (translated)",
-          "text": "The line of male patients waiting now reaches the harbor warehouses. The temporary clinic is still taking people in."
+          "text": "The temporary clinic is still taking patients. The line of male patients reaches all the way to the warehouses at the port."
         },
         {
           "b": "speech",
           "who": "Originating station (translated)",
-          "text": "The regular freighter did not come in this week. If any station has word of the next arrival, please tell us."
+          "text": "The scheduled freighter due here this week still hasn't come in. If any station knows when the next one is due—"
         },
         {
           "b": "cue",
@@ -903,16 +1029,16 @@
         {
           "b": "speech",
           "who": "Originating station (translated)",
-          "text": "Any station receiving this, please give your call sign. We will transmit again in the early hours."
+          "text": "If you've heard this much, please leave your call sign. We'll transmit again at dawn."
         },
         {
           "b": "cue",
-          "text": "(Original transmission ends. Recording of emergency amateur radio relay. Time of relay cannot be identified.)"
+          "text": "(End of original transmission. Emergency amateur radio relay. Time indiscernible.)"
         },
         {
           "b": "speech",
           "who": "Relay operator (translated)",
-          "text": "Received part of a recording of the preceding transmission. Location of originating station not identified. Retransmitting the recording over the coastal emergency network."
+          "text": "That was part of a recording we received. We couldn't get a fix on the transmitting station. Relaying this recording to the coastal emergency network."
         },
         {
           "b": "silence",
@@ -937,17 +1063,17 @@
         {
           "b": "speech",
           "who": "Moderator",
-          "text": "We will now present initial epidemiological observations reviewed jointly by several agencies. There will be two presenters, and in the interest of time we will take only four questions."
+          "text": "We'll begin the joint epidemiological briefing. Our two speakers will share the questions today. We can take four."
         },
         {
           "b": "speech",
           "who": "Official 1",
-          "text": "In the cohort of men being followed, the proportion who have not entered the acute deterioration phase is falling, over the period observed, by about half every 30 days. This estimate may change as more data come in."
+          "text": "First, a preliminary estimate. We're looking at the proportion of men in our follow-up group who have yet to enter the phase of rapid deterioration. On the evidence we have so far, we estimate that this proportion falls by half roughly every 30 days. Our observation period has been short. That estimate may change as more data come in."
         },
         {
           "b": "speech",
           "who": "Reporter 1",
-          "text": "You mean the entire male population is—"
+          "text": "Wait. So for the male population as a whole—"
         },
         {
           "b": "speech",
@@ -957,41 +1083,41 @@
         {
           "b": "speech",
           "who": "Reporter 2",
-          "text": "Has the cause been confirmed?"
+          "text": "Do we know what's driving that decline?"
         },
         {
           "b": "speech",
           "who": "Official 2",
-          "text": "It is under investigation. Today's announcement is limited to the decline observed."
+          "text": "We're investigating. What we're releasing today is the trend you've just heard."
         },
         {
           "b": "speech",
           "who": "Reporter 3",
-          "text": "Are the people who went into the temporary shelters included in the same analysis?"
+          "text": "Does that calculation include people who've gone into shelters?"
         },
         {
           "b": "speech",
           "who": "Official 2",
-          "text": "The data from each shelter are being reviewed separately."
+          "text": "We're looking at data from each temporary shelter separately."
         },
         {
           "b": "speech",
           "who": "Moderator",
-          "text": "We'll take one last question."
+          "text": "One last question. At the back."
         },
         {
           "b": "speech",
           "who": "Reporter 4",
-          "text": "When is the next briefing?"
+          "text": "When do we get another update?"
         },
         {
           "b": "speech",
           "who": "Official 2",
-          "text": "That will be announced once it has been decided."
+          "text": "We'll let you know as soon as we have a date."
         },
         {
           "b": "cue",
-          "text": "(Briefing ends. Noise in the room.)"
+          "text": "(Several voices overlap. Briefing ends.)"
         }
       ]
     },
@@ -1010,36 +1136,39 @@
       "blocks": [
         {
           "b": "cue",
-          "text": "(Recording starts. Pages turning; typing on a keyboard.)"
+          "text": "(Pages turning. Typing.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Day 4 daily shelter reports. Originals, six. Captures, six."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Three kinds of form. Times written don't match. Two attached sheets."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Checked against the originals. Done. Blanks left as they are."
+          "text": "Day 4. Daily shelter reports. Six originals. Five screen captures…"
         },
         {
           "b": "cue",
-          "text": "(Papers are squared into a stack, once.)"
+          "text": "(Two clicks.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "File names standardized, nothing else. Contents not changed."
+          "text": "Oh, the landscape one. Six is right. Two attachments."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Folder closed."
+          "text": "Three different forms. Left the times as each person entered them. Just made the file names consistent."
+        },
+        {
+          "b": "cue",
+          "text": "(Taps the edges of the papers against the desk.)"
+        },
+        {
+          "b": "silence",
+          "sec": 6
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Blank here. Blank on the original, too."
         },
         {
           "b": "cue",

@@ -27,47 +27,51 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Last time we got as far as the paper. Today I'd like to start with the machine it was posted beside."
+          "text": "That sheet you brought last time you came to teach. The one you said you put up beside the compressor for people to read before they left."
         },
         {
           "b": "speech",
           "who": "Mechanic",
-          "text": "The one over there. Main compressor line. The paper was on the wall next to it."
+          "text": "Yes, main compressor line. Up on the wall there."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask about the day that line went down for the last time."
+          "text": "When was the last time the line where you put that up stopped running?"
         },
         {
           "b": "speech",
           "who": "Mechanic",
-          "text": "The last time. I know when the last time was. But it went down so many days before that, those are what come out first."
+          "text": "Last time. I know this but I keep coming up with the time before. Give me a minute."
+        },
+        {
+          "b": "silence",
+          "sec": 4
         },
         {
           "b": "speech",
           "who": "Mechanic",
-          "text": "Once in the tenth month. Twice in the eleventh. The second one, we'd changed the seal, and three days later it was down again. That's when I said it. This isn't the seal."
+          "text": "Must've stopped once in the tenth month. Twice the month after. Second time was three days after we'd put a brand-new seal in. Three days. Did they give us a new one to last all of three days? That's when I said it wasn't the seal."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "So then?"
+          "text": "Was it the shaft?"
         },
         {
           "b": "speech",
           "who": "Mechanic",
-          "text": "So then it's the shaft. What holds the shaft. I took it apart and the inside had gone exactly like the time before. When the same spot goes a third time, it's not the part, it's the order. That's when I knew. Told you about that last time."
+          "text": "You know the things that support the shaft? Opened it up and inside, same spot that went last time, there it was again. So third time I saw it go in the same spot I thought, we've got the order wrong on startup. Told you that last time."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Yes. And after that?"
+          "text": "Yes. After that how long did you try it the way it said on the sheet—"
         },
         {
           "b": "speech",
           "who": "Mechanic",
-          "text": "After that we brought it up the way our paper said. We went by the paper and it held. For a month. Went a whole month, that one."
+          "text": "It went a month. Wrote it ourselves and even we wondered how far it'd get us. It went a month."
         },
         {
           "b": "silence",
@@ -81,12 +85,12 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Completely, meaning what?"
+          "text": "Same spot again?"
         },
         {
           "b": "speech",
           "who": "Mechanic",
-          "text": "Meaning it's not coming back up. That wasn't about the order. Everything that goes inside was worn out, and there was nothing to put in. The parts were on order. If they're on order, that means they didn't come."
+          "text": "Oh, by then there was no picking what to look at first. Everything inside was worn out. To get it running you'd have to replace every part as it came out and what were we going to replace them with? Put in for them, sure. That's as far as we got."
         },
         {
           "b": "speech",
@@ -96,12 +100,26 @@
         {
           "b": "speech",
           "who": "Mechanic",
-          "text": "Tried to start it three times. That morning. First time, I just tried it. Second time, I read the paper over again first. Third time, I could tell while I was starting it, this isn't going to go. You start it anyway. The third time you just do it to do it."
+          "text": "Tried starting it three times that morning. Tried once, second time I went to the wall and read the sheet again and came back and tried. By the third time you know already. This one's not coming up."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Does the procedure call for three tries?"
         },
         {
           "b": "speech",
           "who": "Mechanic",
-          "text": "Then I shut it down. You know what I did first, after that? I took the paper off the wall. No machine, no paper."
+          "text": "You try anyway. …Then I shut it down. Know what I did the minute I shut it down?"
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Mechanic",
+          "text": "Went over to the wall and took that sheet down."
         },
         {
           "b": "silence",
@@ -110,32 +128,32 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "After that line went down, what changed there?"
+          "text": "Where do they do the work that line used to do?"
         },
         {
           "b": "speech",
           "who": "Mechanic",
-          "text": "All we could see from our end was one thing. They said what that line used to do was going to get done someplace else. That's how the notice came. \"Transfer,\" one word."
+          "text": "Transfer. Just those two characters. Somebody somewhere else is taking it on, they said."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Transferred where?"
+          "text": "Is it written anywhere who took it?"
         },
         {
           "b": "speech",
           "who": "Mechanic",
-          "text": "Don't know. That wasn't in the notice. And if it had been, it's not like I'd go there and do something about it. I'm the one who stays next to the machine that stopped."
+          "text": "Not on that notice. Even if it was, am I going to go there? Got to take apart the thing sitting there stopped first."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask about the work you did after the transfer."
+          "text": "You took it all apart?"
         },
         {
           "b": "speech",
           "who": "Mechanic",
-          "text": "Took it apart. It was down anyway, so I took all of it apart. Measured it. Wrote it down. If you know what wears out first, then on the next machine that's where you look first. I did that for ten days. Ten days of taking it apart, and then."
+          "text": "Yes. This time I measured every piece as it came out. Measure it and write it down, which side's wearing away first, next time I see a machine like it I'll have somewhere to look. Spent about ten days at that. Then—"
         },
         {
           "b": "silence",
@@ -144,12 +162,12 @@
         {
           "b": "speech",
           "who": "Mechanic",
-          "text": "And then I came here."
+          "text": "Then I came here."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "May I ask about the time in between?"
+          "text": "Last time you came to teach, this time you were transferred here, how—"
         },
         {
           "b": "speech",
@@ -159,27 +177,42 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Understood. When you got here, what was the first machine you looked at?"
+          "text": "All right. Could you tell me a bit about the machine here, then?"
         },
         {
           "b": "speech",
           "who": "Mechanic",
-          "text": "There it was, same thing in the same spot. Where the shaft's held. The one here hasn't gone yet, they said, not once. So I said, let's take it apart and measure it before it does. People here give me funny looks. Why would you take it apart if it hasn't gone?"
-        },
-        {
-          "b": "speech",
-          "who": "Mechanic",
-          "text": "Over there it went three times and then we knew. Be nice if they could know it here without it going once. I didn't tell them that. I just said let's take it apart."
+          "text": "Went right up to it and wouldn't you know it, same thing in the same place. Under the shaft. I asked how many times it'd gone and they said never once. So I said let's take it apart and measure it and they looked at me like I was crazy. Why take it apart when it hasn't gone?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Did you take it apart?"
+          "text": "What did you say?"
         },
         {
           "b": "speech",
           "who": "Mechanic",
-          "text": "Next week. The permit to stop it is for next week. Here you need a permit to shut a machine down. Over there, we never shut one down because we wanted to."
+          "text": "We broke three of them finding out. Wouldn't it be nice to find out here without breaking a single one? …I didn't say all that. Just said let's take it apart."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Did you get to open it up?"
+        },
+        {
+          "b": "speech",
+          "who": "Mechanic",
+          "text": "Next week. Got permission for next week."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Permission for what?"
+        },
+        {
+          "b": "speech",
+          "who": "Mechanic",
+          "text": "To stop it. Here you've got to get permission to stop one. Back there did I ever get to stop one just because I wanted to?"
         }
       ]
     },
@@ -202,12 +235,12 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to start with that month's schedule. What got pushed back here, back then?"
+          "text": "Is the delay that month on here?"
         },
         {
           "b": "speech",
           "who": "Batch release",
-          "text": "The schedule, yes. Just look at the schedule. We can't talk about anything that isn't on it."
+          "text": "Slide that sheet over here, would you? All I can talk about here is what's on it."
         },
         {
           "b": "cue",
@@ -216,52 +249,92 @@
         {
           "b": "speech",
           "who": "Batch release",
-          "text": "The 14th, two in the morning. That's when it was supposed to release. The box before that is the trial run, the one before that is validation, and before that, drying, cleaning. You read a schedule from the back. You pin down the time it goes out, and you fill in backward from there."
+          "text": "Where did you start reading?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask about the day that schedule changed."
+          "text": "Cleaning. That's the first column."
         },
         {
           "b": "speech",
           "who": "Batch release",
-          "text": "It didn't change. We couldn't open. Line 1. You can't open the door on Line 1 without nitrogen, and that week our nitrogen dispatch got cut in half. Nobody tells us why it was cut. All that reaches us is that it was."
-        },
-        {
-          "b": "speech",
-          "who": "Batch release",
-          "text": "So we ran it on the substitute line, and that pushed it back thirty-six hours."
+          "text": "You need to come in from the far right. Release at two in the morning on the fourteenth. Lock that in first, then before it the test run, before that validation, drying, cleaning. That's how we schedule, working backward."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask about that number, thirty-six."
+          "text": "Where along there did the time change?"
         },
         {
           "b": "speech",
           "who": "Batch release",
-          "text": "Cleaning, eight. Drying, six. Validation, twelve. Trial run and getting the first batch on, ten. Add it up and it's thirty-six. You can't shave a single box. In sterile work, time is one of the ingredients. Cut it and it isn't sterile."
+          "text": "Couldn't open line 1 to begin with. They only dispatched half the nitrogen that week. Doesn't say why. You can't open the door there without it."
+        },
+        {
+          "b": "speech",
+          "who": "Batch release",
+          "text": "Switching to a backup line set us back thirty-six hours."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Was the substitute line free?"
+          "text": "Line 3 down here?"
         },
         {
           "b": "speech",
           "who": "Batch release",
-          "text": "If it had been free, it would have been twenty-four, not thirty-six. There were two emergency numbers on Line 3. We couldn't start cleaning until those came off. Emergencies go first. The schedule decides that."
+          "text": "Yes."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What were those emergency numbers?"
+          "text": "Couldn't you just move it into an open slot there—"
         },
         {
           "b": "speech",
           "who": "Batch release",
-          "text": "Numbers. On our floor that's all you see. We don't know what a batch is before the result comes in, either. And once it's in, we don't need to know. It's leaving."
+          "text": "Where do you see an open slot?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Here, after these two numbers."
+        },
+        {
+          "b": "speech",
+          "who": "Batch release",
+          "text": "Those two are emergencies. Emergencies have to go out first. Say you find a gap after them and stick this in there, where do you do everything that goes before it?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Before it meaning—"
+        },
+        {
+          "b": "speech",
+          "who": "Batch release",
+          "text": "Start with cleaning. Eight hours. Six to dry. Twelve for validation. Ten to do a test run and get the first batch started. Add it up for me."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Thirty-six."
+        },
+        {
+          "b": "speech",
+          "who": "Batch release",
+          "text": "Right. Want to shave a little off any one of those for me? Then I can't release it as sterile."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What were those two emergencies ahead of it?"
+        },
+        {
+          "b": "speech",
+          "who": "Batch release",
+          "text": "Two numbers. On our floor before clearance what we get to see is those numbers. Once they're cleared they're going out anyway."
         },
         {
           "b": "silence",
@@ -270,47 +343,67 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What happened to the batch that was pushed back?"
+          "text": "When did this one go out, then?"
         },
         {
           "b": "speech",
           "who": "Batch release",
-          "text": "The 15th, 14:00. Result, passed. That's the time I stamped it for release. Me. In the reason box I put \"schedule adjustment.\" Those two words are all you get to use on the schedule. There's no box for saying you switched lines."
+          "text": "Fourteen hundred on the fifteenth. Passed. That's my release stamp there. I wrote the reason too."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And during those thirty-six hours?"
+          "text": "Schedule adjustment."
         },
         {
           "b": "speech",
           "who": "Batch release",
-          "text": "We waited on the cultures. Half of validation is waiting. There's nothing to do while you wait, so I did the next week's schedule early. Three things got pushed back on Line 3, so where do those three go next week."
+          "text": "Yes."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How do you remember that result?"
+          "text": "Where does it say you changed lines—"
         },
         {
           "b": "speech",
           "who": "Batch release",
-          "text": "It passed. That, I remember. Where the batch goes isn't on the schedule. We stop at the time it leaves. After it leaves, it's not our schedule."
+          "text": "See anywhere to write that? Those four characters are what I can put in."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Has anything on the schedule changed since then?"
+          "text": "Anything else you did yourself? During those thirty-six hours."
         },
         {
           "b": "speech",
           "who": "Batch release",
-          "text": "Yes. Now I leave the box for the substitute line empty from the start. One day a week. When it's empty I hear about it from upstairs. They call it an idle line. I tell them it isn't an idle line, it's thirty-six hours. I said that three times and now they don't ask."
+          "text": "Made next week's schedule."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "One last question. Was that schedule wrong anywhere?"
+          "text": "Next week's?"
+        },
+        {
+          "b": "speech",
+          "who": "Batch release",
+          "text": "Once you're in validation, half the time you're waiting for culture results. Three runs pushed back on line 3, where do you put them next week? I was working that out while I waited."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "This week you've got a whole day empty here."
+        },
+        {
+          "b": "speech",
+          "who": "Batch release",
+          "text": "Leave that spot alone. Now we set aside one day every week for backup. They kept telling us from upstairs we had a line sitting idle. So I told them one changeover costs thirty-six hours. Told them three times and now they don't ask."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "On that schedule back then was there anywhere you might've made a mistake—"
         },
         {
           "b": "silence",
@@ -319,12 +412,27 @@
         {
           "b": "speech",
           "who": "Batch release",
-          "text": "No. That's the strangest part. I put it together right. Emergencies in front, regular behind, cleaning eight, drying six. Not one box was wrong, and there were still thirty-six hours. All I know is that the schedule was right."
+          "text": "Exactly. I take a quick look myself and I think I must've got something wrong somewhere. Two emergencies first. Right order. Eight and six and twelve and ten. That's right, isn't it? Release time same as the stamp. Where's the mistake?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Then how long before it passed could you tell the other end it was almost ready—"
         },
         {
           "b": "speech",
           "who": "Batch release",
-          "text": "Nobody on our floor says \"almost done.\" It's pending or it's passed. That batch was pending until 14:00 on the 15th, and after that it was passed. That's all there is."
+          "text": "We don't say “almost ready” here. Until fourteen hundred on the fifteenth it's pending clearance. After that, passed."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Did you know where the other end was?"
+        },
+        {
+          "b": "speech",
+          "who": "Batch release",
+          "text": "That… you saw the far right earlier, didn't you? Time out is where it ends. You can't tell from this sheet where it's going."
         }
       ]
     },
@@ -351,17 +459,22 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to start with the morning run on the 17th of that month. What was cut off here, back then?"
+          "text": "How did you route refrigerated runs that month?"
         },
         {
           "b": "speech",
           "who": "Dispatch",
-          "text": "The rail line. That didn't get cut off that month, though, it was already closed. It comes up gray on the screen. Gray means you can't send anything that way. Nobody tells me why it's closed. All that reaches me is that it is."
+          "text": "That month? See the gray here? That's the rail corridor. It'd been like that since before then. Goes gray, I can't send anything."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Then how did that run go out?"
+          "text": "Why was it closed?"
+        },
+        {
+          "b": "speech",
+          "who": "Dispatch",
+          "text": "That doesn't come through to me. It closes, it just turns that color."
         },
         {
           "b": "speech",
@@ -371,22 +484,27 @@
         {
           "b": "speech",
           "who": "Dispatch",
-          "text": "The southern one. That was the only way left on the screen. When there's one way left, there's nothing to figure out. You just punch in the ETA. Leaves the 17th at nine, gets in the next afternoon. That's what I punched in."
+          "text": "Southern route. Sent twelve runs that way that week alone. Want to look? They all made it in. Except this one here."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Was that detour used often?"
+          "text": "What time was the run?"
         },
         {
           "b": "speech",
           "who": "Dispatch",
-          "text": "I sent twelve runs that week alone. All of them south. The others all got in. The refrigerated four-and-a-half, nine o'clock on the 17th. That's the only one that stopped, at marker 41."
+          "text": "Nine on the seventeenth. Refrigerated, four and a half tons. One truck. If I have two ways to go here I work out which is faster, but then the only one open was the southern route. So all I put in was the earliest they could get there. Next afternoon."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask about that evening."
+          "text": "I don't see a time here."
+        },
+        {
+          "b": "speech",
+          "who": "Dispatch",
+          "text": "That's actual arrival. There isn't one. That truck stopped at marker 41."
         },
         {
           "b": "speech",
@@ -395,28 +513,62 @@
         },
         {
           "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Evening of the seventeenth?"
+        },
+        {
+          "b": "speech",
           "who": "Dispatch",
-          "text": "I got the radio call at 19:30. From the driver. The truck's over on its side. I wrote it down the way it came in. Not on the shoulder, in the lane. Both people out. The next thing I asked about was the refrigeration. It was off. Since 18:50. I wrote that down the way it came in, too."
+          "text": "Next day. Nineteen thirty on the eighteenth. Call came in over the radio. Said it was lying on its side. So that's what I wrote. Truck lying on its side. Right in the lane, didn't even make it to the shoulder."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What did you do next?"
+          "text": "The people inside?"
         },
         {
           "b": "speech",
           "who": "Dispatch",
-          "text": "I looked at what was left. If one way's closed, you look at what ways are left. Except that night there weren't any. The detour was shut for the accident investigation, and every refrigerated truck was sitting behind it. I did put in for a replacement run. None available. It came back with the next available date on it and everything. I wrote that down the way it came in, too."
+          "text": "Said they were both out so I asked about refrigeration and they said it cut out. Eighteen fifty. Said that time was still showing in the truck, so I wrote it down just as they gave it to me."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Did you know what that run was carrying?"
+          "text": "Could you have switched trucks there and sent it on—"
         },
         {
           "b": "speech",
           "who": "Dispatch",
-          "text": "No. Refrigerated four-and-a-half, mixed load, one designated item. That's what's on my screen. It doesn't tell me what's in there. If it did, I wouldn't look. I only look at what time it's due."
+          "text": "You call for a truck. While you're doing that you look for a way through first. They blocked that section off that night for the investigation. Look at this. This one's gray, right? Now close this one too and what have you got?"
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Dispatch",
+          "text": "No route. And the refrigerated trucks are all stopped behind it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "When did you get a replacement run?"
+        },
+        {
+          "b": "speech",
+          "who": "Dispatch",
+          "text": "I put in the request. Reply came back none available. I wrote down separately the one that came with a date for the next availability."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What was on that one truck—"
+        },
+        {
+          "b": "speech",
+          "who": "Dispatch",
+          "text": "Did you see what came up here earlier? Refrigerated, four and a half tons, mixed load including one designated shipment. How am I supposed to tell what it is from that? I'm looking at when it has to get there."
         },
         {
           "b": "silence",
@@ -425,42 +577,41 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Have you heard it said that sending it by the detour was a mistake?"
+          "text": "Do people say sending it by the detour was a mistake?"
         },
         {
           "b": "speech",
           "who": "Dispatch",
-          "text": "I have. So I ask them. Was there another way? I show them the screen. One gray, one left. I tell them, go ahead, sit here and punch in another way. Nobody can."
+          "text": "Anybody says that, I tell them sit down here and try entering a route. Where are you going to send it? People talk like it's so easy. Then they get in front of the screen and nobody can put one in."
+        },
+        {
+          "b": "silence",
+          "sec": 3
         },
         {
           "b": "speech",
           "who": "Dispatch",
-          "text": "That doesn't mean I feel fine about it. I'm the one who punched it in. ETA, the next afternoon. I put that time in, and it didn't come at that time. It's still on my screen. With the arrival box empty."
+          "text": "That one earlier, I put that in. Next afternoon. It didn't come that afternoon. Even now every time I open that up I think, I told them it'd get there that afternoon."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How does that box look now?"
+          "text": "Do you leave that box as it is?"
         },
         {
           "b": "speech",
           "who": "Dispatch",
-          "text": "Empty. There's nothing to put in it. It never arrived. The accident number's in the box next to it, and the arrival box is as it was. I don't erase it and I don't fill it in."
+          "text": "Yes. See the accident report number next to it? I can't just drag that number over into this box. It has to arrive before I can put anything in."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Has anything changed since then?"
+          "text": "Do you still send them this way?"
         },
         {
           "b": "speech",
           "who": "Dispatch",
-          "text": "I keep one refrigerated truck empty, no matter what. It's an idle truck. When they come down on me about the idle truck, I talk about marker 41. Then it gets quiet."
-        },
-        {
-          "b": "speech",
-          "who": "Dispatch",
-          "text": "And the rail line's still gray. Even now. Still nobody tells me why."
+          "text": "Still gray, isn't it? I still don't know why. What's changed is one truck. However busy we are I hold one refrigerated truck back. Upstairs asks why I've got a truck sitting idle and I tell them about marker 41. That's the end of that."
         },
         {
           "b": "cue",
@@ -472,9 +623,18 @@
           "text": "Hang on. I have to take this one."
         },
         {
+          "b": "silence",
+          "sec": 5
+        },
+        {
+          "b": "speech",
+          "who": "Dispatch",
+          "text": "Anything else you'd like to ask?"
+        },
+        {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "We'll stop here."
+          "text": "No. Thank you."
         }
       ]
     }

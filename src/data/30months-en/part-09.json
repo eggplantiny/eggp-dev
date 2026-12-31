@@ -80,52 +80,52 @@
           "b": "post",
           "ts": "22:00",
           "who": "A",
-          "text": "Last week there was an obituary for the city council member from our neighborhood. What happens to the seat? This was someone who answered when you sent in a complaint"
+          "text": "our city councilor's death notice went up last week. who do I follow up with about a request I sent in? I could always count on getting an answer before"
         },
         {
           "b": "post",
           "ts": "22:04",
           "who": "B",
-          "text": "I suppose they'll hold a special election. That's how it normally works. I called the office and all they'll say is that they're preparing",
+          "text": "they're working on a special election. that's what they said when I called the office",
           "reply": true
         },
         {
           "b": "post",
           "ts": "22:11",
           "who": "C",
-          "text": "The district next to ours is vacant too. That's three seats that I know of. I started counting them and then I stopped"
+          "text": "the next district needs one too. that's three seats I know of"
         },
         {
           "b": "post",
           "ts": "22:19",
           "who": "D",
-          "text": "I counted too. I got as far as four. I may have counted the same person twice",
+          "text": "isn't it four or did I count the same one twice because it went up twice",
           "re": "C"
         },
         {
           "b": "post",
           "ts": "22:27",
           "who": "B",
-          "text": "If they're going to follow procedure, I'd think the first thing they need to tell us is how many seats they're filling at once"
+          "text": "probably need to know how many seats they're filling at once before they set a date"
         },
         {
           "b": "post",
           "ts": "22:36",
           "who": "A",
-          "text": "My mother used to follow the campaign truck around at election time. When she heard, she spent the whole day just looking through the photo album",
+          "text": "Mom used to follow the campaign truck around at election time. she's had the photo albums out all day since she heard",
           "re": "B"
         },
         {
           "b": "post",
           "ts": "22:44",
           "who": "D",
-          "text": "While there's no council member, who takes the complaints from that district? I mean right now"
+          "text": "but wasn't the question where to take a request right now"
         },
         {
           "b": "post",
           "ts": "22:50",
           "who": "B",
-          "text": "The complaints desk at city hall, I suppose. Where they send them after that, I don't know either",
+          "text": "oh sorry. city hall should still take them at the public service desk but I don't know where they send them on from there",
           "re": "D"
         }
       ]
@@ -165,9 +165,9 @@
       "blocks": [
         {
           "b": "ledger",
-          "name": "Memo on scrap paper",
-          "rows": "City council, full membership     24\nMen                               21\nWomen                              3\nObituaries to date                14  (table 13 + today 1)\nAble to attend now                10\n\nCounting full membership as 24, need 13 to open. Can't be met from day 33 on.\nNot counting vacancies, membership 10, need 6 to open. Works.",
-          "note": "Find the rule on which way to count. Council rules, Article ?\nCounted again. Same.\nCounted again. Same."
+          "name": "Note on the back of a used sheet",
+          "rows": "Death notices to date   14  (13 city & county on status sheet + 1 today)\n\nCity council members    24  (21 men / 3 women)\nAble to attend now      10\nVacancies                ?  Cross-check city council only\n\nCount 24 members, need 13 to open a session. Short since Day 33.\nExclude vacancies, count the 10 who can come now as members, need 6. Can open.\n",
+          "note": "Find rule on which way to count. Rules of procedure, Art. ?\nCounted again. Same.\nCounted again. Same."
         }
       ]
     },
@@ -190,57 +190,67 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to start from when you received the directive to prepare for special elections."
+          "text": "Was the schedule the first thing you received?"
         },
         {
           "b": "speech",
           "who": "Clerk",
-          "text": "The form came. The form for the status table. One page. Special elections are a normal thing, so I didn't think much of it. We do one or two a year."
+          "text": "We draw up the schedule ourselves. What came down was the form for the status report. One sheet attached. We have special elections once or twice a year anyway."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "When did you begin to think something of it?"
+          "text": "And you used that form as it was?"
         },
         {
           "b": "speech",
           "who": "Clerk",
-          "text": "The second week. When the attached sheet went from one page to two. That form was made so everything would fit on one."
+          "text": "Second week we attached another sheet. It's supposed to fit on one. When it spilled over… that's about when I started to feel funny about it."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And when you were told to put the schedule on hold?"
+          "text": "What did you do when word came to put the schedule on hold?"
         },
         {
           "b": "speech",
           "who": "Clerk",
-          "text": "I kept reporting. Every three days. Reports where only the number changes."
+          "text": "Kept doing what I was doing. Status report every three days. First two times I got an acknowledgment."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Did you get replies to your reports?"
+          "text": "And after that?"
         },
         {
           "b": "speech",
           "who": "Clerk",
-          "text": "The first two times, we got a reply saying it had been received. After that, no. I sent them anyway. Nobody told me to stop, either."
+          "text": "Nothing. But nothing saying to stop sending them either."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I understand you did a calculation around that time."
+          "text": "When you fill that in, are you counting districts or people?"
         },
         {
           "b": "speech",
           "who": "Clerk",
-          "text": "I wouldn't call it a calculation. You make up a status table, you end up counting the people who've passed away. So I was counting, and then one day I noticed I was counting the ones who were left. Nobody had asked for that."
+          "text": "On the form? Districts. I did do a separate count once, checking the names against the death notices. How many people could come in for a meeting right now."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "May I ask what the result was?"
+          "text": "Where did you write that down?"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk",
+          "text": "Back of a used sheet. Just something I did on my own."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "How many could—"
         },
         {
           "b": "silence",
@@ -254,12 +264,12 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Was it a difficult calculation?"
+          "text": "Which part didn't add up?"
         },
         {
           "b": "speech",
           "who": "Clerk",
-          "text": "No. How many members, how many's a majority. It's grade-school arithmetic."
+          "text": "I kept getting the same answer. So many members, so many for a majority. But it depends what you put in to start with, doesn't it?"
         },
         {
           "b": "speech",
@@ -274,27 +284,27 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And after you'd done the calculation?"
+          "text": "Did you send that sheet up for approval?"
         },
         {
           "b": "speech",
           "who": "Clerk",
-          "text": "I put it in a drawer. And kept on reporting, every three days."
+          "text": "No. Who would I send it to? Nobody'd asked me to do it. I never showed it to anyone."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Did you ever show that memo to anyone?"
+          "text": "Did you throw it away, then?"
         },
         {
           "b": "speech",
           "who": "Clerk",
-          "text": "No. It wasn't anything I'd been told to do. Who would I have shown it to?"
+          "text": "Still in my drawer. When I take it out to throw it away it looks like an official document. And it isn't one."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And when the notice of postponement came?"
+          "text": "Did you look at it the day the postponement notice came?"
         },
         {
           "b": "silence",
@@ -303,42 +313,37 @@
         {
           "b": "speech",
           "who": "Clerk",
-          "text": "I opened the drawer once. Then I closed it."
+          "text": "Opened the drawer and shut it."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What was the office like that day?"
+          "text": "Anything you remember doing that day?"
         },
         {
           "b": "speech",
           "who": "Clerk",
-          "text": "Same as ever. Notice comes in, stamp it received, update the status table. All I did was move the list of poll workers to a different drawer. Five people. They'd written back to us, and I never got in touch with them about it. What would I have said?"
+          "text": "Stamped it received, updated the status sheet. Oh, the list of poll workers. I moved that to a different compartment."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Where is the memo now?"
+          "text": "Did you get in touch with them when you moved it?"
         },
         {
           "b": "speech",
           "who": "Clerk",
-          "text": "Still there, as it was. I go to throw it away and it feels like an official document. It isn't even one."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Did you go on sending the status table after that?"
+          "text": "There were five, you see. Who'd written back saying they could come even though they were busy."
         },
         {
           "b": "speech",
           "who": "Clerk",
-          "text": "I don't think I should get into that here. Just that nobody ever sent instructions to stop."
+          "text": "I didn't. What was I going to say on the phone?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "If you could go back to that time, what would you do differently?"
+          "text": "When did you last send in a status report?"
         },
         {
           "b": "silence",
@@ -347,7 +352,7 @@
         {
           "b": "speech",
           "who": "Clerk",
-          "text": "There's nothing I'd do differently. I did everything by the form. From inside the form, there was no way to know. On the back of some scrap paper, maybe."
+          "text": "They never told me to stop. That's as much as I'll say."
         }
       ]
     },
@@ -384,22 +389,22 @@
         {
           "b": "speech",
           "who": "Announcer",
-          "text": "This is the twelve o'clock announcement. Special elections have been postponed indefinitely. The reason is conditions of election staffing and voting management. Resumption will be announced separately."
+          "text": "Here are the noon announcements. Due to staffing and polling arrangements, work on special elections has been postponed indefinitely. Notice of resumption will be issued separately."
         },
         {
           "b": "speech",
           "who": "Announcer",
-          "text": "Next announcement. This week's ration schedule is the same as before."
+          "text": "This week's ration distribution will go ahead as scheduled."
         },
         {
           "b": "speech",
           "who": "Announcer",
-          "text": "Next announcement. The way private asset registrations are processed is due to change. For details, please check the public notice to follow."
+          "text": "Changes are planned to the processing of private asset registrations. Details will be announced in due course."
         },
         {
           "b": "speech",
           "who": "Announcer",
-          "text": "Next announcement. For inquiries about a public notice, please use the information line printed on that notice. Inquiries in person are not accepted."
+          "text": "Please direct inquiries to the information number on each notice. No in-person inquiries will be taken."
         },
         {
           "b": "speech",
@@ -428,59 +433,59 @@
           "b": "post",
           "ts": "22:30",
           "who": "A",
-          "text": "What does postponed indefinitely mean? Does it mean they won't, or that they can't?"
+          "text": "postponed indefinitely means they won't do it or they can't?"
         },
         {
           "b": "post",
           "ts": "22:34",
           "who": "B",
-          "text": "I suppose it means they will when conditions allow. The dictionary says it's putting something off without setting a date",
+          "text": "looked it up. put off without setting a date. guess they'll do it when conditions allow",
           "reply": true
         },
         {
           "b": "post",
           "ts": "22:41",
           "who": "C",
-          "text": "I was curious, so I tried counting. Our city council is twenty-four. If you take away the ones there have been obituaries for, how many are left now?"
+          "text": "our city council has twenty-four members. anyone know how many are left? crossing them off one by one but I can't find all the death notices"
         },
         {
           "b": "post",
           "ts": "22:47",
           "who": "D",
-          "text": "I counted yesterday too. It came to around ten. I may have missed someone",
+          "text": "about ten by my count yesterday. haven't seen them all either",
           "re": "C"
         },
         {
           "b": "post",
           "ts": "22:53",
           "who": "A",
-          "text": "How many does it take for a meeting to open? I believe it has to be more than half"
+          "text": "can they even open a meeting with just those people there? don't you need more than half"
         },
         {
           "b": "post",
           "ts": "22:59",
           "who": "C",
-          "text": "Half of twenty-four is twelve, so it would be from thirteen up, wouldn't it?",
+          "text": "then you'd need thirteen?",
           "re": "A"
         },
         {
           "b": "post",
           "ts": "23:06",
           "who": "D",
-          "text": "But I'm not sure whether that twenty-four still counts as twenty-four. If you leave them out, half is a different number, isn't it?",
+          "text": "hang on did you count the ones who've died in that",
           "re": "C"
         },
         {
           "b": "post",
           "ts": "23:14",
           "who": "A",
-          "text": "That's true. Which way do they count it…"
+          "text": "do you leave them out?"
         },
         {
           "b": "post",
           "ts": "23:31",
           "who": "B",
-          "text": "My father has never missed a vote in his life. He read the notice today and didn't say a word"
+          "text": "my dad never missed a vote in his life and even after seeing that today he hasn't said a word"
         }
       ]
     },
@@ -558,7 +563,17 @@
         {
           "b": "speech",
           "who": "Clerk 2",
-          "text": "Should I turn off the number ticket machine?"
+          "text": "Should I turn that off, then?"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk 1",
+          "text": "What?"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk 2",
+          "text": "Ticket machine."
         },
         {
           "b": "speech",
@@ -573,7 +588,7 @@
         {
           "b": "speech",
           "who": "Clerk 2",
-          "text": "Those two objections from yesterday, where do I send them?"
+          "text": "Those two objections we got yesterday. Where do I send them?"
         },
         {
           "b": "speech",
@@ -583,12 +598,16 @@
         {
           "b": "speech",
           "who": "Clerk 2",
-          "text": "Up where?"
+          "text": "Where up there, though? I'm trying to send them now."
         },
         {
           "b": "speech",
           "who": "Clerk 1",
-          "text": "It's on the screen. Hit send and it goes."
+          "text": "It's on the screen. Hit send and off they go."
+        },
+        {
+          "b": "cue",
+          "text": "(Keystroke.)"
         },
         {
           "b": "silence",
@@ -597,7 +616,7 @@
         {
           "b": "speech",
           "who": "Clerk 2",
-          "text": "What would you like for lunch?"
+          "text": "What do you want for lunch?"
         },
         {
           "b": "speech",
@@ -629,92 +648,87 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How many years did you work at the counter?"
+          "text": "How long did you work at that desk?"
         },
         {
           "b": "speech",
           "who": "Clerk",
-          "text": "Fourteen, in that same seat. If you count from when it was made a temporary counter, not very long."
+          "text": "Fourteen years. Not long if you're only counting when it was a temporary counter."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to start with the days when registrations were entered by hand."
+          "text": "What was the first thing you did when you came in each morning?"
         },
         {
           "b": "speech",
           "who": "Clerk",
-          "text": "We typed them in. One line for each name. Three names, three lines. The senior clerk next to me said, \"Then type it three times.\" I wonder why I still remember that."
+          "text": "Change the paper. In the ticket machine. We'd go through hundreds a day. Then the roll I put in in the morning started lasting till evening and eventually I never had to change it at all."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I understand the counter was busy in those days."
+          "text": "Did you get rid of the machine then?"
         },
         {
           "b": "speech",
           "who": "Clerk",
-          "text": "We gave out hundreds of number tickets a day. The first job in the morning was putting new paper in the machine. Later on that machine was quiet all day. It was on. Right to the end, it was on."
+          "text": "No, we left it on. I offered to switch it off and my senior told me to leave it. Stayed on right to the end."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask about the work after it went online."
+          "text": "When you took paper forms, did you enter one line per vehicle?"
         },
         {
           "b": "speech",
           "who": "Clerk",
-          "text": "Taking in objections, and checking the lists that came down. That was all there was."
+          "text": "One line per name. Three vehicles in three different names, you type it three times. “Then type it three times.” Exactly what I heard from the next seat over."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What were the objections about?"
+          "text": "Did people still come to your desk after it went online?"
         },
         {
           "b": "speech",
           "who": "Clerk",
-          "text": "My car's on the list and I never registered it. Or the opposite, I registered it and it's not on the list. It's one or the other. We take it in and send it on. The answer goes out by text. It doesn't come to us."
+          "text": "To file objections. My car's on here and I never submitted it, I submitted mine and why isn't it on here."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What were these lists that came down?"
+          "text": "On here meaning…"
         },
         {
           "b": "speech",
           "who": "Clerk",
-          "text": "Allocation lists for registered assets. Which vehicle goes where. That came down already decided. We printed it and put it up."
+          "text": "What we printed out and put up. The list we'd get telling us which vehicles were going where. It's called the registered asset allocation list."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Was there anything different from the lists you used to make?"
+          "text": "And you'd check and correct it on the spot?"
         },
         {
           "b": "speech",
           "who": "Clerk",
-          "text": "The format's nearly the same. Anybody could see it was learned straight from our forms. The way the columns are divided, the way things are abbreviated."
-        },
-        {
-          "b": "speech",
-          "who": "Clerk",
-          "text": "There's one difference. When we made them, there was a reason for every box. If you asked why this car was going there, I could tell you."
+          "text": "Me? I take it in and pass it up. That's it. The answer goes to their phone. Only way I find out is if they come back and show me the text."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And the lists that came down?"
+          "text": "I put it next to an old one and the columns, even the abbreviations, were almost identical."
         },
         {
           "b": "speech",
           "who": "Clerk",
-          "text": "There's nowhere to ask. The answers are all filled in. It's only the reason column that isn't there."
+          "text": "We figured it must've learned from ours. First time I got one I thought it was mine."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Before that, who made those lists?"
+          "text": "So what does the person who used to make that list do now—"
         },
         {
           "b": "silence",
@@ -771,59 +785,59 @@
           "b": "post",
           "ts": "22:00",
           "who": "A",
-          "text": "Doesn't it seem like there are a lot more public notices lately? There's no room on the notice board. I think two or three new ones go up every day"
+          "text": "no room left on the noticeboard. how many are they putting up a day now? two or three a day just that I've seen"
         },
         {
           "b": "post",
           "ts": "22:07",
           "who": "B",
-          "text": "These days, though, the notices all come from one and the same abbreviation. It used to be the name of a ministry, written out in full",
+          "text": "look at the sender at the bottom. same initials on every one where those long ministry names used to go",
           "reply": true
         },
         {
           "b": "post",
           "ts": "22:14",
           "who": "C",
-          "text": "I noticed that too. The name of the person in charge at the bottom is gone. There's only a phone number for inquiries",
+          "text": "was going to look up the person in charge and call them but just called the information number on there. no name",
           "re": "B"
         },
         {
           "b": "post",
           "ts": "22:20",
           "who": "A",
-          "text": "Does anyone answer if you call it?"
+          "text": "do they answer?"
         },
         {
           "b": "post",
           "ts": "22:25",
           "who": "C",
-          "text": "You get a recording. It reads the notice out to you as is",
+          "text": "recording. reads me the whole thing I'm standing there looking at from the top",
           "re": "A"
         },
         {
           "b": "post",
           "ts": "22:33",
           "who": "D",
-          "text": "Does anyone know what the abbreviation stands for? I've searched and nothing comes up"
+          "text": "anyone know what those initials stand for? nothing comes up when I search"
         },
         {
           "b": "post",
           "ts": "22:39",
           "who": "B",
-          "text": "I couldn't find it either. Everyone just leaves it at that",
+          "text": "couldn't find it either",
           "re": "D"
         },
         {
           "b": "post",
           "ts": "22:51",
           "who": "D",
-          "text": "I was curious how old the notice underneath all the others was, so I lifted them up to look. It wasn't old. They're all recent"
+          "text": "lifted them up one by one to look underneath and even the bottom one's pretty recent"
         },
         {
           "b": "post",
           "ts": "23:02",
           "who": "A",
-          "text": "So it isn't that they take the old ones down because there's no room. There just aren't any old ones",
+          "text": "did you notice if the number on the ones behind was the same too?",
           "re": "D"
         }
       ]
@@ -841,8 +855,8 @@
         {
           "b": "ledger",
           "name": "Special election status table (3rd)",
-          "rows": "Special elections required      16\nCity council                    11\nCounty council                   5",
-          "note": "Change from last report +3.\nBreakdown by district attached, 2 pages.\nScheduled date column: all blank. Form unchanged.\nNo instruction to change reporting interval. Reporting continues.\nReplies acknowledging receipt: none."
+          "rows": "Special elections required    16\nCity council                  11\nCounty council                 5",
+          "note": "Change from second report: +3.\nBreakdown by district on 2 attached sheets.\nScheduled date column: all blank. Retain format.\nNo instructions to change reporting interval. Continue reporting.\nAcknowledgment of receipt: none."
         }
       ]
     },
@@ -873,27 +887,30 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "(quietly) Notice board. Eleven p.m."
+          "text": "(quietly) Eleven o'clock. Outside the community service center. Nine sheets with the titles fully visible. Counting corners, twenty… wait."
+        },
+        {
+          "b": "cue",
+          "text": "(Shutter.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Nine notices on top. Counting the ones with only a corner showing, over twenty. Lost count, so taking a photo."
+          "text": "Top two share thumbtacks with the ones underneath and I've lost count. Count again from the photo."
+        },
+        {
+          "b": "cue",
+          "text": "(Paper rustles.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Reading the date on the corner at the very bottom. Fifteen days ago. Fifteen days' worth, one over another, makes it this thick."
+          "text": "Can see the date on the bottom one. Fifteen days ago."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Six of the nine are from the same abbreviation. Not one of the nine has a signatory's name on it."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "The number for inquiries under the abbreviation is the same on all nine. Tried that number during the day."
+          "text": "Just the top nine. Same initials on six. No signatory's name on any of the nine. Phone numbers…"
         },
         {
           "b": "silence",
@@ -902,17 +919,21 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Short of thumbtacks, it seems. The top two are sharing tacks with other notices."
+          "text": "Same right down to the last digit. The number I tried this afternoon."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "The latch on the glass door of the board has been torn off. Not old damage. The box for the person in charge is blank."
+          "text": "Latch torn off the glass door of the noticeboard. Box for person responsible blank."
+        },
+        {
+          "b": "cue",
+          "text": "(One sheet flips up. Then another.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "The postponement of the special elections is in the third layer. Two sheets have gone up over it."
+          "text": "Here it is. Notice postponing special elections. Third from the top."
         },
         {
           "b": "cue",
@@ -932,7 +953,7 @@
       "blocks": [
         {
           "b": "notice",
-          "text": "■ Public Notice of Partial Change to Ration Standards\n\nEffective this week, ration standards are changed as set out on the attached sheet.\n\n1. Changes: See attached sheet.\n2. Effective date: Today.\n3. Inquiries: Information line.\n\nThis public notice has not been put to a resolution of the National Assembly.\nMost public notices from this point on will be issued by the same procedure, under the provisions on emergency powers."
+          "text": "■ Notice of partial revision to ration criteria\n\nEffective this week, ration criteria are revised as set out in the annex.\n\n1. Revisions: See annex.\n2. Effective date: Today.\n3. Inquiries: Information line.\n\nThis notice has not been put to a vote in the National Assembly.\nSubsequent notices issued under emergency powers shall follow the same procedure barring exceptional circumstances."
         }
       ]
     }

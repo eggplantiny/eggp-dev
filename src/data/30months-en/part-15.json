@@ -57,7 +57,7 @@
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "Get into teams. Like I said yesterday. Anybody who's worked on building equipment, hands up."
+          "text": "Four of you from building maintenance yesterday, right? Hands up."
         },
         {
           "b": "silence",
@@ -66,32 +66,22 @@
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "Four. You four are team leaders. Everybody else, two to a leader."
+          "text": "You four lead the teams. Two people join each of you. Always work in pairs taking things out. No wandering off on your own."
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "Take a bundle of labels each. Item, rating, address, date, crew. For the address, go down to the building. If there's a unit number, put the unit."
+          "text": "One bundle of labels per team. Item, rating, address, date, crew. Address down to the building number. Apartment number too if there is one."
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "Why do we write the address?"
+          "text": "Why the address if it's all going to get mixed together at the warehouse?"
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "That's how the form is."
-        },
-        {
-          "b": "speech",
-          "who": "Newcomer",
-          "text": "No, I mean, it all gets mixed up at the warehouse anyway."
-        },
-        {
-          "b": "speech",
-          "who": "Crew chief",
-          "text": "It doesn't get mixed up. The warehouse won't take anything without an address. Then we have to load it up and bring it back. That's all there is to it."
+          "text": "Ask at the warehouse. Leave it off and I'm the one who has to haul it all back."
         },
         {
           "b": "silence",
@@ -100,50 +90,50 @@
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "One more thing. When you go into a unit, ring the bell."
+          "text": "One more thing. Going into an apartment, ring the bell."
         },
         {
           "b": "speech",
           "who": "Electrical",
-          "text": "The power's dead. The bell's going to ring?"
+          "text": "How's it going to ring with the power dead?"
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "It won't ring. Press it anyway."
+          "text": "It won't."
         },
         {
           "b": "cue",
-          "text": "(A few laughs.)"
+          "text": "(Scattered laughter.)"
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "You can laugh. Press it. I'm going to, so my team's going to."
+          "text": "I'm going to press it anyway. My team's pressing it."
         },
         {
           "b": "speech",
           "who": "Electrical",
-          "text": "I packed the tester. They can tell me it's dead all they want. Till I've checked it, it's live."
+          "text": "I've got my tester. Far as I'm concerned everything's live till I've tested it."
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "You do that. Today's Complex 1, Building 103. We're not doing the transformer. The drums for the oil aren't here yet."
+          "text": "Right. Complex 1, Building 103 today. Oil drums haven't come so we're skipping the transformers."
         },
         {
           "b": "cue",
-          "text": "(Footsteps. Van doors opening and closing.)"
+          "text": "(Van doors open and shut.)"
         },
         {
           "b": "speech",
           "who": "Pumps",
-          "text": "(quietly) Are there any extra knee pads?"
+          "text": "Chief, any knee pads left?"
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "In the van. Two."
+          "text": "Two in the van."
         },
         {
           "b": "speech",
@@ -152,7 +142,7 @@
         },
         {
           "b": "cue",
-          "text": "(A van door. The engine starts.)"
+          "text": "(Van door shuts. Engine starts.)"
         }
       ]
     },
@@ -191,84 +181,79 @@
         {
           "b": "speech",
           "who": "Electrical",
-          "text": "Dead. It's dead, but once more."
+          "text": "Dead. Hang on, one more time."
         },
         {
           "b": "cue",
-          "text": "(The tester beeps.)"
+          "text": "(Tester beeps.)"
         },
         {
           "b": "speech",
           "who": "Electrical",
-          "text": "Okay. Loosen it."
+          "text": "Now undo it."
         },
         {
           "b": "cue",
-          "text": "(Bolts being loosened.)"
+          "text": "(Bolts loosening.)"
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "The nameplate says… twenty-three years. Since they put it in."
+          "text": "Twenty-three years since they put this in. Here on the plate."
         },
         {
           "b": "speech",
           "who": "Electrical",
-          "text": "Same age as the building."
+          "text": "Same age as the building, I'd say."
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "(to self) Twenty-three years. How many times a day would it go up and down?"
+          "text": "So for twenty-three years, how many times a day…"
         },
         {
           "b": "speech",
           "who": "Electrical",
-          "text": "No idea. Look at the brake lining. That was changed not long ago. Somebody was looking after it."
+          "text": "Look at this. Brake lining hasn't been changed that long. Someone's been looking after it."
         },
         {
           "b": "silence",
           "sec": 9,
-          "note": "a chain hoist; a weight settling over"
+          "note": "a chain hoist; a load shifting and settling"
         },
         {
           "b": "speech",
           "who": "Electrical",
-          "text": "Slow. Slow. Okay."
+          "text": "Easy, yeah. There."
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "I'm doing the label. Motor, seven point five kilowatts. The address… it's a machine room, there's no unit number."
+          "text": "Electric motor, seven point five kilowatts. Uh, for the machine room what goes under apartment number—"
         },
         {
           "b": "speech",
           "who": "Electrical",
-          "text": "Down to the building. Building 103. Don't leave a blank."
+          "text": "Just Building 103 on that one."
         },
         {
           "b": "cue",
-          "text": "(A marker pen.)"
-        },
-        {
-          "b": "speech",
-          "who": "Newcomer",
-          "text": "They said to write it neatly."
+          "text": "(Marker uncapped. Slow writing.)"
         },
         {
           "b": "speech",
           "who": "Electrical",
-          "text": "Who did?"
+          "text": "What are you taking such pains over?"
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "The warehouse. They sent some back last week, I heard. Couldn't read them."
+          "text": "Heard the warehouse sent something back last week because they couldn't read the writing."
         },
         {
           "b": "speech",
           "who": "Electrical",
-          "text": "Good. Next bolt."
+          "text": "Good work. Come get this bolt."
         },
         {
           "b": "silence",
@@ -278,12 +263,12 @@
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "(to self) All that time, how many…"
+          "text": "(quietly) How many trips would that be in twenty-three years?"
         },
         {
           "b": "speech",
           "who": "Electrical",
-          "text": "Don't count that. You'll be busy counting and you'll hurt your hand."
+          "text": "Hey, watch your hand. You'll lose a finger counting."
         }
       ]
     },
@@ -322,36 +307,36 @@
         {
           "b": "speech",
           "who": "Inspection",
-          "text": "Train set 4. Two of the four traction motors. One from the front bogie, one from the rear."
+          "text": "Train set four, one front bogie and one rear coming out."
         },
         {
           "b": "speech",
           "who": "Crane",
-          "text": "Only two? That's two hooks, then. I'll rig four meters of wire."
+          "text": "Just two lifts? Four meters of wire rope, then."
         },
         {
           "b": "speech",
           "who": "Inspection",
-          "text": "The other two are spares. That's what it says on the work order."
+          "text": "Yes. Four traction motors but they say two are spares."
         },
         {
           "b": "speech",
           "who": "Crane",
-          "text": "Spares for where?"
+          "text": "Spares for what?"
         },
         {
           "b": "speech",
           "who": "Inspection",
-          "text": "It doesn't say. We just go by the numbers."
+          "text": "Just spares. Hold this order sheet for me a second."
         },
         {
           "b": "cue",
-          "text": "(The crane boom moving.)"
+          "text": "(Crane boom moves.)"
         },
         {
           "b": "speech",
           "who": "Crane",
-          "text": "Give me signals. Left… bit more… stop."
+          "text": "Give me a signal. Left… little more. Stop."
         },
         {
           "b": "speech",
@@ -381,17 +366,17 @@
         {
           "b": "speech",
           "who": "Crane",
-          "text": "The depot's the address? This one doesn't have a home."
+          "text": "Put an address on that one, you'd have to list all the places it's been."
         },
         {
           "b": "speech",
           "who": "Inspection",
-          "text": "For rail cars, the depot is the address."
+          "text": "Put the depot."
         },
         {
           "b": "speech",
           "who": "Crane",
-          "text": "Huh. Okay. Four-three, coming up."
+          "text": "Oh, that's home, is it? Here goes four-three."
         },
         {
           "b": "cue",
@@ -425,40 +410,40 @@
           "b": "post",
           "ts": "21:00",
           "who": "A",
-          "text": "I took this just now on the road under the ○○ Bridge. More than ten trucks, coming out from the closed zones. Every load was covered. Here's the photo"
+          "text": "just took this under ○○ Bridge. more than ten came out from the closed area and every one had the back covered like that"
         },
         {
           "b": "post",
           "ts": "21:07",
           "who": "B",
-          "text": "I saw them earlier today at the checkpoint. They were taking the cover off every truck and going through the labels one at a time. That's why the line is so long",
+          "text": "long line at the checkpoint earlier. lifting the covers one at a time and reading the tags",
           "reply": true
         },
         {
           "b": "post",
           "ts": "21:15",
           "who": "C",
-          "text": "Someone in my family works for the place those trucks go to. I don't know what's coming either. All I ever hear is \"running late\""
+          "text": "someone in my family's at the company that takes those in. all I hear is they're late every day. no idea what's coming in either"
         },
         {
           "b": "post",
           "ts": "21:22",
           "who": "A",
-          "text": "I wonder what they're checking. Whether it's the right item, or whether it's the right address",
+          "text": "are they checking what they're carrying out?",
           "re": "B"
         },
         {
           "b": "post",
           "ts": "21:29",
           "who": "B",
-          "text": "The address. The person at the checkpoint told me. If the address is wrong, it can't leave",
+          "text": "person at the checkpoint said they can't let them out if the address is wrong",
           "re": "A"
         },
         {
           "b": "post",
           "ts": "21:41",
           "who": "C",
-          "text": "The place where we used to live is in one of those zones. The trucks were going by, and I wasn't curious about what was under the covers. That was the stranger part"
+          "text": "I used to live in that area too. walked past and didn't even look to see what was under the covers. can't figure myself out"
         }
       ]
     },
@@ -479,17 +464,12 @@
         {
           "b": "speech",
           "who": "Warehouse",
-          "text": "Receiving slip, please. Six motors, one transformer, four sets of pumps. Is that right?"
+          "text": "Six motors, one transformer, four pump sets. That match your delivery slip?"
         },
         {
           "b": "speech",
           "who": "Driver",
-          "text": "That's right. The oil from the transformer's in its own drum."
-        },
-        {
-          "b": "speech",
-          "who": "Warehouse",
-          "text": "Let me see the labels."
+          "text": "Yes. Transformer oil in a separate drum."
         },
         {
           "b": "silence",
@@ -499,37 +479,47 @@
         {
           "b": "speech",
           "who": "Warehouse",
-          "text": "This one. The address box is blank. Motor, five point five."
+          "text": "I'll set just this five point five aside a minute."
         },
         {
           "b": "speech",
           "who": "Driver",
-          "text": "Oh, that. Two buildings share the machine room, so the team couldn't settle on one."
+          "text": "Why?"
         },
         {
           "b": "speech",
           "who": "Warehouse",
-          "text": "Then put both buildings. I can't take it blank. It goes back."
+          "text": "No address."
         },
         {
           "b": "speech",
           "who": "Driver",
-          "text": "You want me to drive it back? I came all this way."
+          "text": "That's from a machine room shared by two buildings. Crew couldn't decide, they said."
         },
         {
           "b": "speech",
           "who": "Warehouse",
-          "text": "I'm not saying drive it back. Leave it in the waiting area, ask the team, and fill it in. Once it's filled in, I'll take it."
+          "text": "Then put both buildings down. I have to reject this."
         },
         {
           "b": "speech",
           "who": "Driver",
-          "text": "If the phones worked, sure."
+          "text": "You're telling me to load it back up and take it back?"
         },
         {
           "b": "speech",
           "who": "Warehouse",
-          "text": "You've got a radio. So does the crew chief."
+          "text": "No, no. Move it over here to holding. Ask them now."
+        },
+        {
+          "b": "speech",
+          "who": "Driver",
+          "text": "If I could get a call through."
+        },
+        {
+          "b": "speech",
+          "who": "Warehouse",
+          "text": "Can't you get the chief on the radio?"
         },
         {
           "b": "silence",
@@ -538,44 +528,44 @@
         {
           "b": "speech",
           "who": "Driver",
-          "text": "(into radio) Team 3. Team 3. I'm at the warehouse. That motor 107 and 108 share, what do we put for the address?"
+          "text": "(over radio) Team three. Team three. At the warehouse. Shared motor from Buildings 107 and 108. How do I write the address?"
         },
         {
           "b": "cue",
-          "text": "(Radio static. An answer that can't be made out.)"
+          "text": "(Radio static. Unintelligible reply.)"
         },
         {
           "b": "speech",
           "who": "Driver",
-          "text": "Put both, they say."
+          "text": "They say put both."
         },
         {
           "b": "speech",
           "who": "Warehouse",
-          "text": "Then put both. Here's a pen."
+          "text": "Here's a pen."
         },
         {
           "b": "cue",
-          "text": "(A ballpoint pen.)"
+          "text": "(Writing.)"
         },
         {
           "b": "speech",
           "who": "Warehouse",
-          "text": "Okay. Shelf A-4. Transformer, B-1. Pumps on the floor."
+          "text": "All right. Motors A4. Transformer B1. Pumps on the floor."
         },
         {
           "b": "speech",
           "who": "Driver",
-          "text": "Why are you so strict about the address? Some of this is only going to get melted down."
+          "text": "Some of these'll get melted down. Even those need an address?"
         },
         {
           "b": "speech",
           "who": "Warehouse",
-          "text": "I go by the form. The form's got a box for the address, and if there's a box, it gets filled in. Nobody sends me the reason."
+          "text": "I don't know either. Get that put away for now. A4."
         },
         {
           "b": "cue",
-          "text": "(The forklift.)"
+          "text": "(Forklift.)"
         },
         {
           "b": "speech",
@@ -603,57 +593,52 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How many days does one building take?"
+          "text": "When you go into an apartment building how long before you're out again?"
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "Three. First day the elevator, second day the pumps and the control panel, third day the wiring. The transformers we save up and do on the day the oil drums come."
+          "text": "Three days. Elevators first day, pumps and control panels the next. Last day open up the walls and pull the wiring. Transformers we do all in one go when the oil drums come."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Why is the wiring last?"
+          "text": "How many of you go in?"
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "It's in the walls. You've got to open the building up to get at it. The rest of it, you open a door and there it is."
+          "text": "Four who did building maintenance and two electrical. Six kids new to it. They're the thorough ones, though. Take things apart like they're putting them together. You can tell just looking at the labels. Neatest ones are theirs."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Who are the people on your crew?"
+          "text": "What's the most work?"
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "Four who used to do building equipment, two electricians, six who've never done it before. The new ones are more careful. They take a thing apart the way you'd put it together. They write the neatest labels, too."
+          "text": "Transformers. All that oil, and they're heavy. Even a pump, two of you can't lift it. Takes two teams, four people to lift it."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Which item are you most careful with?"
+          "text": "I heard you told them at the start to ring the bell before going into an apartment."
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "Transformers. They're heavy and they've got oil in them. If you rush, somebody gets hurt. After that, pumps. Two people can't lift a pump. It takes four."
+          "text": "Yes."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'm told you ring the bell when you go into a unit."
+          "text": "In case there was someone inside—"
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "I do."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Why is that?"
+          "text": "No, the bell doesn't work."
         },
         {
           "b": "silence",
@@ -662,37 +647,52 @@
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "I worked in machine rooms for twenty-two years, and any time I had to go into somebody's unit, I rang. It's just habit. I know it's not going to ring."
-        },
-        {
-          "b": "speech",
-          "who": "Crew chief",
-          "text": "But if you walk in without pressing it, from then on it's a warehouse in there. You press it, you wait one beat, you go in, and it's somebody's home. In somebody's home the crew doesn't get careless. Some of them take their shoes off. I never told them to."
+          "text": "I spent twenty-two years in a machine room. You go up to somebody's place, of course you press the bell. You press it and stand there a little."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What is difficult, inside the units?"
+          "text": "Do the others wait with you?"
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "Fridges. The ones with kids' drawings on the door. If there's one standing where the wiring runs, we move it and get past. The guidelines say put things back in place. So for that one there's a guideline, and I'm glad."
-        },
-        {
-          "b": "speech",
-          "who": "Crew chief",
-          "text": "What's not in the guidelines… photos. In frames. Those we don't touch. Our crew. I've never asked the other crews."
+          "text": "Yes. And going in like that I noticed one of the kids taking off their shoes. Who takes their shoes off to go into the warehouse where we put the motors? That's somebody's home up there."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Why haven't you asked them?"
+          "text": "Did you tell them to take their shoes off too?"
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "If I ask, somebody has to decide. And once it's decided, it's a guideline. It's just how our crew does it."
+          "text": "That I didn't tell them."
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Things like refrigerators, kids' drawings on the door, the wires run behind those. Pull it out and push it back into place, that's in the instructions. I'm glad they put that in."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And what isn't in there?"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Frames with photos in them. My crew doesn't touch those."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What about other crews?"
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Didn't ask. Ask and you have to decide what to do about that too."
         }
       ]
     },
@@ -731,26 +731,30 @@
         {
           "b": "speech",
           "who": "Forklift",
-          "text": "That's all six motors on. Three pallets. You've got a light load today."
+          "text": "Three pallets. Two motors each, all on. Light today, right?"
         },
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "Sure, it's light. (pulls a strap) This one just hasn't been carrying this kind of thing very long."
+          "text": "Light enough, but… come here and pull on this strap."
+        },
+        {
+          "b": "cue",
+          "text": "(Strap slaps against metal.)"
         },
         {
           "b": "speech",
           "who": "Forklift",
-          "text": "Sorry?"
+          "text": "Tighter?"
         },
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "A motor starts rolling, there's nothing you can do. Go around once more on this side. Twice."
+          "text": "Bring it back around here once more. That's it, twice. She hasn't been hauling this sort of thing long. Once a motor starts rolling there's no catching it."
         },
         {
           "b": "cue",
-          "text": "(A strap being tightened. A ratchet.)"
+          "text": "(Ratchet clicks.)"
         },
         {
           "b": "speech",
@@ -759,7 +763,7 @@
         },
         {
           "b": "cue",
-          "text": "(Radio static. A short answer.)"
+          "text": "(Radio static. A short reply.)"
         },
         {
           "b": "silence",
@@ -768,7 +772,7 @@
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "(to self) The people went out, and the things just keep on coming out."
+          "text": "(to self) Everybody's moved out. Stuff just keeps coming out."
         },
         {
           "b": "speech",
@@ -778,36 +782,40 @@
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "No, the truck. The valve. I was checking if I'd shut the valve."
+          "text": "Hm? Nothing, just this valve here. Checking I closed it."
         },
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "Two more runs this afternoon, right?"
+          "text": "I've got two more runs this afternoon, right?"
         },
         {
           "b": "speech",
           "who": "Forklift",
-          "text": "Yeah. One o'clock and three."
+          "text": "One and three."
         },
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "I made kimbap. Have one. I eat by myself, it sits in my stomach."
+          "text": "Then have some of this now. Gimbap. Gives me indigestion eating all by myself."
         },
         {
           "b": "speech",
           "who": "Forklift",
-          "text": "Oh… okay. Thank you."
-        },
-        {
-          "b": "speech",
-          "who": "Oh Mi-young",
-          "text": "Long as you took it. (truck door) Hey, let's go."
+          "text": "Oh, some for me too? Thanks."
         },
         {
           "b": "cue",
-          "text": "(The engine starts. The truck pulls away.)"
+          "text": "(Truck door closes.)"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Come on, you. Let's go."
+        },
+        {
+          "b": "cue",
+          "text": "(Engine starts. Truck pulls out.)"
         }
       ]
     },
@@ -848,27 +856,27 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'm told you saw the trucks."
+          "text": "Where did you see them?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "From the bridge. That's the bridge we came out on, too. By bus. This time it was trucks coming from over there."
+          "text": "On the bridge. That's how we came out too. On buses. The trucks came out all in a line just like that."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How many did you see?"
+          "text": "How many?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "I didn't count. I stood there till they'd all gone by. They had covers on, so I couldn't tell what it was. I couldn't tell, so I looked for a long time."
+          "text": "Didn't count. I stayed there till the last one went past. With those covers on you could look and look and never tell."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What were you hoping to see?"
+          "text": "What they might be carrying?"
         },
         {
           "b": "silence",
@@ -877,17 +885,27 @@
         {
           "b": "speech",
           "who": "Resident",
-          "text": "If any of it was ours. That's all. We put in a new boiler three years back. The best one they had. It was when my husband was sick. That'd be on the list. There's a pump, too."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "And if it was, how would you feel?"
+          "text": "Things from our place."
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "What's there to feel. It goes where it goes."
+          "text": "We replaced the boiler three years ago. My husband was sick then so I asked for the very best. They'd have taken that too, wouldn't they? There'd be a pump in it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I couldn't tell you what they took from that particular—"
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "I hear they write the address."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Yes. On the label they attach when they recover something. They write the address it came from."
         },
         {
           "b": "silence",
@@ -896,27 +914,22 @@
         {
           "b": "speech",
           "who": "Resident",
-          "text": "I hear they write the address down. On the label."
+          "text": "So somewhere along the way somebody'll read it at least once. Still just an address when you read it."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "The original address is entered, yes."
+          "text": "How are things where you live now?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "Then that's fine. Somebody'll read it someday. Not that there's much to read, it's an address. But it's written down, at least."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "How is the place where you are now?"
+          "text": "Good water pressure. Room's a bit small. The boiler here is old."
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "The water runs fine. The room's small. The boiler here's old as well, but it doesn't sound like ours did. That's how I know at night, from the sound. That this isn't our house."
+          "text": "At night when I'm lying there and it kicks in, I think, that's not the sound ours makes."
         }
       ]
     },
@@ -953,16 +966,16 @@
         {
           "b": "speech",
           "who": "Electrical",
-          "text": "This wall. The wiring goes behind it. From the distribution board to here."
+          "text": "Runs straight from the distribution panel and goes behind this wall."
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "So we open it up starting here?"
+          "text": "Start opening it up here, then?"
         },
         {
           "b": "cue",
-          "text": "(Tools being put down. Footsteps stop.)"
+          "text": "(Tools set down.)"
         },
         {
           "b": "silence",
@@ -971,7 +984,12 @@
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "Chief. There's names here."
+          "text": "Chief."
+        },
+        {
+          "b": "speech",
+          "who": "Newcomer",
+          "text": "There are names here."
         },
         {
           "b": "silence",
@@ -1024,7 +1042,7 @@
         {
           "b": "speech",
           "who": "Electrical",
-          "text": "There's the wiring. The insulation's fine."
+          "text": "Got it out. Insulation's fine."
         },
         {
           "b": "speech",
@@ -1039,7 +1057,7 @@
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "What do I put for the address? There's no building number here."
+          "text": "Chief, there's no building number here. On the label—"
         },
         {
           "b": "speech",
@@ -1047,9 +1065,13 @@
           "text": "Reception building."
         },
         {
+          "b": "cue",
+          "text": "(Marker on paper.)"
+        },
+        {
           "b": "speech",
           "who": "Newcomer",
-          "text": "And under remarks?"
+          "text": "Under remarks?"
         },
         {
           "b": "speech",
@@ -1117,12 +1139,7 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "(quietly) Parts warehouse. 15:00."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Row A. Motors, twenty-five. Reading the labels from the top."
+          "text": "(quietly) Parts warehouse. Three o'clock. Row A, twenty-five motors. From the top."
         },
         {
           "b": "speech",
@@ -1136,7 +1153,7 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Row B. Rolls of wiring. ○○ Complex 2, Building 201. Exhibition hall, main building. Reception building."
+          "text": "Row B. Coils of wiring. ○○ Complex 2, Building 201. Exhibition hall, main building. Reception building."
         },
         {
           "b": "silence",
@@ -1145,7 +1162,7 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Five. Six. Seven. Eight. Nine."
+          "text": "Five, six, seven, eight, nine."
         },
         {
           "b": "silence",
@@ -1157,24 +1174,18 @@
           "text": "Fourteen. End."
         },
         {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "One photo. All of Row A. From where the labels can't be read."
+          "b": "cue",
+          "text": "(A few steps backward. Shutter.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Warehouse clerk, in passing: the label ledger is kept ten years. The items go out, the ledger stays."
+          "text": "One shot of row A. Can't read the writing from this far back."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Every item has an address."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "That's all."
+          "text": "What the warehouse clerk said passing by earlier. Even after the goods go out they keep the label register ten years."
         },
         {
           "b": "cue",

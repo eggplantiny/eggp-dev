@@ -51,46 +51,46 @@
           "b": "post",
           "ts": "22:00",
           "who": "A",
-          "text": "So there's only one channel now. Does anyone know what time the weather comes on? I always watched it at nine-fifty"
+          "text": "did I miss the weather? used to watch it at nine fifty and now it's just information screens everywhere"
         },
         {
           "b": "post",
           "ts": "22:04",
           "who": "B",
-          "text": "It comes on every hour, at the end of the announcements. It lasts about thirty seconds",
+          "text": "just ended. it's tacked on to the announcements on the hour. about thirty seconds",
           "reply": true
         },
         {
           "b": "post",
           "ts": "22:09",
           "who": "C",
-          "text": "What happens to the person who hosted the morning show? For twenty years I've started my mornings with that voice"
+          "text": "the one who did the morning show isn't on anymore right? woke up to that voice for twenty years"
         },
         {
           "b": "post",
           "ts": "22:15",
           "who": "D",
-          "text": "The voice on the hourly announcements might be the same person. I'm not certain",
+          "text": "thought that was them doing the announcement just now. no?",
           "re": "C"
         },
         {
           "b": "post",
           "ts": "22:33",
           "who": "A",
-          "text": "I tried channel 2 and got a blue screen with nothing but a phone number for inquiries. Photo attached. Channel 7 is the only one broadcasting now, is that right?"
+          "text": "is channel 2 supposed to look like this? just a phone number on blue. if 7's the only one on air I'll leave it on there and wait"
         },
         {
           "b": "post",
           "ts": "22:37",
           "who": "D",
-          "text": "That's right. All the other numbers show that screen",
+          "text": "yes we get that screen on everything except 7 too",
           "re": "A"
         },
         {
           "b": "post",
           "ts": "23:12",
           "who": "C",
-          "text": "Whether the voice I listened to for twenty years is now the voice on the announcements, or isn't. I wondered about that all day today. The things you end up wondering about"
+          "text": "listened to the eleven o'clock one. twenty years of listening and even I can't tell"
         }
       ]
     },
@@ -125,37 +125,45 @@
       "blocks": [
         {
           "b": "cue",
-          "text": "(Indoors. Things being put into a box. Recording starts.)"
+          "text": "(Indoors. A box set down.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Returning. Press card, one. Company ID, one. Parking card, one. The corporate card was stopped the day before yesterday."
+          "text": "Things to turn in. Press card. Staff ID. Parking pass. Company card stopped working the day before yesterday."
+        },
+        {
+          "b": "cue",
+          "text": "(Plastic cards clack together.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Taking. Recorder. Camera. Batteries, six. Notebooks, three. Leaving the business cards."
+          "text": "Eight years since they made this. My hair's down to here in the press photo."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Things I'm taking. Camera, recorder. Six batteries. Three notebooks."
         },
         {
           "b": "silence",
           "sec": 5,
-          "note": "sounds of the box"
+          "note": "A box opens"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "The photo on the press card is eight years old. Long hair."
+          "text": "Business cards… all the old ones are underneath. Even taking just one of each, that's four. Something different in front of Yoon Jae-kyung on every one."
+        },
+        {
+          "b": "cue",
+          "text": "(A stack of paper goes in the box.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Opened the box of business cards. Four cards, four titles. One name."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "No title on the new ID, they say. Only the team number. Four."
+          "text": "Leaving the cards."
         },
         {
           "b": "silence",
@@ -164,21 +172,16 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "The notice. Collection, sorting, preservation. Three words. Counted them."
+          "text": "They say the new one's just going to have a team number, no title. Four."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Tomorrow, nine o'clock. Preservation office. Question sheets issued by team."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "That's all."
+          "text": "Nine tomorrow at the preservation office. Collect, catalog and preserve records. Questionnaires issued by team."
         },
         {
           "b": "cue",
-          "text": "(Recording ends)"
+          "text": "(Box closes. Recording ends.)"
         }
       ]
     },
@@ -203,22 +206,22 @@
         {
           "b": "speech",
           "who": "Collector",
-          "text": "I was hoping to see you this week. How would Thursday be?"
+          "text": "Could we come and see you this Thursday?"
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "Thursday's my day on the kiln. Let's say next Tuesday."
+          "text": "I'm on the kiln Thursday. Come next Tuesday."
         },
         {
           "b": "speech",
           "who": "Collector",
-          "text": "This week rather than next, if you could. Friday works too."
+          "text": "I was hoping we could see you this week. How about Friday?"
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "What's the big hurry? The kiln's not going anywhere."
+          "text": "Kiln's not going anywhere. What's everybody in such a hurry for?"
         },
         {
           "b": "silence",
@@ -227,41 +230,37 @@
         {
           "b": "speech",
           "who": "Collector",
-          "text": "That's how the schedule's been set. I'll come by on Friday morning."
+          "text": "I'm only assigned here through Friday."
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "Honestly. All right, come Friday morning. Before we heat it up."
+          "text": "Early in the morning, then. Get here before we start heating up."
         },
         {
           "b": "speech",
           "who": "Collector",
-          "text": "Thank you. There's nothing you need to get ready. If you have a notebook or notes you normally use, just let us see those."
+          "text": "Right. No need to get anything ready. If you've got a notebook you've been using—"
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "What notebook. It's all in here. (laughs) Take my head, why don't you."
-        },
-        {
-          "b": "silence",
-          "sec": 2
+          "text": "(laughs) Take my head with you. What notebook?"
         },
         {
           "b": "speech",
           "who": "Collector",
-          "text": "See you on Friday. I'll be bringing a camera as well."
+          "text": "I'll bring a camera, then."
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "What do you want a camera for? What good's a picture of a kiln?"
+          "text": "What for, pictures of the kiln?"
         },
         {
           "b": "speech",
           "who": "Collector",
-          "text": "I was told to film the hands."
+          "text": "They told me to film your hands."
         },
         {
           "b": "speech",
@@ -332,41 +331,50 @@
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "Ah, you're here. I thought of something after you left last time."
+          "text": "Oh, there you are. I need to correct something I told you last time."
         },
         {
           "b": "speech",
           "who": "Collector",
-          "text": "Yes. Let's start with that, please. I'll start recording."
+          "text": "Just a second. Okay, go ahead now."
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "I was telling you about humidity, right? Well, that's not all of it. I couldn't sleep, so I lay there thinking about it, and it turns out it wasn't the humidity gauge I was looking at."
+          "text": "You wrote down what I said about humidity, right? Lying in bed that night I got to thinking, I don't remember ever looking at the humidity gauge."
         },
         {
           "b": "speech",
           "who": "Collector",
-          "text": "If not the gauge, what were you looking at?"
+          "text": "Then what did you go by when you adjusted the roll?"
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "The sound of the paper. Going by. That's what I was listening to when I worked the rolls."
-        },
-        {
-          "b": "speech",
-          "who": "Collector",
-          "text": "Could you let me hear that sound now?"
-        },
-        {
-          "b": "speech",
-          "who": "Skilled worker",
-          "text": "It won't do it now. Only on humid days. Come on a day like that and you'll know. So what it is, on a humid day, in the afternoon,"
+          "text": "Sound of the paper going through. Come over here. Hear how it's going now?"
         },
         {
           "b": "cue",
-          "text": "(The machinery gets louder. End of recovered section.)"
+          "text": "(Steady swish of paper.)"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "That changes."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "Can you hear it doing that now by any chance?"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "You could stay here all day today and never hear it. Got to come on a damp day. And in the afternoon."
+        },
+        {
+          "b": "cue",
+          "text": "(Machinery drowns out the voice. End of recovered section.)"
         },
         {
           "b": "cut"
@@ -421,11 +429,11 @@
         },
         {
           "b": "cue",
-          "text": "(Playback stops. Footsteps. Tools.)"
+          "text": "(A keystroke stops playback. Footsteps. Tools clink.)"
         },
         {
           "b": "cue",
-          "text": "(Playback. Same section.)"
+          "text": "(Another keystroke.)"
         },
         {
           "b": "speech",
@@ -434,7 +442,7 @@
         },
         {
           "b": "cue",
-          "text": "(Stops.)"
+          "text": "(Playback stops.)"
         },
         {
           "b": "silence",
@@ -443,7 +451,7 @@
         },
         {
           "b": "cue",
-          "text": "(Playback. Same section, a third time.)"
+          "text": "(Footsteps approach. Third playback of the same passage.)"
         },
         {
           "b": "speech",
@@ -452,7 +460,7 @@
         },
         {
           "b": "cue",
-          "text": "(Stops. Chalk being drawn across a bolt.)"
+          "text": "(Playback stops. Chalk scratches on metal.)"
         },
         {
           "b": "silence",
@@ -479,7 +487,7 @@
         },
         {
           "b": "cue",
-          "text": "(Playback. Same section.)"
+          "text": "(Playback.)"
         },
         {
           "b": "speech",
@@ -488,7 +496,7 @@
         },
         {
           "b": "cue",
-          "text": "(Stops.)"
+          "text": "(Playback stops.)"
         },
         {
           "b": "silence",
@@ -496,7 +504,7 @@
         },
         {
           "b": "cue",
-          "text": "(Playback. Next section.)"
+          "text": "(Playback.)"
         },
         {
           "b": "speech",
@@ -505,7 +513,7 @@
         },
         {
           "b": "cue",
-          "text": "(Stops. Rewinding. Playback.)"
+          "text": "(Keystroke. Rewind. Playback.)"
         },
         {
           "b": "speech",
@@ -514,16 +522,16 @@
         },
         {
           "b": "cue",
-          "text": "(Stops.)"
+          "text": "(Another keystroke. Playback stops.)"
         },
         {
           "b": "silence",
           "sec": 33,
-          "note": "footsteps; to the far end of the pump building and back"
+          "note": "Footsteps recede and return."
         },
         {
           "b": "cue",
-          "text": "(Playback continues.)"
+          "text": "(Keystroke. Playback continues.)"
         }
       ]
     },
@@ -547,45 +555,45 @@
           "b": "post",
           "ts": "21:30",
           "who": "A",
-          "text": "My wife is on the list of successors. She showed me a photo of it this evening, and there was something in parentheses next to her name"
+          "text": "my wife showed me a photo of the list tonight. first thing I did was look for her name and next to it in parentheses it says replacement candidate. does everybody get that"
         },
         {
           "b": "post",
           "ts": "21:34",
           "who": "B",
-          "text": "One of the younger ones in our family is on it too. Perfectly calm about it, but our mother tossed and turned all night",
+          "text": "my younger sibling got it too. sleeping just fine and Mom's tossing and turning all night",
           "reply": true
         },
         {
           "b": "post",
           "ts": "21:38",
           "who": "C",
-          "text": "Does anyone know how the shifts work? If my wife's training is at night, I'll have to redo our schedule so that I do the kids' dinner"
+          "text": "are the training shifts out? if my wife's on nights I need to redo my schedule so I can give the kids dinner"
         },
         {
           "b": "post",
           "ts": "21:52",
           "who": "D",
-          "text": "Is it a good thing to be on the list? In our house we still haven't brought it up with each other"
+          "text": "is it something to celebrate? neither of us has brought it up yet"
         },
         {
           "b": "post",
           "ts": "21:58",
           "who": "A",
-          "text": "I don't know either. I said that's great, and then I said be careful, and both of them sounded wrong, so I just made dinner",
+          "text": "I said that's great and then I said be careful and then I just made dinner",
           "re": "D"
         },
         {
           "b": "post",
           "ts": "22:29",
           "who": "B",
-          "text": "According to the one in our family who's been to the training, the person teaching does it by video, without the actual equipment. You see the actual equipment when you get to the site. Why the person teaching doesn't come in, that didn't get asked"
+          "text": "asked when they got home. so far they've only seen the instructor on video. won't get to see the machine till they're on site. didn't dare ask why the instructor wasn't coming"
         },
         {
           "b": "post",
           "ts": "22:36",
           "who": "D",
-          "text": "This evening I brought it up for the first time. My wife said she's going to do it. So I said all right. That's all it was, but dinner was strangely quiet"
+          "text": "just talked about it. she said she wanted to do it and I said okay"
         }
       ]
     },
@@ -613,26 +621,26 @@
         {
           "b": "speech",
           "who": "Crew chief in recording",
-          "text": "…So this is, what, twenty years back now. I was going by the manual that time, and I wrecked a casing. After that I changed the order."
+          "text": "…Must be twenty years ago now. Went by the book that time and wrecked the casing. Changed it after that."
         },
         {
           "b": "speech",
           "who": "Interviewer in recording",
-          "text": "I'd like to ask about the order you changed it to."
+          "text": "Could you tell me what order you switched to?"
         },
         {
           "b": "speech",
           "who": "Crew chief in recording",
-          "text": "Open the B side vent first. And then… ah, you say this out loud and it comes out funny. (laughs)"
+          "text": "On startup, open the B-side vent first. Then… (laughs) Oh, that sounds funny when I say it out loud."
         },
         {
           "b": "cue",
-          "text": "(Stops.)"
+          "text": "(Playback stops.)"
         },
         {
           "b": "speech",
           "who": "Kim Ha-young",
-          "text": "I've watched it up to here a few times myself. Up to the laugh. It's what comes after that's the problem."
+          "text": "That bit where he laughs. I've watched up to here a few times. Go a little further, please."
         },
         {
           "b": "cue",
@@ -655,15 +663,20 @@
         },
         {
           "b": "cue",
-          "text": "(Stops.)"
+          "text": "(Playback stops.)"
         },
         {
           "b": "silence",
           "sec": 7
         },
         {
+          "b": "speech",
+          "who": "Kim Ha-young",
+          "text": "A little further."
+        },
+        {
           "b": "cue",
-          "text": "(Playback. On the video, pages turning.)"
+          "text": "(Playback. A page turns in the recording.)"
         },
         {
           "b": "speech",
@@ -672,7 +685,7 @@
         },
         {
           "b": "cue",
-          "text": "(Stops. Playback again. Same section.)"
+          "text": "(Stop. Play again.)"
         },
         {
           "b": "speech",
@@ -681,7 +694,7 @@
         },
         {
           "b": "cue",
-          "text": "(Stops.)"
+          "text": "(Playback stops.)"
         },
         {
           "b": "speech",
@@ -708,7 +721,7 @@
         },
         {
           "b": "cue",
-          "text": "(Playback. A camera shutter, once.)"
+          "text": "(Playback.)"
         },
         {
           "b": "speech",
@@ -716,32 +729,60 @@
           "text": "There, the one under the pipe over there."
         },
         {
+          "b": "speech",
+          "who": "Kim Ha-young",
+          "text": "Now. Stop it there, please."
+        },
+        {
           "b": "cue",
-          "text": "(Stops. A chair.)"
+          "text": "(Playback stops. A chair pulls closer.)"
         },
         {
           "b": "speech",
           "who": "Kim Ha-young",
-          "text": "Let me at least see which way the finger's pointing. The hand is in the picture."
+          "text": "You can see a little of his hand down here. Could I take a photo of that with me? You can crop the top off. Just get the tip of his finger in."
         },
         {
           "b": "cue",
-          "text": "(Playback. Stops. Writing on paper.)"
+          "text": "(One shutter click.)"
         },
         {
           "b": "speech",
           "who": "Kim Ha-young",
-          "text": "Under the pipe. Lower left, forty-five degrees. Going by the screen."
+          "text": "Under the pipe. Forty-five degrees down and to the left."
+        },
+        {
+          "b": "cue",
+          "text": "(Writing on paper.)"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Ha-young",
+          "text": "Better say that's as seen on screen. It'd be different again if you filmed it from this side."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I do know where the camera was standing. By the door. It's the only outlet."
+          "text": "I do know where I was standing when I took it."
         },
         {
           "b": "speech",
           "who": "Kim Ha-young",
-          "text": "By the door. I'll write that down, too."
+          "text": "Where?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "By the door. The only outlet was there."
+        },
+        {
+          "b": "speech",
+          "who": "Kim Ha-young",
+          "text": "Hang on. By the door. Camera was."
+        },
+        {
+          "b": "cue",
+          "text": "(Writing on paper.)"
         },
         {
           "b": "silence",
@@ -755,12 +796,12 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "It's in the second mailing. When the reply comes, it'll be passed on to the reading room."
+          "text": "It's in the second mailing. Any reply will come here to the reading room."
         },
         {
           "b": "speech",
           "who": "Kim Ha-young",
-          "text": "That's fine, then. Until it does, I'll go by the screen."
+          "text": "Until that comes I'll have to use this… let me see the part with the hand once more."
         },
         {
           "b": "cue",
@@ -789,37 +830,37 @@
         {
           "b": "speech",
           "who": "Collector",
-          "text": "Recording now. As of today, this is my third visit."
+          "text": "Recording begins. This is our third visit—"
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "Sit down. Coffee black, like last time?"
+          "text": "Black, right?"
         },
         {
           "b": "speech",
           "who": "Collector",
-          "text": "Yes. Thank you."
+          "text": "Sorry?"
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "So how far do we need to get today?"
+          "text": "Coffee. You had it black last time."
         },
         {
           "b": "speech",
           "who": "Collector",
-          "text": "Last time we stopped partway through turbine vibration. On a cold start."
+          "text": "Yes, thank you. Last time we ran out of time while you were telling us about turbine vibration on a cold start."
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "Ah, the cold start. That's a long story. Let's have it over coffee."
+          "text": "Sit down, then. That'll take a while. Turn that thing my way a bit."
         },
         {
           "b": "speech",
           "who": "Collector",
-          "text": "Today I'm going to set the camera on your hands."
+          "text": "I need to keep it on your hands today."
         },
         {
           "b": "speech",
@@ -879,7 +920,7 @@
       "blocks": [
         {
           "b": "notice",
-          "text": "Follow-up Questionnaire (3rd generated set)\n\nAddressee: Cho Seong-man\nMailing: 2nd\nHandled by: Records Collection Team 4\n\n1. Please write down the rest of the tightening order you were describing in the previous interview. The interview record breaks off at \"Open the B side vent first.\"\n2. Please write down the name or the location of the part under the pipe that you pointed to on screen. Going by the screen, it is at the lower left.\n3. If there is anything that has not been recorded, please write it down.\n\nReplies: Regional Records Preservation Office, in the envelope enclosed.\n\n[Return stamp] Addressee absent · Cannot be redelivered"
+          "text": "Follow-up questionnaire (third batch generated)\n\nAddressee: Cho Seong-man\nMailing: Second round\nAssigned to: Records Collection Team 4\n\n1. In the startup sequence you described in your previous interview, please record what follows “open the B-side vent first.” Record separately the order in which you tighten the bolts during assembly.\n2. Please record the name or location of the component beneath the pipe that you pointed to at the lower left of the screen.\n3. If anything has not been recorded, please record it.\n\nPlease reply to the Regional Records Preservation Office using the enclosed envelope.\n\n〔Return stamp〕 Addressee absent · Redelivery unavailable"
         }
       ]
     },
@@ -916,19 +957,20 @@
         {
           "b": "speech",
           "who": "Unidentified",
-          "text": "(to self, quietly) By the door. From by the door, lower left."
+          "text": "(quietly) From here by the door. Down and to the left…"
         },
         {
           "b": "silence",
           "sec": 15
         },
         {
-          "b": "cue",
-          "text": "(Bolts being counted. One. Two. Three. Four.)"
+          "b": "speech",
+          "who": "Unidentified",
+          "text": "One, two, three, four."
         },
         {
           "b": "cue",
-          "text": "(A flashlight being switched on. Someone getting down flat on the floor.)"
+          "text": "(Switch clicks. Clothing brushes the floor.)"
         },
         {
           "b": "silence",
@@ -958,11 +1000,11 @@
         {
           "b": "speech",
           "who": "Unidentified",
-          "text": "(to self) Or is it over there?"
+          "text": "(to self) Looking from this side… is it over there?"
         },
         {
           "b": "cue",
-          "text": "(Footsteps. Tapping from the opposite side. Shorter than before.)"
+          "text": "(Footsteps. A short tap on metal from the other side.)"
         },
         {
           "b": "silence",
@@ -970,16 +1012,16 @@
         },
         {
           "b": "cue",
-          "text": "(Footsteps coming back. A circle being drawn in chalk.)"
+          "text": "(Footsteps coming back. Chalk scratches on metal.)"
         },
         {
           "b": "cue",
-          "text": "(Notebook pages turning. Writing.)"
+          "text": "(Notebook pages turning. Pencil on paper.)"
         },
         {
           "b": "speech",
           "who": "Unidentified",
-          "text": "(to self, very quietly) It's all right. Again tomorrow."
+          "text": "(very quietly) Try again tomorrow."
         },
         {
           "b": "cue",
@@ -1014,14 +1056,27 @@
           "text": "Sorting footage. Starting with folder 41."
         },
         {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "interview_0422_Dangjin. Video. Forty-seven minutes. Opened it yesterday, too."
+          "b": "cue",
+          "text": "(Typing stops.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "On the screen. Face. Hands. Desk. Paper cup. Wall clock. Not on the screen."
+          "text": "Wait. The one I saw yesterday."
+        },
+        {
+          "b": "cue",
+          "text": "(Typing.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Interview_0422_Dangjin. Forty-seven minutes. This is it."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Face. A bit of desk below. Paper cup. Hands come in and out. Whole clock on the wall behind him in frame."
         },
         {
           "b": "silence",
@@ -1030,17 +1085,26 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Never moved the camera once in forty-seven minutes. Because it was the face that was talking."
+          "text": "In the forty-seven minutes that clock went round I didn't move the camera once. Because the face was talking."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Got two photos from the pump building today. Under the pipe. Chalk circles. No hands in them. Whether it's been found, the photos alone don't say."
+          "text": "Two photos came in from the pump building this afternoon. Several chalk circles under the pipe. No hands in these. Did they find it or just mark a spot to check?"
+        },
+        {
+          "b": "cue",
+          "text": "(Page turns.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Filming guidelines, Article 2, paragraph 3. Priority will be given to filming the object being worked on and the position of the hands. Read it. Read it, and still"
+          "text": "Filming guidelines, Article 2, paragraph 3. Give priority to filming the object being worked on and the position of the hands."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I read this. Even after I read it"
         },
         {
           "b": "cue",

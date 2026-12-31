@@ -68,7 +68,7 @@
         {
           "b": "speech",
           "who": "Warehouse owner",
-          "text": "I saw it, the notice. So it's this week's that isn't coming, never mind next week's. I'll blast freeze through tonight on what we've got in the warehouse. After that it's slow freeze."
+          "text": "I saw it. I only agreed to take it because I thought it started next week too. Turns out it's this week. I'll find a way to keep it running through tonight, after that it's slow freezing."
         },
         {
           "b": "silence",
@@ -77,7 +77,7 @@
         {
           "b": "speech",
           "who": "Warehouse owner",
-          "text": "On slow freeze I can't take your load. You know that as well as I do. The flesh splits. I can't take it in just to throw it out."
+          "text": "Yours? Ever tried thawing yours after a slow freeze? Flesh splits right apart."
         },
         {
           "b": "silence",
@@ -86,7 +86,7 @@
         {
           "b": "speech",
           "who": "Warehouse owner",
-          "text": "Sell it fresh. Today, tomorrow. This isn't me feeling bad about turning you down. If I took it, we'd both lose."
+          "text": "Oh, you'll have to sell it fresh today or tomorrow. Bring it here and you'll just have to load it up and take it back."
         },
         {
           "b": "cue",
@@ -95,37 +95,37 @@
         {
           "b": "speech",
           "who": "Warehouse owner",
-          "text": "Is the forklift around?"
+          "text": "Forklift! How much is left in row 3 over there?"
         },
         {
           "b": "speech",
           "who": "Forklift driver",
-          "text": "Yeah. Row 3's all cleared. Twenty-two pallets."
+          "text": "All out. Twenty-two pallets."
         },
         {
           "b": "speech",
           "who": "Warehouse owner",
-          "text": "Twenty-two. Those go in the blast room. Get them all in tonight. Starting tomorrow we don't open the blast room door."
+          "text": "Get them into the blast freezer. All of them. Starting tomorrow we can't open that door."
         },
         {
           "b": "speech",
           "who": "Forklift driver",
-          "text": "What temperature do you want in there?"
+          "text": "What about the temperature inside, then?"
         },
         {
           "b": "speech",
           "who": "Warehouse owner",
-          "text": "Whatever we can hold on what we've got, for as long as it holds. Tape a sheet up next to the gauge and write it down every two hours. And write that the boss said to write it down."
+          "text": "Have to hold it with what we've got. Write it down every two hours and stick it up beside the gauge. Say I told you to."
         },
         {
           "b": "speech",
           "who": "Forklift driver",
-          "text": "What about the power? You said slow freeze takes twice the electricity."
+          "text": "Didn't you say going over to slow freezing for everything would take twice the power?"
         },
         {
           "b": "speech",
           "who": "Warehouse owner",
-          "text": "It does. That bill comes later. The stock's thawing now. There's later and there's now, and now goes first."
+          "text": "What do you want me to do, let it all thaw? When that bill comes I'll—"
         },
         {
           "b": "cue",
@@ -134,7 +134,7 @@
         {
           "b": "speech",
           "who": "Warehouse owner",
-          "text": "○○ Cold Storage. …Yes, I saw it, the notice."
+          "text": "Yes, ○○ Cold Storage. No, this week."
         },
         {
           "b": "cue",
@@ -179,52 +179,42 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to go through this in the order of the log. Starting with the first trip."
+          "text": "Where were you at two fourteen in the morning?"
         },
         {
           "b": "speech",
           "who": "Moon Tae-ho",
-          "text": "2:14 in the morning. I got that one at home, by phone. They said the vibration climbed and it shut itself off. We brought it back up at 4:40. I went in and did that one myself. Then around midday it went down again."
+          "text": "Got the call at home. Vibration went up and it shut itself down. I went in and started it back up at four forty. Then before I'd even had lunch, again."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And the three restarts the next day?"
+          "text": "Here the next day, did you do all three yourself?"
         },
         {
           "b": "speech",
           "who": "Moon Tae-ho",
-          "text": "I stood there for all three. It was my successor who brought it up. After the third I said that's enough. Keep turning it and you damage the shaft. The shaft has to be saved."
+          "text": "No, my replacement did. I stood by and called it off at three. If it takes the shaft out too, well."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What did the parts request go out as?"
+          "text": "You put in for a shaft, though."
         },
         {
           "b": "speech",
           "who": "Moon Tae-ho",
-          "text": "Main compressor, shaft assembly. That isn't the shaft. It's what holds the shaft. The bearings, the seals, the spacers in between. I asked for one full set. That part is my job, so I wrote it."
+          "text": "See the word after it? Shaft assembly. Bearing and seal and even the spacer that goes between, one set. I know, I wrote it. We used the spare last year and I put in for it right away."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Was there no spare?"
+          "text": "One set then too?"
         },
         {
           "b": "speech",
           "who": "Moon Tae-ho",
-          "text": "There was one set. We used it last year. I put in a request for another at the same time, and the reply was \"pending.\" It has been pending for ten months."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "What does it mean, a reply of \"pending\"?"
-        },
-        {
-          "b": "speech",
-          "who": "Moon Tae-ho",
-          "text": "I asked them that too. Does it mean nobody makes them, or does it mean they exist and we have a place in line? The answer is \"pending.\" I have to know the condition before I can do the next thing, and the condition is \"pending.\""
+          "text": "Yes. Tenth month pending. If they're making them and there's a backlog ahead of me, how big a backlog? If nobody makes them anymore just tell me that. That way I can—"
         },
         {
           "b": "silence",
@@ -233,32 +223,42 @@
         {
           "b": "speech",
           "who": "Moon Tae-ho",
-          "text": "Right now we have it apart and we're measuring. We brought in an old hand from the shipyards, seventy-two years old, to see whether the parts can be cut on a lathe. My successor is sticking close. That was on my orders."
+          "text": "All I get back is pending. So we've got it apart now, taking measurements. There's an old hand from the shipyard. Seventy-two. Said let's see if we can chuck it up on a lathe and turn one. I've got my replacement working alongside."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How much can your successor do alone?"
+          "text": "The one who did the restarts?"
         },
         {
           "b": "speech",
           "who": "Moon Tae-ho",
-          "text": "Bring it up, yes. Shut it down, yes. For taking it apart I still have to be standing there. The words are done. The hands aren't there yet."
+          "text": "Yes. Starts and stops I don't need to watch anymore but taking things apart I have to be there. Ask how it's done and I get every step. Put it in those hands and there's always that one look over at me."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "While the plant is down, what is your work?"
+          "text": "Are you there too?"
         },
         {
           "b": "speech",
           "who": "Moon Tae-ho",
-          "text": "I watch them take it apart. I watch them measure. I watch my successor write it down. And on Thursdays I have something of my own. Number forty-three was last Thursday, and the next is in three days. That much I know. The notice has a date on it."
+          "text": "I'll have to go watch. Have to see how those measurements get written down too. I've got to keep part of Thursday free. Three days from now."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Does that notice still come when the plant is down?"
+          "text": "Last Thursday was the day the equipment went down."
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "That was my forty-third."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "You've already got the next date?"
         },
         {
           "b": "silence",
@@ -267,27 +267,37 @@
         {
           "b": "speech",
           "who": "Moon Tae-ho",
-          "text": "I asked them that. If the machine isn't running, I'm not doing anything, am I? So where does that leave my conditions? The answer was that it isn't in the notice. Whether that means nothing changes, or it means not yet, I don't know."
+          "text": "It's on the notice. So I asked them. With this thing stopped I've got no work to do, do the same conditions still apply to me? They say that's not on the notice. Does that mean no change or does it mean not yet? I don't know either."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "If it runs again on parts cut here, how long will they last?"
+          "text": "Will a part turned like that last you ten years?"
         },
         {
           "b": "speech",
           "who": "Moon Tae-ho",
-          "text": "A factory set is good for ten years. With these, we won't know till it runs. The old hand says so. I say so too. It's what you hear most at our plant these days. Won't know till it runs."
+          "text": "That's with a factory part. Ask the old hand, ask me, all either of us can tell you is we'll know when we run it."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "One last question. What's left in the storage tank, how long will that last?"
+          "text": "Will the storage tank hold out till then?"
         },
         {
           "b": "speech",
           "who": "Moon Tae-ho",
-          "text": "The dispatch schedule knows that. I only know the compressor. When the compressor is down, the tank does nothing but drop. How fast it drops isn't something we decide."
+          "text": "How many trucks are they dispatching a day?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "There's a separate sheet for that."
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "Yes, that's the one you'll need. There's nothing going through from here right now."
         }
       ]
     },
@@ -323,22 +333,22 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Chock at the front wheel. Same spot yesterday."
+          "text": "Same spot I saw yesterday. Chocks still against the front wheel."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Office window. One person. Phone down."
+          "text": "One person visible through the office window. Phone down."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Filling ledger on the notice board. Today, blank. Yesterday, blank. Day before, two trucks."
+          "text": "Filling log. Today, yesterday, both… have to go back to the day before yesterday to find an entry. Two trucks."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "One photo. Tanker and empty driver's seat."
+          "text": "One shot with the inside of the cab in frame. Empty."
         },
         {
           "b": "speech",
@@ -370,37 +380,37 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to start with this morning's level."
+          "text": "What was the reading this morning?"
         },
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "864. I measured at eight. On the 16th it was 1,340. We lose 68 a day. That hasn't changed in eleven years."
+          "text": "Eight hundred sixty-four at eight. Follow it down from the sixteenth there. From thirteen forty, down sixty-eight a day. Eleven years now and that stays remarkably constant."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And the filling truck?"
+          "text": "Thursday's blank."
         },
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "Thursday's didn't come. Last week's. And yesterday they told me there won't be one tomorrow either. Yesterday they said it before I'd even asked."
+          "text": "Didn't come last Thursday and they say nothing tomorrow either. Yesterday they told me as soon as they picked up. So obvious what I was going to ask."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Where do you ask?"
+          "text": "What do you ask?"
         },
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "The supplier. I call at nine. What day is the next truck? That's all I ask. I don't ask why it isn't coming. The person who picks up isn't the one who makes it."
+          "text": "What day is the next truck? That's all. Person answering the phone at the supplier doesn't make the stuff. I can't start asking why it isn't coming."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask about the condition of the tanks."
+          "text": "And the tanks?"
         },
         {
           "b": "speech",
@@ -414,47 +424,47 @@
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "All four are in perfect shape. Pressure normal, level gauge normal. What's inside is normal too. Going by the gauges."
+          "text": "Pressure's good on all four, level gauges accurate. Contents reading normal too. That's what the instruments tell us."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Are you counting the days that are left?"
+          "text": "So starting from that sixteenth you mentioned—"
         },
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "You divide 1,340 by 68 and there it is. I count twenty days. From the 16th. Today's day eight. So, twelve more."
+          "text": "I've counted it out. Thirteen forty gives you about twenty days. Today's day eight so I'm allowing twelve more."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And after the twelve days?"
+          "text": "Anything coming in within those twelve days?"
         },
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "A truck comes before then. Or the consolidation gets here first. Word's come down that they're collecting everything at the big places. We're a big place. The small ones are supposed to come to us."
+          "text": "Consolidation might come before the truck. They're bringing what's in the smaller places into the bigger ones. We're a bigger one."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "When the small facilities' holdings come in, what happens to your level?"
+          "text": "Then your figure of sixty-eight—"
         },
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "Those come tank and all. They don't draw on ours. It's only our four that draw. Four tanks, 68."
+          "text": "Oh, those come tanks and all. These four are the ones connected to our reservoir. We won't draw any more."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask about what is in storage."
+          "text": "What regions are the people in here from now—"
         },
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "It's in the ledger. By region, too. You can look at that."
+          "text": "Should be broken down by region in the ledger."
         },
         {
           "b": "silence",
@@ -463,7 +473,7 @@
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "Last month we took in three. Two from the capital area, one from the southeast. None so far this month. There were six calls, and the ones who actually came in,"
+          "text": "Three came in last month. Two from the capital area, one from the southeast. None this month yet. Six calls, but the ones who came in—"
         },
         {
           "b": "silence",
@@ -472,27 +482,27 @@
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "…I'll leave it there. It's in the ledger."
+          "text": "…That's as far as I'll go. See the ledger."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I understand you make the same call every day."
+          "text": "Okay. Will you call the supplier again tomorrow?"
         },
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "Same number, same time, same sentence. Same person picks up. We don't say sorry to each other. Say that and the call gets longer. What day? Not yet. Okay. That's the whole thing."
+          "text": "At nine. Same person answers. What day? Nothing yet. Okay. Once we start telling each other we're sorry, it takes forever."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Is a partial fill possible?"
+          "text": "Can you get even a little in the meantime?"
         },
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "I asked. If a medical truck's going by and can spare some, they'll give us some. No date for that. So I ask about that at nine, too."
+          "text": "I've asked about that. If a truck on a medical run comes this way they might be able to spare some. Need a date, though. Have to ask that too at nine tomorrow."
         }
       ]
     },
@@ -533,39 +543,39 @@
           "b": "post",
           "ts": "20:40",
           "who": "A",
-          "text": "Line 3 didn't run again today. This makes three days of clocking in and just cleaning. There's nothing left to clean, so today I scrubbed the grout between the floor tiles"
+          "text": "line 3 third day clocking in and cleaning. guess what I scrubbed today. between the floor tiles"
         },
         {
           "b": "post",
           "ts": "20:52",
           "who": "B",
-          "text": "We can't open our chamber. If you open it without a purge, everything inside is ruined. What's in there is worth more than I make in a year, so I just sit in front of it",
+          "text": "we just sit in front of the chamber here. open it without purging and ruin what's inside and a year's pay wouldn't cover it",
           "reply": true
         },
         {
           "b": "post",
           "ts": "21:01",
           "who": "C",
-          "text": "This is the cafeteria. Lunch was half the usual. On days the lines don't run, everyone seems to bring a packed lunch. I made the soup anyway and there was some left over"
+          "text": "canteen here. are you all packing lunches on days you're not running? only half of you came in at lunch and we've got lots of soup left"
         },
         {
           "b": "post",
           "ts": "21:09",
           "who": "A",
-          "text": "I'll come to the cafeteria tomorrow. Three days of packing a lunch and I'm tired of that too",
+          "text": "one bowl for me tomorrow please. three days of packed lunches and I'm sick of them",
           "re": "C"
         },
         {
           "b": "post",
           "ts": "21:20",
           "who": "B",
-          "text": "The management office put up a notice saying resumption of dispatch is undecided. There's nothing under \"undecided.\" There's a box for the date and it's empty"
+          "text": "saw a paper up at the management office so I went to look. resumption of dispatch to be determined. there's a space for a date and that's it"
         },
         {
           "b": "post",
           "ts": "21:34",
           "who": "C",
-          "text": "I saw that sheet too. I'll heat the leftover soup up again tomorrow. If anyone's coming, that is",
+          "text": "saw that too. okay I'll make a fresh pot of soup tomorrow come on in",
           "re": "B"
         }
       ]
@@ -605,37 +615,37 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to start with the size of the facility."
+          "text": "How much was left when the center closed?"
         },
         {
           "b": "speech",
           "who": "Person in charge",
-          "text": "Two containers. They're what was left when the center closed. I'm from the culture lab. I used to look after dishes and now I look after tanks. Twelve years I did that, and this is a different job."
+          "text": "Two vessels. I used to be in the culture room. They took someone who looked into dishes and told me to watch tanks now. Twelve years in there and this is a whole different job."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "After the filling truck stopped coming, how did you manage?"
+          "text": "What did you do when the filling truck didn't come?"
         },
         {
           "b": "speech",
           "who": "Person in charge",
-          "text": "Ours hold for fifty-five days on their own. That's what I'd been told, and that's how it turned out. Nitrogen wasn't the problem."
+          "text": "Well, they said ours would last fifty-five days so I watched to see if it'd really go that long. It does."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Then what was?"
+          "text": "But this here—"
         },
         {
           "b": "speech",
           "who": "Person in charge",
-          "text": "The electricity. The power on the circulation side went out in the night. And the machine that texts you the alarm was plugged into the same power. So no text came. I found out when I opened the door in the morning."
+          "text": "That night the power to the circulation system went out. Didn't know till we opened up in the morning. The thing that sends us a text was on the same circuit."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What happened to the temperature?"
+          "text": "How did you know how long?"
         },
         {
           "b": "speech",
@@ -649,47 +659,47 @@
         {
           "b": "speech",
           "who": "Person in charge",
-          "text": "It's a paper one. The needle goes up and then it comes back down. It makes a hill. One hill, and it's six hours wide."
+          "text": "Here on the paper. The needle went right up and came down like this. Measure across the bottom of this hill from here to here, six hours."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What did those six hours do to what is stored?"
+          "text": "Are the contents okay?"
         },
         {
           "b": "speech",
           "who": "Person in charge",
-          "text": "I don't know. Nobody does. To look at, nothing's happened. The gauges are normal now. What went on inside, you'd have to take it out to see, and we can't take it out here. That was never something we did here."
+          "text": "Look at it now. Readings normal, can't tell from outside what could've happened where. I'd have to take them out to give you an answer and I can't take them out here. We don't do that here."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Did you report it?"
+          "text": "How did you report it, then—"
         },
         {
           "b": "speech",
           "who": "Person in charge",
-          "text": "I copied the recorder paper and sent the whole thing up. The form has a box for \"effect.\" I had nothing to put there, so I put \"unknown.\" It isn't a lie."
+          "text": "Made a copy of that whole sheet and attached it. Still had the box for impact left on the form. Unknown. That's what I put."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Have you been given your place in the transfer order?"
+          "text": "Are you in this transfer?"
         },
         {
           "b": "speech",
           "who": "Person in charge",
-          "text": "Fourth. Next week. I'll be standing right there when they do it. The small one I'm going to carry myself. It's light enough. In twelve years the heaviest thing I ever lifted was a dish, though."
+          "text": "Fourth, they said. Next week. They've asked me to come witness it and I'm going to carry the small one myself. I can manage that one. Heaviest thing I lifted for twelve years was a dish."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Will anyone tell the people it belongs to?"
+          "text": "Will the people who left them with you get to see this sheet too?"
         },
         {
           "b": "speech",
           "who": "Person in charge",
-          "text": "That's not up to me."
+          "text": "It's not up to me whether to show it to them."
         },
         {
           "b": "silence",
@@ -698,7 +708,7 @@
         {
           "b": "speech",
           "who": "Person in charge",
-          "text": "If it were me. If it were me, I'm not even sure I'd want to know. Say they tell me six hours. I wouldn't know what to ask next."
+          "text": "Well, if I'd left something here… would I want to know? Somebody tells me six hours. I don't know what to ask next myself."
         }
       ]
     },
@@ -715,7 +725,7 @@
         {
           "b": "ledger",
           "name": "Revised production schedule (excerpt)",
-          "rows": "batch postponed     2\nReason              Supply of raw materials\nRevised date        To be notified",
+          "rows": "Batches postponed     2\nReason              Supply of raw materials\nRevised date        To be notified",
           "note": "Form has no column for product name.\nPostponed batches to be placed in the next available slots, in order."
         }
       ]
@@ -739,67 +749,67 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask where nitrogen is used in the filling room."
+          "text": "Where do you use nitrogen?"
         },
         {
           "b": "speech",
           "who": "Filling-room worker",
-          "text": "Three places. On top of the raw material in the tanks, purging the pipes, and the air in the filling room. The third one's mine. I read the gauge before I go in and I read it when I come out."
+          "text": "On top of the raw material once it's in the tank. For purging the pipes too, and in the air in the filling room. Mine's the last one. Check the gauge going in and check it again coming out."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Did the procedure change after the supply was reduced?"
+          "text": "So you can't just cut back because less is coming in."
         },
         {
           "b": "speech",
           "who": "Filling-room worker",
-          "text": "The procedure doesn't change. If the procedure changes, it's a different product. What changed was the order. Two batches moved down this week."
+          "text": "You'd get a different product. What they changed and sent us this week was the running order. Two batches moved down."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Moved down?"
+          "text": "What medicines are those two?"
         },
         {
           "b": "speech",
           "who": "Filling-room worker",
-          "text": "On the schedule. It comes down from upstairs and we go by the numbers. Two of the numbers went to a lower line. The reason box said raw material supply."
+          "text": "Want the numbers?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Do you know what those numbers are?"
+          "text": "Doesn't it give you names?"
         },
         {
           "b": "speech",
           "who": "Filling-room worker",
-          "text": "No. All we get on our floor is numbers. The names get put on upstairs. I go by the numbers, gown up, and go in."
+          "text": "Not down here. They put names to them upstairs. We do get a reason. Raw material supply. Sheet comes down from upstairs, we check the number, change gowns and go in in that order."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask about making something without knowing what it is."
+          "text": "Even the person making it doesn't know the name."
         },
         {
           "b": "speech",
           "who": "Filling-room worker",
-          "text": "It felt strange at first. Now I think it's the right way. If we knew the names, I bet there'd be a batch here and there we handled differently. We don't, so they all get the same care. We check the gauge the same number of times."
+          "text": "Bothered me a bit at first too. But what would I do if a name I knew came up? I'd check that gauge one more time even on my way out. This way I check it the same for every one."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "When will the two postponed ones come back in?"
+          "text": "Do those two numbers go to next week, then?"
         },
         {
           "b": "speech",
           "who": "Filling-room worker",
-          "text": "When there's a slot. The late ones make the next ones late. What I'm doing this week was supposed to be next week's. That's as much as I know."
+          "text": "Depends when there's room. What I'm doing now was for next week."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Have you ever thought about the end of that line?"
+          "text": "The places waiting for those two—"
         },
         {
           "b": "silence",
@@ -808,7 +818,16 @@
         {
           "b": "speech",
           "who": "Filling-room worker",
-          "text": "When I watch a line get moved down, yes. I think, there must be somebody at the end of this number. I get that far. Past that isn't my floor. My floor is the gauge."
+          "text": "When those lines moved down earlier I did think about that. There must be somebody waiting for this number."
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Filling-room worker",
+          "text": "Ask me what drug it is, though, and down here we don't know."
         }
       ]
     },
@@ -833,7 +852,7 @@
         {
           "b": "speech",
           "who": "Work chief",
-          "text": "Number 1. Strap, left."
+          "text": "Number 1 on the list. Left strap."
         },
         {
           "b": "speech",
@@ -917,7 +936,7 @@
         {
           "b": "speech",
           "who": "Work chief",
-          "text": "If the list says two, it's two. You don't go by size."
+          "text": "What's the list say? Two, right? Put two on."
         },
         {
           "b": "speech",
@@ -952,12 +971,12 @@
         {
           "b": "speech",
           "who": "Work chief",
-          "text": "You're only here to witness."
+          "text": "You're here to witness, right? You can just stand to the side and watch."
         },
         {
           "b": "speech",
           "who": "Person in charge",
-          "text": "I'll witness it and carry it. I've been doing this twelve years."
+          "text": "I'll watch while I carry it. I've watched this for twelve years."
         },
         {
           "b": "silence",
@@ -966,7 +985,7 @@
         {
           "b": "speech",
           "who": "Work chief",
-          "text": "We'll do the straps. Just the carrying, please. Slowly."
+          "text": "All right, leave the straps just as we've got them and only lift. Slowly."
         },
         {
           "b": "cue",
@@ -995,7 +1014,7 @@
         {
           "b": "speech",
           "who": "Work chief",
-          "text": "Number 3."
+          "text": "Number 3 on the list."
         },
         {
           "b": "cue",
@@ -1069,7 +1088,7 @@
         {
           "b": "speech",
           "who": "Shift leader",
-          "text": "Run it three times and there's none for the next opening. Run it twice, then check the gauge. If it's in range, open."
+          "text": "Use up all three today and what'll you open it with next time? Run it twice and check the gauge. If it's in range, open up."
         },
         {
           "b": "speech",
@@ -1079,12 +1098,12 @@
         {
           "b": "speech",
           "who": "Shift leader",
-          "text": "I just told you. They gave us half."
+          "text": "Told you we got half."
         },
         {
           "b": "speech",
           "who": "Lim Se-ah",
-          "text": "I get that they gave us half. But the procedure says no opening without three. There's no item about doing two and going by the gauge."
+          "text": "I heard that. Item 4 here says no opening unless it's been purged three times. Doesn't say anywhere two and a gauge check will do instead."
         },
         {
           "b": "silence",
@@ -1093,27 +1112,27 @@
         {
           "b": "speech",
           "who": "Shift leader",
-          "text": "No, there isn't. That's why I'm telling you."
+          "text": "It doesn't. That's why I'm telling you now."
         },
         {
           "b": "speech",
           "who": "Lim Se-ah",
-          "text": "Then what do I put in the handover log?"
+          "text": "What goes in the handover log, then?"
         },
         {
           "b": "speech",
           "who": "Shift leader",
-          "text": "Put two. We did two. Don't put three. Put the gauge reading, too."
+          "text": "Twice, same as we did. Don't put three in there. Put down the gauge reading."
         },
         {
           "b": "speech",
           "who": "Lim Se-ah",
-          "text": "Two, gauge reading. I'll also put that it's different from item 4 in the procedure."
+          "text": "Twice, gauge reading, differs from item 4 in the procedure."
         },
         {
           "b": "speech",
           "who": "Shift leader",
-          "text": "Go ahead. But that goes in your own notebook. In the log, just the reading."
+          "text": "Save that last part for your own notebook. In here, count and reading."
         },
         {
           "b": "cue",
@@ -1122,22 +1141,22 @@
         {
           "b": "speech",
           "who": "Lim Se-ah",
-          "text": "Why does the filling station only give us half?"
+          "text": "But why did the filling station only give us half?"
         },
         {
           "b": "speech",
           "who": "Shift leader",
-          "text": "Don't know. It's what the dispatch schedule says. Ask them and that's what you get."
+          "text": "I asked. That's what the dispatch sheet says, apparently."
         },
         {
           "b": "speech",
           "who": "Lim Se-ah",
-          "text": "I'll write that down too. I'll ask you again tomorrow."
+          "text": "Dispatch sheet. I'll ask you again tomorrow."
         },
         {
           "b": "speech",
           "who": "Shift leader",
-          "text": "I won't know tomorrow either. Start the purge."
+          "text": "I won't know tomorrow either. Get started."
         },
         {
           "b": "cue",
@@ -1195,27 +1214,26 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Frost on the big ones only. Small ones still dry."
+          "text": "Frost on the big ones. All five small ones still dry."
+        },
+        {
+          "b": "silence",
+          "sec": 5
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Sound. One, low, turning over. Heard it before. Not writing down where."
+          "text": "I've heard that running sound somewhere. …I won't put it down here."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Log on the wall. Yesterday's date on the last line. Empty lines under it."
+          "text": "Log on the wall filled in through yesterday. One blank line below."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Valve handle. Touched it. Cold. Writing down only that."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "One photo. Valve and gauge."
+          "text": "One shot of the valve and gauge. Just put my hand on the handle. Cold."
         },
         {
           "b": "speech",

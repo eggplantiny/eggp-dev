@@ -43,52 +43,57 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask about your days now."
+          "text": "Do you open at six?"
         },
         {
           "b": "speech",
           "who": "Owner",
-          "text": "At six I turn the boiler on, that's first. It takes twenty minutes for the steam to come up. In those twenty minutes I put plastic over whatever I hung up the day before. These days, twenty minutes is twenty minutes. Back when it was water trucks, that was a day and a half. You can't have steam till you have water."
+          "text": "I turn the boiler on at six. Takes twenty minutes for the steam to get to the iron. By the time I've got yesterday's work in plastic and hung it all along here it's ready. Twenty minutes on the dot these days."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How did you manage, in the water truck days?"
+          "text": "I heard you kept ironing even when the water trucks were making the rounds."
         },
         {
           "b": "speech",
           "who": "Owner",
-          "text": "The water came every other day. I'd fill eight containers, and all I did with it was iron. I couldn't run the washers. I'd tell people I wasn't taking any washing, and they'd leave it with me anyway. It'll get done sometime, they figured. That's what's on that rack over there. There's still twelve left. Nobody comes for them."
+          "text": "That's all I did. Every other day I'd go get eight cans of water. Do you run the washer once or keep the iron going two whole days? Well, if you can iron, that's half this business right there."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Why didn't you close the shop at that point?"
+          "text": "That row over there, are those for ironing too—"
         },
         {
           "b": "speech",
           "who": "Owner",
-          "text": "Because there were clothes here. You've got twenty-some pieces of other people's clothes hanging up, where are you going to go? And the irons worked. As long as the irons work, that's half of it, in this business."
+          "text": "Those are for washing. I'd say I couldn't take them and everybody'd say well, I'll just leave them here then. Do them when the water comes back. Twenty-some pieces of other people's clothing hanging here, how am I going to close up and go?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Do you remember the day the water came back?"
+          "text": "That's how many you still have?"
         },
         {
           "b": "speech",
           "who": "Owner",
-          "text": "I couldn't tell you the date. I can tell you the day I ran the washer. I did the first load, and it beeped, and I sat down right where I was. That's what it sounds like when a washer's done. Like it's nothing at all. After that I went at the backlog, eight loads a day. It took me four days."
+          "text": "Twelve. Those are all done. Just nobody's come to pick them up."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Have your customers come back?"
+          "text": "When did you start washing again?"
         },
         {
           "b": "speech",
           "who": "Owner",
-          "text": "Half of them. The other half moved away, or I don't know. There's new ones. From the apartments in the next complex, where the lights are back on. The side facing us had twelve lit, and now it's nineteen. In the evening I walk up that way and back, counting. I get a kick out of the counting."
+          "text": "What day was that? I remember the first load. I was ironing and behind me I heard a beep."
+        },
+        {
+          "b": "speech",
+          "who": "Owner",
+          "text": "Wash was done."
         },
         {
           "b": "silence",
@@ -97,17 +102,37 @@
         {
           "b": "speech",
           "who": "Owner",
-          "text": "The water truck man. The one who came every other day. The whole neighborhood knew his face, and now he doesn't come, so you don't see him. I never did thank him properly, now that I think of it. There's people who disappear when things get better."
+          "text": "You have to get the washing out to put the next lot in and there I was sitting in front of it. Just like nothing had happened, it goes beep and that's it."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Were there other choices? Back then, in how you got your water."
+          "text": "You must've had quite a backlog."
         },
         {
           "b": "speech",
           "who": "Owner",
-          "text": "No. If there'd been one, we'd all have been doing it. You stood in line, that was all there was. I'm good at standing in line now."
+          "text": "After that I did eight loads a day. Had it all done in four days."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What about your regulars from before?"
+        },
+        {
+          "b": "speech",
+          "who": "Owner",
+          "text": "About half come in. Some moved, some I don't know what became of them. Getting new people from the next complex. See that row across the way? There were twelve places lit up and now there's nineteen. I go up every evening and count. It's fun."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Nineteen."
+        },
+        {
+          "b": "speech",
+          "who": "Owner",
+          "text": "The water truck driver used to come this way in the evening too. Everybody in the neighborhood knew his face. Now he doesn't come and I never got to thank him properly even once…"
         },
         {
           "b": "silence",
@@ -116,7 +141,7 @@
         {
           "b": "speech",
           "who": "Owner",
-          "text": "You're a reporter. No, I guess they don't say reporter these days. You're the one who keeps the records."
+          "text": "Excuse me, reporter… Oh, do they still call you that? You there, taking it all down."
         },
         {
           "b": "speech",
@@ -135,17 +160,27 @@
         {
           "b": "speech",
           "who": "Owner",
-          "text": "Oh, you don't have to answer that. Nobody does. Not the one at the community center, not the water truck man. I'm the only one who keeps on asking. It's because the water's running. If the water's running, that'll do, I guess."
+          "text": "I asked the water truck driver that too. Asked at the community center. You don't have to answer."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Where do you go most often these days?"
+          "text": "What time do you turn off the steam in the evening?"
         },
         {
           "b": "speech",
           "who": "Owner",
-          "text": "The market. The noodle shop. I turn off the steam and get there at seven, and there's a line. I'm good at lines, like I said."
+          "text": "Seven. Turn it off and go to the market. Noodle shop."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "That's a long line there."
+        },
+        {
+          "b": "speech",
+          "who": "Owner",
+          "text": "If there's one thing I'm good at it's standing in line. I used to stand over there with eight cans lined up in front of me."
         }
       ]
     },
@@ -191,22 +226,17 @@
         {
           "b": "speech",
           "who": "Announcer",
-          "text": "This is the twelve o'clock announcement. Starting next Monday, service on the metropolitan rail lines will be increased."
+          "text": "Here are the noon announcements. Starting next Monday, regional trains will run at shorter intervals, every twenty minutes from six to ten in the morning. Daytime service will run every forty minutes."
         },
         {
           "b": "speech",
           "who": "Announcer",
-          "text": "Trains will run every twenty minutes from six to ten in the morning, and every forty minutes during the day."
+          "text": "Seat reservations will resume on selected trains. Please inquire at the station ticket window."
         },
         {
           "b": "speech",
           "who": "Announcer",
-          "text": "Assigned seating will return on some trains. Seats are assigned at station ticket windows."
-        },
-        {
-          "b": "speech",
-          "who": "Announcer",
-          "text": "Our next announcement. The sanitary inspection of Central Market is complete, and the reopening of shops will be announced in stages."
+          "text": "Sanitary inspections at Central Market are complete. Stalls will be announced as they reopen."
         },
         {
           "b": "speech",
@@ -241,61 +271,61 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask how things are in the classroom now."
+          "text": "Those two desks over there are a little taller."
         },
         {
           "b": "speech",
           "who": "Teacher",
-          "text": "There's twenty-three of them. It was fourteen when school started. Six came back, and three transferred in. We were short on desks, so we borrowed two from the class next door. They're not the same height. The kids don't care."
+          "text": "Borrowed from next door. We ran out. Fourteen when school started, six came back and three transferred in, so now we're at twenty-three. Catches my eye every time I come in but the kids say they can't tell."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How are the children?"
+          "text": "So the children who aren't here now—"
         },
         {
           "b": "speech",
           "who": "Teacher",
-          "text": "They're faster than the adults. The day school lunch started again, the scraps bin was empty. And it wasn't because the food was good. They've never learned to leave any, these kids."
+          "text": "Absences? One a day. Lots of days none. There's one line for absences in the class log and it used to be too short. These days it's a cold, they tell me. You have no idea how glad I am to get a call saying it's a cold."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How are you handling lessons?"
+          "text": "Can they all keep up with the lessons?"
         },
         {
           "b": "speech",
           "who": "Teacher",
-          "text": "They're all at different points. Some kept up at home, some couldn't do anything, some have been to another region and back. So mornings we're all together, and afternoons we split into three. There are two of us teachers, for one class. Of the teachers who were pulled over to the training building, half have come back. For the other half, that's their real job now, from what I hear."
+          "text": "We work together in the morning. Afternoons we split into three groups. The ones who studied at home, the ones who took time off, the ones who got further along somewhere else. We can do that now there are two of us."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Were you told why only half came back?"
+          "text": "Two teachers to a class?"
         },
         {
           "b": "speech",
           "who": "Teacher",
-          "text": "No. Even the ones who came back, ask them why, and all they got was a one-page notice. The only thing I did was find a desk."
+          "text": "About half the teachers who went to the training building have come back. For the other half that's their job for good now, they say. Why some came back and others stayed on? All the teacher here with me got was a single sheet of paper. For now I've set up a desk over there."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I've heard about the picture diaries."
+          "text": "May I see the pictures by the window too?"
         },
         {
           "b": "speech",
           "who": "Teacher",
-          "text": "Last year it was all things with wheels. Water trucks, ration trucks, buses. Now I'm getting playgrounds. Birthday cakes, too. Last week one of them drew the noodle shop. With the steam coming off the pot and everything. Let me cover the name and I'll show you."
+          "text": "I'll just cover the names. These are picture diaries. Look at last year's, all they drew was vehicles. Water trucks, ration trucks, buses. Now you get playgrounds and birthday cakes too. There was one last week that just…"
         },
         {
           "b": "cue",
-          "text": "(Pages turning.)"
+          "text": "(Pages turn.)"
         },
         {
           "b": "speech",
           "who": "Teacher",
-          "text": "This is the one. There, that's the steam."
+          "text": "Here. Noodle shop, it says. That's the pot and this up here is steam. Drew in every bit of steam."
         },
         {
           "b": "silence",
@@ -304,37 +334,37 @@
         {
           "b": "speech",
           "who": "Teacher",
-          "text": "Just one other thing. There are fewer pictures of dads. It went down starting last year, and it's still down. I'll leave it there."
+          "text": "Fewer of them draw their dads. That's been going down since last year and that hasn't changed. That's all I'll say about that."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "All right. What do the children look forward to most these days?"
+          "text": "Okay. Can I get a shot looking out at the schoolyard?"
         },
         {
           "b": "speech",
           "who": "Teacher",
-          "text": "Lunch. Then gym. We've got the yard back, you see. Half of it. The other half's still garden. The cabbage does really well. They run around in their half and tell you it isn't small. Some of them think it's always been this way."
+          "text": "Take it from here, then. See how half of it's a vegetable garden? We've only gone back to using half the yard but the kids say it's plenty big. Some of them think that's how big it always was."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What are your plans for the garden?"
+          "text": "Will you turn the other half back into a schoolyard too?"
         },
         {
           "b": "speech",
           "who": "Teacher",
-          "text": "We're leaving it as it is. The kitchen uses some of it. And you never know when we might need it again. Listen to me. I can say that now like it's nothing."
+          "text": "No. The cabbages do well. The kitchen uses them for lunch. And who knows when we'll need to live off that again."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What about absences?"
+          "text": "They must love gym class."
         },
         {
           "b": "speech",
           "who": "Teacher",
-          "text": "There's a space for absences in the daily class note. Last year they didn't fit on the one line. Now it's one a day, and some days nobody. It's colds, now. Somebody's out with a cold, and it's funny how glad I am to hear it."
+          "text": "Second favorite. First is lunch. Day we started serving lunch again there wasn't a thing in that big food waste bin. They weren't used to leaving anything on their plates."
         }
       ]
     },
@@ -373,92 +403,72 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask about your day, since the move."
+          "text": "How many beds are you responsible for here?"
         },
         {
           "b": "speech",
           "who": "Kim Min-seo",
-          "text": "There's no beds here. It's chairs. Sixteen chairs. People come in on their day, they sit down, they get the shot, we watch them for forty minutes, and they go. I'm finding out what a place with no emergencies is like."
+          "text": "No beds here. Those sixteen chairs. They sit down, get their shot, forty minutes' observation and home they go. Same people come on their days."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What is different from the ward you were on before?"
+          "text": "Do they have assigned seats too?"
         },
         {
           "b": "speech",
           "who": "Kim Min-seo",
-          "text": "There's no rounds. I walk between chairs. I'm not going bed to bed. That's the biggest difference. Oh, and I don't write the time next to the name here. A machine stamps it."
+          "text": "We don't assign them, but everybody on the same day knows everybody else. Those people over there playing Go. They were drawing lines on paper to play so I found them a board last week."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What are the people who come in like?"
+          "text": "They play even while they're getting their shots?"
         },
         {
           "b": "speech",
           "who": "Kim Min-seo",
-          "text": "They know each other now. The ones who have the same day. Some of them play Go while they're waiting, so last week I found them a board. They'd been drawing one on paper."
+          "text": "While they wait. Those are the waiting chairs. Injections over here."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I've heard it said that this looks like managing a chronic illness."
+          "text": "You told me once about writing the time next to each name."
         },
         {
           "b": "speech",
           "who": "Kim Min-seo",
-          "text": "From the outside, yes. That much I've seen. The chairs are laid out the same as a diabetes clinic. The difference is, with diabetes, you know what you're being managed for. Here it's going well, and the patient doesn't know why it's going well, and neither do I. And that's not something I know. It's something I wasn't told. And it's going well, so nobody asks now."
+          "text": "Machine stamps that now."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Why do you think people stopped asking?"
+          "text": "Is this what you meant when you said it was like managing a chronic illness?"
         },
         {
           "b": "speech",
           "who": "Kim Min-seo",
-          "text": "This part's just what I think. You ask, and there's no answer, and after three times of that you quit asking. I did, too."
+          "text": "Go to a diabetes clinic and even the chairs are set up like this. Maybe that's why I said it. Just how it looks. Why it's working so well here, they don't know themselves and nobody's told me either."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Please tell me about the time from the emergency room up to now."
+          "text": "When they ask you about it—"
         },
         {
           "b": "speech",
           "who": "Kim Min-seo",
-          "text": "I was running, then I was walking, then I sat down. I didn't know there was a kind of nursing you do sitting down."
+          "text": "They don't ask anymore."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And what is that like?"
+          "text": "Because it's working?"
         },
         {
           "b": "speech",
           "who": "Kim Min-seo",
-          "text": "It's comfortable. It scares me sometimes. When I was running I never had the time to be scared. When you're sitting, the names come back, the patients we had out in the hallway. At night. Those are mine. The list belongs to the hospital. What I remember, I'm not transferring."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Is there anything you hand on to the new staff?"
-        },
-        {
-          "b": "speech",
-          "who": "Kim Min-seo",
-          "text": "Warming your hands up before you give a shot. If your hands are cold, the patient jumps. That's not written down anywhere. Fifteen years, and that's what I've got left."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "May I put that in the record?"
-        },
-        {
-          "b": "speech",
-          "who": "Kim Min-seo",
-          "text": "(short laugh) Go ahead. Warm your hands. That's one line, isn't it. Fifteen years, and it's one line."
+          "text": "I wouldn't know. Me, I ask about three times and if I don't get an answer I quit asking."
         },
         {
           "b": "silence",
@@ -466,8 +476,73 @@
         },
         {
           "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Quite a change from your time in emergency."
+        },
+        {
+          "b": "speech",
           "who": "Kim Min-seo",
-          "text": "It's four. I have to start the afternoon doses. You do it sitting down, and the time comes around just the same."
+          "text": "I ran, then I walked, then I sat down."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What's nursing like sitting down?"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "Easy."
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "Scary sometimes. Late at night when I'm sitting still the names start coming to me. People we took in all the way out into the corridor. Names I was too busy running to think about then."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Are there any you remember—"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "Those are mine. The hospital has the list."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Okay. What's the first thing you tell the nurses who come to work here?"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "Warm your hands before you go over."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "The patient's hands?"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "No. Mine. You take hold of their arm to give a shot. Grab them with a cold hand and they jump."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Can I put that on the record too?"
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "(short laugh) Yes. Warm your hands."
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "Oh, it's four. I've got to start afternoon dosing."
         }
       ]
     },
@@ -515,33 +590,33 @@
           "b": "post",
           "ts": "20:00",
           "who": "A",
-          "text": "I went to the noodle shop at Central Market. I was in line for thirty minutes. Here's a photo. Just look at that steam"
+          "text": "waited thirty minutes at the Central Market noodle shop. look at the photo all that steam pouring out of the pot"
         },
         {
           "b": "post",
           "ts": "20:11",
           "who": "B",
-          "text": "I went yesterday. The broth is nice and rich. I heard the owner was there from the start, twenty years in that same spot. It's even the same pot",
+          "text": "rich broth right? I went yesterday and they said it's the original pot too. twenty years in that same spot",
           "reply": true
         },
         {
           "b": "post",
           "ts": "20:19",
           "who": "C",
-          "text": "I took my kid, and there was nothing left in the bowl. We weren't charged for the large. So we've decided to go again tomorrow"
+          "text": "my kid finished a double portion. they wouldn't charge extra for it so I said we'd be back tomorrow"
         },
         {
           "b": "post",
           "ts": "20:33",
           "who": "A",
-          "text": "We're going tomorrow, too. Today was the first time I've sat and wondered what to eat tomorrow. I don't mean what we'd be able to get",
+          "text": "us too tomorrow. talked for ages about what to eat tomorrow and by the end of it we were back to noodles haha",
           "re": "C"
         },
         {
           "b": "post",
           "ts": "20:40",
           "who": "B",
-          "text": "I hope you get to wonder about that for a long time. I hope we all do",
+          "text": "what time are you going? I'm coming too",
           "re": "A"
         }
       ]
@@ -563,45 +638,45 @@
         {
           "b": "speech",
           "who": "Counter clerk",
-          "text": "Assignment notice, please. And today's list."
+          "text": "Assignment notice and today's list, please."
         },
         {
           "b": "cue",
-          "text": "(Two sheets of paper handed over.)"
+          "text": "(Papers handed over.)"
         },
         {
           "b": "speech",
           "who": "Counter clerk",
-          "text": "Eleven lines. Not all of that's going out. Only what's got a slip. No slip, it doesn't go out, even if it's on the list."
+          "text": "Eleven lines. Where are your slips?"
         },
         {
           "b": "speech",
           "who": "Seo Da-kyung",
-          "text": "And I get the slips from where?"
+          "text": "These two sheets are all I got."
         },
         {
           "b": "speech",
           "who": "Counter clerk",
-          "text": "Your crew writes them up. I'll do them for you today. Since it's your first day."
+          "text": "You need to get the crew to issue them. First day today, I'll do it for you."
         },
         {
           "b": "cue",
-          "text": "(A stamp. Three times.)"
+          "text": "(Three thumps of a stamp.)"
         },
         {
           "b": "speech",
           "who": "Counter clerk",
-          "text": "Three. The other eight, there's no parts. Pending."
+          "text": "Three. Down to here. Other eight on hold."
         },
         {
           "b": "speech",
           "who": "Seo Da-kyung",
-          "text": "If it's pending, then I don't have to do it, right?"
+          "text": "So I don't have to do anything below this line, right?"
         },
         {
           "b": "speech",
           "who": "Counter clerk",
-          "text": "You can't. That's not the same as not having to. It stays on the list. Next week you'll see that same line, right where it is."
+          "text": "I can't give you the parts now because we haven't got them. They'll turn up on next week's list again."
         },
         {
           "b": "silence",
@@ -610,69 +685,78 @@
         {
           "b": "speech",
           "who": "Seo Da-kyung",
-          "text": "So I don't cross it off the list, I just leave it. Is that right?"
+          "text": "So don't cross them off."
         },
         {
           "b": "speech",
           "who": "Counter clerk",
-          "text": "That's right. Crossing off is for the shift leader. The window can't do it."
+          "text": "Right. Team leader does the crossing off. Even we can't do that here."
         },
         {
           "b": "cue",
-          "text": "(Boxes being taken down from a shelf. Three times.)"
+          "text": "(Three boxes come down off the shelves, one at a time.)"
         },
         {
           "b": "speech",
           "who": "Counter clerk",
-          "text": "Shelf 6, seal kit. This one's reconditioned. Shelf 3, bearing. Also reconditioned. This one here's new, but it's the last one we have, so don't drop it."
+          "text": "Seal kit from shelf six, reconditioned. Bearing from three, reconditioned too. This one's new. Last one left so carry it carefully."
         },
         {
           "b": "speech",
           "who": "Seo Da-kyung",
-          "text": "If it's reconditioned, shouldn't the list say reconditioned? Mine only says seal kit."
+          "text": "Hold on. It doesn't say reconditioned on my list."
         },
         {
           "b": "speech",
           "who": "Counter clerk",
-          "text": "The list just has the name of the part. New or reconditioned, the window knows. You can tell from the box."
+          "text": "All you get on there is the part name. Reconditioned, that's on the box here."
         },
         {
           "b": "speech",
           "who": "Seo Da-kyung",
-          "text": "Then I'll write it in next to them. Reconditioned, reconditioned, new. That's all right, isn't it?"
+          "text": "So I can write that in on the side here, right?"
         },
         {
           "b": "speech",
           "who": "Counter clerk",
-          "text": "Sure it is. It's your piece of paper."
+          "text": "Your copy, do what you like."
         },
         {
           "b": "cue",
-          "text": "(Pen on paper.)"
+          "text": "(Writing.)"
         },
         {
           "b": "speech",
           "who": "Seo Da-kyung",
-          "text": "And there's no line twelve, right? It stops at eleven."
-        },
-        {
-          "b": "speech",
-          "who": "Counter clerk",
-          "text": "Today it's eleven. Tomorrow there's tomorrow's list."
-        },
-        {
-          "b": "speech",
-          "who": "Seo Da-kyung",
-          "text": "Okay. Eleven lines. Three received, eight pending. Right?"
-        },
-        {
-          "b": "speech",
-          "who": "Counter clerk",
-          "text": "Right. Take your boxes. Get a hand underneath."
+          "text": "Reconditioned, reconditioned, new. Eight below on hold."
         },
         {
           "b": "cue",
-          "text": "(Boxes being lifted. Footsteps. The shutter comes down.)"
+          "text": "(Paper turns over.)"
+        },
+        {
+          "b": "speech",
+          "who": "Seo Da-kyung",
+          "text": "No twelfth one, right?"
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "Eleven lines today."
+        },
+        {
+          "b": "speech",
+          "who": "Seo Da-kyung",
+          "text": "Eleven lines, three received. Have I got that right so far?"
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "Yes. Here, get your hands under it."
+        },
+        {
+          "b": "cue",
+          "text": "(Boxes lifted. Footsteps. Shutter rolls down.)"
         }
       ]
     },
@@ -714,22 +798,16 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "(quietly) Weekly filing."
+          "text": "(quietly) Weekly filing. Two in this week. Same week last month nine, month before that fourteen."
+        },
+        {
+          "b": "cue",
+          "text": "(Notebook pages turn.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Collected this week, two. Same week last month, nine. Month before that, fourteen."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Notebook. Three blank days. Didn't mark them and got mixed up later. From today, blank days get a line drawn through."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "With the line drawn, a day when nothing happened looks like a day with a record. Drawing it anyway."
+          "text": "Three blank days… What did I do Tuesday?"
         },
         {
           "b": "silence",
@@ -738,22 +816,26 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Tuesday, noodles at the market. Not work."
+          "text": "Went to the market and had noodles. Not for a story."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Sorting the stacks at the preservation office. Boxes coming in slowly these days. Time to sort them now."
+          "text": "I should draw a line through days like that. Otherwise I go looking for them later."
+        },
+        {
+          "b": "cue",
+          "text": "(Pen draws a line.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Opened one of the old boxes and closed it again. From the first month. Sort it another time."
+          "text": "Sorting the stacks. Boxes are slow coming in so these days there's time to sort them. Opened one from the first month."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "A week with nothing to write down. Writing down that there's nothing to write down."
+          "text": "Closed it again. Another time."
         },
         {
           "b": "cue",

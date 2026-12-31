@@ -21,27 +21,37 @@
         {
           "b": "speech",
           "who": "Moderator",
-          "text": "We'll begin the regular briefing. We'll take questions after the statement."
+          "text": "We'll begin our regular briefing."
         },
         {
           "b": "speech",
           "who": "Official",
-          "text": "Reports of deterioration from medical institutions and temporary shelters are continuing at about the same level as yesterday. The current guidance on isolation and separation remains in place."
+          "text": "The number of cases of deterioration reported by hospitals and temporary shelters is little changed from yesterday. Please continue to follow the guidance on isolation and separation."
         },
         {
           "b": "speech",
           "who": "Reporter 1",
-          "text": "Deterioration is still being reported among people inside the shelters, meaning people who are already separated. Has a reason been confirmed?"
+          "text": "Yesterday you said you'd look at the shelter figures separately, right?"
         },
         {
           "b": "speech",
           "who": "Official",
-          "text": "We are gathering the reports from each shelter and analyzing them. That is as much as I can tell you today."
+          "text": "Yes."
+        },
+        {
+          "b": "speech",
+          "who": "Reporter 1",
+          "text": "Then you must have looked at how long people had been in there before they got worse. Why are people still getting sick when they've already been living apart?"
+        },
+        {
+          "b": "speech",
+          "who": "Official",
+          "text": "We're pooling the reports from individual shelters for analysis. I have nothing to give you on that today."
         },
         {
           "b": "speech",
           "who": "Reporter 2",
-          "text": "Are there any plans to change the guidelines?"
+          "text": "So the people due to go in today, do they still go in?"
         },
         {
           "b": "speech",
@@ -51,7 +61,7 @@
         {
           "b": "speech",
           "who": "Moderator",
-          "text": "The next briefing is tomorrow at the same time."
+          "text": "We'll see you again tomorrow at the same time."
         }
       ]
     },
@@ -67,7 +77,7 @@
       "blocks": [
         {
           "b": "notice",
-          "text": "■ Temporary Shelters: New Admissions Suspended\n\n- As of 09:00 today, regional temporary shelters are no longer accepting new admissions.\n- People already on the waiting list will be told individually whether they have been assigned a place.\n- For current residents, daily life in the shelters and the drop-off of items will continue under existing guidance.\n\nBecause of the large number of inquiries, there are delays in answering calls. We ask for your understanding."
+          "text": "■ Temporary shelters closed to new applications\n\nAs of 09:00 today, all temporary shelters in the region will stop accepting new applications.\n\nIf you have a waiting list number, please do not reapply. You will be notified individually of the decision on your placement.\nArrangements for current residents and procedures for dropping off personal items remain unchanged.\n\nWe are experiencing delays in answering calls due to high call volume."
         }
       ]
     },
@@ -99,27 +109,37 @@
       "blocks": [
         {
           "b": "cue",
-          "text": "(Training room with fixed simulator. Equipment starting up)"
+          "text": "(Fixed-base simulator. Power comes on. A fan starts up.)"
         },
         {
           "b": "speech",
           "who": "Instructor",
-          "text": "Today we start with sitting. Seat, harness, distance to the pedals. You won't touch the controls until next week."
+          "text": "Let's have one of you up here. Once you're in, adjust the seat first, then the harness. Stretch out your legs, see how far it is to the pedals."
         },
         {
           "b": "speech",
           "who": "Trainee 1",
-          "text": "How many of us to a machine?"
+          "text": "Do we all use this one?"
         },
         {
           "b": "speech",
           "who": "Instructor",
-          "text": "Six. The schedule's on the door."
+          "text": "Six to a machine. You saw the schedule on the door?"
+        },
+        {
+          "b": "speech",
+          "who": "Trainee 1",
+          "text": "Can I go first, then? Swap with the person behind me?"
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "Sure. Today we're just getting you in the seat. We'll get to the controls next week."
         },
         {
           "b": "speech",
           "who": "Trainee 2",
-          "text": "How long does this course normally take?"
+          "text": "Excuse me, how long does it usually take to finish this course?"
         },
         {
           "b": "silence",
@@ -128,31 +148,45 @@
         {
           "b": "speech",
           "who": "Instructor",
-          "text": "Normally. That doesn't mean a whole lot right now. The full course is eighteen months."
+          "text": "The full course?"
+        },
+        {
+          "b": "speech",
+          "who": "Trainee 2",
+          "text": "Yes."
+        },
+        {
+          "b": "speech",
+          "who": "Instructor",
+          "text": "Eighteen months."
         },
         {
           "b": "silence",
           "sec": 6,
-          "note": "only the equipment fan is recorded"
+          "note": "Fan running"
         },
         {
           "b": "speech",
           "who": "Instructor",
-          "text": "Have a seat. Today we start with sitting."
+          "text": "Up you come. Hold on there."
         },
         {
           "b": "cue",
-          "text": "(People taking seats. Harness buckles click shut one after another)"
+          "text": "(A seat slides. A few light metallic clinks.)"
         },
         {
           "b": "speech",
           "who": "Trainee 1",
-          "text": "(quietly) Why are my hands shaking like this?"
+          "text": "(quietly) Why are my hands shaking so much?"
         },
         {
           "b": "speech",
           "who": "Instructor",
-          "text": "Everybody's do, at first."
+          "text": "Happens to everybody at first. Here, I'll hold this end. Try sliding it in."
+        },
+        {
+          "b": "cue",
+          "text": "(Harness clicks shut.)"
         }
       ]
     },
@@ -181,7 +215,7 @@
         },
         {
           "b": "hand",
-          "text": "10-052, medicine bags: seals not broken. Tried to check with family again whether today's dose is in there. Could not reach them."
+          "text": "10-052 Both bags still sealed. Check again with family whether today's dose is in there. No answer."
         }
       ]
     },
@@ -216,17 +250,17 @@
         {
           "b": "speech",
           "who": "Anchor (man)",
-          "text": "Now to news from abroad. A polar research station in the Southern Hemisphere is in its fourth month cut off from the outside, with no change of personnel. Of the eighteen people there, five have shown acute deterioration, and four of the five have died, according to local media."
+          "text": "In news from abroad, deaths have been reported at a polar research station in the Southern Hemisphere now in its fourth month without a staff rotation. Local media say five of the eighteen people at the station took a rapid turn for the worse. Four of them have died."
         },
         {
           "b": "speech",
           "who": "Anchor (woman)",
-          "text": "The station says it has had no contact with anyone from outside since its last supply delivery. Similar reports keep coming in from ships at sea that have made no port calls."
+          "text": "The station says it's had no contact with anyone from outside since its last supply delivery. We've also had a series of similar reports from ships that have made no intermediate calls at port."
         },
         {
           "b": "speech",
           "who": "Anchor (man)",
-          "text": "Health authorities here say they are checking on these cases. In other news."
+          "text": "Public health authorities are working to verify those reports. In other news—"
         }
       ]
     },
@@ -251,12 +285,12 @@
         },
         {
           "b": "cue",
-          "text": "(Cart wheels come closer, then move away)"
+          "text": "(A wheel squeaks with each turn, coming closer, then receding.)"
         },
         {
           "b": "speech",
           "who": "Unidentified (radio)",
-          "text": "Room 3."
+          "text": "Room three. Three."
         },
         {
           "b": "speech",
@@ -270,12 +304,12 @@
         },
         {
           "b": "cue",
-          "text": "(No sound of a door opening or closing. Four sets of footsteps, evenly spaced)"
+          "text": "(Four evenly spaced footfalls. No sound of a door opening or closing.)"
         },
         {
           "b": "speech",
           "who": "Unidentified",
-          "text": "(quietly) Which one first?"
+          "text": "(quietly) Shall we start our rounds at this end?"
         },
         {
           "b": "speech",
@@ -285,7 +319,7 @@
         {
           "b": "silence",
           "sec": 51,
-          "note": "ventilation noise; far off, a phone rings twice and stops"
+          "note": "Ventilation noise. In the distance a phone rings twice, then stops."
         },
         {
           "b": "cut"
@@ -311,32 +345,32 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask about your shift that night. What time did it start?"
+          "text": "At three in the morning, how many people could open the door to the ward?"
         },
         {
           "b": "speech",
           "who": "Nurse",
-          "text": "Nine at night till seven in the morning. There were two of us on nights."
+          "text": "There are two doors. One by the nurses' station and one at the far end. Same card opens both."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How was access to the ward controlled?"
+          "text": "How many of you had that card?"
         },
         {
           "b": "speech",
           "who": "Nurse",
-          "text": "There was a door at the end of the hall and one by the nurses' station. You opened them with a card. The only ones with cards were me and one of the doctors."
+          "text": "Me and the other nurse on nights with me that night. Came on at nine and it was the two of us till seven in the morning."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Do you remember how things were at around three in the morning?"
+          "text": "Were the two of you together at three?"
         },
         {
           "b": "speech",
           "who": "Nurse",
-          "text": "That was rounds. You start at the top of the list. You keep the flashlight pointed at the floor."
+          "text": "Three is when I do my rounds. With the list. The other nurse… I don't know where they were just then."
         },
         {
           "b": "silence",
@@ -350,17 +384,26 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How did you make sense of that at the time?"
+          "text": "Did it ever occur to you to try opening the doors?"
         },
         {
           "b": "speech",
           "who": "Nurse",
-          "text": "I don't know that I did. I went around in the order on the list. That was my job."
+          "text": "No, they were supposed to be locked."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Nurse",
+          "text": "You know those little lights? Flashlights. I shine mine on the floor like this and hold the list down low. If I lift it up, they wake up. Check on the person at the top of the list first, then move my finger down a line at a time."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Is there anything else you'd like to say about that night?"
+          "text": "Do you remember who was at the top that night?"
         },
         {
           "b": "silence",
@@ -369,7 +412,12 @@
         {
           "b": "speech",
           "who": "Nurse",
-          "text": "Toward morning I drank half a cup of coffee. It was cold by then. That I remember."
+          "text": "I remember the coffee."
+        },
+        {
+          "b": "speech",
+          "who": "Nurse",
+          "text": "Half a cup. Stone cold. I drank that before I went."
         }
       ]
     },
@@ -386,56 +434,56 @@
         {
           "b": "speech",
           "who": "Moderator",
-          "text": "We have an announcement that was not on the schedule, so we are starting early. We'll take questions after the statement."
+          "text": "We've moved up today's announcement as a matter of urgency. Let's hear the statement first."
         },
         {
           "b": "speech",
           "who": "Official",
-          "text": "I'll report the results of our review of cases from isolation facilities in this country and overseas, and from groups in complete isolation. The deterioration now under way is not caused by new infections."
+          "text": "We've reviewed reports from isolation facilities here and abroad, including cases in groups entirely cut off from outside contact. The deterioration we're seeing now is not due to new infections."
         },
         {
           "b": "speech",
           "who": "Reporter 1",
-          "text": "Could you say that again, please?"
+          "text": "Could you go over that last part again? You mean the people getting worse right now?"
         },
         {
           "b": "speech",
           "who": "Official",
-          "text": "The same course has been confirmed even in groups in complete isolation. No meaningful difference has been confirmed between groups that were cut off from contact and groups that were not."
+          "text": "Yes. The same course has been confirmed even in groups in complete isolation. We found no significant difference between groups cut off from contact and those that weren't."
         },
         {
           "b": "speech",
           "who": "Reporter 2",
-          "text": "Then what is the cause?"
+          "text": "What's causing it, then?"
         },
         {
           "b": "speech",
           "who": "Official",
-          "text": "It is under investigation."
+          "text": "It's still under investigation."
         },
         {
           "b": "speech",
           "who": "Reporter 3",
-          "text": "What happens to the isolation guidelines?"
+          "text": "Are you lifting the isolation guidelines as of today?"
         },
         {
           "b": "speech",
           "who": "Official",
-          "text": "The current guidance, which centers on isolation and separation, will be adjusted in stages. Details will be announced after consultation with the agencies concerned."
+          "text": "We'll phase in changes to the current guidance, which centers on isolation and separation. We'll announce a timetable after consultation with the agencies concerned."
         },
         {
           "b": "speech",
           "who": "Reporter 1",
-          "text": "And the people who've been in the shelters all this time, what happens to them?"
+          "text": "Excuse me, I asked the first question. What about the people who've been in there all this time? What happens to them today?"
         },
         {
           "b": "speech",
           "who": "Official",
-          "text": "The agencies concerned will be issuing guidance shortly."
+          "text": "The agencies responsible will be issuing instructions shortly."
         },
         {
           "b": "cue",
-          "text": "(Noise in the room. The announcement that questions are closed is lost in the noise)"
+          "text": "(Noise in the room drowns out the announcement ending the Q&A.)"
         }
       ]
     },
@@ -451,7 +499,7 @@
       "blocks": [
         {
           "b": "cue",
-          "text": "(The end of the question session is playing on a wall-mounted television. The main number runs along the bottom of the screen.)"
+          "text": "(Wall-mounted TV in the waiting room. Replay of the Q&A. Shelter switchboard number at the bottom of the screen.)"
         },
         {
           "b": "speech",
@@ -461,21 +509,26 @@
         {
           "b": "speech",
           "who": "Family 1",
-          "text": "So even for the people in isolation, it was the same?"
+          "text": "Hang on. Did they just say it was the same even if you kept apart?"
         },
         {
           "b": "speech",
           "who": "Family 2",
-          "text": "I don't know either."
+          "text": "I'm not sure either."
         },
         {
           "b": "speech",
           "who": "Family 1",
-          "text": "The small room, the one my husband's in, I've even got the gaps around the door stuffed with towels. This is day twelve. Is it okay to open it now?"
+          "text": "My husband's in the little room at home. There was a draft under the door so we even rolled up a towel and stuffed it in there. Twelve days today."
         },
         {
           "b": "cue",
-          "text": "(Someone crushes a paper cup.)"
+          "text": "(A paper cup crumples.)"
+        },
+        {
+          "b": "speech",
+          "who": "Family 1",
+          "text": "So can I call home and tell them to open the door for him?"
         },
         {
           "b": "speech",
@@ -485,21 +538,21 @@
         {
           "b": "speech",
           "who": "Family 3",
-          "text": "Nobody picks up at the main number."
+          "text": "Try that number now. See if they pick up."
         },
         {
           "b": "cue",
-          "text": "(A call ringing. It is ended before the automated message starts. The same number is dialed again.)"
+          "text": "(Ringback tone. Call ends on the first syllable of the recorded message. Dialing again.)"
         },
         {
           "b": "speech",
           "who": "Family 3",
-          "text": "I need to ask my father first, though."
+          "text": "I need to ask Dad first."
         },
         {
           "b": "silence",
           "sec": 12,
-          "note": "the television moves on to the next question; the same number is heard ringing three more times"
+          "note": "The next question on TV. Three rings on the line"
         }
       ]
     },
@@ -515,7 +568,7 @@
       "blocks": [
         {
           "b": "notice",
-          "text": "■ Temporary Shelters: Closure and Return Home\n\nThe regional temporary shelters are closing.\n\n1. Residents will return home in stages beginning today, on the date assigned to each shelter.\n2. When leaving, please show identification at the reception desk and collect any belongings held for you.\n3. Residents who have difficulty moving on their own should request transport assistance at the shelter office.\n4. Residents who need medical observation will be given separate guidance.\n5. Items left in the shelters will be disposed of after closure.\n\nThank you for your cooperation during this time."
+          "text": "■ Closure of temporary shelters and arrangements for going home\n\nThe region's temporary shelters are closing. Beginning today, residents will return home in groups. Please leave on the date assigned by your shelter.\n\n- Show ID at the desk to collect any belongings you left in our care.\n- If you need help getting home, apply at the shelter office for transportation assistance.\n- Residents under medical observation will receive separate instructions.\n\nAll items left on the premises after closure will be discarded.\n\nThank you for your cooperation throughout your stay."
         }
       ]
     },
@@ -531,61 +584,71 @@
       "blocks": [
         {
           "b": "cue",
-          "text": "(Inside a gymnasium. Metal being struck, power tools over it)"
+          "text": "(Inside the gym. Power tools whirring. Clank of metal.)"
         },
         {
           "b": "speech",
           "who": "Worker 1",
-          "text": "Two oxygen concentrators, what's the slip number?"
+          "text": "I've strapped these two together. Oxygen concentrators. What number do I put on?"
         },
         {
           "b": "speech",
           "who": "Worker 2",
-          "text": "740. Transfer to the regional hospital."
+          "text": "Seven four zero. Going to the regional hospital."
         },
         {
           "b": "speech",
           "who": "Worker 1",
-          "text": "What about the generator?"
+          "text": "This generator next to them, too?"
         },
         {
           "b": "speech",
           "who": "Worker 2",
-          "text": "Generator's going someplace else. Check the loading order before you put it on."
+          "text": "Take that off! That's going somewhere else. I keep telling you, check the load order before you tie things up."
         },
         {
           "b": "cue",
-          "text": "(Packing tape. A cart being moved)"
+          "text": "(A long strip of tape rips free.)"
         },
         {
           "b": "speech",
           "who": "Worker 3",
-          "text": "And this box, with the lists of names?"
+          "text": "Box with the lists in it, up here?"
         },
         {
           "b": "speech",
           "who": "Worker 2",
-          "text": "That goes to the office. Don't put it on the truck."
+          "text": "Keep it off the truck. Take it to the office."
         },
         {
           "b": "speech",
           "who": "Worker 3",
-          "text": "What do we do about the cots?"
+          "text": "I'll have to get the beds out to wheel this through."
         },
         {
           "b": "speech",
           "who": "Worker 2",
-          "text": "Leave them. They're not on the list."
+          "text": "Leave the beds. They're not on the list they sent me."
         },
         {
           "b": "silence",
           "sec": 9,
-          "note": "power tools"
+          "note": "Power tools"
         },
         {
           "b": "speech",
           "who": "Worker 1",
-          "text": "The name tags on the wall here, do they come down or do we leave them?"
+          "text": "What about the name tags?"
+        },
+        {
+          "b": "speech",
+          "who": "Worker 2",
+          "text": "Which ones?"
+        },
+        {
+          "b": "speech",
+          "who": "Worker 1",
+          "text": "On the wall. Do I take every one of these down?"
         },
         {
           "b": "silence",
@@ -594,7 +657,7 @@
         {
           "b": "speech",
           "who": "Worker 2",
-          "text": "Take them down and bring them to the office."
+          "text": "Take them down and bring them over with that box."
         },
         {
           "b": "cue",
@@ -669,70 +732,84 @@
       "blocks": [
         {
           "b": "cue",
-          "text": "(Gymnasium floor. Plastic sacks being shaken open, tape being cut.)"
+          "text": "(A plastic sack shakes open. Tape tears.)"
         },
         {
           "b": "speech",
           "who": "Closure support",
-          "text": "Numbers 41 through 60, nine o'clock tomorrow. Tie your number ticket to the handle, please."
+          "text": "Forty-one through sixty, nine tomorrow morning. Tie your tag to this handle here."
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "Does this blanket go in too?"
+          "text": "I put the blanket in and now I can't tie it."
         },
         {
           "b": "speech",
           "who": "Closure support",
-          "text": "The blanket belongs to the shelter, so leave that. Just clothes and your own things."
-        },
-        {
-          "b": "speech",
-          "who": "Resident",
-          "text": "What about the next cot? Isn't anybody packing that up?"
-        },
-        {
-          "b": "speech",
-          "who": "Closure support",
-          "text": "They told us not to touch any spot with an observation handover tag on it."
-        },
-        {
-          "b": "speech",
-          "who": "Resident",
-          "text": "But they're going home tomorrow too, aren't they?"
-        },
-        {
-          "b": "speech",
-          "who": "Closure support",
-          "text": "All I got was the list of who's going home. And what's your name?"
+          "text": "The blanket's ours. Take it out. Just your clothes and whatever you brought with you."
         },
         {
           "b": "cue",
-          "text": "(A sack is dragged a long way while someone looks for the number ticket.)"
+          "text": "(Rustle of plastic.)"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "Number 47."
+          "text": "Give me another one of these, then."
         },
         {
           "b": "speech",
           "who": "Closure support",
-          "text": "47. Morning. No transport assistance requested."
+          "text": "Still got a lot to pack?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "My daughter said she'd come."
+          "text": "For next door here. Nobody's come to pack these things."
         },
         {
           "b": "speech",
           "who": "Closure support",
-          "text": "Then you just check out at the front entrance and you can go. For shoes, only leave out what you'll wear today."
+          "text": "There's an observation handover sheet on there, right? They told us not to touch anything in that spot."
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "But that one's leaving tomorrow too."
+        },
+        {
+          "b": "speech",
+          "who": "Closure support",
+          "text": "All they gave me was one sheet, the list of people going home. What number are you?"
         },
         {
           "b": "cue",
-          "text": "(Tape goes around twice and is cut.)"
+          "text": "(A sack drags across the floor.)"
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "Forty-seven."
+        },
+        {
+          "b": "speech",
+          "who": "Closure support",
+          "text": "Forty-seven. Morning. You haven't put in for a ride."
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "My daughter's coming for me."
+        },
+        {
+          "b": "speech",
+          "who": "Closure support",
+          "text": "Just check out at the main gate. Leave a pair of shoes out. To wear now."
+        },
+        {
+          "b": "cue",
+          "text": "(Two turns of tape, then a rip.)"
         }
       ]
     },
@@ -758,41 +835,51 @@
       "blocks": [
         {
           "b": "cue",
-          "text": "(Recording starts. Outdoors. A roll call goes on over a megaphone)"
+          "text": "(Recording begins. Outdoors. Megaphone.)"
         },
         {
           "b": "speech",
           "who": "Staff (megaphone)",
-          "text": "Next, numbers 41 through 60. Up to the reception desk."
+          "text": "(over megaphone) Next up, forty-one through sixty. Bring your bags to the front desk."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "(quietly) Outside North Gymnasium. Thirty minutes since they started sending people home. Two lines."
+          "text": "(quietly) South side of North Gymnasium. Half an hour since they started sending people home. Two lines coming out."
         },
         {
           "b": "cue",
-          "text": "(Bags being dragged, coming closer)"
+          "text": "(The sound of luggage being dragged comes closer and stops.)"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "You'd be a reporter, then."
+          "text": "You're a reporter, aren't you?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Yes. I'm covering this. You don't have to say anything if you'd rather not."
+          "text": "Yes. What were they saying in there as you came out, if you don't mind my asking? I've got this running. Should I turn it off?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "No, no, just one thing. They're sending us home because we're all right now, I guess."
+          "text": "Oh, I wanted to ask you something. I thought you'd have heard, being a reporter."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Sure, go ahead."
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "They're letting us go because things are better, right?"
         },
         {
           "b": "silence",
           "sec": 5,
-          "note": "megaphone roll call continues"
+          "note": "Numbers called over the megaphone."
         },
         {
           "b": "speech",
@@ -806,7 +893,7 @@
         },
         {
           "b": "cue",
-          "text": "(Bags being dragged, moving away)"
+          "text": "(The sound of luggage being dragged recedes.)"
         },
         {
           "b": "silence",
@@ -815,7 +902,7 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "(quietly) Numbers 41 through 60, past reception."
+          "text": "(quietly) Forty-one through sixty. Past the desk."
         },
         {
           "b": "cue",
@@ -836,27 +923,27 @@
         {
           "b": "speech",
           "who": "Anchor (woman)",
-          "text": "As of today, all six regional temporary shelters have closed. We go live to one of them."
+          "text": "All six temporary shelters in the region closed today. We have a reporter at North Gymnasium. I can still see vehicles behind you there."
         },
         {
           "b": "speech",
           "who": "Reporter",
-          "text": "The last vehicle taking people home left about an hour ago. What you're seeing now is equipment being moved out. Oxygen concentrators and generators are being loaded onto trucks. Where they're going has not been confirmed."
+          "text": "What you're seeing now are vehicles hauling equipment. The last ride home left about an hour ago. They're loading oxygen concentrators and generators onto trucks now. We haven't been able to confirm where they're headed."
         },
         {
           "b": "speech",
           "who": "Anchor (woman)",
-          "text": "So have all the residents gone home?"
+          "text": "So all the residents made it home?"
         },
         {
           "b": "speech",
           "who": "Reporter",
-          "text": "The shelter says everyone who was to return home has done so. As to those who need medical observation, it would say only that they were handed over separately."
+          "text": "The wording the shelter gave us was “all those cleared to go home.” All they'd say about people who needed medical observation was that they'd been handed over separately."
         },
         {
           "b": "speech",
           "who": "Anchor (woman)",
-          "text": "Thank you. That was from outside North Gymnasium."
+          "text": "Thank you. That report from North Gymnasium."
         }
       ]
     },
@@ -875,25 +962,25 @@
       "blocks": [
         {
           "b": "cue",
-          "text": "(Recording starts)"
+          "text": "(Recording begins. Typing.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Check. What came in this week."
+          "text": "Checking this week's recordings against my transcripts. Day 8. 0019."
         },
         {
           "b": "cue",
-          "text": "(Playback: \"The current guidance remains in place.\" Stop)"
+          "text": "(Playback. “The current guidance remains in place.” Stop.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Time, yes. Source, yes."
+          "text": "Eleven a.m. Regular briefing. Checks out."
         },
         {
           "b": "cue",
-          "text": "(Playback: megaphone roll call. \"Yes. I'm sure that's it.\" Stop)"
+          "text": "(Playback. Numbers called over the megaphone. “Yes. I'm sure that's it.” Stop.)"
         },
         {
           "b": "silence",
@@ -902,21 +989,43 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Time, yes. Source, yes."
+          "text": "That's today's. 0034. Eight fifty in the morning. North Gymnasium."
+        },
+        {
+          "b": "cue",
+          "text": "(Rewind. “Yes.” Stop.)"
         },
         {
           "b": "silence",
           "sec": 4,
-          "note": "pages turning"
+          "note": "Page turns."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Death notice. Time. Source."
+          "text": "Day 9. 0021. Fourteen hundred. Staff notice."
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Death notice."
         },
         {
           "b": "cue",
-          "text": "(Playback: \"The current deterioration is not due to new infections.\" Stop)"
+          "text": "(Typing.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Day 12. 0028. Eleven a.m."
+        },
+        {
+          "b": "cue",
+          "text": "(Playback. “The deterioration we're seeing now is not due to new infections.” Stop.)"
         },
         {
           "b": "silence",
@@ -925,7 +1034,7 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "All of it taken down the way it came in."
+          "text": "Wrote it all down the way it sounded."
         },
         {
           "b": "speech",

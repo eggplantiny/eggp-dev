@@ -67,22 +67,21 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "(quietly) Assignment notice. Twelve subjects. Sixteen days."
+          "text": "(quietly) Twelve assignments. Sixteen days. One a day leaves four days free. Three, since the gear's due back in the morning on the last day."
+        },
+        {
+          "b": "cue",
+          "text": "(Page turns.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "No names on the list. Only numbers. 41 to 52."
+          "text": "Forty-one, forty-two, steel. Forty-three, chemicals. Where are the names?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Number 41. Steel. Number 42. Steel. Number 43. Chemicals. …Number 49. Port crane. …Number 52. Power generation."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "One a day leaves four days over. One every two days comes up short."
+          "text": "Forty-nine, port cranes. Last one, fifty-two, power generation. Nothing but numbers."
         },
         {
           "b": "silence",
@@ -91,17 +90,16 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Equipment. Recorder, one. Batteries, eight. Case. There's a number tag on the case. Not my name. The equipment number."
+          "text": "Equipment check. One recorder. Batteries, two four six eight. Number on the case is the equipment number."
+        },
+        {
+          "b": "cue",
+          "text": "(A sheaf of papers is set down.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "The questions came on an attached sheet. Not mine to write."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Different questions for every number on the list. Read number 41's ahead of time. These questions know what this person answered before. I don't know those answers."
+          "text": "They sent the questionnaires too. This one's forty-one. Behind it… oh, forty-two has different questions. Both steel."
         },
         {
           "b": "silence",
@@ -110,7 +108,21 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Number 41, first question. \"You have answered that you perform a procedure differently from the manual.\" Answered whom."
+          "text": "“Regarding the procedure you indicated you perform differently from the manual.”"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Indicated?"
+        },
+        {
+          "b": "cue",
+          "text": "(Page turns.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I've never asked this person anything."
         },
         {
           "b": "cue",
@@ -139,17 +151,17 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Could I first confirm your name and the line you work on?"
+          "text": "Let's start with your name and which line you're on."
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "Hot rolling. The roughing end. Name ought to be written down there."
+          "text": "Hot rolling. Roughing end. You'll have my name there."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I only have a number. 41."
+          "text": "All it says here is forty-one."
         },
         {
           "b": "speech",
@@ -159,72 +171,72 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How many years have you worked on the line?"
+          "text": "How long have you worked here?"
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "Here, twenty-six. Cold rolling before that, four."
+          "text": "Twenty-six years. Four in cold rolling before that."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "First question. You answered that there are parts you don't do in the order given in the manual. When did you start doing it that way?"
+          "text": "You said you do things a little differently from the manual. How long have you—"
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "I answered? Me?"
+          "text": "Who'd I tell that to?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "That's what it says in the question."
+          "text": "All they gave me to go on was this questionnaire."
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "…I did say something like that once, to somebody who came around doing a survey. That got all the way here?"
+          "text": "Oh, the one who came round with the survey. That was ages ago. Did I say I don't follow it?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Please tell me when it started."
+          "text": "That you do it differently."
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "It's not that I don't do it. Go by the manual, and there are places this one doesn't like it."
+          "text": "Well, you can go right by the book and sometimes when the rolls bite, she just doesn't like it. So I ease off a little."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What do you mean by \"doesn't like it\"?"
+          "text": "You hear it?"
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "The sound changes. When the rolls bite. It's, how would you put it."
+          "text": "Is that on there too?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Does the sound get higher, or lower?"
+          "text": "Yes. Higher pitch than usual?"
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "Not higher, no. It gets hurried. The sound gets hurried. Like a person short of breath, something like that."
+          "text": "No, she gets in a hurry. Same person saying the same words, you can tell when they're short of breath, can't you? That's her."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What do you do then?"
+          "text": "And how much do you ease off—"
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "Hold it back one beat. The manual says fixed speed, but here's this one telling you it's in a hurry. How are you going to keep it fixed?"
+          "text": "One beat. Supposed to hold the speed steady there."
         },
         {
           "b": "speech",
@@ -238,7 +250,7 @@
         },
         {
           "b": "cue",
-          "text": "(Alarm. The conversation breaks off.)"
+          "text": "(Alarm.)"
         },
         {
           "b": "speech",
@@ -266,7 +278,7 @@
       "blocks": [
         {
           "b": "notice",
-          "text": "Attached sheet — Questions (generated by list number) · No. 41\n\n1. You have answered that you perform a procedure differently from the manual. Please state when you began to do so.\n2. You have answered that you use \"sound\" as the basis for judgment in that procedure. Please describe the sound separately, when normal and when not.\n3. Please state the number of people who used that method with you, and the number of people who know it at present.\n4. If you have ever tried to pass it on to a successor, please describe what was difficult to pass on.\n5. If you have documents, notebooks, photographs or other records, please present them.\n6. If there is anything not covered by the questions above that has not been recorded, please describe it.\n\n※ Different questions are generated for each list number. Do not use the attached sheet for another number."
+          "text": "Attached sheet — Questions (generated by list number) · No. 41\n\n1. Regarding the procedure you indicated you perform differently from the manual, please state when you began to do so.\n2. You indicated that you use \"sound\" as the basis for judgment in that procedure. Please describe the sound separately, when normal and when not.\n3. Please state the number of people who used that method with you, and the number of people who know it at present.\n4. If you have ever tried to pass it on to a successor, please describe what was difficult to pass on.\n5. If you have documents, notebooks, photographs or other records, please present them.\n6. If there is anything not covered by the questions above that has not been recorded, please describe it.\n\n※ Different questions are generated for each list number. Do not use the attached sheet for another number."
         }
       ]
     },
@@ -291,37 +303,47 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Number 43. First question. You answered that you open and close the valves in a different order from the manual."
+          "text": "Forty-three. You open and close the valves in a different order from the one in the manual—"
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "Order's the same. It's the gap that's different. Close this valve, one beat. Then this one."
+          "text": "Order's right."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "If I put what you just pointed to into words, is that valve 3, and then valve 7?"
+          "text": "It says here you told them you do it differently."
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "Uh. Is that what they are? I never learned them by number."
+          "text": "Look. Shut this one, right? Then this one. Where's the difference?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How many seconds is one beat?"
+          "text": "Were those numbers three and seven you just pointed to?"
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "Seconds, I couldn't tell you. Till the pressure's down about this far."
+          "text": "Never learned the numbers. Yeah. It's in between. I pause a beat here."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Could you give me \"this far\" in marks on the gauge?"
+          "text": "Could I watch and see how long you wait after closing it?"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Pressure gets about this far… oh, I can't see with you holding that there."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Sorry. I was trying to see which mark it was."
         },
         {
           "b": "silence",
@@ -330,42 +352,42 @@
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "It's not the marks, it's how fast the needle's dropping… It's, you know it when you see it."
+          "text": "Hang on a minute. When the needle drops fast and then the way it is now, it's…"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Yes. Please take your time."
+          "text": "Shall I put down that you watch how fast it drops?"
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "You know it when you see it, and then you go to say it and it comes out funny."
+          "text": "I know when I'm watching it. Boy, this is…"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Second question. How many people leave the same gap you do?"
+          "text": "How many on your crew do it that way?"
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "Three on our shift. No, two. One left last month."
+          "text": "Three. No, two. One left last month."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "When you say \"left.\""
+          "text": "Where did they go?"
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "Doesn't come in. Doesn't answer the phone, either. That's not in the questions, is it?"
+          "text": "I mean they don't come in. Don't answer the phone either. Does it say to ask that, too?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "No, it isn't."
+          "text": "No."
         },
         {
           "b": "speech",
@@ -393,42 +415,52 @@
       "blocks": [
         {
           "b": "cue",
-          "text": "(Front door. Footsteps coming inside. A chair being pulled out.)"
+          "text": "(Front door shuts. Footsteps. A chair pulls out.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'm here about the assignment for number 45. May we begin the interview?"
+          "text": "I'm the reporter assigned to interview number forty-five. Have you got a minute?"
         },
         {
           "b": "speech",
           "who": "Subject",
-          "text": "Have a seat. Sitting's one thing."
+          "text": "Sit down. Turn that off first."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'll start recording now."
+          "text": "This?"
         },
         {
           "b": "speech",
           "who": "Subject",
-          "text": "Turn that off, though."
+          "text": "Yes. Have a seat, I said."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Without a record, the assignment can't be completed."
+          "text": "Even if we do the interview, I can't mark it complete without a recording."
         },
         {
           "b": "speech",
           "who": "Subject",
-          "text": "I know. Put down that I refused. That's a record too, isn't it?"
+          "text": "There's a spot for refusal. Put it there."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "May I ask why?"
+          "text": "And the reason—"
+        },
+        {
+          "b": "speech",
+          "who": "Subject",
+          "text": "They told me I didn't have to give one."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "That's right. I'd just like to ask."
         },
         {
           "b": "silence",
@@ -442,27 +474,22 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "…All right."
+          "text": "Oh…"
         },
         {
           "b": "speech",
           "who": "Subject",
-          "text": "Don't take it the wrong way. It's nothing you did."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Not at all."
+          "text": "It's nothing against you. Call me if you need me. I'll go do it for you. I'll come and do it as often as you like."
         },
         {
           "b": "speech",
           "who": "Subject",
-          "text": "If they need me, tell them to call me. I'll go and do it, that's all it takes. It's being told to leave it in words and go. That's what I don't like."
+          "text": "But now they want me to put it into words and leave it here."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "May I keep what you just said in the record?"
+          "text": "What you just said, may I keep that on the record?"
         },
         {
           "b": "speech",
@@ -533,61 +560,65 @@
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "Long way to come. Make you a cup of coffee?"
+          "text": "Make you some coffee? You've come a long way."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'm fine, thank you. We can just talk a little before we start."
+          "text": "I'm fine, thanks. Let's just chat a bit before we start."
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "Just talk, huh. They've moved lunch up to eleven-thirty. The line's that long."
+          "text": "Well, how late are we going to be here?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Is that so?"
+          "text": "Are you short on time?"
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "And the only gloves left are the ones that don't fit. I've got big hands. Look at that."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "(laughs) They are big."
-        },
-        {
-          "b": "speech",
-          "who": "Skilled worker",
-          "text": "My wife says so. How do you paint those thin places with hands like that, she says."
-        },
-        {
-          "b": "speech",
-          "who": "Skilled worker",
-          "text": "But it's not hand size, this job. It's the wrist. Everybody thinks it's the fingertips."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "That's what I was hoping to ask you about today. Painting the thin places."
-        },
-        {
-          "b": "speech",
-          "who": "Skilled worker",
-          "text": "That's a long one to tell, so coffee first."
+          "text": "They serve lunch at eleven thirty these days. Get there at eleven thirty, line's already out to here."
         },
         {
           "b": "cue",
-          "text": "(Water coming to a boil.)"
+          "text": "(Plastic rustles.)"
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "Ah, that. Now, the thing with that is."
+          "text": "Look at that. Can't even get a pair of gloves that fits. Put your hand up against mine."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(laughs) And I don't have particularly small hands."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "My wife, she's always asking how I paint those narrow bits with hands like these. It's this part here does it. The wrist."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "That's what I was hoping to learn from you today. How you paint the narrow bits."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Well, if we're getting into that we'll need a coffee."
+        },
+        {
+          "b": "cue",
+          "text": "(Water boils.)"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "You sure? Just one for me, then."
         },
         {
           "b": "cue",
@@ -633,27 +664,31 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Number 47. In the finishing process, where does the machine end and the hand begin?"
+          "text": "Number forty-seven. Where does the machine work end and the handwork begin?"
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "The machine does ninety-nine and I do the one. But leave out the one and what you've got is something nobody'll buy."
+          "text": "Machine does ninety-nine and I do one. Skip that one and you can't sell the thing."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask about that one percent."
+          "text": "Could you show me just that one percent?"
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "At the end I stroke the surface, like this, like this."
+          "text": "Right at the end, the surface, like this. Watch. Like this."
+        },
+        {
+          "b": "cue",
+          "text": "(A short brushing sound.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Could you describe in words what your hand is doing now?"
+          "text": "What you did just then when it made that sound, could you put it into words—"
         },
         {
           "b": "speech",
@@ -667,17 +702,17 @@
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "Say it in words and it's just rubbing. But it isn't rubbing."
+          "text": "Rub it. Try putting that down."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Yes."
+          "text": "Rub the surface."
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "It isn't rubbing, and rubbing's the only word there is."
+          "text": "No, that's no good. You can't go rubbing it."
         },
         {
           "b": "silence",
@@ -686,17 +721,21 @@
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "You stroke down it and you're listening. To the sound. No, it's not listening, either."
+          "text": "You listen as you brush down. Wait, it's not listening either."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Is it something you feel in your fingertips?"
+          "text": "With your fingertips?"
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "Not that, either. Oh, for heaven's sake."
+          "text": "Oh, here. Give it to me a second."
+        },
+        {
+          "b": "cue",
+          "text": "(Several short brushing sounds in succession.)"
         },
         {
           "b": "silence",
@@ -705,12 +744,12 @@
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "My kids tell me there's a word for this, the grain. Grain. That comes closest."
+          "text": "My crew calls it the grain. Grain. That's about as close as you'll get."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "May I ask how you can tell the grain?"
+          "text": "How can you tell what the grain is—"
         },
         {
           "b": "speech",
@@ -720,7 +759,7 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'll go on to the next question. How many people know that method now?"
+          "text": "I'll move on to the next question. How many people can do this now?"
         },
         {
           "b": "speech",
@@ -730,12 +769,12 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Just the one?"
+          "text": "Just one?"
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "There was one more. But the hands won't do it now. They shake."
+          "text": "Used to be one more. Still knows how, mind you. Hands shake now."
         },
         {
           "b": "cue",
@@ -767,52 +806,75 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Number 48. You answered that at shift handover there are things that can't be passed on in words."
+          "text": "Number forty-eight. You said there were things you couldn't pass on verbally at shift change."
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "Things the handover sheet's got no box for. Let's get them down. One. Pump number 3 is loud for two minutes after it starts. It's not broken. My successor heard that and shut it down three times."
+          "text": "I can tell you right now. Take this down. One. Pump three runs loud for two minutes on startup. Nothing wrong with it."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Yes."
+          "text": "For two minutes."
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "Two. Third step on the Building B stairs, on days they've hosed it down. Slippery. They've repainted it three times, and all three times it's the same."
+          "text": "The one who took over from me heard it and shut it down three times. Two. Days they hose down the place, third step in Building B."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Yes."
+          "text": "Third step?"
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "Three. Gauge 6 reads half a mark high at night. It's the lighting. It only looks that way, so don't let it scare you."
+          "text": "Slippery. Painted it three times. Same thing all three times. Three. At night gauge six looks half a division high."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Couldn't that be written on the handover sheet?"
+          "text": "Read it half a division higher."
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "I wrote it. Three times. All three times the next one on crossed it out. Said it wasn't in the manual."
+          "text": "No, it looks high. On account of that lighting. Correct that."
+        },
+        {
+          "b": "cue",
+          "text": "(A line scratched through on paper.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Is there a fourth?"
+          "text": "Shouldn't you put these things in the handover log?"
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "There is. Four,"
+          "text": "No space for them."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Even in the margin—"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "I did. Three times. Next person erased it all three times because it wasn't in the manual."
+        },
+        {
+          "b": "cue",
+          "text": "(Radio static.)"
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "We got to three, right? Four,"
         },
         {
           "b": "cue",
@@ -850,45 +912,45 @@
           "b": "post",
           "ts": "21:00",
           "who": "A",
-          "text": "Today my father did one of those interviews. Two people came and recorded him for three hours, and they photographed his work notebook, every single page. That notebook goes back thirty years. They photographed all of it. Here is a picture"
+          "text": "Dad did an interview today. two people came and recorded for three hours then took the rubber band off like in the photo and photographed every page. that's his work notebook for thirty years. they took pictures of the whole thing."
         },
         {
           "b": "post",
           "ts": "21:06",
           "who": "B",
-          "text": "My father did one last week too. Afterward he didn't say anything at all",
+          "text": "mine too last week. didn't say a word afterwards I thought something had happened",
           "reply": true
         },
         {
           "b": "post",
           "ts": "21:10",
           "who": "C",
-          "text": "Do you get something for doing it? Is there some kind of payment?"
+          "text": "do they pay you? haven't heard anything about getting paid"
         },
         {
           "b": "post",
           "ts": "21:14",
           "who": "A",
-          "text": "They said no. It's just for the record",
+          "text": "apparently not. just for the record they said",
           "re": "C"
         },
         {
           "b": "post",
           "ts": "21:21",
           "who": "D",
-          "text": "Our family turned them down. My father didn't want to. Apparently they said it was fine to refuse"
+          "text": "Dad didn't want to so we didn't. they say you can say no"
         },
         {
           "b": "post",
           "ts": "21:40",
           "who": "B",
-          "text": "During the interview my father was giving the names of the people he used to work with, and then he didn't speak for a long time. He said the person who came just waited for him"
+          "text": "he told me later when he got to naming the people he used to work with he couldn't get a word out for ages and the person who came just waited for him"
         },
         {
           "b": "post",
           "ts": "21:52",
           "who": "A",
-          "text": "They left the notebook with us. They only took pictures. In the evening my father sat turning the pages for a good while, and then he wrote something more in it. I didn't ask him what"
+          "text": "they left the notebook here. just took pictures. Dad spent ages flipping through it this evening and now he's writing something in it again. didn't ask what"
         }
       ]
     },
@@ -913,42 +975,47 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Number 52. You answered that you can tell the condition of equipment by its sound."
+          "text": "Number fifty-two. You can tell what condition the equipment's in by the sound—"
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "When a bearing's about due, the sound goes up a half step. That one, right now. Hear it?"
+          "text": "Listen now. That one running over there."
+        },
+        {
+          "b": "silence",
+          "sec": 5,
+          "note": "Rotating machinery running"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "…I can't really tell."
+          "text": "What's wrong with it?"
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "That's normal. You've got to know normal to know what isn't."
+          "text": "Nothing. Get that sound in your head. When the bearing's about due for replacement it goes up about half a step from there."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Will this recording be able to capture the difference?"
+          "text": "If I get both on here, will we be able to tell them apart?"
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "Hard to say. The mic on this thing isn't my ear."
+          "text": "Hard to say. How would I know what a mike hears?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Could you make the normal sound and the other one for me, back to back?"
+          "text": "Could you make those two sounds for me now, one after the other?"
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "How would I make the other one? A machine's got to be sick to make that sound."
+          "text": "How am I supposed to do that with a perfectly good machine?"
         },
         {
           "b": "silence",
@@ -957,27 +1024,37 @@
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "Oh, with my mouth? With my mouth it's… (imitates machinery running) that's normal, and (a half step higher) you hear that, you'd better go take a look."
+          "text": "Oh, with my mouth?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Could you make those two sounds just once more?"
+          "text": "Yes."
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "(machinery running) (a half step higher) …Does this pick it up?"
+          "text": "(Imitates the running sound at length.) That's it now. From there, (imitates it a semitone higher) like that, I'd go take a look."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "It does."
+          "text": "Once more, please. Let me get a little closer."
         },
         {
           "b": "speech",
           "who": "Skilled worker",
-          "text": "What good is that. Whoever's listening has to know."
+          "text": "(Running sound, then a semitone higher.) …Is that coming through?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Yes."
+        },
+        {
+          "b": "speech",
+          "who": "Skilled worker",
+          "text": "Which one's the one you go look at?"
         },
         {
           "b": "cue",
@@ -1017,12 +1094,12 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "If there's a specific case, please tell me about it."
+          "text": "Just one example of something you found particularly hard to teach."
         },
         {
           "b": "speech",
           "who": "Subject",
-          "text": "Hm. A case."
+          "text": "An example…"
         },
         {
           "b": "silence",
@@ -1031,42 +1108,71 @@
         {
           "b": "speech",
           "who": "Successor (sitting in)",
-          "text": "Chief, that time the gate plugged up. Why'd you bring the ladle around that way?"
+          "text": "Boss."
         },
         {
           "b": "speech",
           "who": "Subject",
-          "text": "Oh, that? That's because the iron goes cold from the left. More so with the shutters closed. So when it's like that, you've got to pour from the right first. Pour from the left and it plugs where it went cold first. That's what plugged that day. Happened the year before you came, too. That time I changed the ladle altogether and…"
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "(pages turning) That isn't covered by the questions, but please go on."
-        },
-        {
-          "b": "speech",
-          "who": "Subject",
-          "text": "Not in the questions? This is the most important part."
+          "text": "What?"
         },
         {
           "b": "speech",
           "who": "Successor (sitting in)",
-          "text": "Chief, so what about when the shutters are open?"
+          "text": "Last time the sprue clogged, why did you swing the ladle that way?"
         },
         {
           "b": "speech",
           "who": "Subject",
-          "text": "Then it's the opposite. The right goes cold first. The wind's coming in from a different side."
+          "text": "Oh, that? Remember we had the shutter down that day. With it down the metal starts cooling on this side here, the left. Now say you pour here first like you said. The part that cooled first plugs up. That's what clogged that day. So I swung this around to fill from over there on the right first. Happened once the year before you came too, that time we even changed ladles and—"
+        },
+        {
+          "b": "cue",
+          "text": "(Page turns.)"
+        },
+        {
+          "b": "speech",
+          "who": "Subject",
+          "text": "Is it okay to talk about this?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "So the order you pour in changes with the direction of the wind. I'll record that."
+          "text": "Yes. It's not on the questionnaire, but please go on—"
         },
         {
           "b": "speech",
           "who": "Subject",
-          "text": "It's the wind, not the shutters. The shutters you open to let the wind in."
+          "text": "This is the most important part."
+        },
+        {
+          "b": "speech",
+          "who": "Successor (sitting in)",
+          "text": "So with it open you don't swing it like last time?"
+        },
+        {
+          "b": "speech",
+          "who": "Subject",
+          "text": "Other way around then. Right side cools first."
+        },
+        {
+          "b": "speech",
+          "who": "Successor (sitting in)",
+          "text": "Shutter open, start on the left."
+        },
+        {
+          "b": "speech",
+          "who": "Subject",
+          "text": "What are you writing down there?"
+        },
+        {
+          "b": "speech",
+          "who": "Successor (sitting in)",
+          "text": "Open, left. Closed, right."
+        },
+        {
+          "b": "speech",
+          "who": "Subject",
+          "text": "Where's the air coming in? What do you open the shutter for? You open it to let the air in."
         },
         {
           "b": "silence",
@@ -1075,17 +1181,17 @@
         {
           "b": "speech",
           "who": "Subject",
-          "text": "(to successor) Don't write this down. Memorize it. Write it down and you never look at it."
+          "text": "Don't write that down, get it in your head."
         },
         {
           "b": "speech",
           "who": "Successor (sitting in)",
-          "text": "We're being recorded right now, though."
+          "text": "They're recording it too, you know."
         },
         {
           "b": "speech",
           "who": "Subject",
-          "text": "The recording's theirs. Yours has to be in your hands."
+          "text": "And they're taking it with them. Next time I swing it this way, where are you going to be?"
         }
       ]
     },
@@ -1119,7 +1225,7 @@
       "blocks": [
         {
           "b": "notice",
-          "text": "■ Order Stating That Records Collection Has No Bearing on Support\n\nThe following is announced in connection with records collection from skilled industrial workers.\n\n1. Whether or not a record has been completed has no bearing on rations, medical care or housing support.\n2. No support of any kind will be discontinued for a subject whose record has been completed.\n3. A subject's work assignment will not be changed after the record has been completed.\n4. Anyone who receives guidance different from the above will inform the responsible agency.\n\nEnd."
+          "text": "■ Order Stating That Records Collection Has No Bearing on Support\n\nThe following is announced in connection with records collection from skilled industrial workers.\n\n1. Completion of recording has no bearing on rations, medical care or housing assistance.\n2. No assistance will be discontinued for individuals whose recording is complete.\n3. A subject's work assignment will not be changed after the record has been completed.\n4. Anyone who receives guidance different from the above will inform the responsible agency.\n\nEnd."
         }
       ]
     },
@@ -1143,27 +1249,31 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "(quietly) Deadline day. Of my twelve, nine."
+          "text": "(quietly) Closing out. Twelve assigned, nine boxes marked. Seven complete, one refusal, one unreachable."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Completed, seven. Refused, one. Unreachable, one. Went to number 44 three times, and all three times there was no one there. The neighbor said hospital, then the second time said don't know. The third time, didn't open the door."
+          "text": "Forty-four's the one I couldn't reach. First time I went, the neighbors said they'd gone to the hospital. Second time they didn't know. Third time even the neighbors wouldn't open up."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "The other three stay as numbers. 49, 51, and 46. Went to 46 twice. Never got the third one in."
+          "text": "Other three boxes just have numbers."
+        },
+        {
+          "b": "cue",
+          "text": "(Page turns.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "There was a sticker on the recorder when it went back. Recovered. Not my name on it. The equipment number."
+          "text": "I went twice for forty-six. The one who offered me coffee. Didn't make it a third time."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Once it's returned it can't be listened to again. How many seconds number 41 said one beat was, I can no longer check."
+          "text": "Returned the equipment this morning and they put a sticker on the case saying it was back. Equipment number goes on there again."
         },
         {
           "b": "silence",
@@ -1172,7 +1282,21 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "An order came out today. Reading it. Whether or not a record has been completed has no bearing on rations, medical care or housing support. No support of any kind will be discontinued for a subject whose record has been completed."
+          "text": "Forty-one. Said he'd never counted a beat in seconds. Did I ask him again at the end? Did he give me a number later?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Handed over the recordings every day. I haven't got any here."
+        },
+        {
+          "b": "cue",
+          "text": "(Unfolds a sheet.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Today's public notice. Completion of recording has no bearing on rations, medical care or housing assistance. No assistance will be discontinued for individuals whose recording is complete."
         },
         {
           "b": "silence",
@@ -1181,7 +1305,7 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Support won't be discontinued for people who have completed. Why bother saying that."
+          "text": "They keep giving it to you even after you've finished. Why would they have to spell that out…"
         },
         {
           "b": "speech",

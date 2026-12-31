@@ -41,75 +41,85 @@
         {
           "b": "speech",
           "who": "Night shift",
-          "text": "Handover. 23:10, Unit 3 pressure normal. 00:40, normal. 2:00, normal. 3:32, pressure dipped a little, back by 3:40. That's it."
+          "text": "Handover. Pressure on unit three, normal at twenty-three ten. Normal at oh forty. Normal at two. Dipped a little at three thirty-two, back up at three forty."
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "What did you do at 3:32?"
+          "text": "What did you do in those eight minutes?"
         },
         {
           "b": "speech",
           "who": "Night shift",
-          "text": "Nothing. Didn't touch it. It gave this low hum and then it came back. I wrote it in next to the log entry. \"Hum.\""
+          "text": "Didn't touch a thing. Just this low mmmm. I wrote that in the margin of the log."
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "Hum. Fine. What about the seal?"
+          "text": "Mmmm."
         },
         {
           "b": "speech",
           "who": "Night shift",
-          "text": "Squealed twice and went quiet. Around 1:30."
+          "text": "Yes. Couldn't think what else to write."
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "Twice means it's seated. Three, you shut it down."
+          "text": "That's fine. Seal?"
+        },
+        {
+          "b": "speech",
+          "who": "Night shift",
+          "text": "About one thirty, squeak, squeak. Exactly twice."
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "Two means it's seated. Three or more and we shut down."
         },
         {
           "b": "cue",
-          "text": "(Pages turning.)"
+          "text": "(Page turns.)"
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "Checks for today. Unit 3 pressure trend. Then the reconditioned seals, by eye. Then cooling water. Then the spares rack, third shelf, how many seals we've got left."
+          "text": "Today we'll check the pressure trend first, look over the reconditioned seal, then cooling water. Oh, and we need to go count how many seals are left on the third shelf."
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "The procedure has cooling water first."
+          "text": "Cooling water's first in the procedure."
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "I know. Today we go in the order I call it. Start with the third shelf. I need to know how many seals are left before I can say what we do at the next maintenance."
+          "text": "Let's do it the way I called it today. Count the third shelf first."
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "Okay."
+          "text": "But that's last."
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "And when you count, count twice. I counted stock in a warehouse for twenty years, and if I only count once I still get it wrong."
+          "text": "So it is. Move it up front. Need to know how many we've got left to schedule the next service. Count twice. I counted stock twenty years in a warehouse and I still get it wrong if I count once."
         },
         {
           "b": "speech",
           "who": "Night shift",
-          "text": "(yawning) I'm heading out. The seal sounded just the way you said, Chief. It really was twice."
+          "text": "(yawns) I'm off, chief. It really did come twice. That sound."
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "Go get some sleep. Eat first."
+          "text": "Okay, eat something before you sleep."
         },
         {
           "b": "cue",
-          "text": "(Footsteps. A door. Ventilation.)"
+          "text": "(Door shuts.)"
         },
         {
           "b": "speech",
@@ -139,86 +149,95 @@
         {
           "b": "speech",
           "who": "Worker",
-          "text": "Item 37 in the procedure. I'll read it. \"After opening valve, wait five minutes.\" Out here it isn't five minutes."
+          "text": "Item thirty-seven says wait five minutes after opening the valve, right? Before opening the next one. Well, it isn't always five minutes."
         },
         {
           "b": "speech",
           "who": "Collector",
-          "text": "Please give the value on site."
+          "text": "How many minutes should I change it to?"
         },
         {
           "b": "speech",
           "who": "Worker",
-          "text": "Damp days, eight minutes. Dry days, five is right. But you don't go by the clock when you open it. You watch for the needle to settle, and then you open it."
+          "text": "Can be eight on a damp day. Dry, five's right."
         },
         {
           "b": "cue",
-          "text": "(Tapping on gauge glass.)"
+          "text": "(Taps the gauge glass.)"
         },
         {
           "b": "speech",
           "who": "Worker",
-          "text": "This needle. It shakes, and when it stops shaking, that's when."
+          "text": "Here. Wait for this one to stop shaking, then open the next one."
         },
         {
           "b": "speech",
           "who": "Collector",
-          "text": "Correction recorded. Item 37, waiting time changed to confirmation that the gauge is steady. Please state your grounds."
+          "text": "Item thirty-seven. Replace wait time with check for stable gauge reading. Basis for correction, please."
         },
         {
           "b": "speech",
           "who": "Worker",
-          "text": "Grounds. On the 12th of last month I opened it at five minutes and the pressure jumped. It's in the log. I'm the one who opened it that day. Those are my grounds."
+          "text": "Pressure spike in the log on the twelfth last month. I opened it that day. Timed it to the minute, five minutes."
         },
         {
           "b": "speech",
           "who": "Collector",
-          "text": "Recorded. We will move on to item 38."
+          "text": "Right. Thirty-eight."
         },
         {
           "b": "speech",
           "who": "Worker",
-          "text": "38 stays as is. That one's right."
+          "text": "That's right."
         },
         {
           "b": "speech",
           "who": "Collector",
-          "text": "As is. Item 39."
+          "text": "Thirty-nine."
         },
         {
           "b": "speech",
           "who": "Worker",
-          "text": "Item 39. I'll read it. \"Close discharge valve and check circulation.\" The order's backwards. You check the circulation first, then you close it. If you close it and then check, it's too late."
+          "text": "Close discharge valve and check circulation. Swap those two around. Check circulation first, then close."
         },
         {
           "b": "speech",
           "who": "Collector",
-          "text": "What happens if it is too late?"
+          "text": "Basis?"
         },
         {
           "b": "speech",
           "who": "Worker",
-          "text": "That needle starts shaking again. Then you're back to the beginning. There goes your day."
+          "text": "Do it this way and the needle shakes again. Then you're back to the beginning. I did that three times and lost three days. One day each time."
         },
         {
           "b": "speech",
           "who": "Collector",
-          "text": "Correction recorded. Item 39, order reversed. Please state your grounds."
+          "text": "Dates in the log—"
         },
         {
           "b": "speech",
           "who": "Worker",
-          "text": "My grounds are… I've lost a day to it three times. Those are my grounds. The log's only got two. One I didn't write down. Back then I didn't know you were supposed to."
+          "text": "Only two in there."
+        },
+        {
+          "b": "cue",
+          "text": "(Noise in the pipes.)"
+        },
+        {
+          "b": "speech",
+          "who": "Worker",
+          "text": "Didn't write down the first time. Didn't even know we were supposed to then. Do we make it two, then?"
         },
         {
           "b": "speech",
           "who": "Collector",
-          "text": "I will record it as three. Grounds will be entered as two log entries and one statement."
+          "text": "Three. Two log entries, one statement."
         },
         {
           "b": "speech",
           "who": "Worker",
-          "text": "Put it down like that. One statement."
+          "text": "Do that for me. One statement."
         },
         {
           "b": "cue",
@@ -243,7 +262,7 @@
           "b": "ledger",
           "name": "Correction record intake ledger (monthly)",
           "rows": "Received                               12\nAdopted                                12\nRejected                               0\nBy crew                                Maintenance Crew 3: 7 · Maintenance Crew 1: 3 · Operations Crew: 2\nIncorporated into training materials   9\nIn progress                            3",
-          "note": "Reason for rejection box: not used.\nOf those received, 4 rest on a statement only. All adopted."
+          "note": "Reason for rejection box: not used.\nFor 4 submissions, the only evidence was a statement. All 4 adopted."
         }
       ]
     },
@@ -283,7 +302,7 @@
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "That's a reconditioned seal in there now. Go by what a new one can take, run the pump first, and it won't hold the pressure early on. You open the bypass first, bring the pressure down to half, start it there, listen for the seal to seat, and then take it up to full."
+          "text": "We've got a reconditioned seal in there now. Start the pump first like it says for a new one and it won't take the initial pressure. We open the bypass first, cut the pressure in half and start it up. Listen for it to seat, then go up to full pressure."
         },
         {
           "b": "speech",
@@ -293,7 +312,7 @@
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "If it squeals twice and stops, it's seated. If it keeps on past three, shut it down."
+          "text": "It squeaks twice and stops. Third squeak, shut it down."
         },
         {
           "b": "speech",
@@ -312,7 +331,7 @@
         },
         {
           "b": "cue",
-          "text": "(A valve. The pump starting up. Two squeals. They stop.)"
+          "text": "(Valve opens. Pump starts. A long squeak. After a moment, another.)"
         },
         {
           "b": "silence",
@@ -330,21 +349,21 @@
         },
         {
           "b": "cue",
-          "text": "(The pump gets louder.)"
+          "text": "(Pump gets louder.)"
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "(to someone else) You heard that just now, right? Twice. There was no third one."
+          "text": "(to the side) Hear that?"
         },
         {
           "b": "cue",
-          "text": "(A short answer from a distance. Cannot be made out.)"
+          "text": "(Brief answer from a distance. Indistinct.)"
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "That's the one to memorize."
+          "text": "I don't mean the two squeaks. Remember how we were quiet after that? We were listening for a third. Remember that part too."
         }
       ]
     },
@@ -374,39 +393,39 @@
           "b": "post",
           "ts": "21:00",
           "who": "A",
-          "text": "To those of you who pack lunches for the early shift, what do you use for a thermos? My soup is lukewarm by lunchtime. I pack it and I eat it, so there's nobody to ask"
+          "text": "early shift people who pack soup what kind of flask do you use? mine's lukewarm by lunch. I pack it and I eat it so here I am asking"
         },
         {
           "b": "post",
           "ts": "21:07",
           "who": "B",
-          "text": "A double-walled stainless one. Before you fill it, pour in boiling water, let it warm up, and pour that out. That alone makes a difference. My wife is on the early shift, and I've been packing hers for half a year now. The kimchi goes in separately. If the juice gets into anything, she won't eat it. Here's a photo",
+          "text": "double wall stainless. pour hot water in this once and tip it out before the soup goes in. wife's been on early shift half a year and she finally says it's warm haha little one's kimchi. won't eat it if the juices mix",
           "reply": true
         },
         {
           "b": "post",
           "ts": "21:15",
           "who": "C",
-          "text": "I pack my mother's. She's on nights. I make soup so it's there for her when she gets home in the morning, and the radish softens faster if you slice it thin. That's the only thing I know"
+          "text": "I make soup for Mom before I go to bed so she can have it in the morning after nights. slice radish thin and it softens fast. that's the one thing I know"
         },
         {
           "b": "post",
           "ts": "21:24",
           "who": "A",
-          "text": "Kimchi separate. I hadn't thought of that. I've written it down",
+          "text": "thanks for the photo I could pack the kimchi separate in one that size",
           "re": "B"
         },
         {
           "b": "post",
           "ts": "21:40",
           "who": "B",
-          "text": "My wife was just made crew chief. She didn't say much about it, so I didn't either, and I grilled some meat. I thought I'd at least put it down here"
+          "text": "wife made crew chief. she didn't say a word about it at home so I just grilled her some meat but let me brag a little here"
         },
         {
           "b": "post",
           "ts": "21:58",
           "who": "C",
-          "text": "My mother was made one last month. I couldn't manage meat, so I fried two eggs. She ate one and said the other was mine",
+          "text": "my mom last month too! fried her two eggs and she gave one right back for me to eat",
           "re": "B"
         }
       ]
@@ -438,26 +457,20 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "(quietly) Check before transfer. Correction records, for preservation."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Left. Stack from three months ago. Eleven sheets. Right. This month's stack. Thirty-four sheets."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Ruler. Four millimeters. Thirteen millimeters."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Same form. Same paper. One photo, side by side."
+          "text": "(quietly) Pre-transfer check. Corrections on record. Three months ago on the left, eleven sheets. This month on the right, thirty-four."
         },
         {
           "b": "cue",
-          "text": "(Shutter, once.)"
+          "text": "(Paper edges tapped square on the desk.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Same paper, same form. Four millimeters and thirteen millimeters."
+        },
+        {
+          "b": "cue",
+          "text": "(One shutter click.)"
         },
         {
           "b": "silence",
@@ -466,12 +479,21 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Signature boxes. Left stack, signed in the collector's box. Site box blank. Right stack, signed in the site box. In the collector's box, one word. Received."
+          "text": "On the left the collector signed. Field staff box blank."
+        },
+        {
+          "b": "cue",
+          "text": "(Pages turn.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Writing on the right is pressed in hard. A gloved hand."
+          "text": "On the right everybody signed here, under field staff. Collector's box, received. Received. Received on this one too."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Looks like somebody wrote this wearing gloves. Went right through to the next page."
         },
         {
           "b": "silence",
@@ -480,7 +502,7 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Eleven sheets, thirty-four sheets. Transfer."
+          "text": "Eleven sheets and thirty-four. Transfer."
         },
         {
           "b": "cue",
@@ -505,60 +527,69 @@
         {
           "b": "speech",
           "who": "Night shift",
-          "text": "There she is. Sit down. Not much of a night. Switched over one of the feed pumps at four, and that's about it."
+          "text": "Here's your coffee. Nothing much last night. Switched feedwater pumps at four."
         },
         {
           "b": "speech",
           "who": "Lee Soo-yeon",
-          "text": "At four. Which one?"
+          "text": "Which one at four?"
         },
         {
           "b": "speech",
           "who": "Night shift",
-          "text": "Number 2's on. Giving number 1 a rest. It's in the handover log."
+          "text": "Over to two. Gave one a rest."
         },
         {
           "b": "speech",
           "who": "Lee Soo-yeon",
-          "text": "Hang on a second."
+          "text": "Let me make a quick call."
         },
         {
           "b": "cue",
-          "text": "(Dialing. Ringing.)"
+          "text": "(Dialing. Ringback tone.)"
         },
         {
           "b": "speech",
           "who": "Lee Soo-yeon",
-          "text": "Mom. It's me. Did you take your 6:30? …Not yet? Take it now. With the whole glass of water. And the nine o'clock one, I put that up on the fridge door, so look there. …Yes. I'm coming for lunch. 12:30. Bye."
+          "text": "Mom. It's me. Yeah. You haven't taken the six-thirty dose yet, right? You've got to drink the whole glass of water. For nine, look at the note on the fridge door. …No, I'll be there at lunch. Twelve thirty. Yes, twelve thirty."
         },
         {
           "b": "cue",
-          "text": "(Receiver being put down.)"
+          "text": "(Receiver down.)"
         },
         {
           "b": "speech",
           "who": "Lee Soo-yeon",
-          "text": "Sorry. Go on."
+          "text": "Sorry. Over to two at four."
         },
         {
           "b": "speech",
           "who": "Night shift",
-          "text": "I told you, there's nothing. Oh, one of the cooling tower fans sounds a little different. Number 3. Since yesterday. I wrote it up."
+          "text": "That's it. Oh, fan three. Cooling tower. Sounds a bit different since yesterday. Wrote that down too."
         },
         {
           "b": "speech",
           "who": "Lee Soo-yeon",
-          "text": "Fan number 3. I'll take a walk around at ten. Ten, fan. 12:30, home. Two, training on the start-up order."
+          "text": "Fan three at ten. Home at twelve thirty, startup sequence training at two."
         },
         {
           "b": "speech",
           "who": "Night shift",
-          "text": "You put all that in the one notebook?"
+          "text": "You put all that in there?"
         },
         {
           "b": "speech",
           "who": "Lee Soo-yeon",
-          "text": "I've only got the one. The front's for here, the back's for home. Lately they've been meeting in the middle."
+          "text": "Here. Start from the front for work, flip it over and start from the back for home."
+        },
+        {
+          "b": "cue",
+          "text": "(Several pages turn.)"
+        },
+        {
+          "b": "speech",
+          "who": "Lee Soo-yeon",
+          "text": "Already met in the middle."
         },
         {
           "b": "silence",
@@ -567,40 +598,40 @@
         {
           "b": "speech",
           "who": "Night shift",
-          "text": "If you're going home at lunch, two's going to be tight."
+          "text": "Home at twelve thirty, can you get back by two?"
         },
         {
           "b": "speech",
           "who": "Lee Soo-yeon",
-          "text": "It's fine if the bus is on time. If it isn't, I push the two o'clock to 2:30. I'm the one teaching it."
+          "text": "If I catch the bus. If I miss it we'll start at two thirty. I'm the one teaching it."
         },
         {
           "b": "speech",
           "who": "Night shift",
-          "text": "But you can't push the home ones."
+          "text": "Maybe have lunch a bit earlier—"
         },
         {
           "b": "speech",
           "who": "Lee Soo-yeon",
-          "text": "The home ones are medicine."
+          "text": "I have to be there when she takes her medicine."
         },
         {
           "b": "cue",
-          "text": "(The handover log being signed.)"
+          "text": "(Signing the handover log.)"
         },
         {
           "b": "speech",
           "who": "Lee Soo-yeon",
-          "text": "Okay, I've got it. Go home and sleep."
+          "text": "I've got it. Go get some sleep."
         },
         {
           "b": "speech",
           "who": "Night shift",
-          "text": "I will. You eat something too."
+          "text": "You get something to eat before you start too."
         },
         {
           "b": "cue",
-          "text": "(A door. Control room noise.)"
+          "text": "(Door. Control room noise.)"
         }
       ]
     },
@@ -633,8 +664,8 @@
         {
           "b": "ledger",
           "name": "Technical and safety training schedule (3rd update)",
-          "rows": "Course          Equipment handover Q&A · 32 questions\nSession         1\nTraining date   Not set\nSubjects        0\nInstructor      Not set\nQuestionnaire   Complete",
-          "note": "1st update: subjects 3 → 1.\n2nd update: subjects 1 → 0.\n3rd update: subjects 0. Schedule retained. Next update planned."
+          "rows": "Course          Equipment handover Q&A · 32 questions\nSession         1\nTraining date   Not set\nTrainees        0\nInstructor      Not set\nQuestionnaire   Complete",
+          "note": "1st update: trainees 3 → 1.\n2nd update: trainees 1 → 0.\n3rd update: trainees 0. Schedule retained. Next update planned."
         }
       ]
     },
@@ -655,67 +686,67 @@
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "Do I just read it out? (reading) One. Watch the third step on the Building B stairs, on days they've hosed it down."
+          "text": "(reading) One. Watch the third step in Building B on days they hose the place down."
         },
         {
           "b": "speech",
           "who": "Senior coworker",
-          "text": "Yeah. It's slippery. They've painted it I don't know how many times and it's still like that. Just the third one."
+          "text": "Just that step's slippery. They've repainted it I don't know how many times."
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "Two. Gauge 6 reads half a mark high at night."
+          "text": "Two. At night read gauge six half a division higher."
         },
         {
           "b": "speech",
           "who": "Senior coworker",
-          "text": "Under that light it does. It isn't really high. Somebody didn't know that once, got spooked and shut the thing down."
+          "text": "Looks higher, under that light. Somebody thought it really was high and shut down."
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "Three. Reconditioned seals, twice."
+          "text": "Three. Reconditioned seal, twice. The handwriting here—"
         },
         {
           "b": "speech",
           "who": "Senior coworker",
-          "text": "That's a newer one. Look at the writing. That's somebody else's."
+          "text": "Yeah. That one's recent."
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "None of this is in the procedure, right?"
+          "text": "Are these in the procedure too?"
         },
         {
           "b": "speech",
           "who": "Senior coworker",
-          "text": "Nope. It's not on paper. It's only on the wall."
+          "text": "No. Copy this down."
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "Who started writing it?"
+          "text": "Who started it?"
         },
         {
           "b": "speech",
           "who": "Senior coworker",
-          "text": "No idea. It was here when I got here. I've put up two myself."
+          "text": "It was here when I came. I've put up two myself."
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "Doesn't it wash off, being on a wall?"
+          "text": "Looks like the rain could wash it right off."
         },
         {
           "b": "speech",
           "who": "Senior coworker",
-          "text": "Sure it does, when the rain blows in. So everybody copies it into their notebook before it goes. The wall's just the bulletin board. The notebooks are the original."
+          "text": "That's why I'm telling you to copy it into your notebook. This is the bulletin board. Everybody carries the original around with them."
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "So if there's a bunch of notebooks, there's a bunch of originals?"
+          "text": "How many originals are there, then?"
         },
         {
           "b": "silence",
@@ -724,7 +755,7 @@
         {
           "b": "speech",
           "who": "Senior coworker",
-          "text": "Back when I did deliveries, there was one original. It doesn't work that way here. Just copy it down for now. Start with the third step."
+          "text": "Well, back when I delivered packages there was one. Just write it down for now. Start with the third step."
         },
         {
           "b": "cue",
@@ -744,9 +775,9 @@
       "blocks": [
         {
           "b": "ledger",
-          "name": "Crew headcount ledger",
-          "rows": "Maintenance Crew 3   9 (4 new)    Crew chief experience 7 months\nMaintenance Crew 1   8 (3 new)    Crew chief experience 11 months\nOperations Crew      11 (5 new)   Crew chief experience 9 months",
-          "note": "All crew chiefs appointed instructors for this class.\nLength of service column, instructor requirements: deleted."
+          "name": "Headcount by crew",
+          "rows": "Maintenance Crew 3   9 (4 new)    Chief: 7 months in field\nMaintenance Crew 1   8 (3 new)    Chief: 11 months' experience\nOperations          11 (5 new)    Chief: 9 months' experience",
+          "note": "All crew chiefs appointed instructors for current intake.\nLength of experience field removed from instructor eligibility requirements."
         }
       ]
     },
@@ -769,32 +800,32 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to start with when collection began on your side."
+          "text": "When we started collecting here, what did you tackle first over there?"
         },
         {
           "b": "speech",
           "who": "Training officer",
-          "text": "Five months later than here. It was water first for us, back then. After water it was rations. Training wasn't next. It was the one after that."
+          "text": "Water first. Got water supply sorted, then rations. Training came much later. Even collection started five months behind you."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "When was the questionnaire completed?"
+          "text": "The training schedule you sent us says questionnaire complete."
         },
         {
           "b": "speech",
           "who": "Training officer",
-          "text": "The thirty-two questions. We did complete it. The way it worked, you read the last answer and wrote the next question from that, so it was a good questionnaire. A single question could take three days."
+          "text": "Yes. We finished all thirty-two. You read the answer they'd given before and ask the next question to fit. Some took three days to get one right. Good questions, those."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Why was it done then?"
+          "text": "Couldn't you have started out with them from the beginning—"
         },
         {
           "b": "speech",
           "who": "Training officer",
-          "text": "Because that's when we had the hands. Before that we didn't have any to spare."
+          "text": "What I'm saying is that's when we had the hands to write them."
         },
         {
           "b": "silence",
@@ -822,37 +853,37 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What does the list of subjects look like now?"
+          "text": "This is the third revision of the schedule you've sent."
         },
         {
           "b": "speech",
           "who": "Training officer",
-          "text": "Three to one, one to zero. We keep updating the schedule. Even with zero subjects. If we didn't, the course would be dropped, and once it's dropped there's nothing to show who's missing."
+          "text": "Three became one and one became zero. Next update I'll have to put down zero again. Don't update it and the whole course drops out. Then where do you go to find out who dropped out?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Then what do you use for training now?"
+          "text": "Will you be taking training materials back with you while you're here?"
         },
         {
           "b": "speech",
           "who": "Training officer",
-          "text": "We take your correction records back with us. They're for other people's equipment, so a lot of it doesn't fit ours, but it turns out you need the records just to find out what doesn't fit."
+          "text": "Yes. The corrections your crew chiefs have made. Lots of it doesn't match ours but at least with one of those in front of us we can say, this part's different where we are."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And what do you give us in return?"
+          "text": "And what did you hand over to us this time?"
         },
         {
           "b": "speech",
           "who": "Training officer",
-          "text": "Records of what we didn't do. We didn't do this, and here's what happened. Nobody has that in more detail than we do. And there are people who want it."
+          "text": "What we didn't do. What happened when we didn't do it. Somebody asked for that."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Who do you think you should have asked?"
+          "text": "Those original thirty-two questions, who did you have in mind to ask?"
         },
         {
           "b": "silence",
@@ -861,7 +892,7 @@
         {
           "b": "speech",
           "who": "Training officer",
-          "text": "Their names are on the list. I've got the list. Does that answer it?"
+          "text": "The names are on the list. I've got the list. Does that answer your question?"
         }
       ]
     },
@@ -885,32 +916,32 @@
         {
           "b": "speech",
           "who": "Collector",
-          "text": "Please begin with what has stayed with you from your training."
+          "text": "What sticks with you most from when you first got here?"
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "So the chief says you listen to a pump with your feet, too. Through the floor. At first I had no idea what that meant, but now I sort of get it. You hear it better with your shoes off."
+          "text": "The chief told me to try listening to the pump with my feet too. I said, can you hear it, chief? Don't you feel the floor shake, was the answer. You feel it better with your shoes off."
         },
         {
           "b": "speech",
           "who": "Collector",
-          "text": "When the procedure document and the crew chief's instructions differ, which do you follow?"
+          "text": "When the written procedure and the instructions on site differ?"
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "The chief."
+          "text": "I follow the chief."
         },
         {
           "b": "speech",
           "who": "Collector",
-          "text": "May I ask the reason?"
+          "text": "No hesitation there."
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "If the chief gets something wrong, the chief fixes it. Just last week it was, I taught you one thing wrong, and that got fixed first thing in the morning. The seal, it's not three squeals, it's two. The manual never gets fixed."
+          "text": "The chief gets something wrong, the chief corrects it. One morning last week the chief said we'd been taught wrong before, the seal seating, two squeaks instead of three. Manual can't do that."
         },
         {
           "b": "silence",
@@ -919,42 +950,32 @@
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "No, wait. I guess these days the manual does get fixed. Because the chief fixes it."
+          "text": "Wait, that's not right. These days the chief corrects the manual too."
         },
         {
           "b": "speech",
           "who": "Collector",
-          "text": "Where do you see the corrected manual?"
+          "text": "Have you seen that yourself?"
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "The training materials. Item 37's different in last month's and this month's. I put them side by side. Nobody told me to or anything."
+          "text": "The training materials. Item thirty-seven's different last month and this month. I'd get mixed up learning both so I checked them side by side. Nobody told me to."
         },
         {
           "b": "speech",
           "who": "Collector",
-          "text": "Why did you compare them?"
+          "text": "Will you stay in this job?"
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "I have to know which one to memorize. If I memorize both I'll mix them up."
+          "text": "Yes. At first I came because they assigned me here, but these days even walking past I hear it. Is it running right? When you start hearing that you're working, the chief said."
         },
         {
           "b": "speech",
           "who": "Collector",
-          "text": "Do you plan to stay in this work?"
-        },
-        {
-          "b": "speech",
-          "who": "Newcomer",
-          "text": "Yeah. I only came because I got assigned here. But lately I can hear it. Just walking past. If a pump's okay or not. Once you start hearing it, that's it, this is what you do. The chief says."
-        },
-        {
-          "b": "speech",
-          "who": "Collector",
-          "text": "You have said \"the chief\" eight times today."
+          "text": "You've said “chief” eight times now."
         },
         {
           "b": "speech",
@@ -964,16 +985,16 @@
         {
           "b": "speech",
           "who": "Collector",
-          "text": "Keeping records is my job."
+          "text": "Yes."
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "Nine. Just now."
+          "text": "That's nine now. Counting you."
         },
         {
           "b": "cue",
-          "text": "(A chair.)"
+          "text": "(Chair moves.)"
         }
       ]
     },
@@ -1018,22 +1039,26 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "(quietly) Pier 7. 16:30. Second time."
+          "text": "(quietly) Pier 7. Four thirty. Second time."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Same spot. Bollard. Railing. Two cranes. Mountains."
+          "text": "Bollard here and the rail about here. Mountain between the two cranes… I'm too far left."
+        },
+        {
+          "b": "cue",
+          "text": "(Feet shift.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Different. Direction of the shadows. It was evening then, it's daytime now. No pallets stacked. Ship is a different ship. Smaller than that one."
+          "text": "Last photo was in the evening so the shadows went the other way. No pallets stacked up. That ship's small. Different ship."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Same. Line marks on the bollard. Rust on the third post of the railing. Rust a little wider."
+          "text": "Rope marks on the bollard the same. Railing posts one two three. Rust spot on the third's spread a bit."
         },
         {
           "b": "silence",
@@ -1042,21 +1067,21 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "One photo. Same angle. Last time's photo out, held up, lined up."
+          "text": "Hold the photo up beside it. Here."
         },
         {
           "b": "cue",
-          "text": "(Shutter, once.)"
+          "text": "(One shutter click.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Asked at the cargo yard if today was a day for the truck from last time. Not today, they said. Next time."
+          "text": "Asked at the unloading area if that truck from last time was coming in today. Not today, they said."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Line marks. Rust. Ship. Next time."
+          "text": "Next time. Rope marks and the third post."
         },
         {
           "b": "cue",
@@ -1104,22 +1129,22 @@
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "Hold on. There's one more between two and three."
+          "text": "Wait. One more between two and three."
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "In the procedure, three's the belt."
+          "text": "Three's the belt here."
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "Put the back of your hand on the motor housing. If it ran yesterday, it's lukewarm. If it's cold, it's been sitting a good while, so you bring it up slow."
+          "text": "Yes. Before that, put the back of your hand on the motor casing. If it ran yesterday it'll still be warm to the touch. If it's been sitting a long time and it's cold, start it up slowly."
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "That's not in the manual."
+          "text": "I'm looking for that in the manual now—"
         },
         {
           "b": "speech",
@@ -1133,21 +1158,21 @@
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "Write it down. Write it down, then memorize it."
+          "text": "Write it down. Write it down and learn it by heart."
         },
         {
           "b": "cue",
-          "text": "(A pencil.)"
+          "text": "(Pencil.)"
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "Back of the hand, or the palm?"
+          "text": "Can I use my palm?"
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "The back. The palm's all callus, it won't tell you anything."
+          "text": "Back of your hand. Can't tell through the calluses on your palm."
         },
         {
           "b": "cue",

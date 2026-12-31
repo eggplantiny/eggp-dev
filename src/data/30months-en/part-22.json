@@ -25,7 +25,7 @@
         {
           "b": "speech",
           "who": "Crew leader",
-          "text": "This is it. Unit 3. Use the code they gave us yesterday, as is."
+          "text": "Remember the code we got yesterday? Use that. This is three."
         },
         {
           "b": "speech",
@@ -39,22 +39,22 @@
         {
           "b": "speech",
           "who": "Crew leader",
-          "text": "Hold on. We used to drain the refrigerant first. Before we opened the pipes. Otherwise your hands freeze. There's an order to it."
+          "text": "Whoa, don't open the pipe first! We used to take the refrigerant out first. Get that wrong and your hand—"
         },
         {
           "b": "speech",
           "who": "Ha Jin-ju",
-          "text": "It's empty now, though."
+          "text": "Empty."
         },
         {
           "b": "speech",
           "who": "Crew leader",
-          "text": "It's empty?"
+          "text": "Did you check?"
         },
         {
           "b": "speech",
           "who": "Ha Jin-ju",
-          "text": "Gauge is at zero. I shook it and it didn't move."
+          "text": "At zero. Stays there even if I shake it."
         },
         {
           "b": "silence",
@@ -63,7 +63,7 @@
         {
           "b": "speech",
           "who": "Crew leader",
-          "text": "All right, then. Open it."
+          "text": "All right, open it."
         },
         {
           "b": "silence",
@@ -73,7 +73,7 @@
         {
           "b": "speech",
           "who": "Crew leader",
-          "text": "It used to take three of us to lift one of these. One underneath, holding it up."
+          "text": "Used to take three of us to lift this. One got underneath there to support it and two on this side—"
         },
         {
           "b": "silence",
@@ -87,7 +87,7 @@
         {
           "b": "speech",
           "who": "Crew leader",
-          "text": "Two, yeah."
+          "text": "…Two, right. Cart, please."
         },
         {
           "b": "cue",
@@ -96,7 +96,7 @@
         {
           "b": "speech",
           "who": "Crew leader",
-          "text": "Heavy, isn't it. The compressor's where all the weight is."
+          "text": "Heavy, isn't it? That compressor alone—"
         },
         {
           "b": "speech",
@@ -119,7 +119,7 @@
         {
           "b": "speech",
           "who": "Crew leader",
-          "text": "Number 4. The door on this one won't open. It probably wouldn't open last year either."
+          "text": "Door won't open on four. I think last year too it—"
         },
         {
           "b": "speech",
@@ -164,12 +164,12 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "One photo of the eaves. Same spot as last time. Light on. Mailbox empty."
+          "text": "One photo of the eaves. Stood in the same place. Light on, mailbox empty."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Two texts. From over there. Shift changed. Days and nights switched. One answer. Says to get some sleep."
+          "text": "Two messages from over there. Switched shifts. Days and nights reversed now. One from me. Said get some sleep."
         },
         {
           "b": "silence",
@@ -178,17 +178,17 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Daytime. Follow-up material, consolidated repository. One ledger page, reason box blank. Added to the question sheet. Last in the order."
+          "text": "The consolidated repository ledger I got this afternoon. The one with the blank reason field. Copied the question I want to ask to the very end."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Next week, three interviews. Storage network, two. Farm village, one. Question sheets half done. From Tuesday."
+          "text": "Three starting next Tuesday. Two on the storage network, one rural. About halfway through the questionnaires."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Tuesday's route. No bus. One hour by bicycle. Looked it over ahead of time."
+          "text": "No bus to the place I'm going Tuesday so I checked the route ahead of time. An hour by bike."
         },
         {
           "b": "silence",
@@ -197,7 +197,7 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Dinner. White rice, seaweed, radish. One bowl."
+          "text": "Dinner was a bowl of white rice with dried seaweed. Seasoned radish too."
         },
         {
           "b": "speech",
@@ -223,7 +223,7 @@
         {
           "b": "ledger",
           "name": "Allocation priority ledger (top tier, excerpt)",
-          "rows": "Tier 1  Nos. 001–014         Receipt expected 23rd         Exempt from adjustment\nTier 2  Nos. 015–131         Receipt expected 26th         Interval adjusted (7 days → 10 days)\nTier 3  Nos. 132 and below   Receipt expected in sequence  Interval adjusted (10 days → 14 days)",
+          "rows": "Tier 1  Nos. 001–014         Receipt expected 23rd         Exempt from adjustment\nTier 2  Nos. 015–131         Receipt expected 26th         Interval adjusted (7 days → 10 days)\nTier 3  Nos. 132 onward   Receipt expected in sequence  Interval adjusted (10 days → 14 days)",
           "note": "Tier 1 is excluded from adjustment. Expected date of receipt, 23rd.\nNumbers are managed anonymously. Roster kept in a separate ledger.\nMovement between tiers is subject to the re-review procedure."
         }
       ]
@@ -403,39 +403,39 @@
           "b": "post",
           "ts": "20:30",
           "who": "A",
-          "text": "Has anyone else had a delivery that was due this week turn into another notice? Ours is my mother's medicine. This is the third time this month we've been told next week"
+          "text": "anyone expecting something this week who got a new notice instead tried calling? it's Mom's medicine. third time this month I've been told next week"
         },
         {
           "b": "post",
           "ts": "20:41",
           "who": "B",
-          "text": "Ours is farm machine parts. This is the second time we've been sent another notice. The fields don't read notices"
+          "text": "got another one earlier too. second time. farm machinery parts so I guess those are getting pushed back too"
         },
         {
           "b": "post",
           "ts": "20:52",
           "who": "C",
-          "text": "I keep all the notices. I have three months' worth now. The recent ones don't have dates on them. \"Further notice,\" two words"
+          "text": "don't throw the notices away. I've got three months' worth and the ones coming now leave the dates off. need the old ones to know what day it was"
         },
         {
           "b": "post",
           "ts": "21:03",
           "who": "A",
-          "text": "Ours says further notice too. They told us it goes in the order received, so we're waiting in the order received. All I know is that it isn't in order of who needs it most",
+          "text": "oh looking at ours again it says to be announced. does say in order of receipt so I guess calling to say it's urgent won't help",
           "re": "C"
         },
         {
           "b": "post",
           "ts": "21:15",
           "who": "B",
-          "text": "It's true that it goes in the order received. The trouble is that it doesn't go in the order of need. I'm going out to the fields before dawn tomorrow. I'll start with whatever can be done without the parts",
+          "text": "I need to be out in the field at dawn tomorrow. guess I'll start with what I can do without the machine",
           "re": "A"
         },
         {
           "b": "post",
           "ts": "21:27",
           "who": "C",
-          "text": "I've put today's away with the others. Good night, everyone"
+          "text": "kept today's too. good night everyone"
         }
       ]
     },
@@ -464,12 +464,12 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Three texts. Day before yesterday, yesterday, today. No answer."
+          "text": "One the day before yesterday. One yesterday. One today. No answer yet."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Shift with days and nights switched. Worked out the time difference. No time difference. Same hour."
+          "text": "Changed shifts and days and nights… I was just working out the time difference. It's eleven ten there too."
         },
         {
           "b": "silence",
@@ -478,12 +478,12 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Three question sheets, finished. First question the same on all three. What did you do that day?"
+          "text": "Finished all three questionnaires. Same thing at the top of all three. What did you do that day?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Tuesday. Bicycle. One hour."
+          "text": "Tuesday. An hour by bike."
         },
         {
           "b": "silence",
@@ -526,77 +526,87 @@
         {
           "b": "speech",
           "who": "Dispatch",
-          "text": "17th, 09:00 run. Give me your location, please."
+          "text": "Nine o'clock departure on the 17th, can you see a marker now?"
         },
         {
           "b": "speech",
           "who": "Truck",
-          "text": "Just past marker 41. Not on the shoulder. The truck's over on its side."
+          "text": "Just past forty-one. We didn't pull over on the shoulder. The truck's… it's lying on its side."
         },
         {
           "b": "speech",
           "who": "Dispatch",
-          "text": "What about people?"
+          "text": "Are you both outside?"
         },
         {
           "b": "speech",
           "who": "Truck",
-          "text": "We both got out. It's my arm. My partner's fine. We can walk."
+          "text": "We're out. My arm's a little… the other one's fine, walking around."
         },
         {
           "b": "speech",
           "who": "Dispatch",
-          "text": "Copy. I've put in for an ambulance. The refrigeration unit?"
+          "text": "Help's on the way. Can you hear the unit running?"
         },
         {
           "b": "speech",
           "who": "Truck",
-          "text": "It's off. Went off when we went over. It won't come back on. I tried."
+          "text": "Cut out when we tipped over. Won't come back on when I try it."
         },
         {
           "b": "speech",
           "who": "Dispatch",
-          "text": "What time was that?"
+          "text": "Check the time for me, please."
         },
         {
           "b": "speech",
           "who": "Truck",
-          "text": "Six-fifty. It's still showing on the dash."
+          "text": "Six fifty. Still there on the dash."
         },
         {
           "b": "speech",
           "who": "Dispatch",
-          "text": "18:50. I have that down. What about the cargo door?"
+          "text": "Eighteen fifty. Did the rear door come open?"
         },
         {
           "b": "speech",
           "who": "Truck",
-          "text": "Closed. The seal's just as it was. You want me to open it?"
+          "text": "No. Seal's still on too. Want me to open it and see?"
         },
         {
           "b": "speech",
           "who": "Dispatch",
-          "text": "Do not open it. Leave it as is. I'm requesting a replacement truck. There's nothing close by. You've got two more stopped behind you now, right?"
+          "text": "No, no, leave it as it is. We're calling for a replacement truck but there's nothing close. Two stopped behind you now, right?"
         },
         {
           "b": "speech",
           "who": "Truck",
-          "text": "Three. One turned back."
+          "text": "Three. One turned around and left."
         },
         {
           "b": "speech",
           "who": "Dispatch",
-          "text": "Copy. I've put in for a tow. No time on that yet."
+          "text": "We've called for a tow too. Once we have a time—"
         },
         {
           "b": "speech",
           "who": "Truck",
-          "text": "Past the marker here it's rice paddy, not a cliff. That's the only reason it's no worse than this."
+          "text": "It's a rice field here."
         },
         {
           "b": "speech",
           "who": "Dispatch",
-          "text": "Copy. Keep checking in, please. Every ten minutes."
+          "text": "Sorry?"
+        },
+        {
+          "b": "speech",
+          "who": "Truck",
+          "text": "Behind the marker. If it'd been a cliff… it's only a rice field here so that's as bad as it got."
+        },
+        {
+          "b": "speech",
+          "who": "Dispatch",
+          "text": "Okay. Check in every ten minutes, please."
         },
         {
           "b": "speech",
@@ -658,7 +668,7 @@
         {
           "b": "ledger",
           "name": "Collection schedule (change)",
-          "rows": "[The three interviews that had been scheduled were postponed 11 days.]"
+          "rows": "[The three interviews that had been scheduled were postponed by 11 days.]"
         }
       ]
     }

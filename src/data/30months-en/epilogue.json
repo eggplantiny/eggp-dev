@@ -34,17 +34,27 @@
         {
           "b": "speech",
           "who": "Resident",
-          "text": "Is it okay if I leave the door open? The kids'll be pretty loud."
+          "text": "Would you mind if I left the door open?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "That's fine. How old is your child?"
+          "text": "Go ahead, leave it open."
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "Five. The one with the water jug there. It's empty, there's nothing in it, and look, it takes two of them to carry it."
+          "text": "You'll get all that noise from the kids. Is that okay?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Yes. Which one's yours out there?"
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "The water can. The one holding the handle on this side of the can. It's empty, you see. Mine can lift it clean off the ground without any help. Those two always do that together."
         },
         {
           "b": "cue",
@@ -53,52 +63,71 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Are they home from school?"
+          "text": "How old?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "They come home after lunch. There's a little class at the school. They can't stay till the big kids get out. Some of them still take naps."
+          "text": "Five. They've got a class for the little ones at school. They've just come back from there."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Do you go and pick them up?"
+          "text": "Finished already?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "We take turns. Today was me. You bring them back and they all go into one house. Even with their own right across the way."
+          "text": "We pick them up after lunch. Some still take naps so they can't stay till the big kids get out."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Do they always play here?"
+          "text": "Did you bring all these children back, then?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "If next door gets some sand in, they go next door. I think they come here because the water runs good and strong. I tied a string on the faucet. Turn it this far and that's it. Otherwise they'd have it running all day."
+          "text": "My turn today. Once you bring them back they always pile into one house. Even the one who lives right across there comes all the way over to mine."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Are those children all about the same age?"
+          "text": "What's here?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "Yes. There are nine boys that age around here, counting ours. They're all here today. Some other kids, too. The shoes keep getting switched."
+          "text": "Good water pressure? Put a load of sand next door and over they go. See the string on that tap there? Tied it there to show them how far to turn it. Otherwise they turn it on in the morning and by evening—"
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "Now where's that one going with it again?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How do you tell whose are whose?"
+          "text": "Are they all in the same class?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "We write the name on the bottom. They don't like it on top. And when the sole wears down you have to write it again."
+          "text": "All about the same age. Nine boys that age in this neighborhood counting mine. …They're all here today. Some other kids too. After a day like this somebody always goes home in the wrong shoes."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Those ones they've taken off over there look alike too."
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "Turn them over and you can tell. We write their names on the bottom. They don't like it on the top. Wears off, you write it again, what else can you do?"
         },
         {
           "b": "cue",
@@ -112,52 +141,62 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What do you do while the children are out?"
+          "text": "While he's at school—"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "I go to the field. It's not far. Right now I'm clearing up where the potatoes were, and looking after the beans. If the school calls I can get back. It just takes me a while to answer if I've got dirt on my hands."
+          "text": "I go out to the fields. Clear up where we dug the potatoes, check on the beans. Close enough to get back quick if the school calls. Sometimes takes me longer to answer the phone. Dirt up to here on my hands, where am I going to wipe them to pick up?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Do you borrow machinery, too?"
+          "text": "Do you do all the work in that field by hand too?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "For turning the field over. You sign up for a turn and plan around the day it comes. Last time it rained and we got pushed back a day. I'd put the potato sacks out by the road the day before, and I had to drag them all back in."
+          "text": "We borrow a machine to turn the soil. Put our names down and work around the day it comes. Last time I put all the sacks of potatoes out by the road the day before it was due, then it rained and they said it'd be a day late. Had to bring them all back in."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Aren't they heavy to move by yourself?"
+          "text": "By yourself?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "I don't fill them all the way. See that small one? About like that. You think you should fill them up so it goes faster, but fill them up and you can't lift them."
+          "text": "Look there. The small ones. I only fill them that far. Try to get it over with in one go and put this much in, you can't even get it off the ground."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What if the machine you borrowed breaks down?"
+          "text": "Who do you call if the machine stops?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "There's a repair place in the township. They'll do a belt there. Anything big gets sent out. The big machinery complex is two hours on the train. I don't haul it over there myself or anything. I just turn it in here."
+          "text": "Repair place in the township. They change belts and things there, big jobs they send out. It's two hours by train to the big machinery complex."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Can you borrow a different one while you wait?"
+          "text": "So just getting there and back—"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "If they have one. If not, I do what I can by hand. I asked them to mark it broken on the sign-up sheet. They were just telling people, and then the next person would be standing there waiting, too."
+          "text": "Oh no, how would I get that thing all the way out there? All I have to do is put in the request here."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Can you borrow another one while you wait?"
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "If there's one. If there isn't I do what I can by hand. I told them to put it on the sign-up sheet when one breaks down. Just tell somebody and the next person comes out and stands around waiting too."
         },
         {
           "b": "cue",
@@ -166,7 +205,7 @@
         {
           "b": "speech",
           "who": "Resident",
-          "text": "Oh, here it is. I got it at the market and thought I'd put it someplace else."
+          "text": "Oh, here it is. Thought I'd put it in a separate bag at the market."
         },
         {
           "b": "speech",
@@ -176,17 +215,17 @@
         {
           "b": "speech",
           "who": "Resident",
-          "text": "Yes. It's for some pants. All they had was white. It goes on the inside, so it doesn't matter."
+          "text": "Yes. All they had was white. Well, it's going on the inside. Mind if I do this while we talk?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Is the market nearby?"
+          "text": "Go ahead. Where do they hold the market?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "In front of the station. It's every five days. I take a few things from the field, and buy what we need."
+          "text": "In front of the station every five days. Take a little of what we grow and come back with things we need."
         },
         {
           "b": "cue",
@@ -195,37 +234,37 @@
         {
           "b": "speech",
           "who": "Resident",
-          "text": "Look at this. Plenty of length, and the waist doesn't fit. New elastic and there's some more wear in them. Now where did I put the needle."
+          "text": "Look at this. Still have to turn up the legs for him and the waist's like this already. Change just this bit and he'll get plenty more wear out of them. …Where'd I put my needle—"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Is there someone at the market who does mending?"
+          "text": "You could drop them off at the market to get that done."
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "There is. This kind of thing I do myself. Zippers I drop off. With new clothes, you can hardly ever find the right size. So you buy it a little big, and by the time it fits, he doesn't like the color."
+          "text": "Zippers I take in. This much I can do myself. Even if I wanted to buy new ones there's nothing that fits. Buy something a little big and by the time it fits just right he tells me he doesn't like that color."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Do you go by train?"
+          "text": "If it's by the station, do you take the train—"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "The market, I walk. The train's for going into the city. Last time he said his arm hurt, so we went to the hospital."
+          "text": "We walk to market. Train's for going into town. Not long ago he said his arm hurt so I took him to the hospital once."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Is it all right now?"
+          "text": "The one who was carrying the water can—"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "Yes. The township clinic said to go get an X-ray, just to see, so we did, and it's fine. On the train home he was already hanging on the window. That's the arm he was carrying the jug with."
+          "text": "That very arm. Township clinic said better get an X-ray so we went and they said it was fine. By the time we were coming home he was hanging off the train window."
         },
         {
           "b": "speech",
@@ -235,7 +274,7 @@
         {
           "b": "speech",
           "who": "Resident",
-          "text": "We waited longer to come home than we did at the hospital. The cafeteria was closed, so we ate the potatoes I brought. We got water at the station. Coming back, he fell asleep one stop before ours. I wish he'd do it sooner, but no, it's always right there."
+          "text": "Hospital was quick but the train back just wouldn't come. Restaurant was closed too so I gave him some potatoes I'd brought and got him water at the station. You'd think he'd get some sleep once we got on. Plays the whole way and falls asleep with exactly one stop to go."
         },
         {
           "b": "cue",
@@ -248,12 +287,12 @@
         },
         {
           "b": "cue",
-          "text": "(A chair pushed back. A door opening.)"
+          "text": "(A chair slides back. Footsteps toward the door.)"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "That's enough water now. And not on the floor."
+          "text": "That's enough! Only fill it up to there. Don't pour it out on the ground."
         },
         {
           "b": "cue",
@@ -267,52 +306,52 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "You said he fell asleep on the train."
+          "text": "He fell asleep with one stop to go."
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "Oh, right. So we had dinner late that day. And he'd had his nap, so then he wouldn't sleep at night, either."
+          "text": "Right. You don't want to know what time we had dinner that day. And then he wouldn't sleep at night because he'd had a nap."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What time does he usually go to bed?"
+          "text": "What time does he usually go to sleep?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "I put him down around nine. He's not asleep till a while after that. It's been hot, so I leave the door open a crack, and if he sees a light he keeps getting up."
+          "text": "I put him to bed at nine. Takes a good while after that to fall asleep. It's hot these days so I leave the door open just this much for him. If he sees light through that crack he keeps getting up."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Is there electricity at night, too?"
+          "text": "Does the power stay on all night too?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "Yes. If they're turning it off during the day, they let us know ahead of time. I fill up the jugs and do the wash first. One time it stopped with the clothes still in there, and I couldn't get them out till that evening."
+          "text": "Yes. Some days they turn it off in the daytime. They tell us ahead of time. Then I fill the water cans and get the washing done first. Once it stopped with a load in and I couldn't get the clothes out till evening, I'm telling you."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Have you had the washing machine a long time?"
+          "text": "That washer there?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "It was here when we moved in. You have to hold the lid down when it spins. The person who fixes them said they'd call when the part comes. No call yet."
+          "text": "Yes, it was here when we moved in. When it spins I have to go hold the lid down good and hard. Said they'd call when the part came in but it hasn't come yet. The call."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Is there something you do once he's asleep?"
+          "text": "Once he's asleep, that's when you—"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "This kind of thing. Change some elastic. I have the radio on. Sometimes I just fall asleep doing it. As long as I put the needle away first."
+          "text": "Do things like this. Change the elastic. Have the radio on. Even halfway through, if I get sleepy I just put the needle away and go to bed."
         },
         {
           "b": "cue",
@@ -321,7 +360,7 @@
         {
           "b": "speech",
           "who": "Resident",
-          "text": "The dial's gone, so I turn it with a clothespin. Once it's set, it's fine. If he touches it, I can't find it again. Maybe I should tape it down or something."
+          "text": "The knob's missing here. I turn it with the clothespin. Comes in fine once I get it set like this but let him touch it once and I can't find it again. I ought to stick it in place somehow."
         },
         {
           "b": "cue",
@@ -330,17 +369,17 @@
         {
           "b": "speech",
           "who": "Resident",
-          "text": "Those shoes again."
+          "text": "Oh, those shoes again."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Did they get switched?"
+          "text": "Has he got somebody else's on?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "No. They're on the wrong feet. If I call him now, he'll just run faster."
+          "text": "No, his own, wrong feet. Don't call him. Call him now and he'll run faster."
         },
         {
           "b": "cue",
@@ -349,32 +388,32 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Does he hurry like that when it's time for school?"
+          "text": "Does he run like that on the way to school too?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "I wish. In the morning it takes him forever to get one sock on. I tell him we're going as soon as he finishes his breakfast, and he sits there and looks at the spoon. I say we're late, and he stops chewing."
+          "text": "In the morning? Takes him forever to get one sock on. Say we'll go as soon as he's done eating and he just stares at his spoon. Tell him we're late and he stops chewing what's in his mouth."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What does he eat in the morning?"
+          "text": "What does he have before he goes?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "Rice and an egg. Potatoes, too. He wants the skin peeled off in one piece, and you're in a hurry, and it breaks, and you can't exactly put it back on. If I tell him just eat it, he'll eat it."
+          "text": "Rice and an egg. Potatoes too. Always wants me to peel a potato in one long strip. I'm rushed off my feet in the morning and if it breaks halfway what am I supposed to do? Stick it back together? I say just eat it and then he eats it just fine."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Are you picking them up tomorrow as well?"
+          "text": "Is it your turn to pick them up again tomorrow?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "Not tomorrow. Oh, the school said to send a towel. I'd better get one out while I'm thinking of it."
+          "text": "No. Oh, I have to send a towel to school tomorrow. Now you've reminded me, let me just—"
         },
         {
           "b": "cue",
@@ -383,7 +422,7 @@
         {
           "b": "speech",
           "who": "Resident",
-          "text": "I have to write the name on this, too. If you don't, they're all the same towel."
+          "text": "Have to put his name on this too. Spread them out and they're all the same towel."
         },
         {
           "b": "cue",

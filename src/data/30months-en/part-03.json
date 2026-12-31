@@ -20,7 +20,7 @@
       "blocks": [
         {
           "b": "notice",
-          "text": "■ Please Confirm That We Have Space Before You Come\n\nThere are temporary delays in mortuary admissions at this time.\n\n- Before coming, please call the main number to confirm that there is space in the mortuary.\n- Visitors will be helped in order of registration, and there may be a wait.\n- Mourning rooms will be assigned in turn after mortuary admission.\n\nWe apologize for the inconvenience."
+          "text": "■ Please call ahead to check mortuary space\n\nThere are delays in admitting the deceased. Before setting out, please call our main number to check that we have space.\n\nOn arrival you may still need to wait for earlier admissions to be processed.\nMourning rooms are assigned in order of completed admission.\n\nWe apologize for the inconvenience."
         }
       ]
     },
@@ -36,66 +36,76 @@
       "blocks": [
         {
           "b": "cue",
-          "text": "(The counter shutter is open by one slat. A shallow gap for pushing papers through.)"
+          "text": "(Only one window has its shutter up. A document envelope slides under the glass.)"
         },
         {
           "b": "speech",
           "who": "Reception",
-          "text": "Death certificate and release form, please."
+          "text": "Take out the death certificate and the handover form for me, please."
         },
         {
           "b": "speech",
           "who": "Bereaved family",
-          "text": "At the hospital they said transport first. The car's waiting."
+          "text": "Could we bring them in first? The driver's waiting outside."
         },
         {
           "b": "speech",
           "who": "Reception",
-          "text": "We don't have space in the mortuary right now. If you leave a contact number, we'll call you in order."
+          "text": "There's no room in the mortuary right now. Leave a phone number here."
         },
         {
           "b": "speech",
           "who": "Bereaved family",
-          "text": "And where is a person supposed to stay until then?"
+          "text": "I called for a car because the hospital said we had to come right away."
         },
         {
           "b": "speech",
           "who": "Reception",
-          "text": "You'd have to talk to the hospital again."
+          "text": "We'll call down the list as space opens up."
         },
         {
           "b": "speech",
           "who": "Bereaved family",
-          "text": "It was the hospital that told us to come here."
+          "text": "And where are they supposed to stay until then?"
+        },
+        {
+          "b": "speech",
+          "who": "Reception",
+          "text": "You'll have to talk to the hospital about that."
+        },
+        {
+          "b": "speech",
+          "who": "Bereaved family",
+          "text": "The hospital told us to come here."
         },
         {
           "b": "cue",
-          "text": "(The document envelope stays where it is in the gap.)"
+          "text": "(The envelope comes halfway back under the glass.)"
         },
         {
           "b": "speech",
           "who": "Reception",
-          "text": "I'll take the name and a number."
+          "text": "I'll take down your name and number."
         },
         {
           "b": "speech",
           "who": "Bereaved family",
-          "text": "Just tell me where, for tonight."
+          "text": "I need to let that car go. If you could just tell me where they can stay tonight I could tell the driver to go ahead and leave."
         },
         {
           "b": "speech",
           "who": "Reception",
-          "text": "We'll call you when a space is assigned."
+          "text": "I can call you once we've got a place."
         },
         {
           "b": "speech",
           "who": "Bereaved family",
-          "text": "And before it's assigned?"
+          "text": "Yes. I mean before that."
         },
         {
           "b": "silence",
           "sec": 6,
-          "note": "a voice behind asks about the next number; the clerk takes out another copy of the same form"
+          "note": "Someone behind them asks which number is next. A sheet of paper tears off"
         }
       ]
     },
@@ -116,7 +126,7 @@
         {
           "b": "speech",
           "who": "Han Seung-ho",
-          "text": "I will now read the names received today."
+          "text": "Here are the names we received today. I'll read the name, age and region, in that order."
         },
         {
           "b": "speech",
@@ -186,7 +196,7 @@
         {
           "b": "speech",
           "who": "Han Seung-ho",
-          "text": "On Kim Young-bae, whose name I read earlier, we have had a request for a correction. There is another person of the same name. We will check, and come back to it tomorrow."
+          "text": "About the first name I read. Northern Region, age sixty-eight, Mr. Kim Young-bae. We've had a request for a correction saying it's someone else with the same name. We'll check and get back to you tomorrow."
         },
         {
           "b": "silence",
@@ -216,7 +226,7 @@
       "blocks": [
         {
           "b": "notice",
-          "text": "■ Cremation Reservations: Online Booking Suspended\n\n- Online cremation reservations are suspended as of 11:30 today.\n- Registration will be taken at the counter of each facility, in number order.\n- Existing online reservations will be honored in order of reservation number.\n- The date of resumption will be announced once it has been decided."
+          "text": "■ Suspension of online cremation bookings\n\nBookings suspended   Today at 11:30\nService to resume    To be announced\n\nExisting online bookings remain valid and will be honored in order of booking number.\nFor new bookings, please take a number at the facility in person."
         }
       ]
     },
@@ -242,41 +252,45 @@
       "blocks": [
         {
           "b": "cue",
-          "text": "(Recording starts. Before the birds. Only the scuff of shoes along the wall.)"
+          "text": "(Recording begins. Shuffling feet.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "5:10. Front gate locked."
+          "text": "Five ten. Main gate locked. Ticket machine inside the gate. No lights on it."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Forty-three people, counting from the corner of the wall. Thirty-one standing, twelve in folding chairs."
+          "text": "Counting from the corner of the wall… thirty-one standing. Twelve sitting in folding chairs. Forty-three."
+        },
+        {
+          "b": "silence",
+          "sec": 5
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Number ticket machine is just inside the gate. Power off."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "First in line, no papers. Last in line, two document envelopes."
+          "text": "Person at the very end has two document envelopes. Can't see the person at the front holding any papers."
         },
         {
           "b": "cue",
-          "text": "(Inside the iron gate, a bundle of paper is set down on a desk.)"
+          "text": "(A stack of papers lands inside the iron gate.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "One staff member coming in. Gate still not open."
+          "text": "One staff member just came in."
+        },
+        {
+          "b": "silence",
+          "sec": 8,
+          "note": "Shuffling feet"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "One photo. Front gate in the frame."
+          "text": "Gate still shut. Get one from here with the gate in it."
         },
         {
           "b": "cue",
@@ -296,7 +310,7 @@
       "blocks": [
         {
           "b": "notice",
-          "text": "■ Use of Mourning Rooms Is Restricted\n\n- No new mourning rooms will be assigned.\n- Mourning rooms now in use will be kept only until the end of the scheduled period.\n- For mortuary admission and cremation registration, see separate notices."
+          "text": "■ Limited use of mourning rooms\n\nFamilies currently using a mourning room may stay until the agreed time.\nNo extensions or new assignments are available.\n\nPlease see separate notices for mortuary admissions and cremation bookings."
         }
       ]
     },
@@ -322,7 +336,7 @@
         },
         {
           "b": "hand",
-          "text": "Family contact, last four digits 6031. Call after location is confirmed. Do not correct the date."
+          "text": "Number ending in 6031 is the family's. Call when we find out where the deceased is. Leave both dates alone."
         }
       ]
     },
@@ -349,74 +363,88 @@
       "blocks": [
         {
           "b": "cue",
-          "text": "(Indoors. The echo of a large space. A forklift's backup alarm)"
+          "text": "(Indoors. A long blast from a forklift reversing alarm.)"
         },
         {
           "b": "speech",
           "who": "Worker 1",
-          "text": "That's container number five. Put it up against the left wall."
+          "text": "Fifth container over here. Right up against the left wall. Keep going, keep going."
         },
         {
           "b": "speech",
           "who": "Worker 2",
-          "text": "Watch where the floor drain is. Leave a hand's width so the hose can get by."
+          "text": "Stop there! Look down."
         },
         {
           "b": "cue",
-          "text": "(Metal being set down. A cable reel unwinding)"
+          "text": "(Metal scrapes the floor.)"
+        },
+        {
+          "b": "speech",
+          "who": "Worker 2",
+          "text": "That's where the drain is. Leave at least a handspan for the hose."
+        },
+        {
+          "b": "speech",
+          "who": "Worker 1",
+          "text": "Pull forward again. Just a handspan."
+        },
+        {
+          "b": "cue",
+          "text": "(Cable reel unwinding.)"
         },
         {
           "b": "speech",
           "who": "Worker 3",
-          "text": "Are we running both generators?"
+          "text": "Hook up both generators?"
         },
         {
           "b": "speech",
           "who": "Worker 1",
-          "text": "One's for backup. Check the cooling first."
+          "text": "Keep one in reserve. Let's see if we've got cooling first."
         },
         {
           "b": "cue",
-          "text": "(A generator starts. After a moment, a second one)"
+          "text": "(An engine cranks. A short interval, then it cranks again.)"
         },
         {
           "b": "speech",
           "who": "Worker 2",
-          "text": "What about signs?"
+          "text": "What do I put up here? Weren't they sending signs?"
         },
         {
           "b": "speech",
           "who": "Worker 1",
-          "text": "Signs haven't come yet. Print something on paper and stick it up."
+          "text": "They're not here yet. Print it out on paper and stick it up."
         },
         {
           "b": "speech",
           "who": "Worker 2",
-          "text": "Where do the cots go?"
+          "text": "Where do the beds go, then?"
         },
         {
           "b": "speech",
           "who": "Worker 1",
-          "text": "Cots go to the reception building. Over by the hall's main entrance."
+          "text": "Intake building. Better put “Main entrance to exhibition hall” or they'll never find it."
         },
         {
           "b": "silence",
           "sec": 6,
-          "note": "cooling units start up one over another, getting louder"
+          "note": "Cooling units come on one after another, their sounds overlapping."
         },
         {
           "b": "speech",
           "who": "Worker 3",
-          "text": "What did they use this place for before?"
+          "text": "What did they used to do in here? In a place this big."
         },
         {
           "b": "speech",
           "who": "Worker 1",
-          "text": "No idea. It's big, that's all we need."
+          "text": "No idea. Plenty of room to turn around, though. Okay, back it up."
         },
         {
           "b": "cue",
-          "text": "(Forklift alarm continues)"
+          "text": "(Reversing alarm.)"
         },
         {
           "b": "cut"
@@ -481,32 +509,47 @@
       "blocks": [
         {
           "b": "cue",
-          "text": "(Recording starts. Outdoors. Vehicles passing)"
+          "text": "(Recording begins. A car passes.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "(quietly) Outside the front gate, cremation facility. Two reception windows. The line, one, two… thirty-two. Number ticket machine off, tickets handwritten."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Number board, in the 4,500s."
+          "text": "(quietly) Main gate. Machine's still off. Someone next to it writing out tickets by hand. Two desks open. Display's up in the forty-five hundreds. In line now… twenty-nine, thirty, one, two."
         },
         {
           "b": "speech",
           "who": "Unidentified",
-          "text": "Are you a reporter?"
+          "text": "Are you a reporter by any chance?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Yes. I'm covering this."
+          "text": "Yes."
         },
         {
           "b": "speech",
           "who": "Unidentified",
-          "text": "Listen, they hand it over to you, but you've got no way to confirm it. Could you write about that? I signed. That doesn't mean I confirmed it."
+          "text": "Then please put this in. They tell you everything's been checked over there, right?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Inside?"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified",
+          "text": "Where they hand them over. I signed. I was the one taking them home, after all. But if you ask me did I check, I didn't get to do that."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "You didn't get to check when they handed them to you."
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified",
+          "text": "Right. Please put that in."
         },
         {
           "b": "speech",
@@ -520,7 +563,17 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "(quietly) Two reception windows. Three clerks. The line, thirty-five."
+          "text": "(quietly) Two desks open. Three staff. Count the line again."
+        },
+        {
+          "b": "silence",
+          "sec": 7,
+          "note": "Traffic"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Thirty-five."
         },
         {
           "b": "cue",
@@ -541,37 +594,37 @@
         {
           "b": "speech",
           "who": "Moderator",
-          "text": "We'll take questions after the statement."
+          "text": "Questions after the statement, please."
         },
         {
           "b": "speech",
           "who": "Official",
-          "text": "The announcement of total deaths will change from daily to weekly. It takes time to gather figures from cities, counties and districts and to sort through the reports, and the interval is being adjusted for the sake of accuracy."
+          "text": "From now on we'll release death tolls once a week. It's taking longer to collect and process reports from cities, counties and districts, making it difficult to give accurate figures every day."
         },
         {
           "b": "speech",
           "who": "Reporter 1",
-          "text": "What happens to the figures counted up to yesterday?"
+          "text": "Before you go weekly, then, how many as of yesterday?"
         },
         {
           "b": "speech",
           "who": "Official",
-          "text": "They will be included in the weekly announcement."
+          "text": "Yesterday's figures will be included in the next weekly release."
         },
         {
           "b": "speech",
           "who": "Reporter 2",
-          "text": "The last daily announcement was five days ago. Could you at least give us the figures since then?"
+          "text": "It's already been five days since you last gave us a daily figure. If you haven't got yesterday's, give us the day before."
         },
         {
           "b": "speech",
           "who": "Official",
-          "text": "They are being compiled."
+          "text": "We're still compiling the figures."
         },
         {
           "b": "speech",
           "who": "Reporter 2",
-          "text": "Even just the scale of what's being compiled—"
+          "text": "Just what you've got so far. Even what's there in your hand."
         },
         {
           "b": "speech",
@@ -584,8 +637,12 @@
           "text": "Next question, please."
         },
         {
+          "b": "silence",
+          "sec": 8
+        },
+        {
           "b": "cue",
-          "text": "(No questions. Briefing ends)"
+          "text": "(Briefing ends.)"
         }
       ]
     },
@@ -601,7 +658,7 @@
       "blocks": [
         {
           "b": "notice",
-          "text": "■ Please Refrain from Condolence Visits\n\n- Mourners are limited to the smallest possible number of family members.\n- The waiting area is no longer in operation."
+          "text": "■ Please refrain from visiting to pay your respects\n\nAttendance is restricted to a minimum number of family members.\nNo waiting area is available for anyone accompanying them."
         }
       ]
     },
@@ -624,42 +681,42 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask about your shift early that morning. What time did you come in?"
+          "text": "Can I put down five thirty as the time you came in that day?"
         },
         {
           "b": "speech",
           "who": "Crematorium operations",
-          "text": "Four thirty. There's a lot to look at before you light the burners."
+          "text": "Five thirty's the first load. Come in then and you'd never get the burners lit in time. I came in at four thirty."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What did you look at first?"
+          "text": "What do you do to get ready in that hour?"
         },
         {
           "b": "speech",
           "who": "Crematorium operations",
-          "text": "Temperature. We've got seven furnaces, but we were only running six. One was overdue to have its firebrick replaced. Then the fuel gauge, then the ledger."
+          "text": "Check the temperature on each furnace, check the fuel gauge. We've got seven but one's down, overdue for new firebrick. Check all six, come in and open the ledger."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What state was the ledger in?"
+          "text": "Where did the numbers on the wall come from, then?"
         },
         {
           "b": "speech",
           "who": "Crematorium operations",
-          "text": "It was handwritten. Once the computers went down, we put the numbers and names in a lined notebook. And before dawn, first thing, I'd post the numbers we'd be calling that day on the wall."
+          "text": "I put those up. Computer system went down, so I write the numbers and names in a lined notebook, copy out just the numbers we're calling that day and put them up."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What were you doing at around five thirty?"
+          "text": "What was the first number?"
         },
         {
           "b": "speech",
           "who": "Crematorium operations",
-          "text": "The first one of the day. The family waiting room was empty."
+          "text": "How would I remember that? I know the family waiting room was empty for the first load."
         },
         {
           "b": "silence",
@@ -668,12 +725,17 @@
         {
           "b": "speech",
           "who": "Crematorium operations",
-          "text": "The rules have a line where the family signs that they were present. I left it blank and went ahead. That was the first time. Letting one through with a blank."
+          "text": "You're supposed to get a signature from whoever was there to witness it. There's a box for that. That day was the first time I turned the page without writing anything in it."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Is there anything else you'd like to say about that morning?"
+          "text": "Did you think of waiting a little—"
+        },
+        {
+          "b": "speech",
+          "who": "Crematorium operations",
+          "text": "Furnace two."
         },
         {
           "b": "silence",
@@ -682,7 +744,7 @@
         {
           "b": "speech",
           "who": "Crematorium operations",
-          "text": "I opened the second furnace before six. By the timetable."
+          "text": "I opened it before six. You should have the schedule right there. I opened it right on schedule."
         }
       ]
     },
@@ -716,7 +778,7 @@
       "blocks": [
         {
           "b": "notice",
-          "text": "■ Remains Will Be Cremated and Released Without a Funeral\n\n- Ashes will be released at the release desk of each facility.\n- Bring identification and your registration slip."
+          "text": "■ Remains will be released after cremation without funeral services\n\nCollection point    Ashes release desk at each facility\nDocuments required  ID and registration receipt"
         }
       ]
     },
@@ -732,80 +794,89 @@
       "blocks": [
         {
           "b": "cue",
-          "text": "(The slot for papers under the counter glass. A keyboard and a label printer.)"
+          "text": "(At the window. Paper folding. Typing.)"
         },
         {
           "b": "speech",
           "who": "Release desk clerk",
-          "text": "Identification and registration slip, please."
+          "text": "ID and registration receipt. Both, please."
         },
         {
           "b": "speech",
           "who": "Bereaved family",
-          "text": "I don't have a slip. All I was told was, moved straight from the hospital."
+          "text": "This is all I've got. They said the transfer was straight from the hospital. Somebody else did the paperwork."
         },
         {
           "b": "speech",
           "who": "Release desk clerk",
-          "text": "Name and date of birth, please."
+          "text": "Give me the name and date of birth, then."
         },
         {
           "b": "speech",
           "who": "Bereaved family",
-          "text": "I'll write the name down for you. The date's here."
+          "text": "I'll write the name down. The date's right there if you unfold that bit."
         },
         {
           "b": "cue",
-          "text": "(Paper being pushed across. The typing goes on for some time.)"
+          "text": "(Paper unfolds. Typing continues for some time.)"
         },
         {
           "b": "speech",
           "who": "Release desk clerk",
-          "text": "I do have the hospital removal number. I'll write you out a new registration number."
+          "text": "The number from the hospital's coming up. I'll use that to find the entry and write out the registration number for you again."
         },
         {
           "b": "speech",
           "who": "Bereaved family",
-          "text": "Is there anything I'm supposed to confirm?"
+          "text": "What am I supposed to check it against?"
         },
         {
           "b": "speech",
           "who": "Release desk clerk",
-          "text": "Just look at this number and the name, and sign here that you received it."
+          "text": "This number I've written down and the name. Check those and sign next to them to acknowledge receipt."
         },
         {
           "b": "speech",
           "who": "Bereaved family",
-          "text": "And that's without looking inside."
+          "text": "When do I get to look inside, then?"
         },
         {
           "b": "speech",
           "who": "Release desk clerk",
-          "text": "The seal can't be opened."
+          "text": "We can't break the seal."
         },
         {
           "b": "cue",
-          "text": "(A label prints. Something small is moved off a metal shelf.)"
+          "text": "(A label printer runs. Something moves on a metal shelf.)"
         },
         {
           "b": "speech",
           "who": "Release desk clerk",
-          "text": "This is the designated urn. Please take it with both hands."
+          "text": "Here you are. This is the urn assigned to you. Take it with both hands."
         },
         {
           "b": "speech",
           "who": "Bereaved family",
-          "text": "This is all of it?"
+          "text": "One second. Let me finish writing this first, then."
+        },
+        {
+          "b": "cue",
+          "text": "(Sound of a pen writing.)"
+        },
+        {
+          "b": "speech",
+          "who": "Bereaved family",
+          "text": "Is this all there is?"
         },
         {
           "b": "speech",
           "who": "Release desk clerk",
-          "text": "The exit is on your right."
+          "text": "Exit to your right, please."
         },
         {
           "b": "silence",
           "sec": 5,
-          "note": "a pen stops once above the signature line, then moves again"
+          "note": "The scratch of the pen on paper stops, then starts again."
         }
       ]
     },
@@ -824,26 +895,39 @@
       "blocks": [
         {
           "b": "cue",
-          "text": "(Recording starts. Outdoors. Wind)"
+          "text": "(Recording begins. Wind.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "(quietly) Logistics center, outside wall, west side. Saw it on the way home."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "There are names written on the wall. In a column, from the top down. Some in marker, some in chalk. Fifty or so. Could be more."
+          "text": "(quietly) West side of the logistics center. On my way home from work."
         },
         {
           "b": "cue",
-          "text": "(Footsteps. They stop)"
+          "text": "(Footsteps.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "A man in a vest is adding another one. Logistics center vest."
+          "text": "Someone's written names on the outside wall. You have to read down. From here to here is one column. Marker on this side, that white over there is chalk."
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Fifty or so. Are there more at the far end?"
+        },
+        {
+          "b": "cue",
+          "text": "(Footsteps stop.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "(quietly) Someone's writing another one now. A man. He's got one of the vests from this logistics center on."
         },
         {
           "b": "silence",

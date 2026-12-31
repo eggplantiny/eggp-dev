@@ -44,40 +44,40 @@
           "b": "post",
           "ts": "21:40",
           "who": "A",
-          "text": "I saw the training building notice and I'm thinking of signing up. It's 4 weeks and you live there, so what is everyone doing about home? My child is five"
+          "text": "anyone signed up at the training building staying there all 4 weeks? apart from weekends I mean. I've got a five year old"
         },
         {
           "b": "post",
           "ts": "21:47",
           "who": "B",
-          "text": "Is your husband at home?",
+          "text": "does your husband go out to work?",
           "reply": true
         },
         {
           "b": "post",
           "ts": "21:49",
           "who": "A",
-          "text": "Since last week, yes. His company switched to working from home",
+          "text": "working from home since last week. I mean he's there but",
           "re": "B"
         },
         {
           "b": "post",
           "ts": "21:55",
           "who": "B",
-          "text": "Then it works. That's what we decided to do too. I'm going to write out my mother's medicines and stick the list on the fridge before I go",
+          "text": "same here. decided we'd give it a try. writing out Mom's meds now and there's no room left on the fridge",
           "re": "A"
         },
         {
           "b": "post",
           "ts": "22:08",
           "who": "C",
-          "text": "Has anyone been in to register yet? Is the line long?"
+          "text": "thinking of going tomorrow. was the line long to sign up?"
         },
         {
           "b": "post",
           "ts": "22:31",
           "who": "D",
-          "text": "About forty people when I was there today. All anyone talked about was bags. Nobody knows what we're supposed to pack",
+          "text": "about forty people at midday. everyone in front and behind asking what kind of bag we were taking lol talked about bags the whole time and came home with no idea what to pack",
           "re": "C"
         }
       ]
@@ -129,75 +129,81 @@
         {
           "b": "speech",
           "who": "Wife",
-          "text": "It's on the fridge. I did it last night."
+          "text": "I put it up."
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "Where?"
+        },
+        {
+          "b": "speech",
+          "who": "Wife",
+          "text": "Fridge. Last night after you went to bed."
         },
         {
           "b": "cue",
-          "text": "(A magnet being pulled off. Paper being unfolded.)"
+          "text": "(A magnet comes off. Paper unfolds.)"
         },
         {
           "b": "speech",
           "who": "Husband",
-          "text": "Is this one morning or evening?"
+          "text": "How am I supposed to tell if that's morning or night when it's folded in half like this?"
         },
         {
           "b": "speech",
           "who": "Wife",
-          "text": "Start from the top. It goes by time. Evening's the bottom line."
+          "text": "Well don't fold it. Open it up, go all the way down, see the other eight at the bottom? That's night."
         },
         {
           "b": "speech",
           "who": "Husband",
-          "text": "What's the two-thirty?"
+          "text": "What's this one at two thirty?"
         },
         {
           "b": "speech",
           "who": "Wife",
-          "text": "Blood pressure. After food. You can't give it on an empty stomach."
+          "text": "Blood pressure. After she's eaten. Don't give it to her on an empty stomach."
         },
         {
           "b": "speech",
           "who": "Husband",
-          "text": "And if the answer's no?"
+          "text": "What if she says she won't take it again?"
         },
         {
           "b": "speech",
           "who": "Wife",
-          "text": "Give it anyway. A sip of water first."
-        },
-        {
-          "b": "silence",
-          "sec": 4
+          "text": "Try giving her a sip of water first. Then she will. Stick that back up, it'll get wet."
         },
         {
           "b": "speech",
           "who": "Child",
-          "text": "(coming in) Mommy, did you pack your bag?"
+          "text": "(coming in) Mommy, are you all packed?"
         },
         {
           "b": "speech",
           "who": "Wife",
-          "text": "I did. I'm going tomorrow morning."
+          "text": "Mm-hmm. I'm leaving early tomorrow."
         },
         {
           "b": "speech",
           "who": "Child",
-          "text": "Am I going too?"
+          "text": "What about my bag?"
         },
         {
           "b": "speech",
           "who": "Wife",
-          "text": "You're staying with Daddy."
+          "text": "You're staying home with Daddy."
         },
         {
           "b": "speech",
           "who": "Child",
-          "text": "Daddy can't cook."
+          "text": "But Daddy can't cook."
         },
         {
           "b": "speech",
           "who": "Husband",
-          "text": "Daddy knows how to cook."
+          "text": "Says who? I've cooked for you before."
         },
         {
           "b": "speech",
@@ -206,7 +212,7 @@
         },
         {
           "b": "cue",
-          "text": "(Tap being turned off. A chair being pulled out.)"
+          "text": "(Tap shuts off. Chair scrapes.)"
         }
       ]
     },
@@ -243,22 +249,22 @@
         {
           "b": "speech",
           "who": "Husband",
-          "text": "Sit down. Eggs are ready."
+          "text": "Your eggs are served."
         },
         {
           "b": "speech",
           "who": "Child",
-          "text": "The yolk broke."
+          "text": "Oh, it broke."
         },
         {
           "b": "speech",
           "who": "Husband",
-          "text": "It tastes better broken."
+          "text": "I did that on purpose."
         },
         {
           "b": "speech",
           "who": "Child",
-          "text": "Mommy doesn't break them."
+          "text": "Mommy doesn't break it. The yellow part here."
         },
         {
           "b": "speech",
@@ -267,27 +273,37 @@
         },
         {
           "b": "cue",
-          "text": "(A chair being pulled out. A spoon.)"
+          "text": "(Spoon scraping the bottom of a bowl.)"
         },
         {
           "b": "speech",
           "who": "Child",
-          "text": "Daddy, are you home today too?"
+          "text": "Daddy."
         },
         {
           "b": "speech",
           "who": "Husband",
-          "text": "Yep. Today too."
+          "text": "Hmm?"
         },
         {
           "b": "speech",
           "who": "Child",
-          "text": "Tomorrow too?"
+          "text": "Are you staying home today too?"
         },
         {
           "b": "speech",
           "who": "Husband",
-          "text": "Tomorrow too."
+          "text": "Yep."
+        },
+        {
+          "b": "speech",
+          "who": "Child",
+          "text": "What about tomorrow?"
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "I'll be home tomorrow too."
         },
         {
           "b": "speech",
@@ -302,17 +318,22 @@
         {
           "b": "speech",
           "who": "Husband",
-          "text": "When Grandma wakes up, somebody has to bring her a cup of water. That's you."
+          "text": "When you're done and Grandma wakes up, could you get her water glass—"
+        },
+        {
+          "b": "speech",
+          "who": "Child",
+          "text": "I'm doing it."
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "Right. I was asking you to."
         },
         {
           "b": "speech",
           "who": "Child",
           "text": "That's my job."
-        },
-        {
-          "b": "speech",
-          "who": "Husband",
-          "text": "That's right. That's your job."
         },
         {
           "b": "silence",
@@ -321,26 +342,31 @@
         {
           "b": "speech",
           "who": "Child",
-          "text": "Daddy, do you get in trouble if you don't go to work?"
+          "text": "But Daddy, won't you get in trouble if you don't go to work?"
         },
         {
           "b": "speech",
           "who": "Husband",
-          "text": "No, no trouble. Work's taking a break."
+          "text": "Who's going to get me in trouble? Work's closed."
         },
         {
           "b": "speech",
           "who": "Child",
-          "text": "My kindergarten's taking a break too."
+          "text": "My kindergarten's closed too."
         },
         {
           "b": "speech",
           "who": "Husband",
-          "text": "So it is. We're both on a break."
+          "text": "So won't you get in trouble?"
+        },
+        {
+          "b": "speech",
+          "who": "Child",
+          "text": "I just told you it's closed!"
         },
         {
           "b": "cue",
-          "text": "(Refrigerator door opening. Paper brushing against something.)"
+          "text": "(Fridge opens. Paper rustles.)"
         },
         {
           "b": "speech",
@@ -349,7 +375,7 @@
         },
         {
           "b": "cue",
-          "text": "(Sounds of dishes continue.)"
+          "text": "(Clatter of dishes continues.)"
         }
       ]
     },
@@ -379,47 +405,47 @@
           "b": "post",
           "ts": "22:10",
           "who": "A",
-          "text": "How many mL of fever medicine do you give a five-year-old? The bottle goes by weight and we don't have a scale. I started on the leaflet and ended up turning it face down. Photo attached"
+          "text": "Age five. Poured the fever medicine into the cap and this much is left after I poured some back. Can you see the photo? Instructions go by weight and we have no scale at home"
         },
         {
           "b": "post",
           "ts": "22:13",
           "who": "B",
-          "text": "Go by the weight from last year's checkup. It won't be far off",
+          "text": "did you write it down at last year's checkup? mine had the weight on the slip they give you",
           "reply": true
         },
         {
           "b": "post",
           "ts": "22:15",
           "who": "A",
-          "text": "It was 18 kilos. So 7.5 is right?",
+          "text": "It was 18 kilos. Am I reading that right as 7.5?",
           "re": "B"
         },
         {
           "b": "post",
           "ts": "22:18",
           "who": "B",
-          "text": "That's right. There are lines on the cup. Half a line over is fine, so don't measure too closely. Feel the forehead thirty minutes after",
+          "text": "our cup has another line halfway there. hard to see with the glare in the photo. is the bottle different too maybe",
           "re": "A"
         },
         {
           "b": "post",
           "ts": "22:47",
           "who": "C",
-          "text": "How does everyone know all this?"
+          "text": "Where do you learn all this?"
         },
         {
           "b": "post",
           "ts": "22:52",
           "who": "B",
-          "text": "I learned it here too, last week",
+          "text": "I posted a picture here last week and asked too",
           "re": "C"
         },
         {
           "b": "post",
           "ts": "23:11",
           "who": "A",
-          "text": "Gave 7.5. Asleep now. Thank you",
+          "text": "Gave 7.5. Asleep now. Thank you for taking a look so late at night",
           "re": "B"
         }
       ]
@@ -459,51 +485,51 @@
         {
           "b": "speech",
           "who": "Husband",
-          "text": "Mother, it's time for your medicine."
+          "text": "Mother. Would you like some water?"
         },
         {
           "b": "speech",
           "who": "Wife's mother",
-          "text": "Is it that time already?"
+          "text": "Is it two thirty already?"
         },
         {
           "b": "speech",
           "who": "Husband",
-          "text": "It's the two-thirty one. Water first."
+          "text": "Ten minutes yet. Just a sip ahead of time."
         },
         {
           "b": "cue",
-          "text": "(A cup being set down.)"
+          "text": "(Cup set down.)"
         },
         {
           "b": "speech",
           "who": "Wife's mother",
-          "text": "All this trouble you're going to."
+          "text": "You do so much for me. I'm sorry to put you to all this trouble."
         },
         {
           "b": "speech",
           "who": "Husband",
-          "text": "It's no trouble."
+          "text": "Three times."
         },
         {
           "b": "speech",
           "who": "Wife's mother",
-          "text": "I feel bad, that's all."
+          "text": "What?"
         },
         {
           "b": "speech",
           "who": "Husband",
-          "text": "Mother, that's the third time today you've said that."
+          "text": "That's three times you've said sorry to me today, Mother."
         },
         {
           "b": "speech",
           "who": "Wife's mother",
-          "text": "(laughs) Is it?"
+          "text": "(laughs) When did I do that?"
         },
         {
           "b": "speech",
           "who": "Husband",
-          "text": "Yes. You said it twice this morning."
+          "text": "Twice just this morning."
         },
         {
           "b": "silence",
@@ -512,17 +538,22 @@
         {
           "b": "speech",
           "who": "Wife's mother",
-          "text": "When did she say she'd be back, the little one's mother?"
+          "text": "When did you say the little one's mom was coming home?"
         },
         {
           "b": "speech",
           "who": "Husband",
-          "text": "Tomorrow evening. Then she goes in again the morning after."
+          "text": "Tomorrow evening."
         },
         {
           "b": "speech",
           "who": "Wife's mother",
-          "text": "Right. Tomorrow."
+          "text": "Good. Then the day after tomorrow…"
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "She goes back in the morning, day after tomorrow."
         },
         {
           "b": "silence",
@@ -531,22 +562,22 @@
         {
           "b": "speech",
           "who": "Wife's mother",
-          "text": "Have you had your lunch?"
+          "text": "Have you had lunch?"
         },
         {
           "b": "speech",
           "who": "Husband",
-          "text": "I ate with the kid. I made ours while your porridge was on."
+          "text": "Yes, with the little one earlier. I made ours while I was making your porridge."
         },
         {
           "b": "speech",
           "who": "Wife's mother",
-          "text": "Never mind porridge. You two ought to be having rice."
+          "text": "Porridge? You can't get by on porridge. And that child needs rice."
         },
         {
           "b": "speech",
           "who": "Husband",
-          "text": "It was rice. Ours was."
+          "text": "We had rice. I made rice."
         },
         {
           "b": "speech",
@@ -555,7 +586,7 @@
         },
         {
           "b": "cue",
-          "text": "(The kettle. A cup being washed.)"
+          "text": "(Kettle. Cup being rinsed.)"
         }
       ]
     },
@@ -591,17 +622,21 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Everyone getting off is a woman. Not many suitcases. Mostly shopping bags. Food containers knocking together."
+          "text": "All women getting off. More of them carrying shopping bags like those than suitcases. You can hear the food containers knocking together inside."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "People seeing them off outside the gate. Six men, four children. Not allowed any farther than the gate, they say."
+          "text": "Six men and four children here to see them off. They say they can't go in."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "One child stops waving and gets up on a man's shoulders. To see better."
+          "text": "That kid waving over there keeps disappearing behind people… oh, up we go. On someone's shoulders."
+        },
+        {
+          "b": "cue",
+          "text": "(Shutter.)"
         },
         {
           "b": "silence",
@@ -611,16 +646,16 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "They come out again in five days. Even so, everyone waves for a long time."
+          "text": "I heard they'll be back out in five days. Still waving."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "One photo. Backs only."
+          "text": "One photo. Three people going in between the buses. No faces."
         },
         {
           "b": "cue",
-          "text": "(Recording ends)"
+          "text": "(Recording ends.)"
         }
       ]
     },
@@ -667,46 +702,46 @@
           "b": "post",
           "ts": "23:00",
           "who": "A",
-          "text": "Two weeks of working from home now. I couldn't tell where the days were going, so next to the schedule my wife put up before she left, I put up one of my own. The photo came out blurry, but I can't be bothered to take another, so here it is"
+          "text": "Week two working from home. Put my schedule up next to the one my wife left on the fridge. Came out blurry but I can't face going all the way back to the kitchen so here you go"
         },
         {
           "b": "post",
           "ts": "23:04",
           "who": "B",
-          "text": "I can't read it. What did you write?",
+          "text": "can't read it even zoomed in haha what's next to ten",
           "reply": true
         },
         {
           "b": "post",
           "ts": "23:07",
           "who": "A",
-          "text": "Up at seven, medicine at eight, laundry at nine, playground at ten. If I leave out the playground, ten o'clock never ends",
+          "text": "Playground. Up at seven, medicine at eight, laundry at nine, then playground. If I don't put that in there the hour from ten to eleven never ends",
           "re": "B"
         },
         {
           "b": "post",
           "ts": "23:19",
           "who": "C",
-          "text": "If you go to the playground during the day it's all dads. At first we didn't even say hello. Now I know all the kids' names"
+          "text": "go out there in the daytime and it's all dads. still don't know each other's names but we all know whose dad is whose now. didn't even say hi at first"
         },
         {
           "b": "post",
           "ts": "23:26",
           "who": "D",
-          "text": "Before going to sleep my kid asked if I'd be home tomorrow too, and I said yes. That made the kid happy. I don't know why it leaves me feeling strange"
+          "text": "putting my kid to bed earlier and I got asked if I'd be home tomorrow too. pure joy when I said yes. everyone's asleep now except me"
         },
         {
           "b": "post",
           "ts": "23:44",
           "who": "C",
-          "text": "I know that feeling",
+          "text": "same here. should've caught some sleep myself at nap time",
           "re": "D"
         },
         {
           "b": "post",
           "ts": "23:55",
           "who": "B",
-          "text": "I hope everyone has a good day again tomorrow. Don't forget the eight o'clock medicine"
+          "text": "eight o'clock medicine just saw it here and remembered. better put one up myself"
         }
       ]
     },
@@ -722,12 +757,12 @@
       "blocks": [
         {
           "b": "cue",
-          "text": "(Kitchen. The water stops partway through the dishes. A voice with a phone held against one shoulder.)"
+          "text": "(Kitchen. Water running in the sink over dishes. Water stops and a voice comes through clearly.)"
         },
         {
           "b": "speech",
           "who": "Husband",
-          "text": "Yeah. Dinner's done. Ate all of it."
+          "text": "Yeah, I got it all down. All of it, I told you."
         },
         {
           "b": "silence",
@@ -736,7 +771,7 @@
         {
           "b": "speech",
           "who": "Husband",
-          "text": "Yeah. By the schedule. Gave the two-thirty one, too."
+          "text": "Two thirty. I don't even have to look anymore."
         },
         {
           "b": "silence",
@@ -745,7 +780,7 @@
         {
           "b": "speech",
           "who": "Husband",
-          "text": "Asleep. Only just went down. No nap today, so it was an early night."
+          "text": "Asleep. No nap today, out the minute I got the little one into bed."
         },
         {
           "b": "silence",
@@ -754,7 +789,7 @@
         {
           "b": "speech",
           "who": "Husband",
-          "text": "I've switched your mom to porridge. I think it's better than the thin stuff."
+          "text": "I've switched your mom to porridge. Yeah. Seems better for her than rice water."
         },
         {
           "b": "silence",
@@ -763,7 +798,7 @@
         {
           "b": "speech",
           "who": "Husband",
-          "text": "No. No, it's not hard."
+          "text": "What's so hard about it? You sound a lot more…"
         },
         {
           "b": "silence",
@@ -772,7 +807,7 @@
         {
           "b": "speech",
           "who": "Husband",
-          "text": "Really. You get some sleep."
+          "text": "Nothing. Sleep well."
         },
         {
           "b": "silence",
@@ -781,7 +816,7 @@
         {
           "b": "speech",
           "who": "Husband",
-          "text": "Oh, the registration counter texted. It's our turn, they said. This week."
+          "text": "Honey, honey. I got a text from the registration desk. My turn this week, they said."
         },
         {
           "b": "silence",
@@ -790,7 +825,7 @@
         {
           "b": "speech",
           "who": "Husband",
-          "text": "Don't know. I'll see how the day goes."
+          "text": "I don't know. We'll see on the day."
         },
         {
           "b": "silence",
@@ -799,7 +834,7 @@
         {
           "b": "speech",
           "who": "Husband",
-          "text": "Yeah. See you Saturday."
+          "text": "Yeah. Saturday."
         },
         {
           "b": "silence",
@@ -808,11 +843,16 @@
         {
           "b": "speech",
           "who": "Husband",
-          "text": "The kid asked to talk to you. Asleep now, though. You can hear it in person Saturday. It's about eggs."
+          "text": "Oh, I promised I'd put the little one on when you called."
+        },
+        {
+          "b": "speech",
+          "who": "Husband",
+          "text": "No, let's not wake anybody. Hear it for yourself Saturday. It's about the eggs."
         },
         {
           "b": "cue",
-          "text": "(Phone being put down. The water again.)"
+          "text": "(Phone set down. Water running again.)"
         }
       ]
     },
@@ -867,20 +907,20 @@
         {
           "b": "speech",
           "who": "Husband",
-          "text": "(to self) Four-thirty. …Is there a four-thirty one?"
+          "text": "(to himself) The four-thirty dose… did I give her that?"
         },
         {
           "b": "cue",
-          "text": "(Pages turning.)"
+          "text": "(Paper rustles.)"
         },
         {
           "b": "speech",
           "who": "Husband",
-          "text": "(to self) No. Next is six."
+          "text": "Oh, there isn't a four-thirty. Six."
         },
         {
           "b": "cue",
-          "text": "(A cup being washed. Tap being turned off.)"
+          "text": "(A cup is washed. Tap shuts off.)"
         },
         {
           "b": "silence",
@@ -890,7 +930,7 @@
         {
           "b": "speech",
           "who": "Husband",
-          "text": "(far off, quietly) You up? You can sleep some more."
+          "text": "(from a distance) You awake? No, go ahead and sleep a little longer."
         },
         {
           "b": "silence",
@@ -898,7 +938,7 @@
         },
         {
           "b": "cue",
-          "text": "(Refrigerator opening and closing. A magnet falls to the floor and is put back.)"
+          "text": "(Fridge opens and closes. A magnet hits the floor. Paper unfolds. Magnet clicks back into place.)"
         }
       ]
     },
@@ -922,22 +962,12 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Playground, apartment complex. Three-thirty."
+          "text": "Playground at the apartment complex. Three thirty. Two strollers, three bikes. Four adults, all men."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Four adults. All men. Strollers, two. Bicycles, three."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "One man is telling another about naps. Only sleeps thirty minutes, he says. The other man says it was the same for him."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Was going to write that weekday afternoons sound different now. Then noticed the children sound the same as before. Only the adults' voices are lower."
+          "text": "Those two over there talking about naps. Only sleeps half an hour. The other one had that too."
         },
         {
           "b": "silence",
@@ -947,12 +977,21 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "At four they all get up as if they'd agreed on it. One looks at his watch and the rest look at theirs."
+          "text": "(quietly) I can hear the grown-ups talking in between the kids' voices. Don't know if this is picking it up. Their voices are all so low."
+        },
+        {
+          "b": "cue",
+          "text": "(Children's voices continue.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "One stroller left. A man on the bench, getting a child to sleep. The face of someone who can't get up in case the child wakes."
+          "text": "Four o'clock. One checks the time and they all do. Getting up."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One of those two strollers still here. A child's asleep in the lap of the man on the bench."
         },
         {
           "b": "speech",
@@ -961,7 +1000,7 @@
         },
         {
           "b": "cue",
-          "text": "(Recording ends)"
+          "text": "(Recording ends.)"
         }
       ]
     },
@@ -986,24 +1025,29 @@
         {
           "b": "speech",
           "who": "Child",
-          "text": "(to self, far off) …this one goes here."
+          "text": "(far off) This one goes here."
         },
         {
           "b": "cue",
-          "text": "(Something small being set down.)"
+          "text": "(Small object set down.)"
         },
         {
           "b": "speech",
           "who": "Child",
-          "text": "(to self) Water, just halfway."
+          "text": "Only half."
         },
         {
           "b": "cue",
-          "text": "(Tap. On for a moment, then off.)"
+          "text": "(Water gushes from the tap and stops almost at once.)"
+        },
+        {
+          "b": "speech",
+          "who": "Child",
+          "text": "(quietly) Only half."
         },
         {
           "b": "cue",
-          "text": "(Footsteps coming closer. The recorder being handled. The sound swells and fades.)"
+          "text": "(Footsteps approach. Something brushes the recorder. Sound gets louder, then softer.)"
         },
         {
           "b": "speech",
@@ -1012,12 +1056,12 @@
         },
         {
           "b": "cue",
-          "text": "(The recorder being set down.)"
+          "text": "(Recorder set down.)"
         },
         {
           "b": "speech",
           "who": "Child",
-          "text": "(to self, moving away) Grandma, water."
+          "text": "(moving away) Grandma. Water."
         },
         {
           "b": "silence",
@@ -1052,42 +1096,57 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "When you decided to enroll, what did you look at?"
+          "text": "When you first saw the call for trainees, what was the first thing you checked?"
         },
         {
           "b": "speech",
           "who": "Graduate",
-          "text": "What was there to look at? It worked, so I went. It worked at home."
+          "text": "I asked at home."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "When you say it worked at home."
+          "text": "If it was okay to go?"
         },
         {
           "b": "speech",
           "who": "Graduate",
-          "text": "There was somebody to give the medicine, and there was somebody to feed the kid. If that works, you go. If it doesn't, you can't. It worked for me. Back then it did."
+          "text": "If he could give her the medicine. And feed the little one. If he could do those two things I could go."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What was the training like?"
+          "text": "What was it like once you got there for training?"
         },
         {
           "b": "speech",
           "who": "Graduate",
-          "text": "Even the names of the tools were new to me. But everybody in my room was new to it, so I wasn't embarrassed to ask."
+          "text": "I couldn't understand a word. They'd tell me to bring something, and I'd never heard the names of any of the tools. I'd go back to my room at night and ask and nobody else in the room knew either."
+        },
+        {
+          "b": "speech",
+          "who": "Graduate",
+          "text": "After that I just asked right then and there. Which one do I pick up?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Did you go home during the training?"
+          "text": "Did you go home on weekends?"
         },
         {
           "b": "speech",
           "who": "Graduate",
-          "text": "Every weekend. And every time, all I heard from the kid was Daddy. How Daddy breaks the eggs. How it's better that way."
+          "text": "Every single one. Soon as the little one saw me it'd be “Daddy breaks the yolks.”"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Didn't like him breaking them?"
+        },
+        {
+          "b": "speech",
+          "who": "Graduate",
+          "text": "No, loved it. Wanted me to do it too."
         },
         {
           "b": "silence",
@@ -1096,7 +1155,7 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "After you completed it, you went on working."
+          "text": "You finished the course and kept going out to work after that."
         },
         {
           "b": "speech",
@@ -1106,7 +1165,7 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Were you going by the same standard?"
+          "text": "Did you ask at home first then, too?"
         },
         {
           "b": "silence",

@@ -41,12 +41,12 @@
         {
           "b": "speech",
           "who": "Vendor",
-          "text": "Today's is on the soft side, so use it for stew. For frying you want tomorrow's."
+          "text": "If you want it for frying come tomorrow. Today's is soft, only good for stew."
         },
         {
           "b": "speech",
           "who": "Customer",
-          "text": "Just the one block."
+          "text": "Just give me one block."
         },
         {
           "b": "speech",
@@ -69,17 +69,17 @@
         {
           "b": "speech",
           "who": "Vendor",
-          "text": "Well, it's Monday."
+          "text": "It's Monday today, remember."
         },
         {
           "b": "speech",
           "who": "Customer",
-          "text": "What about Monday."
+          "text": "What about Monday?"
         },
         {
           "b": "speech",
           "who": "Vendor",
-          "text": "It's counter day. The counter's down that way. Any man you see going by at this hour today, that's where he's headed."
+          "text": "Around that corner's the counter. Men coming past here this time on a Monday, that's where they're all headed."
         },
         {
           "b": "silence",
@@ -107,17 +107,17 @@
         {
           "b": "speech",
           "who": "Vendor",
-          "text": "(toward the collector) That customer buys one block of tofu, every day. One block every day, and every day the same remark. At first I used to say something back. I don't now. Say something back and you get what comes next."
+          "text": "(to the collector) Comes by every day for one block like that. Says the same thing every day. Should've kept my mouth shut about Monday just now."
         },
         {
           "b": "speech",
           "who": "Collector",
-          "text": "What comes next?"
+          "text": "You brought up the bean sprouts in the middle of—"
         },
         {
           "b": "speech",
           "who": "Vendor",
-          "text": "The son. And that's not something for my stall. Me, I only talk tofu."
+          "text": "Otherwise we get onto the son. What am I going to do once that starts? I've got tofu to sell here."
         },
         {
           "b": "cue",
@@ -144,22 +144,32 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to start with how far things have come since we last met."
+          "text": "Have you finished handing over to your two replacements?"
         },
         {
           "b": "speech",
           "who": "Moon Tae-ho",
-          "text": "It's all done. On paper it was finished three months ago. In the hands, last month. The two of them did a start-up last month without me. I was at home. The phone didn't even ring."
+          "text": "Yes. Go by the paperwork and I finished three months ago. Wasn't till last month the two of them started it up on their own. I was at home."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How did you know there was no call?"
+          "text": "Did they call you at home?"
         },
         {
           "b": "speech",
           "who": "Moon Tae-ho",
-          "text": "Because I was waiting for one. I had the phone in my hand the whole day. It never came. The next day I went in and looked at the log. Start-up time, pressure, two signatures. There's no place for mine. There isn't supposed to be."
+          "text": "No call."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Oh."
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "I had the phone in my hand all day. Never rang. First thing I did when I came in next day was find the log. Startup time, pressure, two signatures. Nowhere to put my name. That's right."
         },
         {
           "b": "silence",
@@ -168,17 +178,22 @@
         {
           "b": "speech",
           "who": "Moon Tae-ho",
-          "text": "That's how it was written in the transfer conditions. When both successors have done an independent start-up, transfer complete. That condition I know by heart. It's the only one they ever told me."
+          "text": "Independent startup by two successors. Transfer then complete. I know it by heart. All the times I asked them what the conditions were, that was the only one they'd tell me."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask what has changed since then."
+          "text": "And what changed as a result—"
         },
         {
           "b": "speech",
           "who": "Moon Tae-ho",
-          "text": "Nothing's changed. I thought that was strange, so I went to see the officer in charge. They can manage without me now, I'm told."
+          "text": "Nothing. So I went to see the person in charge. I said,"
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "They tell me you can do without me now."
         },
         {
           "b": "speech",
@@ -193,7 +208,7 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What did the officer say?"
+          "text": "And what did they say?"
         },
         {
           "b": "speech",
@@ -207,27 +222,27 @@
         {
           "b": "speech",
           "who": "Moon Tae-ho",
-          "text": "That was all, and on to the next form. I'd asked for the condition. What I got wasn't a condition, it was a name. Guaranteed. So I asked again, what kind of condition is that, and I was told to look at the back of my slip. I looked. Item so-and-so of the guideline, and that's it. Then where's the termination condition, I said. And the answer was, that's not a box I fill in."
+          "text": "Just those words and over goes a page. So I said, what sort of condition is a guarantee? Told me to turn my receipt over. Such and such a clause in the guidelines. Read it and turned it back over again. Where does it say when it ends? That box isn't mine to fill in, they said."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How do you understand it now?"
+          "text": "Are you still getting it that way?"
         },
         {
           "b": "speech",
           "who": "Moon Tae-ho",
-          "text": "I don't understand it. I count. I've had sixty-four, and the next is Monday at ten. That's not a condition, but it's something I know. I only count what I know."
+          "text": "Had my sixty-fourth. Next one's Monday at ten. I just keep count."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And your two successors?"
+          "text": "And calls from the two of them now—"
         },
         {
           "b": "speech",
           "who": "Moon Tae-ho",
-          "text": "Those two don't ask me anything now. There's nothing to ask. Yesterday I was the one who asked. What did you get for pressure. And I got an answer, too. The kind you'd give a visitor."
+          "text": "No. I asked them. What pressure did you get yesterday? They explained it so nicely. Just like talking to a visitor."
         },
         {
           "b": "silence",
@@ -236,7 +251,7 @@
         {
           "b": "speech",
           "who": "Moon Tae-ho",
-          "text": "If you're asking does that hurt, no, it isn't that. It went according to the contract. It all went according to the contract, and something that isn't in the contract keeps coming. I don't know what you'd call that, so I call it what the officer calls it. Guaranteed."
+          "text": "Does that hurt my feelings, well, I don't know. That's what I signed up for. What to call this thing that keeps coming, though. These days I use the word that person used too. Guaranteed."
         }
       ]
     },
@@ -282,7 +297,7 @@
         {
           "b": "speech",
           "who": "Protection officer",
-          "text": "Put it in writing, please. Send it in writing and you'll get your answer in writing."
+          "text": "Yes. Put that in writing, please. Our reply will be in writing too."
         },
         {
           "b": "silence",
@@ -291,7 +306,7 @@
         {
           "b": "speech",
           "who": "Protection officer",
-          "text": "No. Over the phone I can't even tell you whether a name is on the list. That's item 1 of the guideline. If it's urgent, put in the letter that it's urgent."
+          "text": "No, not even whether they're here. First clause in the guidelines. If it's urgent, mark it urgent there—"
         },
         {
           "b": "silence",
@@ -300,7 +315,7 @@
         {
           "b": "speech",
           "who": "Protection officer",
-          "text": "I know. I had the same call last week. Last week's letter went back Thursday, refused. This week's will probably go the same way. Send it anyway. Even with a refusal, you'll want something on paper to show the people above you."
+          "text": "I know. I took your call last week too. Yes, the refusal went out Thursday. Probably this time too… Still, you have to send it so there's a record of us refusing. Then you can report to your people upstairs."
         },
         {
           "b": "cue",
@@ -309,17 +324,17 @@
         {
           "b": "speech",
           "who": "Protection officer",
-          "text": "(to the next desk) Pass me the inquiry ledger, would you? That's the fourth this month."
+          "text": "(to the next desk) Inquiry log, please. Four already this month."
         },
         {
           "b": "speech",
           "who": "Assistant",
-          "text": "Should I go ahead and stamp the refusal now?"
+          "text": "Stamp it refused ahead of time?"
         },
         {
           "b": "speech",
           "who": "Protection officer",
-          "text": "No, don't. You read it, then you stamp it. Even if it only takes thirty seconds to read, you read it."
+          "text": "How can I stamp it before I know what's coming? Takes thirty seconds to read. Read it and then stamp it."
         },
         {
           "b": "silence",
@@ -329,17 +344,17 @@
         {
           "b": "speech",
           "who": "Protection officer",
-          "text": "And the Monday pickup confirmations, are they in?"
+          "text": "Oh, did we get all Monday's pickup confirmations?"
         },
         {
           "b": "speech",
           "who": "Assistant",
-          "text": "All seven counters are in. They match the list. No one missing."
+          "text": "All seven sites. Checked against the list. Everybody picked up."
         },
         {
           "b": "speech",
           "who": "Protection officer",
-          "text": "Then we're all right. As long as that matches, everything else is just letters."
+          "text": "If you're done with that could you look at these written requests first?"
         },
         {
           "b": "cue",
@@ -359,9 +374,9 @@
       "blocks": [
         {
           "b": "ledger",
-          "name": "Weekly pickup headcount (excerpt)",
-          "rows": "Days 536–542                3,214\nDays 543–549                3,211\nDays 550–556                3,208\nNot picked up, by counter   0 · 0 · 0",
-          "note": "Not picked up: 0. Pickups by proxy, by week: 12 · 14 · 12.\nNo remarks column."
+          "name": "Weekly recipient count (excerpt)",
+          "rows": "Days 536–542       3,214\nDays 543–549       3,211\nDays 550–556       3,208\nMissed pickups     0 · 0 · 0 by week\nProxy pickups      12 · 14 · 12 by week",
+          "note": "No remarks field."
         }
       ]
     },
@@ -390,17 +405,17 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "One handcart. Four cold boxes. Strapped twice. One photo."
+          "text": "Four insulated boxes on one handcart. Strap twice around. One shot."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Line in front of the counter. Counted. Eleven. Eleven men. No talking."
+          "text": "Eleven people in line out front. Counted. Eleven men. No voices."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Passed two men on the way. Headed for the counter. Looked at the time. 11:10."
+          "text": "Checked the time earlier when I passed two men walking this way. Eleven ten."
         },
         {
           "b": "silence",
@@ -409,12 +424,12 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Reason for looking at the time. Putting it down. Because it's Monday."
+          "text": "Checked the time because it's Monday. Put that down too."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Next. Crew chief interview, Friday, three o'clock. One thing taken off the question sheet. Home."
+          "text": "Interview with crew chief Friday at three. Took the part about home out of the questionnaire."
         },
         {
           "b": "speech",
@@ -446,12 +461,12 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to start with what was cut off here, back then."
+          "text": "What got cut off here in the thirteenth month—"
         },
         {
           "b": "speech",
           "who": "Jung Hye-won",
-          "text": "Month thirteen."
+          "text": "Thirteenth month."
         },
         {
           "b": "silence",
@@ -460,37 +475,37 @@
         {
           "b": "speech",
           "who": "Jung Hye-won",
-          "text": "The catalyst was late. After that, nothing was cut off. Late and cut off aren't the same. If it's late you run less, and if it's cut off you shut down. We never shut down."
+          "text": "You mean when the catalyst was late? If that gets cut off we have to stop everything. Never got that far. It was late so we ran at reduced capacity."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What did you do while you were running less?"
+          "text": "Which unit did you run?"
         },
         {
           "b": "speech",
           "who": "Jung Hye-won",
-          "text": "We ran just Unit 4. On Unit 3 there's a place I closed wrong three times, and I went over that place again then. Since it was down anyway. From the fourth time on I got it right."
+          "text": "Just four. While three was down I went and looked at that spot again. Where I got it wrong three times shutting it off. Even though I got it right every time from the fourth on."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask what you're responsible for now."
+          "text": "Do you still look after both crews?"
         },
         {
           "b": "speech",
           "who": "Jung Hye-won",
-          "text": "My crew, eight. The crew next to us, seven. They've got a new crew chief, so I'm standing alongside. If I'm asked, I answer. If I'm not asked, I don't."
+          "text": "Eight on mine and seven next door. They've got a new chief over there. I stay close and if they ask I tell them. If they don't ask I keep quiet too."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "May I ask about the makeup of the crew?"
+          "text": "Could you tell me a little about the makeup of the crews—"
         },
         {
           "b": "speech",
           "who": "Jung Hye-won",
-          "text": "The makeup."
+          "text": "Makeup?"
         },
         {
           "b": "silence",
@@ -499,22 +514,22 @@
         {
           "b": "speech",
           "who": "Jung Hye-won",
-          "text": "It's fifteen people. The youngest is twenty-two, and as of this month is the one looking after the new kid. That's it."
+          "text": "Fifteen all told, youngest is twenty-two. That one's looking after the new kid starting this month. What else?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What time does your day begin?"
+          "text": "What time do you start your day?"
         },
         {
           "b": "speech",
           "who": "Jung Hye-won",
-          "text": "5:30. I get my father's medicine ready, get my grandmother sitting up, and there's the 6:10 bus. Weeks I'm on nights, I make lunch for the two of them during the day and then I sleep."
+          "text": "Five thirty. Get Dad's medicine ready, help Grandma sit up and catch the six ten bus. Weeks I'm on nights I make the two of them lunch in the daytime before I sleep."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And your father?"
+          "text": "Your father's medicine—"
         },
         {
           "b": "silence",
@@ -523,17 +538,17 @@
         {
           "b": "speech",
           "who": "Jung Hye-won",
-          "text": "Mondays he goes to the counter. He goes on his own. I only went with him the first time."
+          "text": "He goes by himself every Monday. To the counter. I only went with him the first time."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "So he has gone on his own since then."
+          "text": "And since then—"
         },
         {
           "b": "speech",
           "who": "Jung Hye-won",
-          "text": "Yes. While he's gone I don't ask. When he's back I look at the slip, that's all. Did it get stamped. Just that."
+          "text": "When he leaves I don't ask a thing. When he gets back I ask to see the receipt. If it's stamped I hand it back."
         },
         {
           "b": "silence",
@@ -542,12 +557,12 @@
         {
           "b": "speech",
           "who": "Jung Hye-won",
-          "text": "Did you have anything else to ask."
+          "text": "Anything else you want to ask?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask one thing about your predecessor."
+          "text": "Just one thing about your predecessor—"
         },
         {
           "b": "speech",
@@ -561,7 +576,16 @@
         {
           "b": "speech",
           "who": "Jung Hye-won",
-          "text": "That old hand used to make me coffee. The cup's still in the control room. Nobody uses it. That you can write down."
+          "text": "The cup he used to make me coffee in is still in the control room. Nobody drinks out of it."
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "You can write that down."
         }
       ]
     },
@@ -600,27 +624,27 @@
         {
           "b": "speech",
           "who": "Counter clerk",
-          "text": "Number 12. Is this for care support?"
+          "text": "Twelve. Here for care support?"
         },
         {
           "b": "speech",
           "who": "Lee Soo-yeon",
-          "text": "Home care visits. For my mother."
+          "text": "Home visits for my mother. Could you get there for eight?"
         },
         {
           "b": "speech",
           "who": "Counter clerk",
-          "text": "When would you need it to start?"
+          "text": "In the morning?"
         },
         {
           "b": "speech",
           "who": "Lee Soo-yeon",
-          "text": "I have to be out the door at 6:30, and my mother's blood pressure pill is at eight. There's nobody in between."
+          "text": "Yes. I leave at six thirty. Her blood pressure pill's at eight so there's a gap there."
         },
         {
           "b": "speech",
           "who": "Counter clerk",
-          "text": "How long has it been like that?"
+          "text": "How long have you had that gap?"
         },
         {
           "b": "silence",
@@ -639,7 +663,7 @@
         {
           "b": "speech",
           "who": "Lee Soo-yeon",
-          "text": "We were getting by. The house across from us was looking in on her, but they got moved to nights this month."
+          "text": "People across the hall took care of it. They started nights this month."
         },
         {
           "b": "cue",
@@ -648,27 +672,27 @@
         {
           "b": "speech",
           "who": "Counter clerk",
-          "text": "Visits are between 7:30 and 8:30 in the morning. There's a wait. If you apply today, three weeks."
+          "text": "Visits are between seven thirty and eight thirty. Can't say about eight on the dot. There's a three-week wait right now."
         },
         {
           "b": "speech",
           "who": "Lee Soo-yeon",
-          "text": "Three weeks, what date is that?"
+          "text": "What date would three weeks be?"
         },
         {
           "b": "speech",
           "who": "Counter clerk",
-          "text": "The beginning of the month after next."
+          "text": "Around the twenty-second of this month."
         },
         {
           "b": "speech",
           "who": "Lee Soo-yeon",
-          "text": "And until then?"
+          "text": "Until then—"
         },
         {
           "b": "speech",
           "who": "Counter clerk",
-          "text": "That's not something I… Let me ask around for you. See if there's a place that can fill in for now."
+          "text": "Should I try asking somewhere else to cover for you temporarily?"
         },
         {
           "b": "silence",
@@ -677,7 +701,17 @@
         {
           "b": "speech",
           "who": "Lee Soo-yeon",
-          "text": "It's okay. Until then I'll move her pill up to seven. I'll check with my mother. I'm memorizing the start-up order for Unit 3 right now, and I can't go and forget that the pill time changed, so I'd better put it in the notebook."
+          "text": "Wait. If I ask Mom and we move it up to seven—"
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "Didn't you say you leave at six thirty?"
+        },
+        {
+          "b": "speech",
+          "who": "Lee Soo-yeon",
+          "text": "…Right. Still half an hour."
         },
         {
           "b": "cue",
@@ -685,18 +719,23 @@
         },
         {
           "b": "speech",
+          "who": "Lee Soo-yeon",
+          "text": "How'd the startup sequence for unit three get all the way back here… hang on, I'll put thirty minutes down next to seven. Would you ask about that thing you mentioned?"
+        },
+        {
+          "b": "speech",
           "who": "Counter clerk",
-          "text": "Sign the application here. They'll call you at this number."
+          "text": "Sign here, please. Call you at this number?"
         },
         {
           "b": "speech",
           "who": "Lee Soo-yeon",
-          "text": "I can't answer during the day. Could they call after six?"
+          "text": "I can't pick up during the day. After six."
         },
         {
           "b": "speech",
           "who": "Counter clerk",
-          "text": "After six. I've put that down."
+          "text": "After six. I've written it right here."
         },
         {
           "b": "cue",
@@ -737,27 +776,27 @@
         {
           "b": "speech",
           "who": "Seo Da-kyung",
-          "text": "Today's is thirteen lines. There's no line fourteen."
+          "text": "Through thirteen. No fourteen on the back either."
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "What's thirteen?"
+          "text": "What's this thirteenth one?"
         },
         {
           "b": "speech",
           "who": "Seo Da-kyung",
-          "text": "Torque check on the bearing housing bolts. That one I wrote in myself. It wasn't on the list originally."
+          "text": "Bearing housing bolts. Check torque. I added that line."
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "It wasn't on there, and you're allowed to write it in?"
+          "text": "You can just write things on here?"
         },
         {
           "b": "speech",
           "who": "Seo Da-kyung",
-          "text": "Well, I'd done it. Last week we sent one through without that check and had to open it back up. So I just did it. After I did it, I wrote it down. Once it's written down, the next person has it on their list."
+          "text": "We missed it and had to take the thing apart again last week. I did it myself and put it in. That way next time we see it and do it."
         },
         {
           "b": "silence",
@@ -766,22 +805,22 @@
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "So what if I'm working and something comes up that's not on the list?"
+          "text": "So if I come across something that's not here I can try it and—"
         },
         {
           "b": "speech",
           "who": "Seo Da-kyung",
-          "text": "Don't do it. Come ask me. I didn't do it either, in the beginning. If it wasn't on the list, it wasn't my job."
+          "text": "No. You call me."
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "And now?"
+          "text": "But you just said—"
         },
         {
           "b": "speech",
           "who": "Seo Da-kyung",
-          "text": "Now I'm the one writing the list. If you write it, you have to have done it. If you put a line down without ever doing it, that's the line that's wrong."
+          "text": "I didn't do it at first either. If it wasn't on the list it wasn't my job. Now I write the list and hand it to you. What if I put something on here without trying it and it's wrong?"
         },
         {
           "b": "cue",
@@ -790,7 +829,7 @@
         {
           "b": "speech",
           "who": "Seo Da-kyung",
-          "text": "Here's the torque wrench. Thirty-five. Right?"
+          "text": "Take the wrench. Where's it set?"
         },
         {
           "b": "speech",
@@ -800,7 +839,7 @@
         {
           "b": "speech",
           "who": "Seo Da-kyung",
-          "text": "Until you hear the sound. Not twice. Once."
+          "text": "Just once. When you hear it—"
         },
         {
           "b": "cue",
@@ -809,17 +848,17 @@
         {
           "b": "speech",
           "who": "Seo Da-kyung",
-          "text": "Good. Check off thirteen. Now put a name above it. Not my name, yours."
+          "text": "Stop there. Check off thirteen and sign at the top. That's not where my name goes."
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "My name?"
+          "text": "Mine?"
         },
         {
           "b": "speech",
           "who": "Seo Da-kyung",
-          "text": "One person did it."
+          "text": "Who just did it?"
         }
       ]
     },
@@ -851,7 +890,7 @@
         {
           "b": "speech",
           "who": "Shift 1",
-          "text": "Overnight, one item. Unit 3, 2:10, vibration, brief. Came back by itself. Values are in the log, eleven lines."
+          "text": "Overnight, one item. Unit 3, 2:10, vibration, brief. Came back by itself. Readings in the log. Eleven lines."
         },
         {
           "b": "speech",
@@ -900,17 +939,17 @@
         {
           "b": "speech",
           "who": "Shift 1",
-          "text": "There's seaweed soup left in the pantry. It was the new kid's birthday. Yesterday."
+          "text": "Soup left in the break room. Seaweed soup. It was the new kid's birthday yesterday."
         },
         {
           "b": "speech",
           "who": "Shift 2",
-          "text": "Turning what."
+          "text": "How old?"
         },
         {
           "b": "speech",
           "who": "Shift 1",
-          "text": "Twenty. The observer kid made the soup."
+          "text": "Twenty. Kid on observation duty made it."
         },
         {
           "b": "speech",
@@ -920,7 +959,7 @@
         {
           "b": "speech",
           "who": "Shift 1",
-          "text": "Also, the new kid left at twelve yesterday. I said go on, it's your birthday. I didn't put it in the log."
+          "text": "Listen, I sent the birthday kid home at twelve yesterday. Said go on, it's your birthday. Didn't put it in the log."
         },
         {
           "b": "speech",
@@ -934,12 +973,12 @@
         {
           "b": "speech",
           "who": "Shift 2",
-          "text": "Who washes the pot."
+          "text": "Hang on. Am I taking over the pot too?"
         },
         {
           "b": "speech",
           "who": "Shift 1",
-          "text": "Whoever ate."
+          "text": "Whoever eats it washes up."
         },
         {
           "b": "cue",
@@ -987,39 +1026,39 @@
           "b": "post",
           "ts": "21:30",
           "who": "A",
-          "text": "I took my child to the market yesterday and we went past the line at the counter. My child pointed at one of the men and asked me, where does that man belong? I said I don't know. It was asked just the way you'd ask what school somebody goes to"
+          "text": "walking past the line at the counter with my kid at the market yesterday and I get “what group is that man with?” like asking what school you go to. I said I don't know"
         },
         {
           "b": "post",
           "ts": "21:44",
           "who": "B",
-          "text": "My husband stands in that line. He leaves on Monday morning and he's home by ten. Sticking the stamped slip on the fridge is what Monday is at our house. Your child isn't wrong to ask, so I don't know what I would have said either"
+          "text": "my husband's in that line. goes out Monday mornings and he's back by ten. sticks the stamped receipt on the fridge. we've got a kid too so I read your answer twice"
         },
         {
           "b": "post",
           "ts": "21:52",
           "who": "A",
-          "text": "That's just it. It wasn't wrong, so I couldn't answer",
+          "text": "it's a fair question. I really couldn't say anything but I don't know",
           "re": "B"
         },
         {
           "b": "post",
           "ts": "22:03",
           "who": "C",
-          "text": "On our street we all keep track of each other's shifts. The weeks the house across from us is on nights, I see to their mother's lunch, and the other weeks they see to my father's medicine. I go around with another family's shift schedule in my head. Today theirs changed, so I learned it all over again"
+          "text": "I even know the shift schedule across the hall by heart now. on their night weeks I get their mother lunch and the other weeks they see to Dad's pills. their schedule changed today so I learned it again"
         },
         {
           "b": "post",
           "ts": "22:19",
           "who": "B",
-          "text": "We'd like to do that too, but the house next door is empty. I hear there's something called neighbor work exchange that you can register for at the counter. Has anyone here tried it?",
+          "text": "next door's empty here. have you tried signing up for the help exchange at the counter?",
           "re": "C"
         },
         {
           "b": "post",
           "ts": "22:31",
           "who": "C",
-          "text": "I registered, but I haven't heard from them yet. In the meantime I just memorize",
+          "text": "signed up but nobody's been in touch so we still work it out between us",
           "re": "B"
         }
       ]
@@ -1048,37 +1087,37 @@
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "Nothing was cut off. It was late. Twelve days, fourteen days, twelve days. Now it's back to ten. Since last month."
+          "text": "If you mean the trucks, they came late but they came. Twelve days, then fourteen days, then twelve again. Only got back to ten days last month."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And the tanks?"
+          "text": "Still writing nine lines in the morning?"
         },
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "All nine are here. That's with the ones that were moved in. I measure the levels in the morning. The lowest this morning was 62. At that level I don't sleep here."
+          "text": "We've still got all nine including the ones they moved here. Lowest I measured this morning was sixty-two. At that level I don't have to sleep here."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask about what is in storage."
+          "text": "Which regions do most of the people entrusting things to you come from?"
         },
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "The count's in the ledger. It's broken down by region. The region table only has what came in to us. If a place didn't come in, it isn't in the table. That's not something I can make up."
+          "text": "Open the regional table. Mind you, that only shows what came in here."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Can you tell the regions that came in apart from the ones that did not?"
+          "text": "Then the places missing here—"
         },
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "The ones that came in, I can. With the ones that didn't, I don't know if it didn't come in or if there isn't any. That's not telling them apart."
+          "text": "How can I tell whether there weren't any at all or there were some and they didn't come to us? I can't make entries up to fill it in."
         },
         {
           "b": "silence",
@@ -1087,27 +1126,27 @@
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "Starting next month I go out on inspections. Other repositories. There are places where the tanks are still there but the people aren't. Nobody's measuring the levels. So I go and measure them. Measuring is as far as my job goes."
+          "text": "Next month I'll be going out on rounds. Inspecting other repositories. They've got tanks there but no people. Somebody has to go and check the levels in the morning."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And after you've measured?"
+          "text": "Will you make the call there too?"
         },
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "I write it down. I write it down, and I call and ask what day the next tanker is. After that there isn't anything."
+          "text": "Measure, write it down and ask what day the next tanker's coming. Get that far and I'm done."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How are donor intakes these days?"
+          "text": "So will you take donations on your rounds too—"
         },
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "Three this month. Two last month. The month before that,"
+          "text": "Three this month, two last month, month before—"
         },
         {
           "b": "silence",
@@ -1116,7 +1155,7 @@
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "…That's in the ledger. I'll stop counting there for today."
+          "text": "Today I only want to count back as far as last month. For the rest, see that ledger from earlier."
         }
       ]
     },
@@ -1139,47 +1178,47 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to start with what did get done."
+          "text": "What time do you have to reach the first counter?"
         },
         {
           "b": "speech",
           "who": "Courier",
-          "text": "Getting it into all seven places before nine. That got done. I haven't been late once. Ten months now."
+          "text": "All seven before nine. Ten months now and I've never been late."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask about the route."
+          "text": "All seven?"
         },
         {
           "b": "speech",
           "who": "Courier",
-          "text": "I pick up twelve boxes at the hub at five. Seven counters. The big ones get two, the small ones get one. I start with the farthest. Mondays I wear two watches. One's mine and one's the hub's. I write down what the hub's says."
+          "text": "Pick up at the hub at five. Twelve boxes. Two each for the big places, one each for the small. Farthest first. Mondays I even wear two watches. This one's mine and the other's the hub's. When I put down the time I use theirs."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Do you know what is in the boxes?"
+          "text": "What's in the boxes?"
         },
         {
           "b": "speech",
           "who": "Courier",
-          "text": "Only the code. Cold, regular, handle with care. I do know the weight. They're light. You could put all twelve together and it wouldn't come to a sack of rice."
+          "text": "I only know the codes. Regular, keep cool, handle with care. I know the weight. Lift all twelve at once and it's less than a sack of rice."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How are they received at the counter?"
+          "text": "Do you push your way through the line?"
         },
         {
           "b": "speech",
           "who": "Courier",
-          "text": "Through the back. There's the line out front. At the back door somebody from the counter reads the box code and signs. Then I come around front and head off with my handcart. Right alongside the line."
+          "text": "I go in the back. Staff at the back door read the code and sign, then I come out front. Pull the handcart along past the line."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What is it like, passing the line?"
+          "text": "Do they ask you anything?"
         },
         {
           "b": "silence",
@@ -1188,17 +1227,17 @@
         {
           "b": "speech",
           "who": "Courier",
-          "text": "They look. Not at me, at the handcart. They see it's empty, and they face front again. That's all. Nobody says anything."
+          "text": "Nobody says a word. All turn their heads like this toward the cart, see it's empty and face front again. I go right past and all they look at is the cart."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "You said you have never been late."
+          "text": "And you've never once been late getting there?"
         },
         {
           "b": "speech",
           "who": "Courier",
-          "text": "Right. I nearly was, once. Four months ago, a tire. I took three of the boxes in my arms and ran. Two blocks. Ever since then I carry two spares. The spares weigh more than the twelve boxes do."
+          "text": "Nearly, once. Four months ago a tire… I ran two blocks carrying three boxes. Been carrying two spares ever since. Those weigh more than the twelve boxes."
         }
       ]
     },
@@ -1234,17 +1273,17 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Lights of the complex. Night crew. One smokestack. Steam. One photo."
+          "text": "Night shift. Lights in the industrial complex. One shot of steam coming up from one stack."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "This round's material, sorted. Three ledgers. Headcount, schedule, guarantee. One blank. Termination condition."
+          "text": "Headcount, assignments, guarantees. Filed three ledgers. One box for termination conditions blank."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Four interviews. One thing taken off the question sheet. Left off."
+          "text": "Four interviews. Didn't put back what I took out of the questionnaire."
         },
         {
           "b": "silence",
@@ -1253,7 +1292,7 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Monday morning, line at the counter, eleven. Counting again next Monday."
+          "text": "Eleven in the line I counted Monday morning. Count again next Monday."
         },
         {
           "b": "speech",

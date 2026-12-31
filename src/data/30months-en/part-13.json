@@ -41,31 +41,31 @@
         {
           "b": "speech",
           "who": "Customer",
-          "text": "Same thing as last month. My father's."
+          "text": "I'm here for my father's prescription. Last month we got it here—"
         },
         {
           "b": "speech",
           "who": "Pharmacist",
-          "text": "One moment."
+          "text": "I know. Just a minute."
         },
         {
           "b": "cue",
-          "text": "(A drawer opening and closing. Twice.)"
+          "text": "(One drawer closes, another opens.)"
         },
         {
           "b": "speech",
           "who": "Pharmacist",
-          "text": "That slot's empty. Since yesterday."
+          "text": "No, thought so. That slot's been empty since yesterday."
         },
         {
           "b": "speech",
           "who": "Customer",
-          "text": "It's not coming in?"
+          "text": "When should I come back?"
         },
         {
           "b": "speech",
           "who": "Pharmacist",
-          "text": "The wholesaler texted to say that whole class has been dropped. It doesn't say why. That text is all I've got, too."
+          "text": "I had a text from the wholesaler. From here to here, this whole class is off the list. I don't know why either."
         },
         {
           "b": "silence",
@@ -74,31 +74,31 @@
         {
           "b": "speech",
           "who": "Customer",
-          "text": "So where do I buy it?"
+          "text": "Can I buy it somewhere else?"
         },
         {
           "b": "speech",
           "who": "Pharmacist",
-          "text": "If anybody was selling it, I'd have been there ahead of you. Thirty years, and this is a first. The drug exists and I can't give it to you."
+          "text": "If I could buy it I'd go get some and fill that shelf myself. Thirty years running a pharmacy and here I am unable to give you a drug I know exists…"
         },
         {
           "b": "cue",
-          "text": "(Paper tearing. A pen.)"
+          "text": "(Paper tears. Pen on paper.)"
         },
         {
           "b": "speech",
           "who": "Pharmacist",
-          "text": "Take this and try the community service center. They're supposed to have a form. What kind of form, I don't know. I just know there is one."
+          "text": "Here, take this to the center for now. The community service center. I hear they have a form there."
         },
         {
           "b": "speech",
           "who": "Customer",
-          "text": "If I turn in the form, do I get it?"
+          "text": "Fill it out and they'll give it to me, right?"
         },
         {
           "b": "speech",
           "who": "Pharmacist",
-          "text": "I'm not the one to ask about that."
+          "text": "No, I said they have a form. I haven't seen it myself."
         },
         {
           "b": "silence",
@@ -107,20 +107,20 @@
         {
           "b": "speech",
           "who": "Pharmacist",
-          "text": "Leave the prescription with me. If it comes in, I'll call you. I'll call you even if it doesn't come in."
+          "text": "Leave the prescription with me. I'll call if it comes in. I'll call even if it doesn't."
         },
         {
           "b": "cue",
-          "text": "(Bell on the door.)"
+          "text": "(Doorbell.)"
         },
         {
           "b": "speech",
           "who": "Pharmacist",
-          "text": "(quietly, to self) Call even if it doesn't come in. What am I saying?"
+          "text": "(under breath) What am I going to say when I call if it doesn't come in?"
         },
         {
           "b": "cue",
-          "text": "(Drawer closing.)"
+          "text": "(Drawer closes.)"
         }
       ]
     },
@@ -150,40 +150,40 @@
           "b": "post",
           "ts": "21:00",
           "who": "A",
-          "text": "I went to pick up my father's medicine and the slot was empty. The pharmacist said I could take a picture, so I did. Even in my own picture I can't make out what the note says"
+          "text": "empty spot where Dad's medicine used to be. got permission from the pharmacist to take this. wanted to see what the note in back says but I can't read it"
         },
         {
           "b": "post",
           "ts": "21:12",
           "who": "B",
-          "text": "It's the same slot at our pharmacy. The pharmacist showed me the wholesaler's text, and all it had was the name of the class and a date",
+          "text": "same here. pharmacist showed me the text from the wholesaler just a date and a long list of drug classes",
           "reply": true
         },
         {
           "b": "post",
           "ts": "21:19",
           "who": "C",
-          "text": "I picked up the form at the community service center today. Name, illness, prescription history, job classification, contact number. That's all it is. There was so little to write that I turned it in within ten minutes"
+          "text": "center's taking emergency purchase applications. just did one. name year of birth illness prescription history job classification that kind of thing. less than ten minutes including the reason"
         },
         {
           "b": "post",
           "ts": "21:25",
           "who": "A",
-          "text": "What did you put for job classification? My father has been retired for ten years",
+          "text": "Dad retired ten years ago what do I put for job classification?",
           "re": "C"
         },
         {
           "b": "post",
           "ts": "21:31",
           "who": "C",
-          "text": "I wondered about that too, so I asked at the desk, and they told me to put the old job. They don't know why the box is there either",
+          "text": "asked about that too. they said put the last job he had. they don't know what it's for either",
           "re": "A"
         },
         {
           "b": "post",
           "ts": "21:58",
           "who": "B",
-          "text": "The pharmacist told me to leave the prescription, and said I'd get a call even if it doesn't come in. For some reason that has stayed with me"
+          "text": "do you have to bring the prescription when you apply? left mine at the pharmacy"
         }
       ]
     },
@@ -199,7 +199,7 @@
       "blocks": [
         {
           "b": "notice",
-          "text": "Reply\n\nTo: (name withheld)\nReceipt no.: Annex-Inquiry-0311\n\nSummary of inquiry: \"Annex Item No. 1. What is the price? Quantity and conditions of payment are no object.\"\n\nReply: This item is not for sale.\n\nObjections to this reply may be submitted in writing within 30 days of receipt."
+          "text": "Reply\n\nTo: (name withheld)\nReceipt no.: Annex-Inquiry-0311\n\nSubject: Price and availability for purchase of Annex Item No. 1\n“What is the price? Quantity and terms of payment are no object.”\n\nReply: This item is not for sale.\n\nObjections to this reply may be submitted in writing within 30 days of receipt."
         }
       ]
     },
@@ -211,7 +211,7 @@
       "time": "Day 99 14:00",
       "provenance": "Collected Day 99 15:10 · C-2",
       "attribution": {
-        "subject": "Purchase inquirer",
+        "subject": "Person asking to buy medication",
         "interviewer": "Yoon Jae-kyung",
         "purpose": "Records collection: transition in medicine allocation",
         "testimonyTime": "Day 99 14:00"
@@ -222,36 +222,36 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to start with the day you submitted the inquiry."
+          "text": "Receipt number three hundred eleven. Was this your first inquiry?"
         },
         {
           "b": "speech",
           "who": "Inquirer",
-          "text": "The day after the Order. Before that I'd had no occasion to submit one. It could be arranged through people. I knew someone at the laboratory in question, and where that person couldn't help, there was someone above."
+          "text": "First time I'd been given a number. It was the day after the order came out. Before that I went through people. I knew someone at the institute and if that person couldn't help, I knew someone further up."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What has become of those people?"
+          "text": "Are those people gone now?"
         },
         {
           "b": "speech",
           "who": "Inquirer",
-          "text": "They're all still there, just as they were. The same positions, even. Only they're no longer the ones who decide, I'm told. So I submitted it formally. I was even given a receipt number. Three hundred eleven."
+          "text": "They're all there. Same positions. But they tell me they can't make the decision. They asked me to submit a formal inquiry, so I did."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How many days did the reply take?"
+          "text": "When did you get the reply?"
         },
         {
           "b": "speech",
           "who": "Inquirer",
-          "text": "Two. Quick, I thought. Shall I read it to you?"
+          "text": "Took two days. This is the whole thing. Shall I read it to you?"
         },
         {
           "b": "cue",
-          "text": "(Paper being unfolded.)"
+          "text": "(Paper unfolds.)"
         },
         {
           "b": "speech",
@@ -264,28 +264,38 @@
         },
         {
           "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I understand you went there in person after that."
+        },
+        {
+          "b": "speech",
           "who": "Inquirer",
-          "text": "The next day I went to the laboratory in person. The one in charge of operations came out. A woman. I said to her, if the price is the problem, tell me the price. If the price is not the problem, tell me the conditions. Would a building do? I can do that. Would vehicles do? I can do that. If it has to be both, I'll do both."
+          "text": "The very next day. The head of operations came out to see me. A woman. I asked her first about the price. If you can't put a price on it, I said, please tell me what you need. A building? I can do that. Vehicles? I can do that. If you need both, I'll do both."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What did she say?"
+          "text": "Had that worked for you before?"
         },
         {
           "b": "speech",
           "who": "Inquirer",
-          "text": "No. Nothing but that. She looked sorry about it. So I said, then what about the next batch? And if not the next one, where is it made? She told me the place that makes it isn't selling either. That there's no money for them to take."
+          "text": "At the beginning when there were no beds, I made room for twenty-six. The medical staff couldn't keep going, they said, so I paid them a supplement too. Naturally that day I was thinking along the same lines. What can I do for you?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Were you told why it had come to that?"
+          "text": "What did she say she needed?"
         },
         {
           "b": "speech",
           "who": "Inquirer",
-          "text": "Only, \"That's how the notice came.\" I didn't press her. I could see it was all she knew."
+          "text": "She said it couldn't be done. She looked so apologetic I kept asking her about other possibilities. What about the next batch, then? Tell me where it's made and I'll go there."
+        },
+        {
+          "b": "speech",
+          "who": "Inquirer",
+          "text": "They don't sell it where it's made either, she said. There's nowhere to take the money. That was the notice she'd received herself."
         },
         {
           "b": "silence",
@@ -294,22 +304,27 @@
         {
           "b": "speech",
           "who": "Inquirer",
-          "text": "Early on, it worked. They said there were no beds, so I had beds put in. Twenty-six. They said the medical staff couldn't hold out, so I added to their pay. I was of use then. The money did its work."
+          "text": "I tried abroad too. The wording varies a little."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Were there other options?"
+          "text": "And your objection—"
         },
         {
           "b": "speech",
           "who": "Inquirer",
-          "text": "There are. There were. Overseas. I looked into that as well. The same answer came back. The sentence was different and it meant the same thing. Ah, and there is one more. An objection. That, I did file. Within thirty days, they'd said. Under grounds, I listed my assets. Three office buildings, one hotel, two warehouses, fourteen vehicles, bonds. I put down everything. Not that I thought whoever received it would look at that and have a change of heart."
+          "text": "It says right here, within thirty days. Under grounds for objection I listed everything I owned. Three offices, a hotel, two warehouses, fourteen vehicles. Even the bonds. I offered the lot."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Then why did you write it?"
+          "text": "You thought once they saw that they might reconsider—"
+        },
+        {
+          "b": "speech",
+          "who": "Inquirer",
+          "text": "No."
         },
         {
           "b": "silence",
@@ -322,18 +337,27 @@
         },
         {
           "b": "speech",
-          "who": "Inquirer",
-          "text": "These days I sweep the yard in the mornings. I've let them all go, you see, the driver, the guards. It's a large yard. I know that now."
-        },
-        {
-          "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "May I take a copy of the reply with me?"
+          "text": "Could we take a copy of this reply with us?"
         },
         {
           "b": "speech",
           "who": "Inquirer",
-          "text": "Please do. I'll keep the original. Period and all."
+          "text": "Yes. Just leave me the original."
+        },
+        {
+          "b": "cue",
+          "text": "(Paper rustles.)"
+        },
+        {
+          "b": "speech",
+          "who": "Inquirer",
+          "text": "You saw the yard on your way in. I let the driver and the guard go and these days I sweep it myself in the morning. I had no idea how big it was."
+        },
+        {
+          "b": "speech",
+          "who": "Inquirer",
+          "text": "Oh, that's the original you've got there. Take this one."
         }
       ]
     },
@@ -383,7 +407,7 @@
       "blocks": [
         {
           "b": "notice",
-          "text": "Observed Dosing Notice (Round 3)\n\nTo: (name withheld)\nJob classification: Industrial gas · compressors\nDate and time: Two days after date of notice, 10:00\nPlace: Dosing room, 2nd floor, regional test ward\n\n1. The responder observation will continue.\n2. Please report any abnormal symptoms within 24 hours of dosing to the contact number provided.\n3. Notice of the next round will be given separately."
+          "text": "Observed Dosing Notice (Round 3)\n\nTo: (name withheld)\nJob classification: Industrial gas · compressors\nDate and time: Two days after date of notice, 10:00\nPlace: Dosing room, 2nd floor, regional test ward\n\n1. Observation of responders will continue.\n2. Please report any abnormal symptoms within 24 hours of dosing to the contact number provided.\n3. Notice of the next round will be given separately."
         }
       ]
     },
@@ -413,7 +437,7 @@
         {
           "b": "speech",
           "who": "Operations",
-          "text": "I can only tell you yes or no. It's no."
+          "text": "Yes. I'm afraid we can't."
         },
         {
           "b": "silence",
@@ -422,51 +446,46 @@
         {
           "b": "speech",
           "who": "Operations",
-          "text": "It isn't conditions, it's materials. The materials to make the next batch aren't coming in. That's the answer."
+          "text": "Even if you change the terms. The materials for the next batch aren't coming in. Yes."
         },
         {
           "b": "cue",
-          "text": "(Receiver being put down.)"
+          "text": "(Receiver down.)"
         },
         {
           "b": "speech",
           "who": "Materials",
-          "text": "That same call again?"
+          "text": "Same one again?"
         },
         {
           "b": "speech",
           "who": "Operations",
-          "text": "Different person. Third one today."
+          "text": "Someone else. Third today. What is it?"
         },
         {
           "b": "speech",
           "who": "Materials",
-          "text": "About the culture medium. Ever since the notice came that we're being taken into the public system, the order screen won't open at all. You put in the item code, and it just says it's subject to allocation."
+          "text": "Can you have a look at the order screen for culture medium? Ever since the notice about the public takeover, I put in the item code here, it says “subject to allocation” and I can't go any further. Worked last week."
         },
         {
           "b": "speech",
           "who": "Operations",
-          "text": "Then it's not going to open."
+          "text": "How far can we get on what we've got?"
         },
         {
           "b": "speech",
           "who": "Materials",
-          "text": "It did up to last week. What's in stock gets us to next Thursday. After that there's no medium. And we're down to one lot of filters."
+          "text": "Next Thursday. One lot's worth of filters."
         },
         {
           "b": "speech",
           "who": "Operations",
-          "text": "We run through Thursday, and Friday we start cleaning. The line comes down."
+          "text": "Run through Thursday. Start cleaning Friday. Shut the line down."
         },
         {
           "b": "speech",
           "who": "Materials",
-          "text": "If we take it down, we won't get it back up. You know that."
-        },
-        {
-          "b": "speech",
-          "who": "Operations",
-          "text": "I know."
+          "text": "We shut it down, we can't start it back up."
         },
         {
           "b": "silence",
@@ -475,12 +494,12 @@
         {
           "b": "speech",
           "who": "Materials",
-          "text": "Couldn't you ask them just one more time? If they're taking us in, fine, but then shouldn't they be giving us materials?"
+          "text": "If we're in the public system now, can't we ask them for some? Just once more."
         },
         {
           "b": "speech",
           "who": "Operations",
-          "text": "I asked. \"That's how the notice came.\" That's the answer. I've heard that sentence three times myself."
+          "text": "“That's the notice we received.” I've heard it three times."
         },
         {
           "b": "cue",
@@ -489,7 +508,7 @@
         {
           "b": "speech",
           "who": "Operations",
-          "text": "Is that the stock sheet? Let me have it."
+          "text": "Is that the inventory? Let's see."
         },
         {
           "b": "silence",
@@ -499,11 +518,20 @@
         {
           "b": "speech",
           "who": "Operations",
-          "text": "Thursday. That's right. Leave it at yes or no. Take out the part about doing our best."
+          "text": "Thursday. You're right."
         },
         {
           "b": "cue",
-          "text": "(Telephone ringing.)"
+          "text": "(Phone rings.)"
+        },
+        {
+          "b": "speech",
+          "who": "Operations",
+          "text": "When you answer, don't tell them we'll try. Just yes or no. Leave it there."
+        },
+        {
+          "b": "cue",
+          "text": "(Receiver lifted.)"
         },
         {
           "b": "speech",
@@ -543,42 +571,41 @@
         {
           "b": "speech",
           "who": "Line chief",
-          "text": "You moved over from that laboratory, right? The scale's going to be different here."
+          "text": "You're from the lab, right? We work on a different scale here."
         },
         {
           "b": "speech",
           "who": "Process",
-          "text": "Scale comes later. Filters first. Could you read me the lot number on the filters you're using now?"
+          "text": "Yes. Could you read me the number on your filters? The lot number."
         },
         {
           "b": "speech",
           "who": "Line chief",
-          "text": "Filters? I figured you'd start with the active ingredient."
+          "text": "I thought you'd want to see the active ingredient first… one second."
         },
         {
-          "b": "speech",
-          "who": "Process",
-          "text": "The active ingredient isn't what stops. It's the filter. The number, please."
-        },
-        {
-          "b": "speech",
-          "who": "Line chief",
-          "text": "(reading) Two zero three, four one seven."
-        },
-        {
-          "b": "speech",
-          "who": "Process",
-          "text": "Two zero three, four one seven. That's a different lot from ours. Same spec, though. All right. We run the first batch on that one, and for the second I bring in ours."
+          "b": "cue",
+          "text": "(Page turns.)"
         },
         {
           "b": "speech",
           "who": "Line chief",
-          "text": "Twice? Soon as one comes out, they'll be down here to take it."
+          "text": "Two oh three, four one seven."
         },
         {
           "b": "speech",
           "who": "Process",
-          "text": "One coming out isn't production. The second has to come out the same as the first, and then I'll call it production. Until then we've made it once, that's all."
+          "text": "Two oh three four one seven. Same specs, different lot from ours. Use yours for the first batch and for the second we'll bring our lot over."
+        },
+        {
+          "b": "speech",
+          "who": "Line chief",
+          "text": "You think they'll wait for a second? Soon as we get one out they'll take it."
+        },
+        {
+          "b": "speech",
+          "who": "Process",
+          "text": "I know we can get one out too. But if they ask once we've moved it here whether the second will come out the same, I can't answer that."
         },
         {
           "b": "silence",
@@ -587,31 +614,22 @@
         {
           "b": "speech",
           "who": "Line chief",
-          "text": "We've just never put it that way here. If it came out, we said it came out."
+          "text": "So what do we report when the first one comes out? We get a batch out, we report production."
         },
         {
           "b": "speech",
           "who": "Process",
-          "text": "I'm sure you did. You've got what you've always done here. I'm the one who got moved. When you move a thing, the first thing you look at is whether it's still the same."
-        },
-        {
-          "b": "cue",
-          "text": "(Pages turning.)"
-        },
-        {
-          "b": "speech",
-          "who": "Process",
-          "text": "Read me the expiration date on the medium again, please. I just want to see that it's the same as before."
+          "text": "I'll tell you when I see the second one. And could I have the expiration date on the medium again?"
         },
         {
           "b": "speech",
           "who": "Line chief",
-          "text": "I just read it to you."
+          "text": "I read it to you earlier."
         },
         {
           "b": "speech",
           "who": "Process",
-          "text": "I know. One more time."
+          "text": "Yes. I want to check it against what I wrote down and brought over."
         },
         {
           "b": "speech",
@@ -648,42 +666,42 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to start with the day you got the first notice."
+          "text": "This first sheet here, did you call the hospital when you got it?"
         },
         {
           "b": "speech",
           "who": "Patient",
-          "text": "Figured it was a mistake. I never applied for anything. I called the hospital, and all they'd say was, you're on the list, come in. So I went. They don't tell you what happens if you don't go either."
+          "text": "Thought I'd got somebody else's. I'd never applied, see. Called up and they said no, it was for me. I was on the list."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Why did you decide to go that time?"
+          "text": "And you went straight in?"
         },
         {
           "b": "speech",
           "who": "Patient",
-          "text": "You've got to know the conditions to decide if you're going or not, and they won't tell you the conditions. So I went to ask. I get there, and the first thing they do is give me the shot."
+          "text": "What happens if I don't go? What do I have to do for them if I do? You want to know the terms before you make up your mind. Wouldn't tell me over the phone. I'll go and ask there, I thought. Got there and first thing they did was give me a shot."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Did you ask?"
+          "text": "Did they tell you anything there?"
         },
         {
           "b": "speech",
           "who": "Patient",
-          "text": "Sure I asked. Why me. The nurse says, because you're on the list. I say, why am I on the list, and they don't know that themselves. The third time I went, I didn't ask. You ask three times about something that has no answer, then you're the one who's strange."
+          "text": "Nurse said the same. Because you're on the list. I asked why I was on it. That's all I know, the nurse said. Didn't ask yesterday. Third time already."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Are you keeping the notices?"
+          "text": "You've kept all the notices."
         },
         {
           "b": "speech",
           "who": "Patient",
-          "text": "I've got them all. Three of them. In a file, by date. Didn't seem right to throw them out. If somebody tells me later on, these were the conditions, I can check them against that."
+          "text": "Yes. One two three. Filed in order of date. Somebody comes along later and tells me this was the deal, I'll have to get these out and see, was it the deal from back here?"
         },
         {
           "b": "silence",
@@ -697,27 +715,27 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "…Have you asked that anywhere besides the hospital?"
+          "text": "I don't know either… Did you ask at work?"
         },
         {
           "b": "speech",
           "who": "Patient",
-          "text": "At the company. They say it's not a list they put in. So who put it in? That they don't know. There's two people on my crew sicker than I am. It doesn't come to those two. And there's nothing wrong with me."
+          "text": "Wasn't their list, they said. Don't know who put me on it either. Two on our crew worse off than me. Nothing comes for them. Me, there's nothing wrong with me."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Are you still working on the compressors?"
+          "text": "Who covers for you while you're at the hospital?"
         },
         {
           "b": "speech",
           "who": "Patient",
-          "text": "Sure. You can't shut those down. That one does half of it alone now. My successor. The other half, I've still got to be standing there. The words are done. The hands aren't there yet."
+          "text": "That one there can do half alone. The one taking over from me. Other half I have to stand alongside. I've done all the telling. The hands aren't there yet."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Do you think there's a connection between the notices and handing the work on to your successor?"
+          "text": "When they can do all of it?"
         },
         {
           "b": "silence",
@@ -726,12 +744,12 @@
         {
           "b": "speech",
           "who": "Patient",
-          "text": "That's just what I think. If I ask, they won't say no and they won't say yes. So I've got no choice but to decide the condition myself. And a condition I decided on myself isn't a condition, is it?"
+          "text": "I asked if that was the condition, too. Nobody's said yes or no. I can't just up and decide for myself that's it, can I?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How do you think it would be if the notices stopped coming?"
+          "text": "Have you had your next notice?"
         },
         {
           "b": "silence",
@@ -740,17 +758,22 @@
         {
           "b": "speech",
           "who": "Patient",
-          "text": "It scares me, thinking about that. And it's a drug I don't even know why I'm getting. If I don't know the reason it comes, I'm not going to know the reason it's cut off, am I? I'm up to number three now. Next one's in six days, ten o'clock. That I know by heart. Because that's a condition I do know."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "And your family?"
+          "text": "Not yet. Counting the way they've come so far, next one's six days from now at ten. I know the date without looking."
         },
         {
           "b": "speech",
           "who": "Patient",
-          "text": "Mornings I go to the hospital, my wife dishes out two bowls of rice. She doesn't ask a thing. She knows if she asked, I couldn't answer. That's the condition at our house."
+          "text": "If it doesn't come, where do I go to ask what I did wrong? Don't even know why it came in the first place. Scares me when I think about that."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Do you talk about that at home too?"
+        },
+        {
+          "b": "speech",
+          "who": "Patient",
+          "text": "Mornings I go to the hospital my wife dishes up two bowls of rice. Doesn't ask me a thing."
         }
       ]
     },
@@ -771,7 +794,7 @@
         {
           "b": "speech",
           "who": "Park Ki-soo",
-          "text": "Look at that. The needle."
+          "text": "Look there. Needle."
         },
         {
           "b": "silence",
@@ -780,11 +803,11 @@
         {
           "b": "speech",
           "who": "Park Ki-soo",
-          "text": "Coming down. Coming down faster than yesterday, though. Same value, different speed."
+          "text": "Get yesterday's out. Same reading, right? Got there faster today."
         },
         {
           "b": "cue",
-          "text": "(A chair being pulled. The other footsteps move toward the gauges.)"
+          "text": "(A chair slides back. Another set of footsteps approaches the gauge.)"
         },
         {
           "b": "speech",
@@ -799,7 +822,7 @@
         {
           "b": "speech",
           "who": "Park Ki-soo",
-          "text": "What's that you're writing."
+          "text": "What'd you write?"
         },
         {
           "b": "silence",
@@ -808,7 +831,7 @@
         {
           "b": "speech",
           "who": "Park Ki-soo",
-          "text": "Time and value. Not just that. Write the speed too. Next to yesterday's. Then tomorrow you can look at it by yourself and know."
+          "text": "Time and reading. Put the speed next to it too. Keep it with yesterday's so you can tell tomorrow when it's just you."
         },
         {
           "b": "cue",
@@ -827,16 +850,16 @@
         {
           "b": "speech",
           "who": "Park Ki-soo",
-          "text": "See. Now it's coming the way it always does. If you'd touched it back then, it'd have gone over the other way by now."
+          "text": "Coming up at the right speed now, see? If I'd let that hand of yours go where it wanted earlier, it'd be way over the other side by now."
         },
         {
           "b": "cue",
-          "text": "(Cups being set down. Two.)"
+          "text": "(Two cups set down.)"
         },
         {
           "b": "speech",
           "who": "Park Ki-soo",
-          "text": "Coffee. Drink it before it gets cold. Then work."
+          "text": "Drink your coffee first. Getting cold."
         },
         {
           "b": "silence",
@@ -845,7 +868,7 @@
         {
           "b": "speech",
           "who": "Park Ki-soo",
-          "text": "I'm here till noon today, that's all. After that, by phone. You look, you write it down. You get mixed up, you call me. Middle of the night, call."
+          "text": "I'm only here for the morning. This afternoon you watch and you write. Get mixed up, call me."
         },
         {
           "b": "silence",
@@ -854,16 +877,21 @@
         {
           "b": "speech",
           "who": "Park Ki-soo",
-          "text": "If you don't answer, how do I know."
-        },
-        {
-          "b": "cue",
-          "text": "(Quietly, another voice, one word that cannot be made out.)"
+          "text": "Even if it's the crack of dawn, call. Got that?"
         },
         {
           "b": "speech",
           "who": "Park Ki-soo",
-          "text": "Right. That's fine, then."
+          "text": "If you don't answer, how do I know."
+        },
+        {
+          "b": "cue",
+          "text": "(An indistinct word in another voice.)"
+        },
+        {
+          "b": "speech",
+          "who": "Park Ki-soo",
+          "text": "Right. That's all I needed."
         },
         {
           "b": "cue",
@@ -883,7 +911,7 @@
       "blocks": [
         {
           "b": "notice",
-          "text": "Observed Dosing Notice (Round 4)\n\nTo: (name withheld)\nJob classification: Industrial gas · compressors\nDate and time: Two days after date of notice, 10:00\nPlace: Dosing room, 2nd floor, regional test ward\n\n1. The responder observation will continue.\n2. Please report any abnormal symptoms within 24 hours of dosing to the contact number provided.\n3. Notice of the next round will be given separately."
+          "text": "Observed Dosing Notice (Round 4)\n\nTo: (name withheld)\nJob classification: Industrial gas · compressors\nDate and time: Two days after date of notice, 10:00\nPlace: Dosing room, 2nd floor, regional test ward\n\n1. Observation of responders will continue.\n2. Please report any abnormal symptoms within 24 hours of dosing to the contact number provided.\n3. Notice of the next round will be given separately."
         }
       ]
     },
@@ -904,27 +932,27 @@
         {
           "b": "speech",
           "who": "Transfer staff",
-          "text": "Beds, forty, test ward. IV poles, twenty-two, test ward. Monitors, eight, test ward. Sign here, please."
+          "text": "Forty beds, twenty-two IV poles, eight monitors. All going to the test ward. Sign here, please."
         },
         {
           "b": "speech",
           "who": "Kim Min-seo",
-          "text": "Eight monitors? There are nine on our floor."
+          "text": "Hold on. Where did you start counting to get eight?"
         },
         {
           "b": "speech",
           "who": "Transfer staff",
-          "text": "The sheet says eight."
+          "text": "Eight on the list."
         },
         {
           "b": "speech",
           "who": "Kim Min-seo",
-          "text": "One of them's in use right now. Bed 3. We're watching oxygen saturation. You can't have that one."
+          "text": "Nine if you count them all. We're using the one at bed three for oxygen saturation right now. You can't take that one."
         },
         {
           "b": "speech",
           "who": "Transfer staff",
-          "text": "Then eight's right. Like on the sheet."
+          "text": "Then that's right. Leave that one, take eight."
         },
         {
           "b": "cue",
@@ -933,22 +961,22 @@
         {
           "b": "speech",
           "who": "Kim Min-seo",
-          "text": "What about the beds that are left?"
+          "text": "After those forty beds, where do the rest go?"
         },
         {
           "b": "speech",
           "who": "Transfer staff",
-          "text": "Twenty-five to the warehouse. Curtains and screens, everything to the warehouse. This floor will run with thirty. That's how it came down."
+          "text": "Twenty-five to storage, curtains and screens to storage too. Leaving thirty here."
         },
         {
           "b": "speech",
           "who": "Kim Min-seo",
-          "text": "Thirty means everybody who's here now stays, and nobody new comes."
+          "text": "Thirty's just enough for the people we have now. Are they saying no more admissions?"
         },
         {
           "b": "speech",
           "who": "Transfer staff",
-          "text": "I wouldn't know about that. I just do equipment."
+          "text": "I'm just here to pick up the equipment."
         },
         {
           "b": "silence",
@@ -957,16 +985,16 @@
         {
           "b": "speech",
           "who": "Kim Min-seo",
-          "text": "Okay. There's somebody else I can ask about that."
+          "text": "Okay. I'll ask about that separately."
         },
         {
           "b": "cue",
-          "text": "(Bed wheels. Moving away.)"
+          "text": "(Bed wheels recede.)"
         },
         {
           "b": "speech",
           "who": "Kim Min-seo",
-          "text": "(to someone else) Bed 5, afternoon meds are the same as they were. The list hasn't changed. It comes down in the morning. We just write the time next to the name. Why it's that name, it doesn't say."
+          "text": "Afternoon meds for five are the same. No changes to the list we got this morning."
         },
         {
           "b": "silence",
@@ -975,22 +1003,32 @@
         {
           "b": "speech",
           "who": "Nurse",
-          "text": "That family member was asking yesterday. Why the next bed gets it and we don't."
+          "text": "That family member from yesterday asked again. Why the next bed gets it and this one doesn't."
         },
         {
           "b": "speech",
           "who": "Kim Min-seo",
-          "text": "The next bed gets it. That I saw. Why it does, nobody's told me either. If I haven't been told, I say I haven't been told. That's all I can do."
+          "text": "What did you say?"
         },
         {
           "b": "speech",
           "who": "Nurse",
-          "text": "That's what I said to them."
+          "text": "I said nobody'd told me."
         },
         {
           "b": "speech",
           "who": "Kim Min-seo",
-          "text": "(short laugh) I'll do the six o'clock meds and I still won't have an answer to that one. Going on rounds."
+          "text": "That's right. I saw them give it next door too but nobody told me why that person. All we do is write the time next to the name."
+        },
+        {
+          "b": "speech",
+          "who": "Nurse",
+          "text": "They'll ask again on the six o'clock med round."
+        },
+        {
+          "b": "speech",
+          "who": "Kim Min-seo",
+          "text": "(short laugh) I'll go then. Come on, let's do rounds."
         },
         {
           "b": "cue",
@@ -1013,7 +1051,7 @@
         {
           "type": "image",
           "src": "/30months/m/0214.jpg",
-          "alt": "Two notices side by side on a desk. The form is the same. Only the place with the round number is different. The text is blurred.",
+          "alt": "Two notices side by side on a desk. The form is the same. Only the field showing the round number differs. The text is blurred.",
           "caption": "Sorting interview materials · Day 115"
         }
       ],
@@ -1025,17 +1063,12 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "(quietly) Sorting. Two folders this week."
+          "text": "(quietly) Two folders to sort this week. Inquirer, forty-one minutes. One copy of reply. Number three hundred eleven."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "One. The inquirer. Recording, forty-one minutes. Copy of the reply, one sheet. Receipt number 311."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Two. The repeat-dosing subject. Recording, thirty-eight minutes. Copies of notices, two. Round 3, Round 4. Same form. One digit different."
+          "text": "Repeat dosing subject, thirty-eight minutes. Two copies. Rounds three and four."
         },
         {
           "b": "silence",
@@ -1044,17 +1077,16 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Put the two on the desk and took a picture. Side by side. Writing out of focus."
+          "text": "Lay them one on top of the other and only one number's different. Shot them side by side. Text out of focus."
+        },
+        {
+          "b": "cue",
+          "text": "(A bundle of papers shifts.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Folder order. Inquirer, subject. Subject, inquirer. Switched twice. Looks wrong with either one first."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Leaving them in order of receipt. That's the rule."
+          "text": "Inquirer first. Then the subject."
         },
         {
           "b": "silence",
@@ -1063,12 +1095,26 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Coffee at the inquirer's house. Two apples at the subject's. Apples are in the bag."
+          "text": "That's even stranger. Switched them twice now."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "That's all."
+          "text": "Just go by order of receipt."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Had coffee at the inquirer's house. Got two apples from the subject."
+        },
+        {
+          "b": "cue",
+          "text": "(Bag unzips.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Still in here."
         },
         {
           "b": "cue",

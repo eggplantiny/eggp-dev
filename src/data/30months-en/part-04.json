@@ -41,27 +41,31 @@
         {
           "b": "speech",
           "who": "Host",
-          "text": "Here is the order restricting work assignments that took effect at six this morning. I'll just read the lists."
+          "text": "Here are the restrictions on work assignments in effect since six this morning. I'll read the suspended duties first."
         },
         {
           "b": "speech",
           "who": "Host",
-          "text": "Suspended. Passenger aviation. High-speed passenger rail. Solo operation of large cranes."
+          "text": "Passenger aviation, high-speed passenger rail, single-operator use of heavy cranes."
+        },
+        {
+          "b": "cue",
+          "text": "(Page turns.)"
         },
         {
           "b": "speech",
           "who": "Host",
-          "text": "Continuing. Power generation. Water supply. Oil refining. Freight rail. Communications repair. Maintenance."
+          "text": "The following services will continue. Power generation, water supply, oil refining, rail freight, telecommunications repair, maintenance."
         },
         {
           "b": "speech",
           "who": "Host",
-          "text": "If you work at one of the sites affected, please wait for notice from your own organization."
+          "text": "If you work in one of those six fields, please await instructions from your employer."
         },
         {
           "b": "speech",
           "who": "Host",
-          "text": "Essential infrastructure will be maintained. The next announcement is at twelve o'clock."
+          "text": "Essential infrastructure will be maintained. We'll repeat this announcement at noon."
         }
       ]
     },
@@ -89,60 +93,75 @@
         {
           "b": "speech",
           "who": "Carpool driver",
-          "text": "We leave at five thirty. Still missing one."
+          "text": "One more in the back. Could you move that bag?"
         },
         {
           "b": "speech",
           "who": "Passenger 1",
-          "text": "The one going to the water plant?"
+          "text": "Are they going to the water plant too?"
         },
         {
           "b": "speech",
           "who": "Carpool driver",
-          "text": "No, gas. Is the water plant here?"
+          "text": "Gas. We're still missing the one for the water plant…"
         },
         {
           "b": "speech",
           "who": "Passenger 1",
-          "text": "That's me."
+          "text": "That's me. Here, this can go on my lap."
+        },
+        {
+          "b": "speech",
+          "who": "Carpool driver",
+          "text": "Four eight. We're missing the one whose number ends in four eight. We've got to leave at five thirty."
         },
         {
           "b": "cue",
-          "text": "(A back door opens and closes.)"
+          "text": "(The rear door opens. Radio swells, then fades.)"
         },
         {
           "b": "speech",
           "who": "Passenger 2",
-          "text": "Sorry. I was waiting over where the bus comes."
+          "text": "Sorry. I was over there at the bus stop watching this side."
         },
         {
           "b": "speech",
           "who": "Carpool driver",
-          "text": "As of today, it doesn't. Your phone number ends in four eight, right?"
+          "text": "Last two digits of your phone number four eight?"
         },
         {
           "b": "speech",
           "who": "Passenger 2",
-          "text": "Yes. Next time I'll come straight here."
+          "text": "Yes. Same spot next time, right?"
         },
         {
           "b": "speech",
           "who": "Carpool driver",
-          "text": "If there's a next time, it's 5:25. Today it's gas first, then the water plant, then communications."
+          "text": "If it's me picking you up again. Be out here by twenty-five past. Gas first, then the water plant, then telecom."
         },
         {
           "b": "speech",
           "who": "Passenger 1",
-          "text": "Could you let me off at the east gate of the water plant, not the main gate? From the main gate it's another ten minutes on foot."
+          "text": "Could you drop me at the east gate at the water plant—"
         },
         {
           "b": "speech",
           "who": "Carpool driver",
-          "text": "East gate. Seat belts, please."
+          "text": "Tell me on the way."
+        },
+        {
+          "b": "speech",
+          "who": "Passenger 1",
+          "text": "I need to tell you now. If you let me out at the main gate it's a ten-minute walk back."
+        },
+        {
+          "b": "speech",
+          "who": "Carpool driver",
+          "text": "I'll put in the east gate. Both of you buckled up back there?"
         },
         {
           "b": "cue",
-          "text": "(Turn signal. The car pulls out. No announcement is heard from the bus stop.)"
+          "text": "(Buckle clicks. Turn signal. Car pulls away.)"
         }
       ]
     },
@@ -194,43 +213,43 @@
         {
           "b": "speech",
           "who": "Driver",
-          "text": "(quietly) Leave the engine running. Just five minutes."
+          "text": "(quietly) Better let it run five minutes."
         },
         {
           "b": "cue",
-          "text": "(Engine idling. Far off, a shutter coming down)"
+          "text": "(A shutter rolls down in the distance.)"
         },
         {
           "b": "speech",
           "who": "Driver",
-          "text": "(quietly) So the others all got parked yesterday."
+          "text": "Everybody else parked yesterday. I'm the only one…"
         },
         {
           "b": "cue",
-          "text": "(Inside the bus. Hand straps knocking together)"
+          "text": "(Handgrips knock together inside the bus.)"
         },
         {
           "b": "speech",
           "who": "Driver",
-          "text": "Fuel, three quarters. Do I need to write that down? …I'll write it down."
+          "text": "Fuel, three quarters."
         },
         {
           "b": "cue",
-          "text": "(Writing on paper)"
+          "text": "(Writing on paper.)"
         },
         {
           "b": "speech",
           "who": "Driver",
-          "text": "Lost and found, one umbrella. I'll take it to the office."
+          "text": "Umbrella. Take that to the office."
         },
         {
           "b": "cue",
-          "text": "(The engine goes on idling, then stops. Air brakes release)"
+          "text": "(The engine cuts out. Air hisses from the brakes.)"
         },
         {
           "b": "speech",
           "who": "Driver",
-          "text": "3479, parked. Where do you want the key?"
+          "text": "3479 parked. The key, uh, do I leave the key, too?"
         },
         {
           "b": "silence",
@@ -239,16 +258,16 @@
         {
           "b": "speech",
           "who": "Radio",
-          "text": "The key box in the office is fine."
+          "text": "Key box in the office."
         },
         {
           "b": "speech",
           "who": "Driver",
-          "text": "Understood."
+          "text": "Right. One umbrella too. Somebody left it on the bus."
         },
         {
           "b": "cue",
-          "text": "(A door closes. Footsteps move away)"
+          "text": "(Door closes. Footsteps recede.)"
         }
       ]
     },
@@ -329,22 +348,21 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "(quietly) Jungang-ro stop. 18:40."
+          "text": "(quietly) Jungang-ro. Six forty. The wind gets in where the timetable's torn there and it keeps—"
+        },
+        {
+          "b": "cue",
+          "text": "(Flapping subsides.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Timetable half torn off. Nobody waiting. One umbrella on the bench."
+          "text": "One umbrella on the bench. Nobody waiting."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Marks on the glass from an old notice, back when there was a strike. That one gave an end date."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Traffic going by. Trucks, nine. Cars, three. Bicycles, five."
+          "text": "There's a rectangle on the glass. Last time they went on strike they put a notice up here. Said how long it'd last."
         },
         {
           "b": "silence",
@@ -354,7 +372,12 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "First time counting more bicycles than cars."
+          "text": "So far nine trucks. Three cars. Five bikes."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Was it five? That's more than cars."
         },
         {
           "b": "cue",
@@ -418,17 +441,27 @@
         {
           "b": "speech",
           "who": "Observer",
-          "text": "Excuse me, can I ask something? Is it a rule, two people going around to the same valve?"
+          "text": "So if I stand here, can that one go?"
         },
         {
           "b": "speech",
-          "who": "Crew chief",
-          "text": "Yes."
+          "who": "Crew member",
+          "text": "Me?"
         },
         {
           "b": "speech",
           "who": "Observer",
-          "text": "It's just that one of you turns it and the other one only watches."
+          "text": "Yes. You were just watching the valve being turned. That's what I'm here for."
+        },
+        {
+          "b": "speech",
+          "who": "Crew chief",
+          "text": "I need that person here."
+        },
+        {
+          "b": "speech",
+          "who": "Observer",
+          "text": "So it's two to a valve and then me as well?"
         },
         {
           "b": "speech",
@@ -458,11 +491,20 @@
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "Same here. Moving on to the booster building."
+          "text": "Same here in the field. Moving to the booster station."
         },
         {
           "b": "cue",
-          "text": "(Two sets of footsteps. An iron door opens and closes. A pump starts up)"
+          "text": "(Two sets of footsteps. An iron door starts to close, then opens again.)"
+        },
+        {
+          "b": "speech",
+          "who": "Crew member",
+          "text": "Over here. Come on through."
+        },
+        {
+          "b": "cue",
+          "text": "(Iron door shuts. A pump starts up.)"
         },
         {
           "b": "speech",
@@ -492,12 +534,12 @@
         {
           "b": "speech",
           "who": "Observer",
-          "text": "If I learned something, could I help too?"
+          "text": "Where did you see the temperature?"
         },
         {
           "b": "speech",
-          "who": "Crew chief",
-          "text": "Right now watching is the job. Remember everything you see."
+          "who": "Crew member",
+          "text": "Come over this way. You need to be right here to see the numbers straight on."
         },
         {
           "b": "cue",
@@ -527,36 +569,36 @@
         {
           "b": "speech",
           "who": "Worker 1",
-          "text": "Yes, going up. Two of us today, so it's tight in the bucket. If I'd put on weight we'd be in trouble."
+          "text": "Going up. Hey, if you stand there, where am I supposed to put my gut?"
         },
         {
           "b": "speech",
           "who": "Worker 2",
-          "text": "(laughs) You're the one who did, boss."
+          "text": "(laughs) I left you all this room."
         },
         {
           "b": "speech",
           "who": "Worker 1",
-          "text": "So you squeeze over on the inside."
+          "text": "I'm risking my life sucking it in here. A little further in."
         },
         {
           "b": "cue",
-          "text": "(The bucket going up. The wind gets louder)"
+          "text": "(Bucket rising. Wind gets louder.)"
         },
         {
           "b": "speech",
           "who": "Worker 1",
-          "text": "Give me the hot stick. Left hand stays on the railing."
+          "text": "That's it. Keep your left hand there on the rail. Pass me the hot stick."
         },
         {
           "b": "speech",
           "who": "Worker 2",
-          "text": "Left hand, railing, yes."
+          "text": "Left hand on the rail. Got it."
         },
         {
           "b": "speech",
           "who": "Worker 2",
-          "text": "Two trainees coming next week, they say. Going on your crew, boss, from what I hear."
+          "text": "They say we're getting two trainees next week. Both going to your crew, they said. Where are we going to put them up here?"
         },
         {
           "b": "silence",
@@ -576,17 +618,17 @@
         {
           "b": "speech",
           "who": "Radio",
-          "text": "Yang Tae-sik's crew, 723 confirmed complete. Next section, 724."
+          "text": "723 confirmed complete. Next section, tower 724."
         },
         {
           "b": "speech",
           "who": "Worker 1",
-          "text": "Copy. Coming down. You drink some water before you go back up. Nobody can stay up here long in one go."
+          "text": "Copy. Coming down. Go get a drink of water. Can't stay up here too long at a stretch."
         },
         {
           "b": "speech",
           "who": "Worker 2",
-          "text": "You too, boss."
+          "text": "You come down and have some too, chief."
         },
         {
           "b": "speech",
@@ -596,7 +638,7 @@
         {
           "b": "speech",
           "who": "Worker 2",
-          "text": "(laughs) Since when?"
+          "text": "(laughs) Well, you can let that gut out now."
         },
         {
           "b": "cue",
@@ -637,35 +679,26 @@
         {
           "b": "speech",
           "who": "Server",
-          "text": "More soup?"
+          "text": "Another soup?"
         },
         {
           "b": "speech",
           "who": "Unidentified",
-          "text": "No, I'm fine. Oh, wait. Yes, please."
-        },
-        {
-          "b": "cue",
-          "text": "(Ladle)"
-        },
-        {
-          "b": "speech",
-          "who": "Unidentified",
-          "text": "I'm taking one back for somebody on shift, too. Here's the text."
+          "text": "No. Oh, yes, please. Mine in here, please. I've got one to take to the relief shift. Here's the text."
         },
         {
           "b": "speech",
           "who": "Server",
-          "text": "I'll give you the kind with a lid."
+          "text": "Leave this one, then. I'll get you some in a container with a lid."
         },
         {
           "b": "cue",
-          "text": "(Announcement chime)"
+          "text": "(Ladle against pot. PA chime.)"
         },
         {
           "b": "speech",
           "who": "Announcement",
-          "text": "Serving ends in thirty minutes. Seats are still available."
+          "text": "One hour and ten minutes until meal service ends. Plenty of seats available."
         },
         {
           "b": "silence",
@@ -675,12 +708,22 @@
         {
           "b": "speech",
           "who": "Unidentified",
-          "text": "Excuse me, is it all right if I sit here?"
+          "text": "Anyone sitting here?"
         },
         {
           "b": "speech",
           "who": "Unidentified",
-          "text": "Go ahead. Where do you work?"
+          "text": "Go ahead. Just slide that over this way."
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified",
+          "text": "I saw two soups."
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified",
+          "text": "Taking one over to somebody. Where do you work?"
         },
         {
           "b": "speech",
@@ -690,7 +733,7 @@
         {
           "b": "speech",
           "who": "Unidentified",
-          "text": "Ah, water. We're gas."
+          "text": "We're with gas."
         },
         {
           "b": "silence",
@@ -700,11 +743,11 @@
         {
           "b": "speech",
           "who": "Unidentified",
-          "text": "Your soup's getting cold. Eat."
+          "text": "Go ahead and eat. That'll get cold."
         },
         {
           "b": "cue",
-          "text": "(A child's voice. A tray being dragged)"
+          "text": "(Tray slides.)"
         },
         {
           "b": "speech",
@@ -714,22 +757,17 @@
         {
           "b": "speech",
           "who": "Unidentified",
-          "text": "Daddy's on nights. He'll be home in the morning. Let's finish this and go home and get some sleep."
+          "text": "Daddy's on nights. We'll go home and get some sleep and he'll be back in the morning."
         },
         {
           "b": "speech",
           "who": "Unidentified",
-          "text": "(passing by) This kimchi tastes like home."
+          "text": "(passing) Hey, their kimchi tastes like the stuff we make at home."
         },
         {
           "b": "speech",
           "who": "Unidentified",
-          "text": "Whose home?"
-        },
-        {
-          "b": "speech",
-          "who": "Unidentified",
-          "text": "Don't know. Somebody's."
+          "text": "Any more kimchi?"
         },
         {
           "b": "cue",
@@ -777,25 +815,34 @@
         {
           "b": "speech",
           "who": "Unidentified (woman)",
-          "text": "That's my name, all right. Forklift, 2004."
+          "text": "Forklift. 2004. That's my name."
         },
         {
           "b": "cue",
-          "text": "(A drawer is opened and closed. Several plastic cards are laid on the table.)"
+          "text": "(Drawer opens and shuts. Plastic cards slide to one side on the dining table, one at a time.)"
         },
         {
           "b": "speech",
           "who": "Unidentified (woman)",
-          "text": "Huh. It's still here."
+          "text": "Here it is. The front of this one…"
         },
         {
           "b": "cue",
-          "text": "(The picture goes back and forth between the front of a license and the text message. A finger points to the date on each to see whether they match.)"
+          "text": "(Points back and forth between the date of issue on the license and the date on the screen.)"
         },
         {
           "b": "speech",
           "who": "Unidentified (woman)",
-          "text": "1 if it's yours, N/A if it's not. Doesn't explain anything else."
+          "text": "Right. That day."
+        },
+        {
+          "b": "cue",
+          "text": "(Scrolls to the end of the message and back up.)"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified (woman)",
+          "text": "N/A. Well, that'd be if I'd never got one. I did get one, though."
         },
         {
           "b": "silence",
@@ -804,11 +851,20 @@
         {
           "b": "speech",
           "who": "Unidentified (woman)",
-          "text": "Okay, sending a 1."
+          "text": "One."
         },
         {
           "b": "cue",
-          "text": "(One digit is entered and sent. An automatic reply arrives.)"
+          "text": "(A 1 appears in the reply box. The cursor blinks after the digit.)"
+        },
+        {
+          "b": "speech",
+          "who": "Unidentified (woman)",
+          "text": "They'll ask me more once I send this, won't they?"
+        },
+        {
+          "b": "cue",
+          "text": "(Send. Almost immediately, a message tone.)"
         },
         {
           "b": "speech",
@@ -817,12 +873,12 @@
         },
         {
           "b": "cue",
-          "text": "(The screen is pulled down twice. There is no further message.)"
+          "text": "(Scrolls down twice.)"
         },
         {
           "b": "speech",
           "who": "Unidentified (woman)",
-          "text": "That's it, then."
+          "text": "That's all you're going to ask me?"
         },
         {
           "b": "cue",
@@ -834,7 +890,7 @@
       "kind": "record",
       "id": "0069",
       "type": "FR",
-      "source": "Harbor pilot boat · boarding recording",
+      "source": "Harbor pilot boat · boarding record",
       "time": "Day 22 06:10",
       "provenance": "Collected Day 23 14:00 · C-2",
       "preservation": "partial",
@@ -856,37 +912,27 @@
         {
           "b": "speech",
           "who": "Pilot",
-          "text": "Copy. Let's look at the wind first. Northwest, 12 knots. Here we go."
+          "text": "Hold on. Northwest twelve knots. What's the tide doing?"
         },
         {
           "b": "speech",
           "who": "Crew",
-          "text": "Ladder secured and checked."
+          "text": "Tail end of the flood. Ladder confirmed secure."
         },
         {
           "b": "speech",
           "who": "Pilot",
-          "text": "Tide?"
+          "text": "Can you see both tugs?"
         },
         {
           "b": "speech",
           "who": "Crew",
-          "text": "Tail end of the flood."
+          "text": "Yes. One at the bow, one at the stern. Standing by."
         },
         {
           "b": "speech",
           "who": "Pilot",
-          "text": "Where are the two tugs?"
-        },
-        {
-          "b": "speech",
-          "who": "Crew",
-          "text": "One at the bow, one at the stern. Standing by."
-        },
-        {
-          "b": "speech",
-          "who": "Pilot",
-          "text": "You can look at the ship later. Look at the wind and the water first."
+          "text": "Check the one at the stern again for me."
         },
         {
           "b": "silence",
@@ -896,17 +942,17 @@
         {
           "b": "speech",
           "who": "Crew",
-          "text": "Ladder going down."
+          "text": "Stern tug standing by. Ladder coming down."
         },
         {
           "b": "speech",
           "who": "Pilot",
-          "text": "One rung at a time. Right hand on before the left lets go."
+          "text": "Get a grip with your right hand first. Don't let go with your left yet."
         },
         {
           "b": "speech",
           "who": "Crew",
-          "text": "Right hand on before the left, yes."
+          "text": "Got it."
         },
         {
           "b": "speech",
@@ -985,17 +1031,17 @@
       "blocks": [
         {
           "b": "cue",
-          "text": "(Recording starts. Indoors. Through the wall, the low sound of an equipment fan)"
+          "text": "(Recording begins. Low hum of a fan. Typing through the wall.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "(quietly) Next room, 22:30. Fan. Keyboard. No voice."
+          "text": "(quietly) Ten thirty. Home. Filed today, one from the water plant, one from the cafeteria. Two copies of ledgers."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Sorted today. One from the water plant. One from the cafeteria. Two ledger copies."
+          "text": "That sound now is from the next room. Does it come through that loud even from here?"
         },
         {
           "b": "silence",
@@ -1005,30 +1051,42 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Dinner left at the door, still as it was."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Water's on."
+          "text": "Doesn't pick up voices."
         },
         {
           "b": "cue",
-          "text": "(A tap being turned on and off.)"
+          "text": "(A tap turns on nearby.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Hall light on."
+          "text": "Water's running fine."
         },
         {
           "b": "cue",
-          "text": "(The typing on the other side of the wall stops for a moment, then starts again.)"
+          "text": "(Water stops. Footsteps.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Dinner, as it was."
+          "text": "Hall light works. Dinner outside the door is…"
+        },
+        {
+          "b": "cue",
+          "text": "(Typing stops.)"
+        },
+        {
+          "b": "silence",
+          "sec": 4
+        },
+        {
+          "b": "cue",
+          "text": "(Typing again.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Still there."
         },
         {
           "b": "cue",

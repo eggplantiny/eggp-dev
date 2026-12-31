@@ -61,42 +61,62 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to start with the order you follow when you open up a unit."
+          "text": "How many did you open up this week?"
         },
         {
           "b": "speech",
           "who": "Kim Kyung-sook",
-          "text": "Can it be stopped? That's what you ask first. If it can, you open it up and look. If it can't, you stand here and listen, and you go by that."
+          "text": "Six. Three we closed up as they were and got running, two we changed parts on, one we couldn't run."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Could it be stopped this week?"
+          "text": "Even to close one up as it was you have to open it to find out, right?"
         },
         {
           "b": "speech",
           "who": "Kim Kyung-sook",
-          "text": "We transferred the load and stopped it. You transfer it, and the two on either side run in its place. So when you've got one open, you're listening to the other two at the same time. The open one's quiet, and if the two next to it are whining higher than usual, you can't leave it open long."
+          "text": "Of course. That's why the first thing I ask is, can you stop it? They say they can't, I go and listen."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And once it's open?"
+          "text": "How did you stop them this week?"
         },
         {
           "b": "speech",
           "who": "Kim Kyung-sook",
-          "text": "Coupling cover comes off. Before you take it off, there's a line of paint across the top. Half on this side, half on that side. You go over it with your hand first, see if the two halves meet. By eye they look like they do. With your hand you catch the ridge."
+          "text": "Transferred the load. You've got two more, one either side. They run in its place. So I've got one open and I have to listen to two. If the ones above and below start singing higher than usual I can't keep that one open long."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And if you catch a ridge?"
+          "text": "What's the first thing you look at when you open one?"
         },
         {
           "b": "speech",
           "who": "Kim Kyung-sook",
-          "text": "Write it down. How far it's off. Then open the bearing housing, check the color of the grease, rub some between your fingers. I've been doing that for twenty-two years. Nothing new there."
+          "text": "See here on the coupling guard there's a line of paint. Half on this side, half on that. Here, look. Lines up, right?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Yes."
+        },
+        {
+          "b": "speech",
+          "who": "Kim Kyung-sook",
+          "text": "Run your hand all the way along it like this and there's a little step here."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Oh, here."
+        },
+        {
+          "b": "speech",
+          "who": "Kim Kyung-sook",
+          "text": "Write down how far it's off, take the guard off. Open the bearing housing, look at the color of the grease, rub some between your fingers. Up to there it's been the same for twenty-two years."
         },
         {
           "b": "silence",
@@ -105,37 +125,37 @@
         {
           "b": "speech",
           "who": "Kim Kyung-sook",
-          "text": "What comes next, that's new. A thing needs changing and you can't change it. You write \"materials pending\" in the ledger and you close it back up. The order for closing is the order for opening, backwards."
+          "text": "Then if I think this needs replacing, I write “awaiting materials” in the ledger and put it all back together in reverse order."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What happens to the ones you close back up?"
+          "text": "Those three you mentioned—"
         },
         {
           "b": "speech",
           "who": "Kim Kyung-sook",
-          "text": "We run them. We run them and we listen. If it sounds the same as yesterday, you let it go for today. If it's different, you stop it. That's why it all comes down to whether you can stop it."
+          "text": "Yes. Run it and listen again. Sounds the same as yesterday, you let it go for today. Changes, you have to stop it. That's what I said I ask them, remember? Can you stop it?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask about the person you work with."
+          "text": "Two of you do this?"
         },
         {
           "b": "speech",
           "who": "Kim Kyung-sook",
-          "text": "I've got one. Four months now. Small hands, so the wrench gets held up short, and if you hold it short, your body goes along with it when you tighten. When I see that, I fix it. Hold it like that and it'll slip on you."
+          "text": "My partner's four months in. Small hands, keeps choking up on the wrench. You can tell when it's time to tighten. Whole body goes this far with it. Every time I say, that grip's going to slip, try again."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And after that?"
+          "text": "Any work alone yet?"
         },
         {
           "b": "speech",
           "who": "Kim Kyung-sook",
-          "text": "After that… is when I'm not here. We haven't tried that yet. This week the two of us opened six. Three we closed up and just ran, two we changed, and one we couldn't get going. That's this week."
+          "text": "My partner alone? So far we've only done it together."
         }
       ]
     },
@@ -199,33 +219,33 @@
           "b": "post",
           "ts": "21:00",
           "who": "A",
-          "text": "I'm on the eleventh floor and the water slowed to a trickle while I was giving my kid a bath. Does anyone in the basement have water?"
+          "text": "eleventh floor here. washing my kid and suddenly the water's down to a thread. anyone getting water in the basement?"
         },
         {
           "b": "post",
           "ts": "21:06",
           "who": "B",
-          "text": "The basement has it. Eleven is weak. I've just been to the management office and they said it's a transfer period. Here's a photo of the meter box. They said to wait if the needle is below the line",
+          "text": "running in the basement weak on eleven. just went to the management office here's a photo. it's load transfer time so they said if the needle's below that line just wait",
           "re": "A"
         },
         {
           "b": "post",
           "ts": "21:13",
           "who": "C",
-          "text": "I leave for work at eleven, and I need to fill some containers before then. Does anyone know what time the repair crew is coming?"
+          "text": "I start work at eleven so I need to fill up before that any idea when the repair crew's coming?"
         },
         {
           "b": "post",
           "ts": "21:19",
           "who": "B",
-          "text": "They go in the order the reports came in, so they won't give a time. They said you can hear it when the machine room in the basement comes on, so listen for that",
+          "text": "can't give a time because they go in order of requests. they said you'll hear it when the machinery kicks in downstairs",
           "re": "C"
         },
         {
           "b": "post",
           "ts": "21:41",
           "who": "A",
-          "text": "I heard it. The needle is coming up. I went ahead and put my kid to bed",
+          "text": "just heard it needle's coming up. went ahead and put my kid to bed",
           "re": "B"
         }
       ]
@@ -267,17 +287,17 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I understand you came for the transfer training. What did you bring with you?"
+          "text": "Is this what you used to teach today?"
         },
         {
           "b": "speech",
           "who": "Mechanic",
-          "text": "One sheet of paper. Start-up order for a compressor. It's what we used over there."
+          "text": "Yes. Brought it from there. Compressor startup sequence."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How did you arrive at that order?"
+          "text": "Is that how you learned, from one sheet?"
         },
         {
           "b": "speech",
@@ -287,22 +307,22 @@
         {
           "b": "speech",
           "who": "Mechanic",
-          "text": "First time, figured we just got a bad one. Second time I took it apart myself. Opened it up and it'd gone in the same place inside as the first one, exactly. That's when we started getting it down on paper, and once we'd broken the third, the paper was right."
+          "text": "First one I figured we'd got a bad part. Changed the seal. Sometimes twice a month. Second one I took apart myself and inside it had gone in that very same spot."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What did you do between the first and the second?"
+          "text": "That's when you started writing it down."
         },
         {
           "b": "speech",
           "who": "Mechanic",
-          "text": "Changed the seal. Twice. We were going through that seal twice a month over there. Thought you change it and that's that. That it was the order, we didn't get that till we had the third one open."
+          "text": "That's when I made the sheet. Third time we broke one, took it apart, there it was again. Oh, we don't need to keep changing seals, it's the order we… That's when we finally got that sheet right."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "May I ask why it couldn't have been known beforehand?"
+          "text": "Nobody knew before that?"
         },
         {
           "b": "silence",
@@ -311,37 +331,37 @@
         {
           "b": "speech",
           "who": "Mechanic",
-          "text": "I think about that too, you know. Whether nobody ever saw it. Whether somebody knew and didn't say. Whether there was already nobody left to ask."
+          "text": "Who knows. I think about that myself. Did nobody see it? Did somebody see it and keep quiet? Were we already out of people to ask by then?"
         },
         {
           "b": "speech",
           "who": "Mechanic",
-          "text": "Which of the three, still don't know. Comes out the same whichever, so. All three machines, it was the same place that went."
+          "text": "What I know is all three went in the same spot."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How do you look after that order now?"
+          "text": "So you give this out to newcomers?"
         },
         {
           "b": "speech",
           "who": "Mechanic",
-          "text": "Paper's up on the wall by the machine. Anybody new, we have them read it out loud, once. Some of them read it twice. That's their business."
+          "text": "Put it up on the wall. Beside the machine. Stand them in front of it and say, read it out loud once. Some read it twice before they go."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What will you be leaving with us here?"
+          "text": "What will you be leaving here?"
         },
         {
           "b": "speech",
           "who": "Mechanic",
-          "text": "Copy of that paper, and a count of how many times we changed the seal. And I was in your pump room earlier, and it looks to me like you haven't broken one yet. So whoever knows is still here. Ask while they're here. Wanted to say that much before I go."
+          "text": "A copy of this and a count of seal changes. Had a look in your pump room earlier and it doesn't look like you've broken one yet. Must be somebody here who knows. I want to tell them before I leave, ask while you've got them."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How are things there now?"
+          "text": "How are things over there now?"
         },
         {
           "b": "silence",
@@ -355,7 +375,7 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask how you came to be here."
+          "text": "How you came to be here—"
         },
         {
           "b": "speech",
@@ -368,7 +388,7 @@
       "kind": "record",
       "id": "0328",
       "type": "FR",
-      "source": "Stopped machine room · continuous recording",
+      "source": "Machine room during shutdown · continuous recording",
       "time": "Day 379 10:20",
       "provenance": "Collected Day 380 09:00 · C-2",
       "preservation": "full",
@@ -403,16 +423,16 @@
         {
           "b": "speech",
           "who": "Patrol",
-          "text": "(to self) Nothing abnormal, sure. It's stopped. That's the abnormal part."
+          "text": "(quietly) It's not running, what could…"
         },
         {
           "b": "cue",
-          "text": "(A flashlight switch. A few footsteps. They stop.)"
+          "text": "(Switch clicks. Footsteps stop after a couple of paces.)"
         },
         {
           "b": "speech",
           "who": "Patrol",
-          "text": "(to self) The drip pan. That needs changing. It's going to eat into the floor."
+          "text": "Better change that drip pan. It'll wear a hole in the floor."
         },
         {
           "b": "cue",
@@ -452,27 +472,30 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "(quietly) Laid-up yard. 15:00."
+          "text": "(quietly) Yard for laid-up equipment. Three o'clock. Fourteen covered, three in the open."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Under tarps, fourteen. Not under tarps, three."
+          "text": "First row here. Compressor C-4, regional oxygen. Top of the stopped equipment list too."
+        },
+        {
+          "b": "cue",
+          "text": "(Footsteps.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Reading labels. Compressor C-4. Regional oxygen. The name on the first line of the list, start of this month."
+          "text": "Right side of the front row, pump casing. No tarp on this one. Unit 4 feedwater. Down here under it in plastic… one sheet inside."
+        },
+        {
+          "b": "cue",
+          "text": "(Paper slides out.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "One of the three not under tarps. Pump casing. Feed pump, Unit 4. Below the label, a clear sleeve, one sheet of paper."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Reading it. Reassembly checklist. Six items. Five checked off. The sixth."
+          "text": "Reassembly checklist. One two three four five checked off. Six."
         },
         {
           "b": "speech",
@@ -486,17 +509,17 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "No document number next to it. No other paper in the sleeve."
+          "text": "No document number. Nothing attached behind it."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Asked the yard keeper. That kind of record doesn't come here. It would be in the machine room. Asked the machine room. They don't have it."
+          "text": "Caretaker said that record wouldn't come here, it'd be over at the machine room. Asked the machine room and they said they didn't have it."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Looked through the preservation office index. Not there."
+          "text": "Wasn't in the preservation office catalog either."
         },
         {
           "b": "silence",
@@ -505,12 +528,16 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "They're short of tarps. More next week, they say. What's arriving and what exists. Started to write that, stopped."
+          "text": "Short of tarps, they say. Next week at the earliest."
+        },
+        {
+          "b": "cue",
+          "text": "(Footsteps. One shutter click.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "One photo. All fourteen and the casing in the frame."
+          "text": "One from here. All fourteen and the casing."
         },
         {
           "b": "cue",
@@ -536,7 +563,7 @@
         {
           "b": "ledger",
           "name": "Failure investigation record (excerpt)",
-          "rows": "Equipment             Feed pump, Unit 4 system\nType of failure       Damage to casing fastenings\nWhat happened         Abnormal vibration during restart after teardown inspection. Stopped.\nStatement, quoted     \"I heard the crew chief changed the order.\"\n                      \"I don't know how it was changed.\"\nFinding               Cause unclear. To prevent recurrence: review fastening procedure.\nAction                Casing moved to laid-up yard. Replacement pump on transfer operation."
+          "rows": "Equipment             Feed pump, Unit 4 system\nType of failure       Damage to casing fastenings\nWhat happened         Abnormal vibration during restart after teardown inspection. Stopped.\nStatement, quoted     \"I heard the crew chief changed the order.\"\n                      \"I don't know how it was changed.\"\nFinding               Cause unclear. To prevent recurrence: review fastening procedure.\nAction                Casing moved to laid-up yard. Load transferred to replacement pump."
         }
       ]
     },
@@ -559,57 +586,57 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What records did you look at for the investigation?"
+          "text": "What did you use to write up how it failed?"
         },
         {
           "b": "speech",
           "who": "Maintenance worker",
-          "text": "The maintenance log, the handover ledger, and then the training video. You have to go through everything to fill in the box for what happened."
+          "text": "Maintenance log and handover ledger. Watched the training video too."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What did you see in the video?"
+          "text": "Where in those does it say the order changed—"
         },
         {
           "b": "speech",
           "who": "Maintenance worker",
-          "text": "There's a part about the order. With the hands pointing. But what they're pointing at is off the screen."
+          "text": "It's in the video. But his hand goes this way and there's got to be something at the end of it, right? Nothing. The picture stops here."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How many times did you watch it?"
+          "text": "“There, the one under the pipe over there.” Is that the part you mean?"
         },
         {
           "b": "speech",
           "who": "Maintenance worker",
-          "text": "Twenty or so. By the end I had the sound off, so I'd only be watching the hands. The hands move three times. They point, they point, and then they do like they're turning something. I think those three are the order, but there's nothing to show what they're pointing at."
+          "text": "Yes. Played it about twenty times. Toward the end I turned the sound off. Just watching his hand there are three moves. Points once, points again, makes a turning motion. I thought maybe that was the sequence."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Did you know where the camera was?"
+          "text": "Did you go to the spot it was filmed from?"
         },
         {
           "b": "speech",
           "who": "Maintenance worker",
-          "text": "By the door. It's the only outlet. I measured the angle from there and got it down to three candidates. Low on the pipes. I couldn't settle which of the three."
+          "text": "By the door. The only outlet was there. Measured the angle from there and narrowed it down to three possibilities. Under the pipe."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And the person who gave the statement?"
+          "text": "And no further than three—"
         },
         {
           "b": "speech",
           "who": "Maintenance worker",
-          "text": "The file just has the statement. The name's withheld. All they said was that they'd heard it. They don't know the actual order either."
+          "text": "Right. One person said they'd heard he'd changed it, but even they didn't know how. The statement's in the papers we got, name blacked out."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Did you look for someone who knows the order?"
+          "text": "You couldn't find anyone else?"
         },
         {
           "b": "speech",
@@ -623,22 +650,32 @@
         {
           "b": "speech",
           "who": "Maintenance worker",
-          "text": "On paper it is over. Cause unclear. Those two words. The casing went to the yard, and we had a replacement pump transferred in and that's what's running."
+          "text": "Oh, on paper it is over. “Cause unclear.” Just those five characters. Sent the casing to the yard and we're running a replacement pump with the load transferred to it now."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What is being done about preventing a recurrence?"
+          "text": "How did you tighten that one?"
         },
         {
           "b": "speech",
           "who": "Maintenance worker",
-          "text": "We put monitoring on the replacement pump. Vibration, temperature. The fastening we did in the order in the manual. We don't know any other order."
+          "text": "By the manual."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "But it says the manual might be wrong—"
         },
         {
           "b": "speech",
           "who": "Maintenance worker",
-          "text": "There's a statement in the file that the manual could be wrong, but the manual's the only thing we have to go back to. I didn't write that in the file. There wasn't a box for it."
+          "text": "Yes. We read that too. So this time we've put in instruments to measure vibration and temperature."
+        },
+        {
+          "b": "speech",
+          "who": "Maintenance worker",
+          "text": "For tightening, that's the only order we know."
         }
       ]
     },
@@ -713,62 +750,62 @@
         {
           "b": "speech",
           "who": "Collector",
-          "text": "I would like to ask about the night the water pressure fell."
+          "text": "What time did you get off work that day?"
         },
         {
           "b": "speech",
           "who": "Lee Soo-yeon",
-          "text": "I was on nights that day. I go on at six and get off at two, and my mother's medicine is at 3:30. I got home and there was just a trickle coming out."
+          "text": "Went in at six in the evening and got out at two in the morning. Got home and there was just a trickle from the tap. I had to give Mom her medicine at three thirty."
         },
         {
           "b": "speech",
           "who": "Collector",
-          "text": "What did you do?"
+          "text": "Did she take it?"
         },
         {
           "b": "speech",
           "who": "Lee Soo-yeon",
-          "text": "Well, I couldn't give her the medicine with nothing to drink. I had some barley tea already boiled, so I gave it to her with that. Then I left the tap open and waited for the sound from the basement."
+          "text": "I had some barley tea I'd boiled. Gave it to her with that and just left the tap open. Till the sound came up from the basement."
         },
         {
           "b": "speech",
           "who": "Collector",
-          "text": "The sound from the basement?"
+          "text": "What sound?"
         },
         {
           "b": "speech",
           "who": "Lee Soo-yeon",
-          "text": "The pump in the machine room. When it comes on, you get the sound up through the floor. Listening for that is my job at the plant, so I hear it at home too. Everybody else says they watch the needle on the meter. With me the sound comes first."
+          "text": "Pump coming on. Some people go out to check the meter but I can tell through the floor without moving. I've been listening to that sound all shift at the power plant."
         },
         {
           "b": "speech",
           "who": "Collector",
-          "text": "And while you were waiting?"
+          "text": "Were you awake that whole time?"
         },
         {
           "b": "speech",
           "who": "Lee Soo-yeon",
-          "text": "I looked at my notebook. The shift schedule's in the front, the medicine times are in the back. I went back and forth, working out the next day. If I'm on mornings, I have to ask next door to give my mother her morning medicine, so then what time do I go and ask. I wrote down things like that."
+          "text": "I went through my notebook. Shifts in the front, medication schedule in the back. If I'm on tomorrow morning I'll have to ask next door to give her the morning dose, what time can I go over and ask? Flipping back and forth, fitting things like that together."
         },
         {
           "b": "speech",
           "who": "Collector",
-          "text": "I understand one of your neighbors came by that night."
+          "text": "I heard the neighbor next door came over that day too—"
         },
         {
           "b": "speech",
           "who": "Lee Soo-yeon",
-          "text": "From downstairs. Came up, didn't knock, just said it and went. Still not on. I know, I said. They keep water stored at their place, too."
+          "text": "No. Downstairs. They store up water too. Come up the stairs, stand outside our door and say, hasn't come on yet, and go right back down. Don't even knock."
         },
         {
           "b": "speech",
           "who": "Collector",
-          "text": "When did it restart?"
+          "text": "Did you open the door?"
         },
         {
           "b": "speech",
           "who": "Lee Soo-yeon",
-          "text": "4:10. I heard it, and about two minutes later the water came back up. So I washed my mother's cup, washed mine, and went to sleep at five."
+          "text": "I just said from inside, I know."
         },
         {
           "b": "silence",
@@ -777,7 +814,17 @@
         {
           "b": "speech",
           "who": "Lee Soo-yeon",
-          "text": "If there'd been somebody to ask, I'd have asked. There wasn't, so I just waited. I'm good at waiting. That's what a shift is."
+          "text": "It started running at four ten. About two minutes later the stream got stronger. That's when I washed Mom's cup and washed mine."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "What time did you get to sleep?"
+        },
+        {
+          "b": "speech",
+          "who": "Lee Soo-yeon",
+          "text": "Five."
         }
       ]
     },
@@ -826,41 +873,48 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "(quietly) 22:00. Window."
+          "text": "(quietly) Ten o'clock. Every other streetlight on. Just like the notice said."
+        },
+        {
+          "b": "cue",
+          "text": "(Notebook pages turn.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Every other streetlight on. As the notice said."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Took out the first-year notebook. Opened it at three hundred sixty-some days ago. Read it. Closed it again."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Handwriting then, bigger than now. Sentences then, longer than now. Writing down only that."
+          "text": "First-year notebook. Three hundred sixty-some days ago. Here."
         },
         {
           "b": "silence",
           "sec": 7
         },
         {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Apartment building at the end of the alley. Pump sound from the basement. Three of four. One on transfer operation."
+          "b": "cue",
+          "text": "(Notebook closes.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Shops with shutters down, six. Lit windows, not counting anymore."
+          "text": "Big handwriting. Long sentences."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "One photo. From the window."
+          "text": "Apartments at the end of the alley. Three of four pumps running, one on load transfer. Sound coming up from the basement."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Six shutters down. Not counting windows."
+        },
+        {
+          "b": "cue",
+          "text": "(Shutter.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One shot from the window."
         },
         {
           "b": "cue",

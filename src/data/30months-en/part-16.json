@@ -41,7 +41,7 @@
         {
           "b": "speech",
           "who": "Receiving inspector",
-          "text": "(into radio) Pier office. Say again?"
+          "text": "(over radio) Pier office. Give me the quantities again first."
         },
         {
           "b": "speech",
@@ -51,51 +51,55 @@
         {
           "b": "speech",
           "who": "Receiving inspector",
-          "text": "Twenty-eight. Eight catalyst. Got it."
+          "text": "Twenty-eight for Tuesday. Got it."
         },
         {
           "b": "cue",
-          "text": "(The radio cuts off. A pen.)"
+          "text": "(Radio cuts out. Pen on paper.)"
         },
         {
           "b": "speech",
           "who": "Signaler",
-          "text": "Twenty-eight's two hours. We'll be done before ten."
+          "text": "Two hours to get it off, then. Before ten."
         },
         {
           "b": "speech",
           "who": "Receiving inspector",
-          "text": "If it matches the manifest."
+          "text": "If it's twenty-eight."
         },
         {
           "b": "speech",
           "who": "Signaler",
-          "text": "Has it ever not matched?"
+          "text": "Could be more?"
         },
         {
           "b": "speech",
           "who": "Receiving inspector",
-          "text": "Once, last month. Two pallets."
+          "text": "Two short last month. Twenty-six."
         },
         {
           "b": "speech",
           "who": "Signaler",
-          "text": "So what did you do?"
+          "text": "How many spots should I clear, then?"
         },
         {
           "b": "speech",
           "who": "Receiving inspector",
-          "text": "Wrote down twenty-six. Writing it down's my job. (sets down a cup) You keep twenty-eight spaces open. If twenty-six show up, you've got two left over."
+          "text": "Twenty-eight. If two end up empty leave them empty."
         },
         {
           "b": "speech",
           "who": "Signaler",
-          "text": "At my old terminal the container numbers came up on a screen. If it didn't come up, it wasn't there."
+          "text": "At my old terminal I just had to clear as many as came up on the screen."
+        },
+        {
+          "b": "cue",
+          "text": "(Cup set down.)"
         },
         {
           "b": "speech",
           "who": "Receiving inspector",
-          "text": "Here, I'm the screen."
+          "text": "I'd like to see that screen myself."
         },
         {
           "b": "silence",
@@ -105,26 +109,26 @@
         {
           "b": "speech",
           "who": "Signaler",
-          "text": "We're on Crane 2 today. There's a strand sticking up on Crane 1's wire. I put in for maintenance."
+          "text": "Let's use crane two today. That loose strand on the wire rope on one is still sticking up."
         },
         {
           "b": "speech",
           "who": "Receiving inspector",
-          "text": "When?"
+          "text": "We put in for maintenance."
         },
         {
           "b": "speech",
           "who": "Signaler",
-          "text": "Thursday of last week. I haven't heard back."
+          "text": "Last Thursday. No reply yet."
         },
         {
           "b": "speech",
           "who": "Receiving inspector",
-          "text": "Crane 2, then. And get the two cold containers off first."
+          "text": "Two, then. Both cold units first."
         },
         {
           "b": "cue",
-          "text": "(A chair. The door opens.)"
+          "text": "(Chair moves. Door opens.)"
         }
       ]
     },
@@ -155,61 +159,71 @@
         {
           "b": "speech",
           "who": "Signaler",
-          "text": "Is that it?"
+          "text": "Next one!"
         },
         {
           "b": "speech",
           "who": "Deck",
-          "text": "That's it. No more."
+          "text": "That's it."
         },
         {
           "b": "speech",
           "who": "Signaler",
-          "text": "The manifest says twenty-eight."
+          "text": "Should be three more."
         },
         {
           "b": "speech",
           "who": "Deck",
-          "text": "That's what got loaded. We bring what they put on."
+          "text": "Everything they loaded's off. Look, right here."
         },
         {
           "b": "speech",
           "who": "Signaler",
-          "text": "(into radio) Office. It stopped at twenty-five. All eight catalyst came, and there's nine filter media."
+          "text": "(over radio) Office. They say twenty-five's the lot. Got all eight catalyst, nine filter media."
         },
         {
           "b": "speech",
           "who": "Receiving inspector",
-          "text": "(on radio) Twenty-five. Nine filter media. Take it off as is. I'll write up the shortage."
+          "text": "(over radio) Nine filter media. Finish unloading. I'll log the shortfall."
         },
         {
           "b": "speech",
           "who": "Signaler",
-          "text": "(into radio) Do you want me to ask the ship?"
+          "text": "(over radio) Want me to ask them anything else here?"
         },
         {
           "b": "speech",
           "who": "Receiving inspector",
-          "text": "(on radio) Ask them and you'll get the same answer. They bring what gets put on. Take it off."
+          "text": "(over radio) What did they say?"
+        },
+        {
+          "b": "speech",
+          "who": "Signaler",
+          "text": "(over radio) They've unloaded everything they were given."
+        },
+        {
+          "b": "speech",
+          "who": "Receiving inspector",
+          "text": "(over radio) That's enough then."
         },
         {
           "b": "cue",
-          "text": "(The crane. A pallet being set down.)"
+          "text": "(Pallet settles.)"
         },
         {
           "b": "speech",
           "who": "Deck",
-          "text": "Hey, the catalyst's going to look a little different. It's paler than last time. We noticed it when they were loading."
+          "text": "Hold on. That catalyst is a little pale. Compared to last time. It was like that when they loaded it."
         },
         {
           "b": "speech",
           "who": "Signaler",
-          "text": "We don't look at color. Just the count."
+          "text": "We just count them."
         },
         {
           "b": "speech",
           "who": "Deck",
-          "text": "I'm just telling you. So nobody says it was us, later on."
+          "text": "That's why I'm telling you it was like that when they loaded it. Don't come back to us about it later."
         },
         {
           "b": "silence",
@@ -218,21 +232,21 @@
         {
           "b": "speech",
           "who": "Signaler",
-          "text": "(into radio) Office. The deck's saying the catalyst looks pale."
+          "text": "(over radio) Office, anywhere to put down the color of the catalyst? Deck says it's pale."
         },
         {
           "b": "speech",
           "who": "Receiving inspector",
-          "text": "(on radio) There's no box for color. Pull one bag as a sample and put it aside. I'll send it to the lab."
+          "text": "(over radio) No space for that… Set one bag aside. For the lab."
         },
         {
           "b": "speech",
           "who": "Signaler",
-          "text": "One sample. Okay."
+          "text": "(over radio) Right. One bag."
         },
         {
           "b": "cue",
-          "text": "(Pallets. A whistle.)"
+          "text": "(Pallets moving. Whistle.)"
         }
       ]
     },
@@ -248,9 +262,9 @@
       "blocks": [
         {
           "b": "ledger",
-          "name": "Arrivals inspection ledger (weekly)",
-          "rows": "Tue   NW-2   Manifest 28 · Actual 25 · Short 3 (filter media)   Shortage report sent\nWed   S-1    Manifest 14 · Actual 14                            Conforming\nFri   NW-2   Manifest 30 · Actual 30                            Conforming",
-          "note": "1 bag of sample catalyst from Tuesday's shipment transferred to lab.\nArrivals next week: Tue NW-2 · Wed S-1 · Fri NW-2. No change."
+          "name": "Arrivals inspection log (weekly)",
+          "rows": "Tue  NW-2   Manifest 28 · Actual 25 · Short 3 (filter media)   Shortfall report sent\nWed  S-1    Manifest 14 · Actual 14                            Compliant\nFri  NW-2   Manifest 30 · Actual 30                            Compliant",
+          "note": "Tuesday shipment inspected at unloading on Day 183. Catalyst sample, 1 bag, transferred to lab.\nNext week's scheduled arrivals: Tue NW-2 · Wed S-1 · Fri NW-2. No change."
         }
       ]
     },
@@ -305,17 +319,17 @@
         {
           "b": "speech",
           "who": "Receiving inspector",
-          "text": "Have you got a minute? It's this."
+          "text": "Have you seen Tuesday's report?"
         },
         {
           "b": "speech",
           "who": "Corridor supply officer",
-          "text": "What is it?"
+          "text": "Three empty valve boxes?"
         },
         {
           "b": "speech",
           "who": "Receiving inspector",
-          "text": "Last week's ledger. Tuesday was three short. That makes three times. Quantity, grade, quantity."
+          "text": "Yes. That's three times now. Filter media, catalyst grade, now valves."
         },
         {
           "b": "speech",
@@ -325,12 +339,12 @@
         {
           "b": "speech",
           "who": "Receiving inspector",
-          "text": "And no reply. It's overdue."
+          "text": "Still no reply as of yesterday either."
         },
         {
           "b": "speech",
           "who": "Corridor supply officer",
-          "text": "Saw that, too."
+          "text": "Yeah."
         },
         {
           "b": "silence",
@@ -353,12 +367,12 @@
         {
           "b": "speech",
           "who": "Receiving inspector",
-          "text": "…That's it?"
+          "text": "Not a single one?"
         },
         {
           "b": "speech",
           "who": "Corridor supply officer",
-          "text": "That's it. I can't say there's no one. Today there's no one. And day after tomorrow, in the morning, it's that ship again."
+          "text": "Not today. Same ship the morning after tomorrow. Here, take this down."
         },
         {
           "b": "cue",
@@ -367,22 +381,12 @@
         {
           "b": "speech",
           "who": "Corridor supply officer",
-          "text": "Day after tomorrow, Tuesday. NW-2, scheduled ship, berths at seven. Ten catalyst, fourteen filter media, six valve boxes. Two cold containers, and those come first. Pull another sample for the lab."
+          "text": "Day after tomorrow, Tuesday. NW-2 alongside at seven. Ten catalyst, fourteen filter media, six valve boxes. Both cold units first. Set another sample aside."
         },
         {
           "b": "speech",
           "who": "Receiving inspector",
-          "text": "Can I ask you something?"
-        },
-        {
-          "b": "speech",
-          "who": "Corridor supply officer",
-          "text": "Yeah."
-        },
-        {
-          "b": "speech",
-          "who": "Receiving inspector",
-          "text": "The standards in the Annex. What are those, then?"
+          "text": "What do we do about the standards here in the annex to the agreement, then?"
         },
         {
           "b": "silence",
@@ -391,20 +395,20 @@
         {
           "b": "speech",
           "who": "Corridor supply officer",
-          "text": "There's talk of one more freezer ship from S-1 on Thursday. It's not confirmed. If it gets confirmed, keep a berth open."
+          "text": "They say we might get an extra reefer in from S-1 on Thursday. Not confirmed yet. Clear a berth if you hear anything."
         },
         {
           "b": "cue",
-          "text": "(A chair.)"
+          "text": "(Chair moves.)"
         },
         {
           "b": "speech",
           "who": "Corridor supply officer",
-          "text": "The ledger, you write as is. When you write it down, you write it down the way it is. If it's the third time, say it's the third time."
+          "text": "Don't touch the log. If it's the third time, put down third time."
         },
         {
           "b": "cue",
-          "text": "(The door.)"
+          "text": "(Door.)"
         }
       ]
     },
@@ -427,47 +431,52 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I've seen the inspection ledger. The same supply point has broken the standards three times. I'd like to ask why the ships keep coming."
+          "text": "Who's booked in for seven tomorrow?"
         },
         {
           "b": "speech",
           "who": "Corridor supply officer",
-          "text": "Somebody in the office asked me that yesterday. You get the same answer. There's no one else to send one."
+          "text": "NW-2. Thirty pallets. Same ship Friday. And the Tuesday after that."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Who confirmed that there is no one?"
+          "text": "I looked through the inspection logs we had up to yesterday."
         },
         {
           "b": "speech",
           "who": "Corridor supply officer",
-          "text": "I'm in no position to confirm it. What I look at is the berthing board. If the ship's on the board, it comes. If it's not, it doesn't. Tuesdays and Fridays, it's been up there three years. It's up there this week."
+          "text": "Says three times, right? They asked me in the office yesterday too, why's it coming again?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Then why did you say there is no one?"
+          "text": "I heard you said there was nobody else who could send one. Where do you check that?"
         },
         {
           "b": "speech",
           "who": "Corridor supply officer",
-          "text": "Because no other ship goes up on the board. I can't say there's no one. Today there's no one. That's as far as I can go."
+          "text": "I can't."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How does sending the notices relate to the ships coming?"
+          "text": "So when you say nobody—"
         },
         {
           "b": "speech",
           "who": "Corridor supply officer",
-          "text": "Inspection sends the notices. Dispatch sends the ships. They're not on the same piece of paper. The inspection ledger says three times. The berthing board says Tuesday, Friday. They're both right."
+          "text": "There's no other ship on the board. I've been looking at that thing for three years and there's that ship in the Tuesday and Friday slots. There it is tomorrow too. So today, there's nobody else."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Which paper do you look at?"
+          "text": "When Inspection sends out a notification does it come straight here too?"
+        },
+        {
+          "b": "speech",
+          "who": "Corridor supply officer",
+          "text": "Inspection sends those. We get ours from Dispatch. I look at that board and then I check the temperatures on the refrigerated containers."
         },
         {
           "b": "silence",
@@ -475,28 +484,23 @@
         },
         {
           "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What happens to the ones who break the agreement, then—"
+        },
+        {
+          "b": "speech",
           "who": "Corridor supply officer",
-          "text": "The board. And the temperature on the freezer containers. Those two."
+          "text": "That's where they got to yesterday, too. What's all that in the annex for then, they asked. I said we might have another reefer in on Thursday."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Why those two?"
+          "text": "I came here today because I wanted to know that too."
         },
         {
           "b": "speech",
           "who": "Corridor supply officer",
-          "text": "If the catalyst's short, it can come on the next ship. With temperature there's no next. Past six hours, all you've got there is water."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "What action can be taken against a supply point that breaks the agreement?"
-        },
-        {
-          "b": "speech",
-          "who": "Corridor supply officer",
-          "text": "That one's not my paper, so."
+          "text": "I know I changed the subject. But catalyst, if we're short this time we can get it next time. Let a frozen load go over six hours. Open it up and it's water."
         },
         {
           "b": "silence",
@@ -504,28 +508,13 @@
         },
         {
           "b": "speech",
-          "who": "Corridor supply officer",
-          "text": "Yesterday inspection asked me what the standards in the Annex are. I talked about a freezer ship on Thursday. I know that's not an answer. It's just, that was the next thing I knew about."
-        },
-        {
-          "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What is on the schedule for tomorrow?"
+          "text": "Does that board tell you how long a ship will stay too?"
         },
         {
           "b": "speech",
           "who": "Corridor supply officer",
-          "text": "Tuesday. NW-2, seven o'clock. Thirty pallets. After that Friday, same ship. After that Tuesday, same ship."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "What do you look for on that ship?"
-        },
-        {
-          "b": "speech",
-          "who": "Corridor supply officer",
-          "text": "How many turns of rope go around the bollard. Three turns, it's staying a while. Two, it's leaving soon. These days it's two."
+          "text": "I look at that line. Three turns around the bollard, they're staying a while. Just two, they're leaving soon. Two turns these days."
         }
       ]
     },
@@ -573,40 +562,40 @@
           "b": "post",
           "ts": "21:00",
           "who": "A",
-          "text": "If you go up the road behind my kid's school you can see the whole pier, so I took a picture. The Tuesday ship is still there. Usually it's gone before evening"
+          "text": "took this on the road behind my kid's school. Tuesday ship's still here this late. usually leaves before dinner"
         },
         {
           "b": "post",
           "ts": "21:09",
           "who": "B",
-          "text": "This is only what I saw standing in line at the ration center, but the shelves at the back of the warehouse look empty lately. Last month there were boxes all the way out into the aisle. And the ships keep coming in like that",
+          "text": "standing in line at the ration station you can see all the shelves inside the warehouse. just last month there were boxes even in the aisles. and all those ships coming in",
           "reply": true
         },
         {
           "b": "post",
           "ts": "21:15",
           "who": "A",
-          "text": "I can't see the warehouse from where I am. I only see the ships. The ships are the same as always",
+          "text": "can't see the warehouse from here. just the ship. still here",
           "re": "B"
         },
         {
           "b": "post",
           "ts": "21:27",
           "who": "C",
-          "text": "I count the ships by the day of the week. Big ship on Tuesday, small ship on Wednesday, big ship on Friday. Eight weeks now, I think. I couldn't tell you much else, but after all that counting I can tell you that"
+          "text": "been keeping count myself. Tue big ship Wed small ship Fri big ship. same eight weeks running"
         },
         {
           "b": "post",
           "ts": "21:40",
           "who": "B",
-          "text": "What about the island ship, every other Monday? The days it came in I used to get a box of fish. I haven't had one this month",
+          "text": "what about the one from the islands every other Monday? that's when we get the fish boxes and we haven't had any this month",
           "re": "C"
         },
         {
           "b": "post",
           "ts": "21:52",
           "who": "C",
-          "text": "Monday has been blank on my chart since last month. The chart doesn't say why",
+          "text": "Mondays blank since last month in my notes. don't know why that's blank either",
           "re": "B"
         }
       ]
@@ -677,32 +666,46 @@
         {
           "b": "speech",
           "who": "Junior",
-          "text": "Hello? It's me. It's about Crane 3."
+          "text": "It's me. Unit three."
         },
         {
           "b": "speech",
           "who": "Senior hand",
-          "text": "(on phone) Yeah. How far did you get?"
+          "text": "(phone) How far have you got?"
         },
         {
           "b": "speech",
           "who": "Junior",
-          "text": "I changed the hydraulic line on the spreader. What do I set the pressure to? The manual says one-sixty."
+          "text": "Replaced the hydraulic line on the spreader. Pressure one sixty, right? Book says one sixty."
         },
         {
           "b": "speech",
           "who": "Senior hand",
-          "text": "(on phone) One-sixty. That's right. Set it at one-sixty."
+          "text": "(phone) Right. Leave it there."
+        },
+        {
+          "b": "cue",
+          "text": "(Valve.)"
         },
         {
           "b": "speech",
           "who": "Junior",
-          "text": "Okay. (a valve) Done. Next is the order for the twistlocks, when I pick up a cold container. You said last time there's an order, front and back."
+          "text": "Done. And the twist locks when we pick up a cold unit. You said last time there's an order, front and back."
         },
         {
           "b": "speech",
           "who": "Senior hand",
-          "text": "(on phone) That's… well, see. That depends on the load that day, and where the container's center of gravity is, and which side the crane's coming from. It's different every time. I can't just say, start with this one. That's how it is out there. You watch, and you go."
+          "text": "(phone) Yeah."
+        },
+        {
+          "b": "speech",
+          "who": "Junior",
+          "text": "Front first?"
+        },
+        {
+          "b": "speech",
+          "who": "Senior hand",
+          "text": "(phone) How heavy's the load, where's the center of gravity, which side are you coming in from with the crane? All those things, you watch and you go—"
         },
         {
           "b": "speech",
@@ -710,33 +713,33 @@
           "text": "Watch what?"
         },
         {
-          "b": "speech",
-          "who": "Senior hand",
-          "text": "(on phone) That one you do when I'm next to you. I'll come out next week and we'll look at it together."
-        },
-        {
           "b": "silence",
           "sec": 5
         },
         {
           "b": "speech",
-          "who": "Junior",
-          "text": "There's two cold ones coming in next Tuesday. What do I do till then?"
-        },
-        {
-          "b": "speech",
           "who": "Senior hand",
-          "text": "(on phone) Till then, use Crane 2. Leave Crane 3 parked."
+          "text": "(phone) I'll come out next week. We'll look at it together."
         },
         {
           "b": "speech",
           "who": "Junior",
-          "text": "But I've got Crane 3 fixed."
+          "text": "We've got two cold ones coming in Tuesday."
         },
         {
           "b": "speech",
           "who": "Senior hand",
-          "text": "(on phone) Fixing it's one thing. Using it's another."
+          "text": "(phone) Use two. Keep three out of service."
+        },
+        {
+          "b": "speech",
+          "who": "Junior",
+          "text": "But it's all fixed."
+        },
+        {
+          "b": "speech",
+          "who": "Senior hand",
+          "text": "(phone) Right. Keep it out."
         },
         {
           "b": "silence",
@@ -745,17 +748,17 @@
         {
           "b": "speech",
           "who": "Senior hand",
-          "text": "(on phone) Say, listen. Did the ration cards come out today? The office didn't say anything?"
+          "text": "(phone) By the way, did the ration cards come out today? Hear anything from the office?"
         },
         {
           "b": "speech",
           "who": "Junior",
-          "text": "Ration cards? No. Same as any other day."
+          "text": "Nothing. Just the usual."
         },
         {
           "b": "speech",
           "who": "Senior hand",
-          "text": "(on phone) Okay. That's fine, then. The hospital's at two today. I'll call you after."
+          "text": "(phone) Okay. Hospital at two, I'll call when I'm done."
         },
         {
           "b": "speech",
@@ -764,7 +767,7 @@
         },
         {
           "b": "cue",
-          "text": "(The call ends. The hydraulic pump. A wrench.)"
+          "text": "(Call ends. Hydraulic pump. Wrench.)"
         },
         {
           "b": "speech",
@@ -773,7 +776,7 @@
         },
         {
           "b": "cue",
-          "text": "(The pages of a notebook.)"
+          "text": "(Notebook pages turn.)"
         }
       ]
     },
@@ -814,47 +817,52 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask about how you submit requests."
+          "text": "How long have you used this requisition form here?"
         },
         {
           "b": "speech",
           "who": "Storekeeper",
-          "text": "On the twentieth, every month. Item, quantity, how much we used last month. Those three boxes. It's been the same form for nineteen years."
+          "text": "Nineteen years for me and this was it when I started. On the twentieth, item, quantity, amount used the month before. Fill in three boxes and send it up."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What became of this month's request?"
+          "text": "This month you put in for thirty-six—"
         },
         {
           "b": "speech",
           "who": "Storekeeper",
-          "text": "I put in for thirty-six and twenty-three came. I got half the wire, and the spare pump didn't come. They've always given us wire."
+          "text": "Yes. Got twenty-three back. No spare pump and only half the wire rope. They always gave us the wire rope."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What does the reply say?"
+          "text": "I saw three missing last month too."
         },
         {
           "b": "speech",
           "who": "Storekeeper",
-          "text": "Per allocation adjustment. That one line."
+          "text": "Asked for thirty-four, got thirty-one. That much I can account for. I put something down wrong or we've still got some in stock. But this is thirteen. Want to see the reply?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Since when has it been that way?"
+          "text": "“In accordance with allocation adjustments.”"
         },
         {
           "b": "speech",
           "who": "Storekeeper",
-          "text": "Since this month. Up till last month I'd ask for thirty-four and get thirty-one. There's always been about three that dropped off. That was me filling out the form wrong, or they saw we had some in stock. This time it was thirteen."
+          "text": "Yes. End of reply."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Why do you think that is?"
+          "text": "Did you try calling?"
+        },
+        {
+          "b": "speech",
+          "who": "Storekeeper",
+          "text": "Allocations. They said it was an adjustment. So I asked why it was adjusted and they said that was the notice they'd received."
         },
         {
           "b": "silence",
@@ -863,37 +871,32 @@
         {
           "b": "speech",
           "who": "Storekeeper",
-          "text": "I don't know. Lately when we ask for things, they don't come through the way they used to. If we'd done something wrong, I'd know about it. We passed every inspection. We sent in every report. We haven't had an accident, either. If there'd been an accident, I could understand it."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Did you ask them?"
+          "text": "These days we don't get as much of what we ask for as we used to."
         },
         {
           "b": "speech",
           "who": "Storekeeper",
-          "text": "I called Allocation, sure. It's an adjustment, they said. I said, why was it adjusted. That's how the notice came, they said. So they're just looking at a piece of paper over there. Same as me."
+          "text": "Passed every inspection, got every report in on time. If we'd had an accident or something I could say, oh, that's it."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And how are things in the storeroom now?"
+          "text": "If you're short of wire rope what stops first?"
         },
         {
           "b": "speech",
           "who": "Storekeeper",
-          "text": "I can't replace the wire on Crane 1. That strand's been sticking up for three weeks. The signaler comes in every day and asks. They're running everything on Crane 2, and Crane 2's on wire, too."
+          "text": "One's already down. Over three weeks since I heard a strand was sticking up. Signal operator comes all the way over here every day to ask. We're doing it all with two. What, doesn't two use wire rope?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How are you going to write next month's request?"
+          "text": "So on the next form, if you add what you're short—"
         },
         {
           "b": "speech",
           "who": "Storekeeper",
-          "text": "The storeroom at the next pier pads theirs, I hear. They figure in what's going to get cut. I haven't done that yet. For nineteen years I've put down what we need."
+          "text": "Next pier asks for even more than that, I hear. Give them room to cut it back. I haven't written one up that way yet. Nineteen years I've put down what we use."
         },
         {
           "b": "silence",
@@ -902,7 +905,7 @@
         {
           "b": "speech",
           "who": "Storekeeper",
-          "text": "But next month, I don't know what I'm going to put."
+          "text": "See what I do on the twentieth."
         }
       ]
     },
@@ -925,62 +928,72 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask about how the work moves on the pier."
+          "text": "People tell me the delays are because you're short of hands."
         },
         {
           "b": "speech",
           "who": "Aisha",
-          "text": "I do not look at the crane. I look at what is in between. From the ship to the pier, from the pier to the warehouse door, from the warehouse door to the truck. There are three stages."
+          "text": "On which leg?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What has changed?"
+          "text": "From the ship coming in to the cargo going out."
         },
         {
           "b": "speech",
           "who": "Aisha",
-          "text": "Less goes to the warehouse, and more goes direct. When a pallet comes down on the pier and goes to the warehouse, it takes eleven minutes. When it goes straight to a truck, twenty-three. If the truck is late, forty. The average last week was twenty-nine minutes. Last month it was fourteen."
+          "text": "Ship to pier. Pier to warehouse door. Warehouse door to truck. Which of the three?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Why is more going direct?"
+          "text": "Nobody broke it down for me like that."
         },
         {
           "b": "speech",
           "who": "Aisha",
-          "text": "That does not come up on my screen. There is a code on the invoice, and the code determines warehouse or truck. The code is determined somewhere else."
+          "text": "Then look at the times. Pallet touches down on the pier, eleven minutes to the warehouse door. Give me one more person, eleven minutes. But more loads now go straight to a truck instead of to the warehouse door."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Have you heard people say they are short of staff?"
+          "text": "How long does it take to go direct?"
         },
         {
           "b": "speech",
           "who": "Aisha",
-          "text": "I have heard it. I have no use for that statement. I need to know how many minutes, and at which stage, before I can change the order. From the pier to the warehouse, one more person still gives eleven minutes. What takes forty minutes is waiting for the truck."
+          "text": "Twenty-three minutes. Forty if the truck is late. Up to an hour and ten minutes with the big ship on Tuesdays. Last week's average was twenty-nine minutes. Last month it was fourteen."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Then what have you changed?"
+          "text": "Can you send them by way of the warehouse instead?"
         },
         {
           "b": "speech",
           "who": "Aisha",
-          "text": "I put the cold containers first. That was already the practice. Then I asked dispatch to match the arrival of the trucks to the start of unloading. I have not had a reply."
+          "text": "There's a code on the waybill. Decided before it gets to us. My screen here doesn't say why there are more direct shipments."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And if a reply doesn't come?"
+          "text": "What if you changed the order?"
         },
         {
           "b": "speech",
           "who": "Aisha",
-          "text": "Then the forty minutes stays forty minutes. Twenty-three minutes, forty minutes, one hour and ten minutes. The Tuesday ship is large, so Tuesday takes the longest."
+          "text": "We've always unloaded the cold units first. What I've asked Dispatch for is trucks timed to arrive when we start unloading."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Will they do that?"
+        },
+        {
+          "b": "speech",
+          "who": "Aisha",
+          "text": "No answer yet. Meanwhile I'm here timing those forty minutes."
         },
         {
           "b": "silence",
@@ -988,8 +1001,13 @@
         },
         {
           "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Which screen can I see those times on?"
+        },
+        {
+          "b": "speech",
           "who": "Aisha",
-          "text": "At the terminal where I worked before, all of these numbers were on a screen. Here I time them with my wristwatch. Even so, a number is a number."
+          "text": "At my old terminal they all came up on screen. Here, my wristwatch."
         }
       ]
     },
@@ -1020,32 +1038,27 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "(quietly) The pier. 15:00."
+          "text": "(quietly) Three o'clock. Three ships in five berths. One unloading now."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Berths, five. Ships, three. Empty, two."
+          "text": "Only crane two running. Yellow mark on the wire rope on one."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "One ship unloading. Crane 2 only. Crane 1 standing idle. Yellow marker on the wire."
+          "text": "Twenty-six pallets. Done. Haven't seen the manifest."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Counted pallets. Ended at twenty-six. Haven't seen the manifest."
+          "text": "Two turns of line around the bollard on the empty side."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Empty berth, rope wound up on the bollard. Two turns."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Berthing board. Tuesday, Wednesday, Friday. Next week the same. Monday's box has been wiped. The marks are still there."
+          "text": "Tuesday, Wednesday, Friday on the board. Next week Tuesday, Wednesday, Friday too. Eraser marks on Monday."
         },
         {
           "b": "silence",
@@ -1054,17 +1067,16 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Supply officer, passing by, asked if there was anything here to photograph. Answered, the empty berth. One look at the empty berth, one look at the time, then walked on."
+          "text": "Supply officer came past and asked what there was to photograph here. I said the empty spots. Looked over at them once, checked the time and went on."
+        },
+        {
+          "b": "cue",
+          "text": "(Shutter.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "One photo. Toward the empty berth."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "That's all."
+          "text": "One shot. Toward the two empty berths."
         },
         {
           "b": "cue",

@@ -57,27 +57,27 @@
         {
           "b": "speech",
           "who": "Office manager",
-          "text": "Only laptops with the company sticker go in this box. Chargers, too."
+          "text": "Hold on. Turn it over, please. No sticker, take it back. Company laptops only. Oh, put the cord in with it."
         },
         {
           "b": "speech",
           "who": "Sales",
-          "text": "What about monitors?"
+          "text": "There's a sticker on the back of my monitor too."
         },
         {
           "b": "speech",
           "who": "Office manager",
-          "text": "They're not on the list. Just leave them."
+          "text": "Leave that where it is."
         },
         {
           "b": "speech",
           "who": "Sales",
-          "text": "If we leave them, who takes them?"
+          "text": "Who's taking it, then?"
         },
         {
           "b": "speech",
           "who": "Office manager",
-          "text": "I don't know. That one sheet of paper is all I got, too."
+          "text": "I'm only taking what's on here. No monitors."
         },
         {
           "b": "silence",
@@ -87,50 +87,69 @@
         {
           "b": "speech",
           "who": "Unidentified",
-          "text": "Excuse me, is this work from home, or wait at home?"
+          "text": "Hey, Admin. Starting tomorrow, are we working from home or on standby at home?"
         },
         {
           "b": "speech",
           "who": "Office manager",
-          "text": "The notice says work from home."
+          "text": "What did yours say?"
         },
         {
           "b": "speech",
           "who": "Unidentified",
-          "text": "Work from home on what? All our clients have closed."
+          "text": "Work from home. But all my clients are closed. Does that still count as working from home?"
         },
         {
           "b": "speech",
           "who": "Office manager",
-          "text": "I'm not the one to ask about that. Oh, you can take your plants. They're not on the list."
+          "text": "I got the same message you did. Excuse me, that there! You can take the plant with you."
         },
         {
           "b": "cue",
-          "text": "(From the hallway, a plant stand on casters rolling across tile.)"
+          "text": "(Small wheels bump over the joints between tiles in the hall.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What list is that?"
+          "text": "Excuse me. Could I have a look at that list you had out earlier?"
         },
         {
           "b": "speech",
           "who": "Office manager",
-          "text": "The return list. Laptop, entry pass, company card. It's three lines."
+          "text": "Returns? I'll read it to you. Laptop, access badge, company card."
+        },
+        {
+          "b": "cue",
+          "text": "(Printer runs.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And besides the three lines?"
+          "text": "Right. And then?"
         },
         {
           "b": "speech",
           "who": "Office manager",
-          "text": "Nothing. That's what I'm telling you, I don't know what I'm supposed to do about the monitors either."
+          "text": "That's the lot. Look."
+        },
+        {
+          "b": "speech",
+          "who": "Sales",
+          "text": "Where's the plant, then?"
+        },
+        {
+          "b": "speech",
+          "who": "Office manager",
+          "text": "It's not on there. That's why I'm telling you to take it."
+        },
+        {
+          "b": "speech",
+          "who": "Sales",
+          "text": "You said the monitor wasn't on there either."
         },
         {
           "b": "cue",
-          "text": "(The elevator arrives. A plant gets caught in the doorway. Someone laughs.)"
+          "text": "(Elevator chime. A plant saucer catches in the gap at the door. Several people laugh.)"
         }
       ]
     },
@@ -151,42 +170,76 @@
         {
           "b": "speech",
           "who": "Handover clerk",
-          "text": "We're recording. Handing over, Choi Min-kyu, Logistics. I'll just go down the items. Accounts."
+          "text": "Recorder's on. Going over the handover for Choi Min-kyu, Logistics. Four accounts, right?"
         },
         {
           "b": "speech",
           "who": "Choi Min-kyu",
-          "text": "Four. Two ordering sites, one for looking up carriers, one for tax invoices. The passwords are in the next column."
+          "text": "Two for orders. Carrier lookup. One for…"
         },
         {
           "b": "speech",
           "who": "Handover clerk",
-          "text": "Documents."
+          "text": "Tax invoices."
         },
         {
           "b": "speech",
           "who": "Choi Min-kyu",
-          "text": "I wrote down where the shared folder is. The folder has my name on it. I didn't change it."
+          "text": "Yes. Four. I wrote the passwords next to them too."
         },
         {
           "b": "speech",
           "who": "Handover clerk",
-          "text": "Clients."
+          "text": "Files in the shared folder. Do you have to log in as Choi Min-kyu to see these?"
         },
         {
           "b": "speech",
           "who": "Choi Min-kyu",
-          "text": "Eleven. Phone numbers and who to ask for. Three of them stopped picking up last week."
+          "text": "No. The folder's called Choi Min-kyu. I thought people might have trouble finding it if I renamed it."
         },
         {
           "b": "speech",
           "who": "Handover clerk",
-          "text": "Just put that down as is. Anything else."
+          "text": "Eleven business contacts. What are the circles for?"
         },
         {
           "b": "speech",
           "who": "Choi Min-kyu",
-          "text": "When you raise the warehouse shutter, you've got to lift the left side first. I put that in. And… that's it."
+          "text": "Those three haven't answered the phone since last week. Should I take them off?"
+        },
+        {
+          "b": "speech",
+          "who": "Handover clerk",
+          "text": "Leave them on. Over the page, miscellaneous. Warehouse shutter, left side first."
+        },
+        {
+          "b": "speech",
+          "who": "Choi Min-kyu",
+          "text": "Lift it. You've got to lift the left side first. Did I just write “left side first”?"
+        },
+        {
+          "b": "speech",
+          "who": "Handover clerk",
+          "text": "No, you've got it all down here."
+        },
+        {
+          "b": "cue",
+          "text": "(Page turns.)"
+        },
+        {
+          "b": "speech",
+          "who": "Handover clerk",
+          "text": "Is that it?"
+        },
+        {
+          "b": "speech",
+          "who": "Choi Min-kyu",
+          "text": "Is that as far as it goes?"
+        },
+        {
+          "b": "speech",
+          "who": "Handover clerk",
+          "text": "Page and a half."
         },
         {
           "b": "silence",
@@ -194,52 +247,47 @@
         },
         {
           "b": "speech",
-          "who": "Handover clerk",
-          "text": "So a page and a half."
-        },
-        {
-          "b": "speech",
           "who": "Choi Min-kyu",
-          "text": "A page and a half."
-        },
-        {
-          "b": "speech",
-          "who": "Handover clerk",
-          "text": "And it took you three days."
-        },
-        {
-          "b": "speech",
-          "who": "Choi Min-kyu",
-          "text": "The first day I didn't know what I was supposed to write, so that day was gone. Once I started writing it was half a day."
+          "text": "You gave me three days, remember? First day I just sat there wondering what to write. Even so, in half a day I had…"
         },
         {
           "b": "cue",
-          "text": "(A page is turned. A drawer opens.)"
+          "text": "(A drawer opens.)"
         },
         {
           "b": "speech",
           "who": "Choi Min-kyu",
-          "text": "Where do I put this?"
+          "text": "Could you put this down, too?"
         },
         {
           "b": "speech",
           "who": "Handover clerk",
-          "text": "What is it?"
+          "text": "What's that?"
         },
         {
           "b": "speech",
           "who": "Choi Min-kyu",
-          "text": "Business cards. A box of them. From clients. Twenty years' worth."
+          "text": "Business cards. I kept every one I got from people we did business with since I started here. Twenty years' worth."
         },
         {
           "b": "speech",
           "who": "Handover clerk",
-          "text": "…You don't have to write that down."
+          "text": "Everyone you're still in touch with is on here, right? All eleven."
         },
         {
           "b": "speech",
           "who": "Choi Min-kyu",
-          "text": "Okay."
+          "text": "Yes."
+        },
+        {
+          "b": "speech",
+          "who": "Handover clerk",
+          "text": "Then we're good."
+        },
+        {
+          "b": "speech",
+          "who": "Choi Min-kyu",
+          "text": "Just put down “one box.”"
         },
         {
           "b": "cue",
@@ -298,17 +346,17 @@
         {
           "b": "speech",
           "who": "Host",
-          "text": "Now for community information. As of today, staff at transition worksites no longer report to work."
+          "text": "Before our community notices, a question we've been getting a lot. We at the station can't tell you whether your workplace is classified as essential. The agency responsible will notify you directly."
         },
         {
           "b": "speech",
           "who": "Host",
-          "text": "Please return your entry pass to the security office on your last day, and wait for individual notice about pay and settlement."
+          "text": "At workplaces in transition where handovers are complete, today is the last day on site. Please return your access badge to security on your way out on your last day."
         },
         {
           "b": "speech",
           "who": "Host",
-          "text": "Whether a worksite is essential is confirmed only by individual notice from the responsible agency. We here at the station have no authority to confirm it."
+          "text": "You'll also receive individual notices regarding pay and final settlements."
         },
         {
           "b": "speech",
@@ -329,7 +377,7 @@
       "blocks": [
         {
           "b": "notice",
-          "text": "Thank you for using our service.\n\nAs of today, the service has closed.\n\n- Laundry already picked up will be delivered in turn, and service will then end.\n- No pickup or delivery vehicles will run after today.\n- Laundry not delivered may be collected in person at the branch. Branch hours will be shortened.\n- For refunds and inquiries, please use the customer service board. Replies may be delayed.\n\nOur thanks to everyone who used our service."
+          "text": "Thank you for your business.\n\nOur laundry pickup and delivery service ends today.\n\n- Laundry already collected will go out on today's delivery rounds.\n- If you don't receive yours today, please pick it up at your branch. There will be no delivery runs from tomorrow on.\n- Check our reduced hours before visiting.\n- For refunds and inquiries, please use the customer service message board. Replies may take longer than usual.\n\nOur thanks to everyone who has used our service."
         }
       ]
     },
@@ -361,7 +409,7 @@
       "blocks": [
         {
           "b": "notice",
-          "text": "■ Private Vehicle Registration Program\n\nVoluntary registration of privately owned vehicles opens today.\n\nRegistered vehicles will be provided with the following.\n\n1. Fuel allocation (monthly)\n2. Maintenance support (at designated garages)\n3. Easier passage (when carrying the certificate)\n\nRegistration is voluntary and is accepted at the local registration counter.\nBring the vehicle's title and identification."
+          "text": "■ Private Vehicle Registration Program\n\nVoluntary registration of privately owned vehicles opens today.\n\nRegistered vehicles will be provided with the following.\n\n1. Fuel allocation (monthly)\n2. Maintenance support (at designated garages)\n3. Easier passage (when carrying the certificate)\n\nRegistration is voluntary and is accepted at the local registration counter.\nBring the vehicle registration certificate and identification."
         }
       ]
     },
@@ -383,20 +431,20 @@
           "b": "post",
           "ts": "23:10",
           "who": "A",
-          "text": "I went to the registration counter today. Go in the morning. I took a ticket and it was three hours"
+          "text": "just got back from the registration desk. get your number first thing in the morning you can fill out the paperwork while you wait. took me three hours"
         },
         {
           "b": "post",
           "ts": "23:22",
           "who": "B",
-          "text": "Does anyone know how much the monthly fuel allocation is? I'd like to find out before I go",
+          "text": "how much fuel do they give you a month? takes fuel just to drive out there",
           "reply": true
         },
         {
           "b": "post",
           "ts": "23:41",
           "who": "A",
-          "text": "They don't know at the counter. Only that it starts next month. Also, the business closure report was one page, but the registration application was four. You're told to attach the report behind the application",
+          "text": "all they say is starting next month. they don't know how much either. oh and if you're closing up shop and you go in with just that one sheet to report the closure they give you four more pages of registration forms to fill in. the closure form goes on the back",
           "re": "B"
         }
       ]
@@ -455,7 +503,7 @@
         },
         {
           "b": "cue",
-          "text": "(Call button. A chair being dragged.)"
+          "text": "(Pages flip rapidly. Call button pressed.)"
         },
         {
           "b": "speech",
@@ -470,7 +518,16 @@
         {
           "b": "speech",
           "who": "Clerk (man)",
-          "text": "(toward the counter) We can take it today. The certificate comes later. Yes. Later."
+          "text": "File it? Sure, we can do that today. Yes. You're all set. Oh, the certificate comes later."
+        },
+        {
+          "b": "cue",
+          "text": "(Stamp.)"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk (man)",
+          "text": "No, I didn't mean you should wait here."
         },
         {
           "b": "speech",
@@ -480,7 +537,21 @@
         {
           "b": "speech",
           "who": "Clerk (man)",
-          "text": "In turns. Keep one open."
+          "text": "(toward the counter) Yes, you can go now."
+        },
+        {
+          "b": "cue",
+          "text": "(Call chime.)"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk (woman)",
+          "text": "Can I go to lunch once I've put all three of these in?"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk (man)",
+          "text": "Go ahead. We've got to keep one window open so we'll take turns."
         },
         {
           "b": "silence",
@@ -489,7 +560,17 @@
         {
           "b": "speech",
           "who": "Clerk (woman)",
-          "text": "We're not done with yesterday's, and now there's more from today."
+          "text": "Yesterday's start here, right?"
+        },
+        {
+          "b": "speech",
+          "who": "Clerk (man)",
+          "text": "Down through the one under that."
+        },
+        {
+          "b": "speech",
+          "who": "Clerk (woman)",
+          "text": "There are more today."
         },
         {
           "b": "speech",
@@ -529,22 +610,31 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "(quietly) Registration counter. 14:20. Number 207."
+          "text": "(quietly) Registration desk. Two twenty. Number two oh seven."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Waiting chairs, twenty-four. All taken. More people standing than sitting."
+          "text": "Twenty-four chairs, all full. People standing… more of them standing."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Man in the front row. Work clothes. Filling out the form with his truck keys in his hand. Won't put the keys down, so the writing comes out crooked."
+          "text": "Man in work clothes in the front row. Truck keys in his left hand, holding the paper down with that same hand. His writing slopes up toward the end of the line."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Application, four pages. Report, one page, at the very back. The next person over said that's how to attach it."
+          "text": "Filling in a business closure form. One page. Someone next to him saying to attach that at the very back…"
+        },
+        {
+          "b": "cue",
+          "text": "(Pages turn.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Oh, the four pages in front all go together. Correction."
         },
         {
           "b": "speech",
@@ -564,7 +654,7 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "No notice on the wall. Just the number board. The numbers get changed by hand. 141."
+          "text": "They could put that up on the wall over there. All they've got is the number board. They change that by hand too. One forty-one now."
         },
         {
           "b": "cue",
@@ -613,20 +703,20 @@
           "b": "post",
           "ts": "21:00",
           "who": "B",
-          "text": "I got my certificate laminated. There were two other people at the stationery store getting theirs done too"
+          "text": "got my registration certificate laminated. two other people at the stationery store with theirs too"
         },
         {
           "b": "post",
           "ts": "21:04",
           "who": "C",
-          "text": "I'm going to keep mine in my wallet. I hear they ask to see it at checkpoints",
+          "text": "does it fit in your wallet laminated? want to be able to get it out quick at checkpoints",
           "reply": true
         },
         {
           "b": "post",
           "ts": "21:09",
           "who": "B",
-          "text": "I went with the thick kind, and now you can't read the lettering under a light. If you tilt it you can see just the one line, about not being reissued",
+          "text": "get the thin stuff. I got the thick kind and look what happened. it's all blurred like in the picture. even tilting it now all I can just about make out is the line that says they won't issue a replacement",
           "re": "C"
         }
       ]
@@ -692,42 +782,50 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "(quietly) 19:30. Transition worksite. Third on the assignment list."
+          "text": "(quietly) Seven thirty. Third on my list of assignments today. Workplace in transition."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Picked up the original of the handover ledger. One recording attached. Cabinet locked, handover clerk not in."
+          "text": "Got the original handover ledger and one recording attached. Couldn't look in the cabinet. Person collecting the forms wasn't there. It's locked."
+        },
+        {
+          "b": "cue",
+          "text": "(Footsteps.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Twelve desks. Twelve chairs. All of it as it was."
+          "text": "Eleven, twelve. Twelve desks, twelve chairs. At the far end someone's washed a cup and turned it upside down. Two calendars on the wall, both on this month."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Two wall calendars. Turned to this month. It is still this month."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Nothing where the rack stood. Just a square of tape on the floor. The cables run across it. Number tags on the ends. One, two, three."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "One cup on the farthest desk. Washed and set upside down."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "One entry pass by the door. Photo side down."
+          "text": "If I shoot from here I miss that thing on the floor."
         },
         {
           "b": "silence",
           "sec": 4,
           "note": "footsteps"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "That rectangle marked out in tape is where the rack was. Cables run up above it and stop short. Numbers on the ends. One, two, three."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One access badge by the door. Face down."
+        },
+        {
+          "b": "cue",
+          "text": "(Shutter.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Photo caption."
         },
         {
           "b": "speech",

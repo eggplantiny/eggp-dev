@@ -41,26 +41,12 @@
         {
           "b": "speech",
           "who": "Office clerk",
-          "text": "Management office. Yes. Yes, Complex 2's included. Complex 1, Complex 2, and the shops too."
+          "text": "Management office. Yes, this is Complex 2. From Complex 1 all the way to the shops."
         },
         {
           "b": "speech",
           "who": "Office clerk",
-          "text": "We don't know that either. We found out at nine, from the broadcast. The schedule will be announced separately, that's all they said."
-        },
-        {
-          "b": "speech",
-          "who": "Office clerk",
-          "text": "Yes. Yes. The maintenance fee… I can't give you an answer on that. You're the eleventh person to ask me."
-        },
-        {
-          "b": "cue",
-          "text": "(The receiver is put down. The phone rings again at once.)"
-        },
-        {
-          "b": "speech",
-          "who": "Office clerk",
-          "text": "Management office. Yes, it's included. The shops too."
+          "text": "We only found out from the nine o'clock broadcast ourselves. They said the date would come separately."
         },
         {
           "b": "silence",
@@ -69,25 +55,39 @@
         {
           "b": "speech",
           "who": "Office clerk",
-          "text": "Crocks? Where would you put your crocks… I don't know that either. When the instructions come out, it should be in there. If it's not, I'll ask. Let me write it down. Crocks."
+          "text": "Maintenance fees. You're the eleventh person to ask me that now and I don't know what to tell—"
         },
         {
           "b": "cue",
-          "text": "(The receiver is put down. A ballpoint pen.)"
+          "text": "(Receiver down. Phone rings again immediately.)"
         },
         {
           "b": "speech",
           "who": "Office clerk",
-          "text": "(to self) Crocks. Maintenance fee. Cars in the lot. Dogs."
+          "text": "Management office. Yes. The shops are included."
+        },
+        {
+          "b": "speech",
+          "who": "Office clerk",
+          "text": "Jars? Where would you put the jars… Let's see when the instructions come out and if it's not in there I'll ask. Yes, I'm writing it down."
         },
         {
           "b": "cue",
-          "text": "(A door opens. Footsteps.)"
+          "text": "(Receiver down. Ballpoint pen.)"
+        },
+        {
+          "b": "speech",
+          "who": "Office clerk",
+          "text": "(quietly) Jars. Maintenance fees. Cars in parking lot. Dogs."
+        },
+        {
+          "b": "cue",
+          "text": "(Door opens.)"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "Miss, that broadcast, was that our building or the one next door?"
+          "text": "Miss, that announcement earlier, was it our building or the one next door?"
         },
         {
           "b": "speech",
@@ -111,21 +111,30 @@
         {
           "b": "speech",
           "who": "Office clerk",
-          "text": "That'll have to wait for the relocation instructions. All I've got right now is the list. And the list just has the names of the zones."
+          "text": "All I've got right now is this one sheet with the names of the areas on it."
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "So our place is on the list, is what you're saying."
+          "text": "Our place is on there, isn't it?"
         },
         {
           "b": "speech",
           "who": "Office clerk",
-          "text": "It's all of Complex 2, so. Yes."
+          "text": "Yes. We're in Complex 2."
         },
         {
           "b": "cue",
-          "text": "(The phone rings. The receiver is picked up.)"
+          "text": "(Phone rings.)"
+        },
+        {
+          "b": "speech",
+          "who": "Office clerk",
+          "text": "Two refrigerators. I'll put that down here with the others."
+        },
+        {
+          "b": "cue",
+          "text": "(Receiver lifted.)"
         },
         {
           "b": "speech",
@@ -176,33 +185,33 @@
           "b": "post",
           "ts": "22:00",
           "who": "A",
-          "text": "If you don't have a scale at home, use the one at the bathhouse. Hold the thing, step on, and take off your own weight. At our place one blanket came to four kilos. With two kids' blankets, that's eight kilos right there"
+          "text": "if you haven't got a scale go to the bathhouse and get on the scale holding your stuff then subtract your weight. one kid's quilt came to four kilos. eight for two"
         },
         {
           "b": "post",
           "ts": "22:09",
           "who": "B",
-          "text": "I took the books out first. They're the heaviest and the least urgent. But then it looked as if I was taking everything else and leaving only the books, so I put two back in",
+          "text": "took all the books out first but then when everything else was packed there were the books sitting there all alone so I took two and put them back in",
           "reply": true
         },
         {
           "b": "post",
           "ts": "22:17",
           "who": "C",
-          "text": "There's a piano out in our alley. The kid next door used to play it every evening. Somebody put a blanket over it, but it keeps sliding off. I've pulled it back up twice. Here's a photo"
+          "text": "the piano the kid next door played every evening is out in the alley. the blanket keeps doing that. I've pulled it back up twice already"
         },
         {
           "b": "post",
           "ts": "22:26",
           "who": "A",
-          "text": "With forty kilos, a piano was never going to happen. We have twelve potted plants and we're taking one. The smallest. Soil weighs more than you'd think",
+          "text": "no way to get a piano in under forty. we're taking the smallest of our twelve plants. soil's so heavy",
           "re": "C"
         },
         {
           "b": "post",
           "ts": "22:41",
           "who": "B",
-          "text": "I wonder who put the blanket there. If it was the family that's leaving, they covered it before they walked away. If it was a neighbor, they covered it on the way past. Either way it's going to get wet tonight",
+          "text": "who put the blanket over it? it's already soaked at the bottom",
           "re": "C"
         }
       ]
@@ -226,17 +235,17 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to start with how you divided up your things."
+          "text": "Four in the family, that makes a hundred and sixty kilos of luggage."
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "There's four of us, so I figured a hundred and sixty. Forty times four. But it doesn't work like that. The kids' things don't fill up the kids' share, and ours go over. And you can't move what's over to the kids' side, because everybody gets weighed separately."
+          "text": "That's how I wrote it down too. A hundred and sixty at the top. I was going to subtract things one at a time. But they weigh each person's things separately. Even if the kids are under and we're over we don't get to use their share."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What took you the longest to decide?"
+          "text": "What took the longest?"
         },
         {
           "b": "speech",
@@ -250,32 +259,37 @@
         {
           "b": "speech",
           "who": "Resident",
-          "text": "Not that there was anything to decide. Forty kilos, how's a piano going to fit in that? It doesn't fit, and we still hung on to it for a week, the two of us. So what we were deciding wasn't the piano. It was when to tell our second kid."
+          "text": "How are you going to fit a piano into forty kilos? The two of us dragged it out a whole week. You say it today, I'll say it tomorrow."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And when did you?"
+          "text": "Say it to whom?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "Day before yesterday. And all we got back was, can I play it just once. So that evening we had the piano going, with the windows open. Three or four people stopped in the alley and stood there listening. Nobody said a word about it."
+          "text": "Our second. Told the little one the day before yesterday and got asked if it was okay to play just once more. Played that evening. With the window open."
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "I looked out and there were three or four people standing in the alley. Just listening, very quietly."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How is the child now?"
+          "text": "Has your second packed too?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "Wrote out a packing list yesterday, without any help. Crayons. A workbook. A teddy bear. All three together don't come to two kilos."
+          "text": "Brought me a list yesterday. Crayons, workbook, teddy bear. All three together don't come to two kilos."
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "The kids' bags are the lightest. I feel bad about that, and I couldn't tell you why."
+          "text": "So much left over."
         },
         {
           "b": "silence",
@@ -284,12 +298,17 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Where is the piano now?"
+          "text": "Did you put the piano outside?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "In the living room. Where it always was. We're not putting it out in the alley. We'll put a blanket over it, lock the door and go. Putting it out and leaving it behind aren't the same. They're just not."
+          "text": "No, it's in the living room. We'll put a blanket over it and just lock the door and go."
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "Leaving it behind and putting it out are two different things, aren't they?"
         }
       ]
     },
@@ -312,42 +331,52 @@
         {
           "b": "speech",
           "who": "Collector",
-          "text": "I'd like to start with the day you heard the broadcast."
+          "text": "When you heard the announcement, what about the shop—"
         },
         {
           "b": "speech",
           "who": "Trader",
-          "text": "I didn't hear the broadcast. The shop next door came over and told me. Our neighborhood's in it, too. No, Two. Number Two. So that's what we are now, the whole neighborhood. A number."
+          "text": "I missed it. The people next door came over and said we were up this time. Or that's what I thought they said. They meant we're number two."
         },
         {
           "b": "speech",
           "who": "Collector",
-          "text": "Please tell me how big the neighborhood is, as far as you know."
+          "text": "How many people live in that area?"
         },
         {
           "b": "speech",
           "who": "Trader",
-          "text": "Eight thousand, people say, but that's the roster's business. I go by my shop. On a market day I'd sell about two hundred. Bags. Two hundred bags is two hundred households, and there's got to be twice that many who don't come in, so six hundred. And that's one side of our alley. So eight thousand's probably right."
-        },
-        {
-          "b": "speech",
-          "who": "Trader",
-          "text": "I hear three hundred are staying on at the valve factory. Three hundred, that's how many regulars I've got. Right on the nose. And now that I hear that's all who's staying, it looks like a small number, somehow. Three hundred regulars is a lot."
+          "text": "Eight thousand, they say. Now me, I go through about two hundred on market day."
         },
         {
           "b": "speech",
           "who": "Collector",
-          "text": "You mentioned the bathhouse."
+          "text": "Two million won?"
         },
         {
           "b": "speech",
           "who": "Trader",
-          "text": "Oh, the bathhouse. The water's good there. Fifty years it's been going. The old man put in to stay, I heard, and they told him no, it's not a worksite. If a bathhouse isn't a worksite, I'd like to know what it is."
+          "text": "Bags. Two hundred bags, that's two hundred households. There's got to be twice as many who don't shop here, so six hundred. That's just this side of the alley. Eight thousand sounds about right."
         },
         {
           "b": "speech",
           "who": "Trader",
-          "text": "So yesterday he opened up for free. People weren't sure they'd get a towel, so everybody brought one from home. That's the kind of line it was. A line of people holding towels."
+          "text": "They say three hundred are staying over at the valve factory? We've got three hundred regulars. That's a lot if you're trying to remember all their names. But then you hear that's all that's staying in the neighborhood."
+        },
+        {
+          "b": "speech",
+          "who": "Collector",
+          "text": "And the bathhouse is staying?"
+        },
+        {
+          "b": "speech",
+          "who": "Trader",
+          "text": "Said he wanted to stay. The old fellow applied and they said it wasn't a business. If a bathhouse that's been in business fifty years isn't a business, what is it? Good water there."
+        },
+        {
+          "b": "speech",
+          "who": "Trader",
+          "text": "He opened up for free for the day yesterday. People brought a towel each from home in case they couldn't get one there. Line all the way to the end there and every one of them holding a towel."
         },
         {
           "b": "silence",
@@ -355,8 +384,13 @@
         },
         {
           "b": "speech",
+          "who": "Collector",
+          "text": "How long will you stay open here?"
+        },
+        {
+          "b": "speech",
           "who": "Trader",
-          "text": "Me, I still haven't settled on when to close the shop. If there's something left to sell, I ought to be open. If nobody's buying, then it's closed. Turns out I'm not the one who decides that."
+          "text": "Haven't made up my mind yet. Still got this much left. See who comes to buy tomorrow."
         }
       ]
     },
@@ -395,11 +429,11 @@
         {
           "b": "speech",
           "who": "Inspector",
-          "text": "Thirty-eight point six. That's a pass. Next, please."
+          "text": "Thirty-eight point six. Pass. Next person over here to three, please."
         },
         {
           "b": "cue",
-          "text": "(A bag is dragged. The scale.)"
+          "text": "(Bag drags. Scale beeps.)"
         },
         {
           "b": "speech",
@@ -409,25 +443,25 @@
         {
           "b": "speech",
           "who": "Voice",
-          "text": "Two hundred grams of what?"
+          "text": "What can I take out that weighs two hundred grams?"
         },
         {
           "b": "speech",
           "who": "Inspector",
-          "text": "Anything. I'm sorry. That's the limit."
+          "text": "I couldn't tell you what to take out… Let's get the bag off here first."
         },
         {
           "b": "cue",
-          "text": "(A zipper. Rustling. A short silence.)"
+          "text": "(Zipper opens. Rustling, then quiet.)"
         },
         {
           "b": "speech",
           "who": "Voice",
-          "text": "…Okay. Weigh it again."
+          "text": "Okay. Weigh it again."
         },
         {
           "b": "cue",
-          "text": "(The scale.)"
+          "text": "(Scale beeps.)"
         },
         {
           "b": "speech",
@@ -442,16 +476,16 @@
         {
           "b": "speech",
           "who": "Inspector",
-          "text": "(quietly, to the side) Hey, the one before, what'd they take out?"
+          "text": "(quietly) Hey, what did they take out?"
         },
         {
           "b": "speech",
           "who": "Inspector 2",
-          "text": "(quietly) Didn't see. Don't look. You look, you won't last the day."
+          "text": "(quietly) I didn't look. You don't look either."
         },
         {
           "b": "cue",
-          "text": "(The scale. The next person.)"
+          "text": "(Scale beeps.)"
         },
         {
           "b": "speech",
@@ -461,12 +495,12 @@
         {
           "b": "speech",
           "who": "Voice 2",
-          "text": "Excuse me, if there's weight left over, can somebody else's things go in? The old lady next door only comes to twelve kilos."
+          "text": "Excuse me, the lady next door's only got twelve kilos. Couldn't we put some of ours against what she's got left?"
         },
         {
           "b": "speech",
           "who": "Inspector",
-          "text": "We can't add households together…"
+          "text": "No pooling allowances. Not even in the same household."
         },
         {
           "b": "silence",
@@ -475,40 +509,40 @@
         {
           "b": "speech",
           "who": "Inspector",
-          "text": "If it's in her bag and she's the one carrying it, that's fine."
+          "text": "You can put it in her bag and have her bring it up herself."
         },
         {
           "b": "speech",
           "who": "Voice 2",
-          "text": "Oh. Thank you."
+          "text": "Oh, that way. Thank you."
         },
         {
           "b": "speech",
           "who": "Inspector",
-          "text": "You didn't get that from me. That's what the rules say."
+          "text": "It's in the rules. I'm not doing you a favor."
         },
         {
           "b": "cue",
-          "text": "(The scale. A beep. A beep.)"
+          "text": "(Two beeps from the scale.)"
         },
         {
           "b": "speech",
           "who": "Inspector 2",
-          "text": "(quietly) Scale 3's still reading two hundred over. They didn't correct it today either."
+          "text": "(quietly) Three's still reading two hundred high, too. Hasn't been calibrated."
         },
         {
           "b": "speech",
           "who": "Inspector",
-          "text": "(quietly) Then the one before…"
+          "text": "(quietly) This one? Then that person just now…"
         },
         {
           "b": "speech",
           "who": "Inspector 2",
-          "text": "(quietly) Next, please."
+          "text": "Next, please."
         },
         {
           "b": "cue",
-          "text": "(The scale goes on.)"
+          "text": "(Scales continue beeping.)"
         }
       ]
     },
@@ -556,26 +590,26 @@
           "b": "post",
           "ts": "21:00",
           "who": "A",
-          "text": "I was on the bridge today and saw the buses go by. I was counting, and I lost my place at sixty. They went by quietly. There was a face in every window, but nobody waved, and I couldn't either"
+          "text": "watched the buses go by from the bridge today. lost count at sixty. people packed in every window and nobody waved. I just stood and watched too"
         },
         {
           "b": "post",
           "ts": "21:12",
           "who": "B",
-          "text": "I walked past the inspection station. The things people left are lined up along the sidewalk. Here's a photo. I had no idea there were that many wardrobes. The potted plants are the worst. They're all still alive"
+          "text": "outside the inspection station. wardrobes all taken apart can't even tell how many there are. can't leave those plants like that"
         },
         {
           "b": "post",
           "ts": "21:24",
           "who": "C",
-          "text": "I heard some people from the valve factory took a few of the plants. They're going to keep them in the dormitory windows. What my mother left at the inspection station was a rubber tree. I don't know if that one went too",
+          "text": "heard some people from the valve factory took a few for the dorm windowsills. did you happen to see a rubber plant there? that's what Mom left behind",
           "re": "B"
         },
         {
           "b": "post",
           "ts": "21:37",
           "who": "A",
-          "text": "A good while after the last bus, I heard dogs barking over in that neighborhood. They say a lot of families took theirs, but I suppose not all of them did. It's darker than usual over there this evening. Already"
+          "text": "long after the buses were all gone I heard barking over that way. thought they'd taken all the dogs. already dark there this evening"
         }
       ]
     },
@@ -605,52 +639,72 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to start with your way to work, since the day of the move."
+          "text": "Has your commute changed much?"
         },
         {
           "b": "speech",
           "who": "Factory worker",
-          "text": "It's twelve minutes' walk from the dorm to the factory. From home it used to be twenty by bus. So I'm closer now."
+          "text": "From home it was twenty minutes on the bus. Now it's twelve. Walking. From the dorm along the road behind Complex 2."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What do you see on the way?"
+          "text": "There are still families you know there—"
         },
         {
           "b": "speech",
           "who": "Factory worker",
-          "text": "I take the back road behind Complex 2. The first day I looked at every window. I know whose is whose. After that I stopped looking. If I look, I get to one I know. Now I just watch my feet. Twelve minutes."
+          "text": "First day I saw them all. Who lived at this window, who lived over there. Since the second day I walk looking straight down at my feet like this. Exactly twelve minutes to the factory."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What is it like inside the factory?"
+          "text": "And once you're inside?"
         },
         {
           "b": "speech",
           "who": "Factory worker",
-          "text": "Same as ever. The machines run, the cafeteria's open, we eat at eleven thirty. When you're inside, it's like before. So I've been putting in for overtime. Not just me, everybody. It's only outside the door that's different, so you end up staying inside the door a long time."
+          "text": "Machines running, lunch in the canteen at eleven thirty. Same as ever. These days if there's overtime I say I'll take it. Everybody says they'll take it."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask about life in the dormitory."
+          "text": "Do you spend time together after work?"
         },
         {
           "b": "speech",
           "who": "Factory worker",
-          "text": "It's two to a room. It's quiet. Everybody's asleep by nine. These are people who used to go out together after work, and they don't now. There's nowhere to go, and when you're done, you're all going back to the same building."
+          "text": "We used to go out for dinner together. Now there's nowhere to go and even if we did go out there's nowhere to part ways. We all live in one building. Two to a room and everyone's asleep by nine."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Did you bring that plant with you?"
         },
         {
           "b": "speech",
           "who": "Factory worker",
-          "text": "I've got a plant in the window. I got it from the inspection station. I don't know whose it is. It had a name tag on it, and I left it on. It's somebody's name. It didn't seem right to take it off."
+          "text": "It was at the inspection station."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "There's a name here—"
         },
         {
           "b": "speech",
           "who": "Factory worker",
-          "text": "I'm the one who waters it. Every other day. With a jug from the factory."
+          "text": "It's not mine. I don't know who it is. Didn't feel right taking it off."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Who waters it?"
+        },
+        {
+          "b": "speech",
+          "who": "Factory worker",
+          "text": "I do. Every other day, with a water bottle from the factory."
         }
       ]
     },
@@ -705,27 +759,37 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "You've received a second notice."
+          "text": "How long have you been here—"
         },
         {
           "b": "speech",
           "who": "Yoon Hae-won",
-          "text": "We've been here ten days. I only unpacked half, and it turns out half was right. The half I didn't unpack."
+          "text": "Ten days. Only unpacked half. Smart of me, wasn't it?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What were the ten days like?"
+          "text": "Your bags?"
         },
         {
           "b": "speech",
           "who": "Yoon Hae-won",
-          "text": "The water came every other day. By truck. That much I knew. It's a new place, so I figured, well, that's how it is. So?"
+          "text": "Yes. We're moving again anyway."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask about when the notice came."
+          "text": "I heard the water truck comes every other day."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "Yes. Every other day. Been that way since we got here. Why?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "I wanted to ask how you felt when you got the second notice."
         },
         {
           "b": "speech",
@@ -744,7 +808,7 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'll read you the notices. This is the first one. Moving date, destination, limit on belongings, support. This is the second one. Moving date, new destination, limit on belongings, support."
+          "text": "Let me read from the first one you got. Moving date, destination, baggage allowance, assistance. This time it's moving date, new destination, baggage allowance, assistance."
         },
         {
           "b": "speech",
@@ -754,12 +818,12 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "No. It doesn't."
+          "text": "Right."
         },
         {
           "b": "speech",
           "who": "Yoon Hae-won",
-          "text": "I know. I know it doesn't. I say it that way anyway. It's the second time. If it's the third time, say it's the third time. That's the only thing I'm asking."
+          "text": "I know it's not there. I still say it that way. This is the second time now. If we have to go again, tell me it's the third. Just that one thing."
         },
         {
           "b": "silence",
@@ -768,32 +832,42 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How are you getting ready for this move?"
+          "text": "Did you weigh everything before going to the inspection station this time?"
         },
         {
           "b": "speech",
           "who": "Yoon Hae-won",
-          "text": "I got hold of a scale this time. Last time I packed without weighing anything, and I had to take things out at the inspection station. The kid's blanket is four kilos. Do you know how much four is, out of forty? This time I weighed every single thing. Thirty-nine point six."
+          "text": "Last time I just packed and had to take things out there. This time I brought the scale along. Thirty-nine point six."
         },
         {
           "b": "speech",
           "who": "Yoon Hae-won",
-          "text": "They explained it to me. The water supply. And I understood it. So where's next?"
+          "text": "My kid's quilt is four kilos. Do you know how much four kilos is out of forty?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "The notice says ○○ Township."
+          "text": "Yes."
         },
         {
           "b": "speech",
           "who": "Yoon Hae-won",
-          "text": "A township. And there's water there?"
+          "text": "They explained about the water shortage. I understood. So where's next?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "The notice doesn't say."
+          "text": "It says ○○ Township here—"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Hae-won",
+          "text": "Did they say there's water there?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "It doesn't say here."
         },
         {
           "b": "speech",
@@ -819,12 +893,12 @@
         {
           "b": "speech",
           "who": "Materials",
-          "text": "Back road behind Complex 2 first. Where that dog was yesterday."
+          "text": "Let's go behind Complex 2. Where the dog was yesterday."
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "I've got the food. Two bags."
+          "text": "I've got them. Two bags."
         },
         {
           "b": "silence",
@@ -833,26 +907,26 @@
         },
         {
           "b": "cue",
-          "text": "(Barking. Two dogs, a long way off.)"
+          "text": "(A dog barks in the distance. A second joins in.)"
         },
         {
           "b": "speech",
           "who": "Materials",
-          "text": "There. Behind Building 3. Two of them today."
-        },
-        {
-          "b": "cue",
-          "text": "(Plastic tearing. Dog food being poured.)"
+          "text": "Behind Building 3."
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "Yesterday there was just the one."
+          "text": "One yesterday and two today."
+        },
+        {
+          "b": "cue",
+          "text": "(A bag of feed tears open. Food pours out.)"
         },
         {
           "b": "speech",
           "who": "Materials",
-          "text": "You put food out, they come. Write down two bags for the next patrol. If they bring one, it won't be enough."
+          "text": "Next shift'll come out with one bag. Write down two."
         },
         {
           "b": "cue",
@@ -861,51 +935,51 @@
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "The name's still up on this one. One of those stone plaques."
+          "text": "This one's got a nameplate. Stone."
         },
         {
           "b": "speech",
           "who": "Materials",
-          "text": "It's heavy, that's why. Three kilos, easy. Some people did take theirs. The building next to ours, they took it down."
+          "text": "That's a good three kilos. Some families took theirs off and brought it along. In the building next to ours."
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "These people left theirs."
+          "text": "Why did these people—"
         },
         {
           "b": "speech",
           "who": "Materials",
-          "text": "That's not for us to know. Come on."
+          "text": "Come on."
         },
         {
           "b": "silence",
           "sec": 31,
-          "note": "footsteps; the flashlight swinging"
+          "note": "Footsteps. Keys"
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "There's a window with a light on. Building 4."
+          "text": "Wait. A light just came on in Building 4."
         },
         {
           "b": "speech",
           "who": "Materials",
-          "text": "That's the security light in the glass. It did that yesterday too. Go up close and look."
+          "text": "Security light reflecting in the glass. Come over here."
         },
         {
           "b": "cue",
-          "text": "(Footsteps. They stop.)"
+          "text": "(Quicker footsteps, then a stop.)"
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "…You're right. It's just the reflection."
+          "text": "Oh. Can't see it from here."
         },
         {
           "b": "speech",
           "who": "Materials",
-          "text": "There's one every night. I went up there myself, the first time."
+          "text": "First day I went all the way up there and back."
         },
         {
           "b": "cue",
@@ -914,7 +988,7 @@
         {
           "b": "speech",
           "who": "Materials",
-          "text": "Factory, back gate. Nine forty-eight. Write it down."
+          "text": "Back gate. Nine forty-eight. Write it down."
         },
         {
           "b": "speech",
@@ -951,9 +1025,9 @@
       "blocks": [
         {
           "b": "ledger",
-          "name": "Power supply operating ledger (excerpt)",
-          "rows": "Closed Zone 3      22:00   Power supply ended\nSystem faults      None\nAccidents          None\nRestoration date   (blank)",
-          "note": "End of supply confirmed: remote metering. On-site check omitted.\nSummary: Closed Zone 3, power supply ended. No accidents. Restoration date blank."
+          "name": "Power dispatch log (excerpt)",
+          "rows": "Closed Zone 3       22:00    Supply discontinued\nGrid abnormalities           None\nIncidents                    None\nScheduled restoration date   (blank)",
+          "note": "Shutdown verified by remote metering. On-site check omitted."
         }
       ]
     },
@@ -984,22 +1058,17 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "(quietly) Riverside. 21:30."
+          "text": "(quietly) Riverbank. Nine thirty. Left of the bridge I stopped counting at fifty. Too many windows."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Left of the bridge. Counting lit windows. Stopped at fifty. A lot."
+          "text": "There were lights in the windows on the right up to the day before yesterday. What I can see now are security lights. Four, five, six."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Right of the bridge. Until the day before yesterday there was something to count. Black tonight. Security lights left, as dots. Four. Five. Six. End."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Only the factory is lit, a square. Counting windows. Twenty-two. Twenty-two windows, for three hundred and six people."
+          "text": "Only bright rectangle is the factory. Twenty-two windows there. Three hundred six staying on."
         },
         {
           "b": "silence",
@@ -1008,22 +1077,30 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "One light moving on the dark side. Headlights. Turns twice and is gone. Could be a patrol car. Not confirmed."
+          "text": "Oh, one more."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "One photo. No tripod. Probably blurred."
+          "text": "Moving. Looks like headlights. Turned once… turned again. Gone. Can't confirm if it was a patrol car."
+        },
+        {
+          "b": "cue",
+          "text": "(Shutter.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Notebook. Right of the bridge, power supply ended. Time, see ledger. Restoration date, not in ledger."
+          "text": "One shot. Probably blurred, didn't bring the tripod."
+        },
+        {
+          "b": "cue",
+          "text": "(Notebook pages turn.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "One line. Today, one line."
+          "text": "Six lights on the right. Cutoff time only for the area listed in the log. Scheduled restoration date blank."
         },
         {
           "b": "cue",

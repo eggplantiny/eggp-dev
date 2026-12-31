@@ -20,7 +20,7 @@
       "blocks": [
         {
           "b": "notice",
-          "text": "■ Wide-Area Search for New Extraction Subjects: Ended\n\nThe wide-area search for new extraction subjects ends as of this week.\n\n1. Cases already received will be processed in order of receipt.\n2. New cases will be received only at desks within the corridor.\n3. Cases already received from areas outside the corridor will be processed as set out in a separate notice.\n4. Search personnel will be notified individually by the agency in charge."
+          "text": "■ Wide-Area Search for New Collection Subjects: Ended\n\nThe wide-area search for new collection subjects ends as of this week.\n\n1. Cases already received will be processed in order of receipt.\n2. New cases will be received only at desks within the corridor.\n3. Cases already received from areas outside the corridor will be processed as set out in a separate notice.\n4. Search personnel will be notified individually by the agency in charge."
         }
       ]
     },
@@ -59,40 +59,40 @@
           "b": "post",
           "ts": "21:30",
           "who": "A",
-          "text": "My mother asked me to read her the public notices, so I read her both of today's, start to finish. Both of them use the word \"corridor.\" She asked me about it and I couldn't answer her. What is the corridor?"
+          "text": "Mom asked me to read both notices out loud today. on the first page she asked what's a corridor so I said that's on the next page but it just says corridor again. what's a corridor?"
         },
         {
           "b": "post",
           "ts": "21:34",
           "who": "B",
-          "text": "I don't know either. I'm going to the community service center tomorrow anyway, so I'll look at the notice board and report back",
+          "text": "no idea either. need to go to the center tomorrow so I'll check the board",
           "reply": true
         },
         {
           "b": "post",
           "ts": "21:39",
           "who": "C",
-          "text": "I'm more curious about item 3 than about that word. I got next week's ration slip today, and I wonder if the ration center is staying where it is. The slip has the ration center's old name printed on it"
+          "text": "how did you read item 3 on the one that went up this afternoon? pickup point printed on next week's ration card still has the old name. wondering if I can just go there"
         },
         {
           "b": "post",
           "ts": "21:47",
           "who": "A",
-          "text": "It says there's a comparison table in Annex 2, but no annex was attached. There's only the word \"annex\"",
+          "text": "says see comparison table in Annex 2 but all that's there is the words Annex 2. checked the back too",
           "re": "C"
         },
         {
           "b": "post",
           "ts": "22:03",
           "who": "B",
-          "text": "It says the hours are the same as before, so I suppose the place is, too. I'm going to trust that and go tomorrow",
+          "text": "they say the time's the same so I'm hoping the place is the same too. going tomorrow myself",
           "re": "C"
         },
         {
           "b": "post",
           "ts": "22:41",
           "who": "A",
-          "text": "I told my mother that the old region names are staying as they were. There's supposed to be a comparison table, so I don't think that's wrong. About the corridor, I said I'd tell her tomorrow, once I've seen the post from health_comes_first"
+          "text": "please please post when you get back. all I've told Mom for now is they're still using the old name too. said I'd let her know tomorrow"
         }
       ]
     },
@@ -122,67 +122,67 @@
         {
           "b": "speech",
           "who": "Sending",
-          "text": "I hear you. Faintly."
+          "text": "I hear you. A little faint."
         },
         {
           "b": "speech",
           "who": "Receiving",
-          "text": "We'll start with a head count. How many of you are there now?"
+          "text": "Head count first, please. How many of you there now?"
         },
         {
           "b": "speech",
           "who": "Sending",
-          "text": "(static) …Eight. We only run the generator in the evenings."
+          "text": "(static) …eight. We only run the generator in the evening so…"
         },
         {
           "b": "speech",
           "who": "Receiving",
-          "text": "Eight. Generator, evenings. Got it. Go ahead with what you need. It'll go up on the next relay."
+          "text": "Eight people, generator evenings. Go ahead with supplies needed. We'll put them through on the next relay."
         },
         {
           "b": "speech",
           "who": "Sending",
-          "text": "What we need is… (unidentified language)"
+          "text": "(Segment in unidentified language.)"
         },
         {
           "b": "speech",
           "who": "Receiving",
-          "text": "Once more, please. Slowly."
+          "text": "Again. One thing at a time."
         },
         {
           "b": "speech",
           "who": "Sending",
-          "text": "(static) …Batteries. Not the big ones, the little ones that go in a flashlight."
+          "text": "Batteries. Not the big ones, you know, the ones that go in a flashlight."
         },
         {
           "b": "speech",
           "who": "Receiving",
-          "text": "Batteries, small. Next."
+          "text": "Small. What else?"
         },
         {
           "b": "speech",
           "who": "Sending",
-          "text": "Cold medicine for the kids would be good, and if there isn't any… even just something to bring a fever down."
+          "text": "Cold medicine for the kids if there's any… if not, just something to bring a fever down."
         },
         {
           "b": "speech",
           "who": "Receiving",
-          "text": "Fever reducer. Got it. We can't promise you a date for the next relay either. You know how it is."
+          "text": "Fever reducer. We've got you up to there. We don't know when the next relay will be either."
         },
         {
           "b": "speech",
           "who": "Sending",
-          "text": "We know. We'll wait. We've waited this long."
+          "text": "We know. We'll wait."
         },
         {
           "b": "speech",
           "who": "Receiving",
-          "text": "When you finish sending, give your call sign once more, please. It goes in the record."
+          "text": "Before we sign off give us your call sign once more. Call sign."
         },
         {
           "b": "speech",
           "who": "Sending",
-          "text": "(Unidentified language. Several voices overlapping. A segment that sounds like a child laughing.)"
+          "text": "(Segment in unidentified language. Several voices overlap. What sounds briefly like a child laughing.)"
         },
         {
           "b": "cue",
@@ -207,7 +207,7 @@
           "b": "ledger",
           "name": "Mailbag intake ledger (weekly)",
           "rows": "Week 1    Mailbags 14    Areas served 31\nWeek 2    Mailbags 11    Areas served 27\nWeek 3    Mailbags  9    Areas served 24\nWeek 4    Mailbags  6    Areas served 19",
-          "note": "Mailbags that have not arrived cannot be traced. No means of checking with sender's end.\nItems that cannot be returned: hold, pending separate instructions.\nAmong this week's arrivals, 3 items postmarked more than 60 days ago. No rule for this. Delivered."
+          "note": "Mailbags that have not arrived cannot be traced. No way to check with the sender.\nItems that cannot be returned: hold, pending separate instructions.\nAmong this week's arrivals, 3 items postmarked more than 60 days ago. No rule for this. Delivered."
         }
       ]
     },
@@ -267,37 +267,61 @@
         {
           "b": "speech",
           "who": "Village head",
-          "text": "Let's start. Thirty households here, out of forty-two. We're recording. I'll write up the minutes later."
+          "text": "Recorder's on. I'll listen back later and write up the minutes. Thirty households here out of forty-two in the village."
         },
         {
           "b": "speech",
           "who": "Village head",
-          "text": "First. This talk that our village is moving out. There's been no notice. The township office says they don't know either."
+          "text": "First, this talk about the village moving out. I checked with the township office. No notice yet. They don't know either."
         },
         {
           "b": "speech",
           "who": "Rice mill",
-          "text": "What do you mean, no notice? The Lees, down in the lower village, came by last weekend and gave us a hundred head of garlic. And a tub of chili paste on top of that. I thought, that's an awful lot to be giving away. So that's what that was about. The ones who are going already know."
+          "text": "Then what do the Lees down the hill know?"
         },
         {
           "b": "speech",
           "who": "Village head",
-          "text": "Knowing's one thing and a notice is another. Second."
-        },
-        {
-          "b": "speech",
-          "who": "Commuter",
-          "text": "Hold on, let me just say something. The factory's staying. That much is certain. The crew chief passed a sheet around yesterday. Says our line keeps going as is."
+          "text": "What did they say?"
         },
         {
           "b": "speech",
           "who": "Rice mill",
-          "text": "If the factory stays and the people leave, who's going to work at the factory?"
+          "text": "Brought me a whole hundred heads of garlic last weekend. A tub of gochujang too. I wondered what that was about. The ones that are going, they all know already."
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "Did they just give you the stuff and go or did they say they were going when they gave it to you?"
+        },
+        {
+          "b": "speech",
+          "who": "Rice mill",
+          "text": "You think they'd hand it over and say we're leaving?"
+        },
+        {
+          "b": "cue",
+          "text": "(A paper cup set down.)"
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "Second."
         },
         {
           "b": "speech",
           "who": "Commuter",
-          "text": "I am. By bus. From over on the corridor side, six thirty in the morning, seven in the evening. Twice a day. That's what it says on the sheet."
+          "text": "That factory's staying. I know that for a fact. Foreman passed a sheet around yesterday. Our line keeps running as it is."
+        },
+        {
+          "b": "speech",
+          "who": "Rice mill",
+          "text": "Who's going to work there if they move everybody out?"
+        },
+        {
+          "b": "speech",
+          "who": "Commuter",
+          "text": "I am. Bus comes from the corridor at six thirty. Another at seven in the evening. Here."
         },
         {
           "b": "silence",
@@ -306,27 +330,27 @@
         {
           "b": "speech",
           "who": "Commuter",
-          "text": "It's the village bus that'll be gone, not the factory bus. That's all I'm going to say."
+          "text": "This paper. It's our village bus they're getting rid of. Not the factory bus."
         },
         {
           "b": "speech",
           "who": "Young mother",
-          "text": "So what about the kids' school? Who does the transfer papers? I don't even know if the school's closing or if it's just us going."
+          "text": "What about school? Will the school do my child's transfer papers?"
         },
         {
           "b": "speech",
           "who": "Village head",
-          "text": "We don't know that either. That goes down as third. School."
+          "text": "School. That's third."
         },
         {
           "b": "speech",
           "who": "Young mother",
-          "text": "Who decides that? The township, or the school?"
+          "text": "I mean if the school's closing I can't go to the school and ask them to issue anything, can I? Do I go to the township office?"
         },
         {
           "b": "speech",
           "who": "Village head",
-          "text": "Don't know. What we don't know, we write down that we don't know."
+          "text": "I'll put down we don't know where to get them."
         },
         {
           "b": "silence",
@@ -335,30 +359,40 @@
         {
           "b": "speech",
           "who": "Rice mill",
-          "text": "How much we can take with us, I wish they'd tell us that first. I know we can't take the whole house."
+          "text": "What about our things, then? They've got to tell us how much we can take so we know whether to give away our garlic."
         },
         {
           "b": "speech",
           "who": "Village head",
-          "text": "That'll have to wait for the notice, too. Fourth. Belongings."
+          "text": "That too. Fourth, belongings."
         },
         {
           "b": "cue",
-          "text": "(Paper turning. Chairs being pulled.)"
+          "text": "(Page turns.)"
         },
         {
           "b": "speech",
           "who": "Village head",
-          "text": "That's it for today. In the minutes I'll put that we don't know, for all four of them. When a notice goes up, we meet again."
+          "text": "I'm putting down unknown for all four."
         },
         {
           "b": "speech",
           "who": "Commuter",
-          "text": "I'm on the early shift tomorrow, so I'm going to get going."
+          "text": "I told you they passed a sheet around about the factory bus."
+        },
+        {
+          "b": "speech",
+          "who": "Village head",
+          "text": "I'm talking about our village. Let's meet again when the notice goes up."
+        },
+        {
+          "b": "speech",
+          "who": "Commuter",
+          "text": "I'm on the early shift tomorrow so I'll head out now."
         },
         {
           "b": "cue",
-          "text": "(Door opening and closing. Recording continues. Small talk.)"
+          "text": "(Door opens and shuts. Conversation continues.)"
         }
       ]
     },
@@ -397,62 +431,62 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to start with how long you've lived in this neighborhood."
+          "text": "Did you see the instructions they put up yesterday?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "Since I was born, straight through. I lived in town for six years in the middle there. For the school kitchen job. Take that out and it's straight through."
+          "text": "Forty kilos. I worked it out in rice and that's two sacks. Two twenty-kilo sacks each."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Where was the kitchen?"
+          "text": "Did you pack the rice first?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "The elementary school here. Twenty-two years I did that. The kids' lunches. I only quit because there got to be fewer kids. It's not that I wanted to quit."
+          "text": "What would I pack rice for? We don't even know who's going when yet. I bought a scale."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Have you seen the advance notice?"
+          "text": "A scale?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "I saw it. Forty kilos. A sack of rice is twenty. So, two sacks. One person comes to two sacks."
+          "text": "Used to weigh things every day in the school kitchen. Didn't have one at home. How often do you need to know what something weighs in kilos when you're keeping house?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask about the factory next door."
+          "text": "Sounds like you worked in the kitchen a long time."
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "People from our neighborhood always walked to work there. We used to send lunch over from our kitchen, too. Three hundred servings. Three big pots."
+          "text": "Twenty-two years at the elementary school here. Only stopped because there were fewer kids. I'd have kept going if they'd asked."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What happens to the factory?"
+          "text": "Did you live here all that time?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "It stays, they say. The workers are going to come by bus, from over on the corridor side."
+          "text": "Since I was born. Apart from six years in town in the middle. Even that factory, everybody walked there from here. We took them lunch from the school once. Three big pots, three hundred portions."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Did you hear who decided on the relocation?"
+          "text": "Are they moving the factory too?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "Nobody told us. I asked the township office and they don't know either. It's just how the sums came out."
+          "text": "They're leaving it there and bringing people in on buses. From that corridor or whatever it is. Whose idea was that? Asked at the township office and they didn't know either."
         },
         {
           "b": "speech",
@@ -475,28 +509,23 @@
         },
         {
           "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What did you weigh on that scale?"
+        },
+        {
+          "b": "speech",
           "who": "Resident",
-          "text": "Meals for eight thousand, and whatever it is the three hundred make. Where they measure the one against the other, and how, I couldn't tell you. I'm somebody who measured by the pot."
+          "text": "Photos."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Are you getting ready?"
+          "text": "Photos?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "I bought a scale. It turned out there wasn't one in the house. We had a big scale at the kitchen, but at home, no. In my whole life I never had any reason to weigh anything at home."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "What did you weigh first?"
-        },
-        {
-          "b": "speech",
-          "who": "Resident",
-          "text": "The albums. Four photo albums, six and a half kilos. A blanket, four kilos. The rice cooker, five kilos. There'll be a rice cooker where we're going, I expect. I have to say there will, or I can't put the albums in."
+          "text": "Albums and all. Four albums, six and a half kilos. Bedding's four. Rice cooker's five but they'll have a rice cooker there, won't they?"
         },
         {
           "b": "silence",
@@ -505,12 +534,17 @@
         {
           "b": "speech",
           "who": "Resident",
-          "text": "I didn't weigh the soy sauce crocks. I know those can't go."
+          "text": "I need to hear they've got one before I put the albums in."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Is there anything you'd like to say in closing?"
+          "text": "The earthenware jars—"
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "Didn't even try weighing those."
         },
         {
           "b": "silence",
@@ -519,7 +553,12 @@
         {
           "b": "speech",
           "who": "Resident",
-          "text": "The three big pots are still over at the school, just as they were. Who's going to weigh those?"
+          "text": "Those pots are still there in the school kitchen. All three."
+        },
+        {
+          "b": "speech",
+          "who": "Resident",
+          "text": "Who's weighing those?"
         }
       ]
     },
@@ -562,32 +601,45 @@
         {
           "b": "speech",
           "who": "Host",
-          "text": "Well, it's two o'clock. You're all sitting down again today, aren't you? So am I."
+          "text": "It's two o'clock. Everybody sitting down? There, I'm sitting down now too."
         },
         {
           "b": "speech",
           "who": "Host",
-          "text": "Household notes first. Thursday's rations are out in front of the village hall, and the water truck comes Friday morning. Do wash your water cans before you put them out. Last week they wouldn't take the ones that hadn't been washed, I'm told."
+          "text": "Rations this Thursday out front of the village hall. Water truck Friday morning. Make sure you wash out your containers before you put them out. I'm told they wouldn't take the ones people put out unwashed last week."
         },
         {
           "b": "speech",
           "who": "Host",
-          "text": "And the owner of the mill says laundry dries best if you hang it in the afternoon. For what it's worth."
+          "text": "The mill owner wanted me to be sure and tell you your laundry dries better if you hang it out in the afternoon. There, will that do?"
+        },
+        {
+          "b": "cue",
+          "text": "(Page turns.)"
         },
         {
           "b": "speech",
           "who": "Host",
-          "text": "Oh, and those batteries I mentioned last time. Some have come in at the township office, I hear. The little ones. Take your ID along, and it's up to four per household. The big ones, not yet."
+          "text": "Those batteries you've been waiting for are in. Just the small ones. Four per household, take your ID to the township office. If you're waiting for the big ones, not yet."
         },
         {
           "b": "speech",
           "who": "Host",
-          "text": "I have one letter today. It's from Lee ○○, at the township office. Let me read it to you. The post office has closed and there's no way to mail a letter, so this is to say hello by radio instead. To my older boy and my younger boy, Mother is doing fine, don't worry, and be sure you eat. There. I've passed it on. I hope you heard it, wherever you are."
+          "text": "Lee ○○ at the township office sent me a page to read out. Can't mail a letter with the post office closed, would I read it on the air."
         },
         {
           "b": "speech",
           "who": "Host",
-          "text": "And I have a request. Kim ○○, out in front of the rice mill, asked for this song with a daughter in mind. I'm fond of this one myself. Let's meet again next week, same time. I'll say goodbye while you listen."
+          "text": "Both my boys, older and younger, listen up. Your mother's doing fine here. Don't you worry about me. Make sure you get your meals."
+        },
+        {
+          "b": "cue",
+          "text": "(Paper folds.)"
+        },
+        {
+          "b": "speech",
+          "who": "Host",
+          "text": "I hope you're both listening. Today's request comes from Kim ○○ across from the rice mill, who was missing their daughter. It's a favorite of mine too. See you this time next week."
         },
         {
           "b": "cue",
@@ -674,38 +726,38 @@
           "b": "post",
           "ts": "22:00",
           "who": "A",
-          "text": "Is anyone able to get into the North community board? It hasn't opened for me since yesterday. My cousin is up there, so I look in every day"
+          "text": "anyone getting into the Northern Region community board? my cousin lives there so I check every day and I haven't got in since yesterday"
         },
         {
           "b": "post",
           "ts": "22:04",
           "who": "B",
-          "text": "It won't open for me either. At first I thought it was my phone, so I turned it off and on again",
+          "text": "turned my phone off and on again. nothing here either",
           "reply": true
         },
         {
           "b": "post",
           "ts": "22:13",
           "who": "C",
-          "text": "Same here. It isn't even an error page. It just keeps spinning. If it were server maintenance there'd have been an announcement first, but this time there isn't one"
+          "text": "if it'd give me an error at least I could try something. just spins and spins. didn't see anything about maintenance"
         },
         {
           "b": "post",
           "ts": "22:33",
           "who": "A",
-          "text": "The North came off the mail service list yesterday, too. I know the mail is the mail and the board is the board, so it probably has nothing to do with it. It's just that it's both in the same week"
+          "text": "only I'm asking because the Northern Region was off the list of places taking mail yesterday too. wouldn't be anything to do with the mail would it?"
         },
         {
           "b": "post",
           "ts": "22:47",
           "who": "C",
-          "text": "The Islands board hasn't opened for me since last month either, so I deleted the bookmark. It was only taking up space"
+          "text": "the islands have been like that since last month. took them out of my bookmarks just taking up space"
         },
         {
           "b": "post",
           "ts": "22:55",
           "who": "B",
-          "text": "Please don't delete it. It could open again, couldn't it? If you clear away its spot, then even if it opens again we won't know",
+          "text": "should've left it in. please let us know here if it ever loads",
           "re": "C"
         },
         {
@@ -719,7 +771,7 @@
           "b": "post",
           "ts": "23:11",
           "who": "A",
-          "text": "I'll try again tomorrow and post if it opens. I tried calling my cousin as well, but it just rings. Must be busy"
+          "text": "I'll try tomorrow too and post here if I get in. called my cousin and it rings. must be busy right now"
         }
       ]
     },
@@ -766,37 +818,16 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "(quietly) Day 91. Sorting."
+          "text": "(quietly) Day ninety-one. Nine boxes for the stacks. A list in each, anything that doesn't go on a list in a separate envelope. Three number tickets, four receipts, one business card."
+        },
+        {
+          "b": "cue",
+          "text": "(Paper slides into an envelope.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Boxes for transfer to the archive, nine. A list for each box. What doesn't go on a list goes in an envelope. Number tickets, three. Reception slips, four. Business card, one."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Text message, one. Three sentences. Arrived. Got equipment. Ate. Answered in two. Started working out the time difference and stopped. If it's night there too, good enough."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Was putting six notebooks in a box and opened the first. The handwriting on page one is bigger than it is now. Wasn't thinking about running out of paper then."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Collected and transferred, 141. Photos, 326. Recordings, fifty-nine. On the sixth notebook."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "What came in within four days at the start now takes dozens of days. Mail today, two pieces. One postmarked two months ago."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Writing down the postmark dates. Not doing the math."
+          "text": "Got a text. Arrived. Got equipment. Ate."
         },
         {
           "b": "silence",
@@ -805,12 +836,45 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Copy of a diary turned up in a transfer box today. A month old. Register it tomorrow, then to the archive."
+          "text": "I sent two sentences. Started counting the time difference to see what time it was there… as long as it's night there too, that's fine."
+        },
+        {
+          "b": "cue",
+          "text": "(A stack of papers comes out of a box.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Counting in months from tomorrow. Days don't fit anymore."
+          "text": "First notebook. Look how big I wrote on the first page. Didn't know I'd be short of paper."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "One hundred forty-one records collected and transferred. Three hundred twenty-six photos. Fifty-nine recordings. This is notebook number six."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Two pieces of mail today. This one's postmarked two months ago. Used to take four days at first."
+        },
+        {
+          "b": "cue",
+          "text": "(Writing.)"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Count the days later. Just the postmark for now."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Oh, need to keep one out here. Copy of a log from today's transfer box. A month old. Register tomorrow, then to the stacks."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Starting tomorrow I think I'll count in months."
         },
         {
           "b": "cue",
@@ -831,7 +895,7 @@
         {
           "b": "ledger",
           "name": "Copy of diary (excerpt)",
-          "rows": "Day 53  Put the peppers out to dry. Patrol car went by. First in a while.\nDay 54  The Kims' grandkid from out back came by. Gave a hundred head of garlic.\nDay 55  Tin roof loud. Listened to the two o'clock show on the radio.\nDay 56  Water truck came. Got four cans. Washed the cans and put them out.\nDay 57  No water truck. Got two cans off the house out back.\nDay 58  Flour ration. Senior center closed.\nDay 59  Power came on in the evening. Radio works.\nDay 60  Post office says this is the last. Mailed two letters.\nDay 61  Nothing out of the ordinary today."
+          "rows": "Day 53  Put the peppers out to dry. Patrol car went by. First in a while.\nDay 54  The Kims' grandkid from out back came by. Gave a hundred heads of garlic.\nDay 55  Tin roof loud. Listened to the two o'clock show on the radio.\nDay 56  Water truck came. Got four cans. Washed the cans and put them out.\nDay 57  No water truck. Got two cans from the people out back.\nDay 58  Flour ration. Senior center closed.\nDay 59  Power came on in the evening. Radio works.\nDay 60  Post office says this is the last. Mailed two letters.\nDay 61  Nothing out of the ordinary today."
         }
       ]
     }

@@ -42,17 +42,17 @@
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "Inspection. Five containers. Five numbers to check off. Five sheets of temperature history. Five seals. It took two days. Half a day for each one."
+          "text": "I checked them in. Inspected the seals, matched up the container numbers, read the temperature histories. Took two days to do five. Allow roughly half a day apiece."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Is two days on the long side?"
+          "text": "Does it take that long?"
         },
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "It's not something you want done fast. One, two, three, four,"
+          "text": "If I rush I have to do it again. Five numbers, five sheets of readings, seals one two three four—"
         },
         {
           "b": "silence",
@@ -61,42 +61,42 @@
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "…five. They all matched. That evening I wrote in the log that they matched. There isn't really a box for that, so I put it under remarks."
+          "text": "Five. That's right. That evening I wrote down that everything matched. Under remarks. Normally there's nowhere to write it if things match."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask what a day is like now."
+          "text": "Is this what you wrote today?"
         },
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "Levels at eight. Four big tanks, five containers that came in. That's nine. It used to be four. I read nine gauges and write nine lines. Then I make the call."
+          "text": "Levels at eight. Used to be I just had to read the four big ones. Now I write nine lines. Counting the five new ones. By the time I've written nine lines it's time to make the call."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Is the call still the same?"
+          "text": "What day is the next truck?"
         },
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "Same number, same time. What day is the next truck? Now the answer's a date. So I write down the date. If it's in ten days, I write ten days."
+          "text": "Yes. Still call the same number at the same time. Now I get a day for an answer. Ten days from now, if it's ten days from now. Then I write the date there."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "On the intake list, one entry is empty. One facility, not transferred. The reason box is blank."
+          "text": "This is the list I brought with me. One site hasn't been transferred. Why is the reason here—"
         },
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "Yes. It was blank when we got it."
+          "text": "It was blank when we got it too."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Who is in a position to fill in that box?"
+          "text": "…Who could fill it in?"
         },
         {
           "b": "silence",
@@ -110,17 +110,7 @@
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "Our ledger only has what came. Five containers, five numbers. If something didn't come, it doesn't have a line. If it doesn't have a line, I can't count it."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Then where is that facility written down?"
-        },
-        {
-          "b": "speech",
-          "who": "Han Ji-yeon",
-          "text": "On the list. The list isn't ours. We're the ones who get sent the list."
+          "text": "This is what we fill in. Five lines in order of container number as they came in. There's no line for what didn't come in. That's only on the list you're holding."
         },
         {
           "b": "silence",
@@ -129,7 +119,7 @@
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "There were six places and five came. I counted the five. The one,"
+          "text": "We got them from five places out of six. Five I counted myself. One—"
         },
         {
           "b": "silence",
@@ -138,7 +128,7 @@
         {
           "b": "speech",
           "who": "Han Ji-yeon",
-          "text": "…the one I didn't count. Nothing came to count."
+          "text": "…It didn't come. What's there to count?"
         }
       ]
     },
@@ -166,47 +156,57 @@
         {
           "b": "speech",
           "who": "Filling staff",
-          "text": "The 7th? Filling truck 4173 pulled in at 10:20. Hose on, valve, gauge. 1,800 went in. At eleven the level was 1,844. The driver signed and left. That's it. That day, that was all there was."
+          "text": "You mean the 7th? Four one seven three came. Connected the hose, opened the valve, checked the gauge. Finished filling at ten twenty. Eighteen hundred. Reading at eleven was eighteen forty-four. Got the driver's signature and sent the truck on its way."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And since then?"
+          "text": "How many more times has the truck been since then?"
         },
         {
           "b": "speech",
           "who": "Filling staff",
-          "text": "Every ten days. The 17th, the 27th, the 7th of this month. They all came. It was 4173 all three times. Same driver, too. I go by truck numbers. I'm bad with people's names, but a truck number I see once and I've got it. I did that for eight years at a filling station."
+          "text": "Every ten days like clockwork. The 17th, the 27th, the 7th of this month. Four one seven three all three times."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask how the level is managed."
+          "text": "The driver's name—"
         },
         {
           "b": "speech",
           "who": "Filling staff",
-          "text": "I take it twice a day, morning and evening. There's a line for where it should be. I rule it across the log, and above the line gets a circle, below it gets a triangle. Since last month it's been all circles."
+          "text": "Oh dear, now. Same person every time. Eight years doing that job at the filling station, I see a truck once and I know it, but names, I can't remember names."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Do you remember when it was triangles?"
+          "text": "Are these circles the days the truck came?"
         },
         {
           "b": "speech",
           "who": "Filling staff",
-          "text": "I wasn't here then. I came the week after the containers did. I've seen it in the log, triangles all the way down. That's not my handwriting. That's the person in operations. What it was like for the hand that drew those, I don't know."
+          "text": "What, morning and evening? I draw the projected line here and every time I take a reading, circle if it's above, triangle if it's below. All circles since last month."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And the next filling?"
+          "text": "Before that when you put the triangles—"
         },
         {
           "b": "speech",
           "who": "Filling staff",
-          "text": "The 17th. 4173. Ten o'clock. I confirmed it by phone. When I've confirmed something I write that I've confirmed it. If it doesn't come, I'll draw a triangle then."
+          "text": "That's the operations manager's writing. I came the week after delivery. All I've seen is what's drawn here too. I don't know how they went about it then."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "When's the next fill?"
+        },
+        {
+          "b": "speech",
+          "who": "Filling staff",
+          "text": "The 17th at ten. I checked by phone and wrote “confirmed.” Four one seven three again. If it doesn't come I'll have to draw a triangle myself then."
         },
         {
           "b": "silence",
@@ -215,7 +215,7 @@
         {
           "b": "speech",
           "who": "Filling staff",
-          "text": "A circle day is a day there's nothing to do. You read the gauge, write it down, lock the door and go home. Those days get written down too, right? It shouldn't be only the triangles."
+          "text": "Do the days I draw a circle go in there too, though? I come in, take a reading, draw one of those, lock up and go. Nothing to do. You can't just leave those days out and put in all the triangles."
         }
       ]
     },
@@ -244,12 +244,12 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Two written up. Recordings, forty-one minutes, twenty-six minutes. File numbers on."
+          "text": "Forty-one minutes and twenty-six minutes. Filed and numbered."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Question sheets, two. Last question on both, the reason box. One answer. Not their place to answer."
+          "text": "Reason field at the bottom of both questionnaires. First transcript, “It is not our place to answer that.” Second one—"
         },
         {
           "b": "silence",
@@ -258,12 +258,17 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Tomorrow, farm village. Leave 6:30. Bicycle. One hour. Question sheet as is."
+          "text": "Second one I didn't ask."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "First question the same."
+          "text": "Leave for the countryside at six thirty tomorrow. Hour by bike. No changes needed to the questionnaire."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Same first question."
         },
         {
           "b": "speech",
@@ -333,32 +338,32 @@
         {
           "b": "speech",
           "who": "Village head",
-          "text": "Let the bucket down. In the morning. Water came up. Smelled it. A little iron. Cold. Passed it around, a mouthful each. Twelve of us drank."
+          "text": "Let the bucket down in the morning. Brought it up and put my nose to it like this. Smells a little of iron. Cold. Passed it around for a sip each. Twelve of us."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And the water test?"
+          "text": "Did you get it tested before you drank it?"
         },
         {
           "b": "speech",
           "who": "Village head",
-          "text": "Got that later on. A paper came, said it was fine. Dated the 8th."
+          "text": "That came later. Came back good. That paper there is from the 8th."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How is the tap water?"
+          "text": "Don't you get tap water?"
         },
         {
           "b": "speech",
           "who": "Village head",
-          "text": "Comes and goes. If it comes and goes, that's not water. The well's always there."
+          "text": "We do. Comes and goes is all. Here you come and draw it and it's there."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask how the village is doing these days."
+          "text": "How is it living here these days?"
         },
         {
           "b": "silence",
@@ -376,12 +381,12 @@
         {
           "b": "speech",
           "who": "Village head",
-          "text": "There's water. There's fields left. There's houses left."
+          "text": "We've got water like this. Fields to spare. Houses too."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Left, in what sense?"
+          "text": "That much to spare?"
         },
         {
           "b": "speech",
@@ -404,22 +409,22 @@
         {
           "b": "speech",
           "who": "Village head",
-          "text": "Three wells. Anmal, Saemgol, and in front of the hall. Water in all three. Two pumps. Put a new handle on one."
+          "text": "Here in Anmal, in Saemgol, out front of the hall. Water in all three. Two pumps. Replaced the handle on one."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Do you write up the village ledger yourself?"
+          "text": "Do you enter those things in the ledger yourself as head of the village—"
         },
         {
           "b": "speech",
           "who": "Village head",
-          "text": "The clerk does. Households, fields, houses. Just those. Same way it was done last year."
+          "text": "Clerk does it. Same as last year. How many households, which field, whose house."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Nothing else is written down?"
+          "text": "And apart from that?"
         },
         {
           "b": "silence",
@@ -450,7 +455,7 @@
           "b": "ledger",
           "name": "Village well ledger",
           "rows": "Wells reopened         3 (Anmal · Saemgol · front of hall)\nHand pumps             2 (front of hall · handle replaced, 1)\nWater quality checked  8th · suitable\nNext check             8th of next month",
-          "note": "Close the cover after using the bucket.\nPump in front of hall: No more than twenty strokes in a row."
+          "note": "Close the cover after using the bucket.\nPump in front of hall: Do not pump twenty or more strokes in a row."
         }
       ]
     },
@@ -471,17 +476,17 @@
         {
           "b": "speech",
           "who": "Field owner",
-          "text": "That ridge, the ox opens it up. Keep your hands off it. When the ox has been by, you just pick up behind."
+          "text": "Leave that part, the ox'll turn it over. Follow along behind and pick them up."
         },
         {
           "b": "speech",
           "who": "New hand",
-          "text": "What about this one?"
+          "text": "Even the ones that got nicked here?"
         },
         {
           "b": "speech",
           "who": "Field owner",
-          "text": "That one's been nicked. Put it to the side. We eat those today."
+          "text": "Give me those. We'll eat them today."
         },
         {
           "b": "cue",
@@ -505,22 +510,22 @@
         {
           "b": "speech",
           "who": "New hand",
-          "text": "This sack's full."
+          "text": "Can't get any more in here."
         },
         {
           "b": "speech",
           "who": "Field owner",
-          "text": "Over there with it, then. Where we've dug, perilla seedlings go in this afternoon. Water it and then plant. Water first."
+          "text": "Full ones over there. We'll put perilla seedlings in here this afternoon. Water first. Have to water before you touch the seedlings."
         },
         {
           "b": "speech",
           "who": "New hand",
-          "text": "Water from where?"
+          "text": "Where do I get water?"
         },
         {
           "b": "speech",
           "who": "Field owner",
-          "text": "The Anmal well. No more than twenty strokes in a row. Count twenty, then rest."
+          "text": "Anmal well. Take a rest there before you get to twenty strokes, then start pumping again."
         },
         {
           "b": "speech",
@@ -534,7 +539,7 @@
         {
           "b": "speech",
           "who": "Field owner",
-          "text": "We stop to eat at nine. They bring it over from the hall. Two ridges before then."
+          "text": "We'll eat at nine when they bring our snack from the hall. Just two more ridges before then."
         }
       ]
     },
@@ -557,32 +562,32 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask about the work-exchange ledger."
+          "text": "How much does each entry in this labor exchange book come to in money?"
         },
         {
           "b": "speech",
           "who": "Village head",
-          "text": "Goes by half-days. Who, which field, how many. We don't put down money."
+          "text": "We don't use money. Just who came out to this field and how many days they put in."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And the people who are new?"
+          "text": "This person's only done half days."
         },
         {
           "b": "speech",
           "who": "Village head",
-          "text": "Half credit. To begin with. After two months, full."
+          "text": "New here. First two months you get half a day's credit even if you work all day. Once you've done two months we give you the full day."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Does anyone take that badly?"
+          "text": "They must be upset."
         },
         {
           "b": "speech",
           "who": "Village head",
-          "text": "Some do."
+          "text": "They are."
         },
         {
           "b": "silence",
@@ -591,27 +596,27 @@
         {
           "b": "speech",
           "who": "Village head",
-          "text": "It's only two months. The count's got to come out right if it's going to last."
+          "text": "Two months is enough. Has to add up on our side too if we're going to keep asking them back."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "When did the suppers at the hall begin?"
+          "text": "When did you start having dinner at the hall?"
         },
         {
           "b": "speech",
           "who": "Village head",
-          "text": "More and more houses eating alone, so. Cook in one big pot and you get more side dishes. Rice, everybody brings their own. The rest is whatever the fields give."
+          "text": "More and more houses with one person cooking for one. Cook it all together in a big pot and you can put out several side dishes too. Whatever comes out of the fields. Everybody brings their own rice."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And the pot?"
+          "text": "How many can you feed out of that?"
         },
         {
           "b": "speech",
           "who": "Village head",
-          "text": "From the restaurant days. Feeds forty. It's twelve, thirteen eating now. Not even half full. Still, that pot's the easy one to cook in."
+          "text": "Forty. Used it back when the restaurant was open. Twelve or thirteen eating now so it's not even half full. Still the one I like using."
         },
         {
           "b": "speech",
@@ -634,27 +639,27 @@
         {
           "b": "speech",
           "who": "Village head",
-          "text": "The pot came here. Nothing else did."
+          "text": "That's all that came over here. Nothing else."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And the children?"
+          "text": "Do the kids come for dinner too?"
         },
         {
           "b": "speech",
           "who": "Village head",
-          "text": "Homework, they do at the hall. Before supper. Two that used to be teachers have come down here. They look it over."
+          "text": "They come before. Sit here and do homework, then eat. Two former teachers moved down here and help them."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How do the new households and the old ones get along?"
+          "text": "Do newcomers eat with you right from the start?"
         },
         {
           "b": "speech",
           "who": "Village head",
-          "text": "Supper mixes them."
+          "text": "Have to eat together from the start if you're going to mix."
         },
         {
           "b": "silence",
@@ -663,7 +668,7 @@
         {
           "b": "speech",
           "who": "Village head",
-          "text": "Some of them eat like they're sorry about it. Don't be sorry, I say. They can pay it back in the fields, so. I have to say it twice. Say it once and they don't believe me."
+          "text": "They always say they're sorry, sitting there eating. Pay it back in the fields, I tell them, and they're still sorry. So I tell them again. Pay it back in the fields. Takes twice before they believe you."
         }
       ]
     },
@@ -681,7 +686,7 @@
           "b": "ledger",
           "name": "Cultivation allocation ledger",
           "rows": "Fallow area          14.2 ha\nArea allocated       6.5 ha\nPersons allocated    11\nCrops                Perilla 3 · beans 3 · late potatoes 2 · vegetables 3",
-          "note": "Remaining fallow land, 7.7 ha, held for next allocation.\nOf persons allocated, incoming households 8."
+          "note": "Remaining fallow land, 7.7 ha, held for next allocation.\nNewly arrived households among recipients: 8."
         }
       ]
     },
@@ -704,47 +709,47 @@
           "b": "post",
           "ts": "20:30",
           "who": "A",
-          "text": "I picked up the allocation notice at the town desk. Can you apply if you have no farming experience? I have two children, and I worked in an office"
+          "text": "went into town and just picked up the form. can I apply if I've never farmed a day in my life? used to work in an office and I've got two kids"
         },
         {
           "b": "post",
           "ts": "20:41",
           "who": "B",
-          "text": "I came down here in the last allocation. I got my land with no experience. The catch is that you have to last two seasons to get the extension. The first season my palms were nothing but blisters",
+          "text": "I didn't know a thing either and got a plot last time. better chance of an extension if you do two seasons but that first season my palms were all blisters",
           "reply": true
         },
         {
           "b": "post",
           "ts": "20:47",
           "who": "A",
-          "text": "What comes after the blisters?",
+          "text": "how did you work with your hands like that",
           "re": "B"
         },
         {
           "b": "post",
           "ts": "20:55",
           "who": "B",
-          "text": "The day you dig. Put potatoes you dug with your own hands into a sack and you'll see. That was the first day I thought I'd done the right thing, filling out that application",
+          "text": "wasn't till we were digging potatoes and putting them in sacks I finally thought I'm glad I applied when I did",
           "re": "A"
         },
         {
           "b": "post",
           "ts": "21:04",
           "who": "C",
-          "text": "The children's schooling worries me the most. I've heard there isn't a school"
+          "text": "what about school for the kids? heard there's no school and that's holding me back"
         },
         {
           "b": "post",
           "ts": "21:12",
           "who": "B",
-          "text": "They get them together at the hall. There are two people here who used to teach. Our kid says it's good because the fields are so big. I still have no idea if it's a good thing",
+          "text": "two former teachers get them together at the hall and help them. my kid loves how big the fields are. not sure I do",
           "re": "C"
         },
         {
           "b": "post",
           "ts": "21:20",
           "who": "A",
-          "text": "Thank you, all of you. I'll go to the desk tomorrow"
+          "text": "thank you I'll go back to the desk tomorrow"
         }
       ]
     },
@@ -767,47 +772,47 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How many times have you moved, to get here?"
+          "text": "How many moves does this make?"
         },
         {
           "b": "speech",
           "who": "Yoon Hae-won",
-          "text": "This is the third. Once from the apartment complex, once more from there, and then here. If it's the third time, say it's the third time. This time somebody did. The clerk at the town desk. It turns out the form has a box for number of moves."
+          "text": "Three. Once out of the complex, again from there, then here. This time somebody actually told me it was the third. At the counter when I put in my papers in town. There's a box for number of moves."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And your belongings?"
+          "text": "Forty kilos again this time?"
         },
         {
           "b": "speech",
           "who": "Yoon Hae-won",
-          "text": "Forty kilos. All three times. I still have the scale. The scale is 1.2 kilos, and that comes out of the forty. So nobody brings a scale. I did. The third time, the scale was the first thing I packed."
+          "text": "All three times. Oh, I've still got that scale. Scale alone weighs a kilo two hundred. Leave it out and that's how much more you can bring, so people leave theirs behind. This time I packed the scale first."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What are you doing here?"
+          "text": "What do you do here?"
         },
         {
           "b": "speech",
           "who": "Yoon Hae-won",
-          "text": "I have a bean field. One plot, they allocated it to me. And in the mornings, arithmetic with the kids at the hall. That I know how to do. The field I don't, so I'm learning."
+          "text": "Mornings I teach the kids arithmetic at the hall. That I know how to do. They gave me a plot for beans and that I have to learn."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How is the learning?"
+          "text": "Is there someone to teach you?"
         },
         {
           "b": "speech",
           "who": "Yoon Hae-won",
-          "text": "You ask and you get an answer. That's what's different. Before, you'd ask and you'd get a notice. Here a person comes over and takes your hands and says, do it like this. And if your hands hurt, you can just say they hurt."
+          "text": "Ask and they come. Before, you asked and you got a notice, remember? Here they come and take my hand. Do it like this. Oh, but that hurts my hand, I can say it right there."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And about where you'll live next?"
+          "text": "Whether this is the last place—"
         },
         {
           "b": "silence",
@@ -816,17 +821,17 @@
         {
           "b": "speech",
           "who": "Yoon Hae-won",
-          "text": "I didn't ask this time. Whether this is the last one. I know there's no answer to that. I asked something else. When do the two seasons end? They had an answer for that. An actual date."
+          "text": "I didn't ask that this time. I know they can't tell me. I asked when two seasons would be up. That one they could give me an exact date for."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And until that date?"
+          "text": "Until that day—"
         },
         {
           "b": "speech",
           "who": "Yoon Hae-won",
-          "text": "Until that date, I'm here. After that, I'll ask when I get there. The scale's staying right where it is."
+          "text": "Yes, I'm staying. I'll ask again when the time comes. Leave the scale where it is."
         },
         {
           "b": "silence",
@@ -835,7 +840,7 @@
         {
           "b": "speech",
           "who": "Yoon Hae-won",
-          "text": "The kid's blanket is four kilos. That went in all three times. I never took that out."
+          "text": "I told you my kid's quilt weighs four kilos, remember? It went in all three times. I never took that out."
         }
       ]
     },
@@ -892,22 +897,22 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask what you repair these days."
+          "text": "Do you fix everything here?"
         },
         {
           "b": "speech",
           "who": "Repairer",
-          "text": "Hoes, plow blades, cart wheels, pumps. Tillers I don't fix. There's no fuel. Fix them for what?"
+          "text": "Hoes and plow blades, pumps, handcart wheels. I don't do power tillers. What good is fixing one with no fuel?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Was this always your work?"
+          "text": "Were you on your own from the start?"
         },
         {
           "b": "speech",
           "who": "Repairer",
-          "text": "The old man did it. I watched. Fifty years. It's not the hands that remember, it's the eyes. Where the old man's hands went first."
+          "text": "My husband did it. All I did was stand by and watch for fifty years. Pick up one of those and I can see it all. Where his hand went first."
         },
         {
           "b": "cue",
@@ -916,37 +921,37 @@
         {
           "b": "speech",
           "who": "Repairer",
-          "text": "This. A plow blade, you grind from here. Start from the tip and you kill the edge. Young woman from the city ground hers from the tip for three days. Half of it was gone."
+          "text": "Look. On a plow blade you grind here. Start with the tip there and you'll ruin the edge. Young woman from the city worked away at that end for three days and what was this big came down to here. Half, I tell you, half."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And after that?"
+          "text": "Does she do it now too?"
         },
         {
           "b": "speech",
           "who": "Repairer",
-          "text": "Showed her again. She's better than me now. Young arms, so."
+          "text": "Showed her again and now she's better than me. Young arms."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What can't be repaired?"
+          "text": "So if you keep the pumps in repair they'll last too."
         },
         {
           "b": "speech",
           "who": "Repairer",
-          "text": "Springs. There's one in the pump. It's a different steel, can't be made here. When that goes, the pump's done. That's why there's a sign up. No more than twenty strokes in a row. I wrote that one."
+          "text": "Not if the spring goes. One spring in there. Different steel. Can't make it here. See that sign saying no more than twenty strokes? My writing."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And the ox?"
+          "text": "And the ox—"
         },
         {
           "b": "speech",
           "who": "Repairer",
-          "text": "You don't fix an ox. An ox doesn't break. It gets hungry and it gets sick, that's all. Hungry, you feed it. Sick, you rest it."
+          "text": "Want me to fix the ox too? Feed an ox. Let it rest if it's sick."
         },
         {
           "b": "silence",
@@ -955,7 +960,7 @@
         {
           "b": "speech",
           "who": "Repairer",
-          "text": "The old man's tools are out in the shed, as they were. I take them out one at a time and use them. Once they're all out, that's the end of it. There's half left yet."
+          "text": "His tools are all still in that shed. I take them out one at a time to use. When they're all out that's it. Still half in there."
         }
       ]
     },
@@ -987,12 +992,12 @@
         {
           "b": "speech",
           "who": "Hall steward",
-          "text": "Twelve tonight. One more table."
+          "text": "Count them, twelve, right? Set up another table."
         },
         {
           "b": "speech",
           "who": "Parent",
-          "text": "Push the notebooks down that way. Finish after you eat."
+          "text": "Hey, you'll spill the soup. Push your notebook over. Finish it after you eat."
         },
         {
           "b": "cue",
@@ -1001,17 +1006,17 @@
         {
           "b": "speech",
           "who": "Hall steward",
-          "text": "The squash is from the Saemgol field. The soybean paste is the last of last year's. We'll have to make new when the beans are in."
+          "text": "Squash is from Saemgol. That's the last of last year's soybean paste. Have to make some when the beans come in."
         },
         {
           "b": "speech",
           "who": "Parent",
-          "text": "How many houses planted beans this time?"
+          "text": "How many families doing beans this time?"
         },
         {
           "b": "speech",
           "who": "Hall steward",
-          "text": "Three. That's with one of the new ones."
+          "text": "Three counting the new family."
         },
         {
           "b": "cue",
@@ -1020,22 +1025,22 @@
         {
           "b": "speech",
           "who": "Parent",
-          "text": "That roof next week. Three more people and they'd be done in a day."
+          "text": "Anyone free to go thatch the roof next week? Three more and we could finish in one day."
         },
         {
           "b": "speech",
           "who": "Hall steward",
-          "text": "Two from our house. Put us down for a half-day each."
+          "text": "Put our house down for two. Full day each."
         },
         {
           "b": "speech",
           "who": "Parent",
-          "text": "Not half credit?"
+          "text": "Don't you get half days?"
         },
         {
           "b": "speech",
           "who": "Hall steward",
-          "text": "The two months are up. It's full."
+          "text": "It's been over two months, you know. Give us the full day."
         },
         {
           "b": "cue",
@@ -1103,21 +1108,21 @@
           "b": "post",
           "ts": "21:22",
           "who": "A",
-          "text": "Please don't write down anything about paying back. Just plant them. Seed goes around",
+          "text": "don't put those two boxes in the book please just your name. let some other family have them to plant later",
           "re": "C"
         },
         {
           "b": "post",
           "ts": "21:31",
           "who": "C",
-          "text": "Could I have ten of the seedlings too, please? It's my first time planting. May I ask how far apart they should go?",
+          "text": "just ten seedlings for me please. how far apart do I plant the cabbages? first time",
           "re": "B"
         },
         {
           "b": "post",
           "ts": "21:38",
           "who": "B",
-          "text": "A handspan and a half. I'll show you with my hands at the hall tomorrow evening",
+          "text": "a span and a half but that's with my hands. come to the hall tomorrow evening and I'll show you",
           "re": "C"
         }
       ]
@@ -1172,12 +1177,12 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Taken down. Wells, three. Pumps, two. Half-days, half credit, two months. Households, forty-eight. Population, eighty-seven. Forty kilos, three times. Blanket, four kilos."
+          "text": "Notes taken. Three wells, two pumps. Two months from half a day's credit to a full day. Forty-eight households, eighty-seven people. Forty kilos three times. Quilt four kilos."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Six sets of questions. First question the same. Last questions all different."
+          "text": "Same first line on six questionnaires. On the recordings you only hear it on the first three. Fourth I started with the labor exchange book. Last question different on all six."
         },
         {
           "b": "silence",
@@ -1186,12 +1191,12 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "One mouthful of water. Iron. Cold."
+          "text": "Had a sip of water. Smell of iron. Cold."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Back tomorrow. Bicycle. One hour."
+          "text": "Ride back tomorrow. One hour."
         },
         {
           "b": "speech",

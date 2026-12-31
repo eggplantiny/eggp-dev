@@ -43,32 +43,46 @@
         {
           "b": "speech",
           "who": "Operator",
-          "text": "Top of the hour. I'm going out, be right back. Watch the screen."
+          "text": "Stepping out a minute. Watch the screen for me."
         },
         {
           "b": "speech",
           "who": "Lim Se-ah",
-          "text": "The procedure says every thirty minutes. For the reading on 204."
+          "text": "Wait. Are you going to check two oh four?"
         },
         {
           "b": "speech",
           "who": "Operator",
-          "text": "204's not coming up on the screen right now. You read it off the gauge out there. Once an hour."
+          "text": "Yeah."
         },
         {
           "b": "speech",
           "who": "Lim Se-ah",
-          "text": "Not every thirty minutes?"
+          "text": "If you're going now at half past, next one's on the hour?"
         },
         {
           "b": "speech",
           "who": "Operator",
-          "text": "It's twelve minutes there and back. Go every thirty and you spend half the day walking. Once an hour. That's what the crew settled on."
+          "text": "No. An hour from now. Sensor's out, no reading on screen. Have to go read it in person."
         },
         {
           "b": "speech",
           "who": "Lim Se-ah",
-          "text": "Where is that in the procedure, what the crew settled on?"
+          "text": "Says here to read it every thirty minutes."
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "Twelve minutes there and back. Try going every thirty minutes. Lose half your day walking. Our crew does it hourly."
+        },
+        {
+          "b": "cue",
+          "text": "(Several pages turn.)"
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "Where does it say our crew does it hourly?"
         },
         {
           "b": "silence",
@@ -77,50 +91,7 @@
         {
           "b": "speech",
           "who": "Operator",
-          "text": "It's not. It's up on the wall. There."
-        },
-        {
-          "b": "cue",
-          "text": "(Pages turning. Writing.)"
-        },
-        {
-          "b": "speech",
-          "who": "Operator",
-          "text": "Come with me. I'll show you how to read it."
-        },
-        {
-          "b": "cue",
-          "text": "(A door. Footsteps. Echo between the pipes. Metal being tapped twice.)"
-        },
-        {
-          "b": "speech",
-          "who": "Lim Se-ah",
-          "text": "Why did you tap it just now?"
-        },
-        {
-          "b": "speech",
-          "who": "Operator",
-          "text": "Needle sticks. Tap it and it goes back where it belongs."
-        },
-        {
-          "b": "speech",
-          "who": "Lim Se-ah",
-          "text": "The procedure doesn't say anything about tapping the gauge."
-        },
-        {
-          "b": "speech",
-          "who": "Operator",
-          "text": "Whoever wrote the procedure never saw this gauge. It's an old one. New ones don't stick. There aren't any new ones, so we use this."
-        },
-        {
-          "b": "speech",
-          "who": "Lim Se-ah",
-          "text": "What if the reading's different before you tap it and after?"
-        },
-        {
-          "b": "speech",
-          "who": "Operator",
-          "text": "After. Always."
+          "text": "Not in there. Turn around."
         },
         {
           "b": "cue",
@@ -128,18 +99,66 @@
         },
         {
           "b": "speech",
+          "who": "Operator",
+          "text": "Got everything off the wall? Just come along. Try taking a reading."
+        },
+        {
+          "b": "cue",
+          "text": "(Door closes. Footsteps echo between pipes. Two taps on metal.)"
+        },
+        {
+          "b": "speech",
           "who": "Lim Se-ah",
-          "text": "Okay, wrote it down. After tapping. Always."
+          "text": "Why do you do that?"
         },
         {
           "b": "speech",
           "who": "Operator",
-          "text": "What do you want to write that down for?"
+          "text": "Needle sticks. Have to tap it to get a good reading."
         },
         {
           "b": "speech",
           "who": "Lim Se-ah",
-          "text": "It's not in the procedure. If it's not in there, I write it down."
+          "text": "Is that on the wall too?"
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "No. A new one doesn't stick. We're using this because we haven't got a new gauge here."
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "If it's different before and after you tap it?"
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "Take the second one."
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "Always?"
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "Yeah."
+        },
+        {
+          "b": "cue",
+          "text": "(Pen on paper.)"
+        },
+        {
+          "b": "speech",
+          "who": "Operator",
+          "text": "What are you writing down now?"
+        },
+        {
+          "b": "speech",
+          "who": "Lim Se-ah",
+          "text": "After tapping. Always. That's not in the procedure either."
         },
         {
           "b": "silence",
@@ -148,7 +167,7 @@
         {
           "b": "speech",
           "who": "Operator",
-          "text": "Okay. Then here's another one. When you read it, get your eyes level with the needle. Look down at it from above and you're half a mark off."
+          "text": "Add one more, then. Look down from where you are now and you're half a division off. Get your eyes level with the needle."
         },
         {
           "b": "speech",
@@ -167,12 +186,12 @@
         },
         {
           "b": "cue",
-          "text": "(Footsteps. A door. Control room ventilation.)"
+          "text": "(Footsteps. Door opens. Control room ventilation.)"
         },
         {
           "b": "speech",
           "who": "Operator",
-          "text": "What did it read?"
+          "text": "What's the reading?"
         },
         {
           "b": "speech",
@@ -182,7 +201,7 @@
         {
           "b": "speech",
           "who": "Operator",
-          "text": "Write it down. With the time. And next to 204 put \"field.\" Later on, when there's a sensor and the numbers don't match, they'll have to know who took this one."
+          "text": "Write the time and put “on site” next to two oh four. If it doesn't match the sensor later they'll want to know who measured it and how."
         },
         {
           "b": "speech",
@@ -192,7 +211,7 @@
         {
           "b": "speech",
           "who": "Operator",
-          "text": "Don't know. It's on order."
+          "text": "We put in for it."
         },
         {
           "b": "silence",
@@ -201,16 +220,16 @@
         {
           "b": "speech",
           "who": "Lim Se-ah",
-          "text": "If it's on order, does that mean it's coming?"
+          "text": "Does everything you put in for come?"
         },
         {
           "b": "speech",
           "who": "Operator",
-          "text": "Coming is coming. On order is on order."
+          "text": "When's it coming, you mean? I don't know either."
         },
         {
           "b": "cue",
-          "text": "(Writing. The ventilation goes on.)"
+          "text": "(Writing. Ventilation continues.)"
         }
       ]
     },
@@ -228,7 +247,7 @@
           "b": "ledger",
           "name": "Seal stock report (monthly close)",
           "rows": "Stock index     61   (base 100)\nNew             44%\nReconditioned   56%",
-          "note": "Marking begun of seals in use after 2nd reconditioning.\nRuled beyond reconditioning and removed: 9."
+          "note": "Seals now marked when put into service after a 2nd reconditioning.\nRuled beyond reconditioning and removed: 9."
         }
       ]
     },
@@ -269,42 +288,42 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to start with how the compressor has been lately."
+          "text": "Last time you said your replacement could do half the work alone—"
         },
         {
           "b": "speech",
           "who": "Moon Tae-ho",
-          "text": "Unit 3's running on a reconditioned seal. Reconditioned twice. The one that had been done once lasted four months. This one's in its second month and it already sounds different."
+          "text": "Even does startups now. Twice last week. I stood there just watching those hands. Never put a finger wrong."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Why do you use a reconditioned seal a second time?"
+          "text": "So you've handed everything over?"
         },
         {
           "b": "speech",
           "who": "Moon Tae-ho",
-          "text": "Because they don't give me new ones. It's not that they won't give me one, they say there aren't any. If there aren't any, there aren't any. So you run it on what there is. That's the condition, for now."
+          "text": "One thing left. Setting the angle when you change the seal. The one in three's been reconditioned twice already. First time it lasted four months. This time it sounds different after two."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How is your successor doing?"
+          "text": "Next time you go in, couldn't you let your replacement try—"
         },
         {
           "b": "speech",
           "who": "Moon Tae-ho",
-          "text": "The kid does the start-up alone now. Twice last week. I stood off to the side and watched the hands, that's all. They don't make mistakes. Whatever I could say in words, that's all been handed over. The hands, about half. Setting the angle when you change a seal, that still has to be my hands. That's the one thing left."
+          "text": "Need a new one for that."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Why haven't you handed over that one thing yet?"
+          "text": "Won't a used one do?"
         },
         {
           "b": "speech",
           "who": "Moon Tae-ho",
-          "text": "It's not that I haven't. A new seal has to come in, then I can teach it while we change it. No new seal comes in, so there's never a chance to teach it. A reconditioned one already has the angle in it. You can't teach on that."
+          "text": "Comes with the angle already set. If I'm going to say set it this way, set it that way, I've got to hand over one with nothing set yet, don't I? They tell me there aren't any new ones."
         },
         {
           "b": "silence",
@@ -318,32 +337,52 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Have they told you the conditions for that drug?"
+          "text": "Do you still ask every time you go in? What the conditions are for getting it?"
         },
         {
           "b": "speech",
           "who": "Moon Tae-ho",
-          "text": "They still won't. The record, I've done all of it. Nine sheets out of ten. The last sheet is setting that angle. It's something you do with your hands, so it won't go on paper."
+          "text": "Asked something else. Once I've done all ten sheets of records for them, what happens then?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Have you heard anything about what happens when the record is finished?"
+          "text": "What did they say?"
         },
         {
           "b": "speech",
           "who": "Moon Tae-ho",
-          "text": "No. I asked. When it's finished it's finished, that's all they'll say. Whether the drug comes after that or it doesn't, they say that isn't in the conditions. If it isn't in the conditions, there's no knowing if it's there or it isn't."
+          "text": "That's it, finished."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Have you talked to your successor about that?"
+          "text": "The drug?"
         },
         {
           "b": "speech",
           "who": "Moon Tae-ho",
-          "text": "No. All the kid has to learn is the start-up. The business with my drug, that's my condition."
+          "text": "The records. I asked if there was anything in the terms about whether the drug keeps coming after that. They said there wasn't. Does that mean they stop giving it to me or they keep giving it to me?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Of the ten sheets how much have you got left?"
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "Just that, setting the angle. Nine sheets done."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Does your replacement know that too?"
+        },
+        {
+          "b": "speech",
+          "who": "Moon Tae-ho",
+          "text": "Knows we're waiting on a seal. I don't talk about the drug."
         },
         {
           "b": "silence",
@@ -352,7 +391,7 @@
         {
           "b": "speech",
           "who": "Moon Tae-ho",
-          "text": "When a seal comes. When one comes, I'll have the kid's hands put it in and I'll be standing behind. Then that's all ten sheets. What comes after that, I suppose I'll find out after that."
+          "text": "When it comes I'll let those hands do the changing. I'll go stand in back. That'll make ten sheets."
         }
       ]
     },
@@ -370,7 +409,7 @@
           "b": "ledger",
           "name": "Sensor replacement delay ledger",
           "rows": "Replacements pending   47 points\nAverage delay          19 days\nAlso read by hand      31 points",
-          "note": "Hand reading sheets collected: 1 time daily.\nField gauge calibration requests received: 12. Calibration schedule not set."
+          "note": "Manual readings collected: 1 time per day.\nField gauge calibration requests received: 12. Calibration schedule not set."
         }
       ]
     },
@@ -393,42 +432,32 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask how the equipment has been lately."
+          "text": "Of the two, is it unit one's turn today?"
         },
         {
           "b": "speech",
           "who": "Cargo handler",
-          "text": "I only run Unit 1. Unit 2's down. Last month we took the inverter board out of Unit 2 and put it in Unit 1. So Unit 2 can't run now. There's no board in it."
+          "text": "One's all we've got working these days. Last month they pulled the inverter board out of two and put it in one."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Why did you decide to take it out of Unit 2?"
+          "text": "Can't you use two anymore?"
         },
         {
           "b": "speech",
           "who": "Cargo handler",
-          "text": "I didn't decide it. That was the maintenance crew. Let's keep at least one going, they said. Better one that works than two that are half broken. And they're right. It's just, whenever I walk past Unit 2 I feel kind of bad. Most of that one still works too."
+          "text": "All for want of that one part. Maintenance said better one whole one than two half working. I agreed. But you go past and that one's perfectly good too. Just an empty space where the board goes."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Do you operate Unit 1 on your own?"
+          "text": "Who worked with you when you could use both?"
         },
         {
           "b": "speech",
           "who": "Cargo handler",
-          "text": "Yes. When my predecessor was here, there were two of us. A machine each. Now it's just me on the one."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "May I ask about your predecessor?"
-        },
-        {
-          "b": "speech",
-          "who": "Cargo handler",
-          "text": "Isn't with us now. I'm going to keep that part short."
+          "text": "My predecessor. One each. Not here anymore. I'll keep that part short."
         },
         {
           "b": "silence",
@@ -437,27 +466,37 @@
         {
           "b": "speech",
           "who": "Cargo handler",
-          "text": "I did get taught. But only as far as doing it with somebody next to me. When you're inching in a hazardous container, there's this thing where you stop for half a beat right before the hook catches. That one you do when I'm next to you, that's what I was told. Don't do it by yourself. So I never did it by myself, not once. And then I didn't have anyone next to me."
+          "text": "When you're inching into position on a hazardous cargo container there's a half beat just before the hook catches. You stop once right there. Only do that when I'm next to you, I was told. So the whole time we were together I never did it alone."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How do you do it now?"
+          "text": "First time on your own, was there someone beside you—"
         },
         {
           "b": "speech",
           "who": "Cargo handler",
-          "text": "By myself. At first my hands shook. I didn't know how long half a beat was. Whenever I asked, how long is it, I'd get, depends on the wind that day, and the load. I knew that wasn't an answer and I asked anyway. My predecessor knew it wasn't an answer and gave it to me anyway. Now I've decided for myself. One count, before the hook makes its sound. That's my half a beat. I don't know if it's right. I haven't dropped anything yet."
+          "text": "Nobody, of course. That's why my hands shook. Whenever I asked how long half a beat was, all I got was depends on the wind and the load that day."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Has anything changed since there was no one left to ask?"
+          "text": "How long do you give it now?"
         },
         {
           "b": "speech",
           "who": "Cargo handler",
-          "text": "I write things down. The things I never got told, I try them out and I write them down. And I'm not going to tell the next person, only do it when I'm next to you. That's a scary thing to say to somebody. I don't think my predecessor knew how scary. Or maybe I'm wrong. I don't know."
+          "text": "One before I hear the hook. I just count one. I don't know if it's right. Haven't dropped one yet."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Will you pass that on too?"
+        },
+        {
+          "b": "speech",
+          "who": "Cargo handler",
+          "text": "Yes. I write down what I've tried as I go. If I tell the next person all over again only do it when I'm here…"
         },
         {
           "b": "silence",
@@ -466,7 +505,7 @@
         {
           "b": "speech",
           "who": "Cargo handler",
-          "text": "If the board for Unit 2 comes back, we can run the two of them. Is it coming? They say it's on order. I've heard that three times now."
+          "text": "They tell me that part for two's been ordered. Three times I've heard that. It's been ordered."
         }
       ]
     },
@@ -514,33 +553,33 @@
           "b": "post",
           "ts": "21:00",
           "who": "A",
-          "text": "I was on my way home from the night shift, walking past the pump room, and it sounds different. It used to just hum, and now there's a rattle in it. I only took a picture of the door, since we can't go in"
+          "text": "went by the pump room coming off nights. there's a hum then a rattle mixed in. just me? this is the place took it outside the door so you can't see in"
         },
         {
           "b": "post",
           "ts": "21:09",
           "who": "B",
-          "text": "I've noticed it too. I can hear it if the window's open when I'm putting my kid to bed, and lately my kid wakes up from it. During the day I can't really tell",
+          "text": "that's exactly the sound when I leave the window open putting my kid to sleep. wakes the little one up now. haven't heard it in the daytime",
           "reply": true
         },
         {
           "b": "post",
           "ts": "21:16",
           "who": "C",
-          "text": "I went to the management office today. They said it's been inspected and it's within the normal range. One part was changed, and that's why it sounds that way. I didn't ask what part"
+          "text": "went to the management office today. they checked and it's within normal range. said it's because they changed a part. didn't ask which part"
         },
         {
           "b": "post",
           "ts": "21:24",
           "who": "A",
-          "text": "Well, if it's in the normal range, that's fine. I still find myself listening for it at night, though. When did we all get to know what the pump sounds like?",
+          "text": "thanks. still going to give it one more listen tonight",
           "re": "C"
         },
         {
           "b": "post",
           "ts": "21:41",
           "who": "B",
-          "text": "I only know because my kid woke up. Before that I didn't even know where the pump room was",
+          "text": "if the little one wakes up I'll check the time too. all this time living here and I only just found out where the pump room is",
           "re": "A"
         }
       ]
@@ -575,7 +614,7 @@
           "b": "ledger",
           "name": "Bearing supply ledger (monthly close)",
           "rows": "Deliveries pending              148\nLongest pending                 102 days\nReceived this month             6\nRequired this month             33\nSubstitute specs under review   15",
-          "note": "4 recovered from urban mine, judged fit for use and applied.\nOrder replies with an arrival date entered: 1. None entered on the rest."
+          "note": "4 requirements met with parts recovered by urban mining and cleared for use.\nOrder replies with an arrival date entered: 1. None entered on the rest."
         }
       ]
     },
@@ -598,62 +637,62 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Thank you for giving us a copy of the reply. I'd like to start with the day you received it."
+          "text": "Where on the copy you gave me is the green light—"
         },
         {
           "b": "speech",
           "who": "Purchasing",
-          "text": "It came up on the screen first. With a green light. Stock exists. And then the box for the arrival date was empty. The paper came two days later. It's the same on paper. Two lines."
+          "text": "It's not on paper. Comes up on screen first. In stock, green light. But no arrival date next to it. Two days later the paper came and look. Just these two lines."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How did you read those two lines?"
+          "text": "All it says is “another corridor.”"
         },
         {
           "b": "speech",
           "who": "Purchasing",
-          "text": "I thought, okay, this one exists, it isn't arriving. That's what we call them around here. Exists and arriving. It's the first thing we teach anybody new. Don't trust a green light. Only trust it if there's an arrival date."
+          "text": "I asked where and they said it had to change ships twice. Took me ages to get even that much. I'd started by reporting a display error."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How did that distinction come about?"
+          "text": "You thought the stock figure was wrong?"
         },
         {
           "b": "speech",
           "who": "Purchasing",
-          "text": "You get one that's green and doesn't come. Then you get two. At first I thought the screen was wrong, so I put in an inquiry. It's not wrong, they said. The stock really does exist. It's just a long way off. So after that I quit asking. You ask, you get the same answer."
+          "text": "Yes. More and more green lights and nothing coming in. I lost count of how many times they told me it was definitely in stock."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Where do they say it is?"
+          "text": "So the new people coming in also—"
         },
         {
           "b": "speech",
           "who": "Purchasing",
-          "text": "Another corridor. That's all they put in the reply. They don't say which one. If you ask, they tell you it's two ships to get here. Well, that's enough for me. Wherever it is, it's not here."
+          "text": "First thing I teach them. This side is “in stock,” this side is “on the way.” Green light means in stock. Needs an arrival date to be on the way. We only print out the ones on the way. To put up over there."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Do you ever get angry?"
+          "text": "Where?"
         },
         {
           "b": "speech",
           "who": "Purchasing",
-          "text": "There's nobody to get angry at. The screen? The screen didn't lie. It said it exists, and it does. I used to do customer service for an online store. Back then it was the customers getting angry at me. Why isn't my order here. And I'd tell them, it's in the warehouse. Now I'm the customer. But I don't get angry. I know what that answer means."
+          "text": "That wall. We call it the on-the-way wall. Plenty of room on it these days."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What do you do when an arrival date comes up?"
+          "text": "When something arrives?"
         },
         {
           "b": "speech",
           "who": "Purchasing",
-          "text": "I print it out. On paper. I put it up on the wall. We've got a wall that's only for the ones with a date. We call it the arriving wall. When the thing gets here, you take the sheet down. Those are the best days, when you take one down. We took down one this month. I made fresh coffee that day."
+          "text": "Take it down. Took one down this month. Even brewed a fresh pot of coffee that day."
         },
         {
           "b": "silence",
@@ -662,17 +701,37 @@
         {
           "b": "speech",
           "who": "Purchasing",
-          "text": "The arriving wall's pretty bare lately. That… go ahead and write that down. It's bare, and that's a fact too."
+          "text": "I used to take customer calls for an online store. All day on the phone. You said it was in the warehouse, why isn't it here? And I'd tell them, it's definitely in the warehouse."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What will you do about this seal?"
+          "text": "This time you got to hear it from the other end."
         },
         {
           "b": "speech",
           "who": "Purchasing",
-          "text": "I put the reply in the file. The file for the ones with no arrival date. It's a thick file. I don't measure it. If you measure it once, you keep on measuring."
+          "text": "Yes. I even know everything they're going to say next. No use getting angry…"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Where do you put up this seal?"
+        },
+        {
+          "b": "speech",
+          "who": "Purchasing",
+          "text": "Can't put that one up. Anything without a date goes in the binder. This one."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "Could I measure how thick it is?"
+        },
+        {
+          "b": "speech",
+          "who": "Purchasing",
+          "text": "I don't measure it. Do it once and you want to keep doing it."
         }
       ]
     },
@@ -698,7 +757,7 @@
       "kind": "record",
       "id": "0315",
       "type": "FR",
-      "source": "○○ Mine, manned operator's cab · continuous recording",
+      "source": "○○ Mine, staffed operator's cab · continuous recording",
       "time": "Day 351 10:20",
       "provenance": "Collected Day 351 11:00 · C-2",
       "preservation": "full",
@@ -706,8 +765,8 @@
         {
           "type": "image",
           "src": "/30months/m/0315.jpg",
-          "alt": "An old manned operator's cab. One gloved hand is on a lever, and the seat beside it is empty. There is nothing on the seat but a hard hat. On the wall by the instrument panel, handwritten record sheets hang from a clip.",
-          "caption": "Taken on collection visit · manned operator's cab, mine · Day 351"
+          "alt": "An old operator's cab, occupied. One gloved hand is on a lever, and the seat beside it is empty. There is nothing on the seat but a hard hat. On the wall by the instrument panel, handwritten record sheets hang from a clip.",
+          "caption": "Taken on collection visit · staffed operator's cab, mine · Day 351"
         }
       ],
       "blocks": [
@@ -760,46 +819,46 @@
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "Hello. They told me afternoon, but I came early."
+          "text": "Hello. They said to start this afternoon but I came a bit early."
         },
         {
           "b": "speech",
           "who": "Operator",
-          "text": "Have a seat. Hard hat on. And don't put your hands on anything yet."
+          "text": "Hard hat there. Put it on and have a seat. Hands on your knees."
         },
         {
           "b": "cue",
-          "text": "(A chair.)"
+          "text": "(Chair scrapes.)"
         },
         {
           "b": "speech",
           "who": "Operator",
-          "text": "See that paper? Once an hour we fill that in. Vibration, temperature, sound. There's no column for sound, so it goes in the margin. Good, normal, abnormal."
+          "text": "Sheet in that clip. Write down vibration and temperature every hour, sound next to it. Good, normal, abnormal."
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "What about the screens?"
+          "text": "No column for sound."
         },
         {
           "b": "speech",
           "who": "Operator",
-          "text": "Those are all we've got. Only one of the three comes on."
+          "text": "That's why I said next to it. In the margin. Of the three screens only that one works."
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "I heard this used to be remote. That they ran it off a screen in the office."
+          "text": "I heard you used to be able to see all this from the office."
         },
         {
           "b": "speech",
           "who": "Operator",
-          "text": "They did. I was in the office too. Ten years."
+          "text": "I was in the office myself. Ten years."
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "So how come there's a person in here again?"
+          "text": "So they needed people back up here?"
         },
         {
           "b": "silence",
@@ -813,17 +872,17 @@
         {
           "b": "speech",
           "who": "Operator",
-          "text": "Things kept dropping out of the control panel, one at a time, and then one day the remote wouldn't connect. So I came out to this seat. Nobody called us back. There just wasn't any other way left to run the machine. You ought to know that, sitting here. It's nothing to feel good about, and nothing to feel bad about."
+          "text": "One gap after another opened up in the control panel and then one day nothing we tried in the office would bring up remote control. So here I am back in this seat after ten years."
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "Okay."
+          "text": "Do you remember everything?"
         },
         {
           "b": "speech",
           "who": "Operator",
-          "text": "I hadn't held one of these in ten years. The hands remember. My head had to go back through the procedure, but my hands didn't. So let your hands learn it first. Today you just sit there and watch."
+          "text": "Read the procedure again from the beginning. But soon as I laid my hand here I knew what to reach for next. Today just sit beside me and watch."
         },
         {
           "b": "cue",
@@ -842,17 +901,17 @@
         {
           "b": "speech",
           "who": "Operator",
-          "text": "Listen to the sound now. Going up, this is normal. If it's lower than this, kind of grinding, that's abnormal. That's when you tell me."
+          "text": "There, now. That's normal on the way up. Hear it grinding lower than this, tell me."
         },
         {
           "b": "speech",
           "who": "Newcomer",
-          "text": "What does that sound like?"
+          "text": "What sort of grinding?"
         },
         {
           "b": "speech",
           "who": "Operator",
-          "text": "You'll know when you hear it. You don't have to know it yet. Ride in here three months and you'll know. I did."
+          "text": "Just get normal in your ear for now. I rode along three months myself."
         },
         {
           "b": "silence",
@@ -861,7 +920,7 @@
         },
         {
           "b": "cue",
-          "text": "(A few bars of humming, mixed in with the drive.)"
+          "text": "(Humming audible through the drive noise.)"
         },
         {
           "b": "speech",
@@ -871,7 +930,7 @@
         {
           "b": "speech",
           "who": "Operator",
-          "text": "No idea. It's one my hands remember. I used to sing it in here, ten years ago."
+          "text": "I don't know either. Used to sing it up here years ago."
         },
         {
           "b": "cue",
@@ -893,7 +952,7 @@
           "b": "ledger",
           "name": "Seal stock report (monthly close)",
           "rows": "Stock index     40   (base 100)\nNew             28%\nReconditioned   72%",
-          "note": "Marking begun of seals in use after 3rd reconditioning.\nRuled beyond reconditioning and removed: 14."
+          "note": "Seals now marked when put into service after a 3rd reconditioning.\nRuled beyond reconditioning and removed: 14."
         }
       ]
     },
@@ -914,52 +973,52 @@
         {
           "b": "speech",
           "who": "Line chief",
-          "text": "Let's do the filters first. The last lot of spec filters runs out with this batch. There aren't any for the next one."
+          "text": "Filters first. That's it for the spec filters after this run. Last lot."
         },
         {
           "b": "speech",
           "who": "Process",
-          "text": "Read me the lot number, please."
+          "text": "Number, please."
         },
         {
           "b": "speech",
           "who": "Line chief",
-          "text": "203, 417. You just saw it on the screen."
+          "text": "Two oh three four one seven. You saw it earlier."
         },
         {
           "b": "speech",
           "who": "Process",
-          "text": "I know. Once more. 203, 417. And the expiration date?"
+          "text": "Once more. Two oh three four one seven. Expiration?"
         },
         {
           "b": "speech",
           "who": "Line chief",
-          "text": "The first of next month."
+          "text": "First of next month. We've got two boxes one grade coarser in the warehouse. Have to go with those. Skip the next run and we come to a stop."
         },
         {
           "b": "speech",
           "who": "Process",
-          "text": "The first. All right, this batch we run on those. The next batch is the problem. What do we have for substitute filters?"
+          "text": "Then mark it as a trial starting with the next run."
         },
         {
           "b": "speech",
           "who": "Line chief",
-          "text": "There's one that's a grade coarser. Two boxes in the storeroom. I say we run it on those. If we don't, the line stops."
+          "text": "I keep telling you they'll take it the minute it comes out. They did last time too."
         },
         {
           "b": "speech",
           "who": "Process",
-          "text": "We'll run it. But one run on those isn't production. Getting it to match once isn't reproducing it. The second has to come out the same as the first before I'll call it production. Until then it gets labeled a test batch."
+          "text": "Yes. Make sure it goes out with “trial” stamped on the paper they get."
         },
         {
           "b": "speech",
           "who": "Line chief",
-          "text": "They'll take it the minute it comes out, you know, the people upstairs. They did last time."
+          "text": "For how long?"
         },
         {
           "b": "speech",
           "who": "Process",
-          "text": "Taking it is up to them. The label is up to us. If it goes out of here marked \"test,\" whoever gets it will know."
+          "text": "Let's see the second one. If the two match, I'll call it production then."
         },
         {
           "b": "silence",
@@ -983,17 +1042,17 @@
         {
           "b": "speech",
           "who": "Process",
-          "text": "811, 026. Two boxes, same lot. Good. Then the first test batch is this afternoon and the second is next week. In between, if there are any spec filters left over, we do one more run on those and compare."
+          "text": "Eight one one oh two six, two boxes. First trial this afternoon, second next week. If there's anything left of the spec filters in between—"
         },
         {
           "b": "speech",
           "who": "Line chief",
-          "text": "I told you, spec's done after this batch."
+          "text": "There isn't. First thing I told you, this is the last of them."
         },
         {
           "b": "speech",
           "who": "Process",
-          "text": "I know. That's why I want this batch properly recorded. It's what we'll be comparing to. And if spec filters come in again, we compare again."
+          "text": "Right. We'll have to compare against this morning's record, then. Check again when the spec filters come back in."
         },
         {
           "b": "speech",
@@ -1003,7 +1062,7 @@
         {
           "b": "speech",
           "who": "Process",
-          "text": "I don't know. They're on order."
+          "text": "We've put in for them. I don't know when they'll come."
         },
         {
           "b": "cue",
@@ -1026,7 +1085,7 @@
         },
         {
           "b": "cue",
-          "text": "(Air shower. A door closing.)"
+          "text": "(Air shower. Door closing.)"
         }
       ]
     },
@@ -1075,17 +1134,25 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "(quietly) Sorting this month's transfer. Eighteen items."
+          "text": "(quietly) Eighteen for transfer. Ledgers… are these all ledgers?"
+        },
+        {
+          "b": "cue",
+          "text": "(Sets them down one at a time.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Ledgers, nine. Interviews, three. Field recordings, three. Board, one. Reply, one. This, one."
+          "text": "Nine. Half. Stacked up, two finger joints high."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "First month that's been half ledgers. Goes on the classification label. The month of ledgers."
+          "text": "Can't see the last column. Open just the top one."
+        },
+        {
+          "b": "cue",
+          "text": "(Shutter.)"
         },
         {
           "b": "silence",
@@ -1094,17 +1161,16 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "All nine stacked, one photo. Thickness, two joints of a finger."
+          "text": "Six out of nine blank at the end. Remarks column's there but nothing written in it."
+        },
+        {
+          "b": "cue",
+          "text": "(Box drags.)"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Counting ledgers with the last box blank. Six of nine. A remarks box, and nothing in it. Counted, that's all."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "Opened last month's box and counted that month's. Three of twelve were ledgers. The month before, two of eighteen. The month of what. That changes from month to month."
+          "text": "Last month three out of twelve. Month before two out of eighteen."
         },
         {
           "b": "silence",
@@ -1113,12 +1179,7 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Thursday call, three minutes. Next week, Thursday again."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "That's all."
+          "text": "Three minutes on the phone Thursday. Thursday again next week."
         },
         {
           "b": "cue",

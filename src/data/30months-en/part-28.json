@@ -62,22 +62,22 @@
         {
           "b": "speech",
           "who": "Fabrication",
-          "text": "Where does this line go?"
+          "text": "Where does this line go when it comes out here?"
         },
         {
           "b": "speech",
           "who": "Design",
-          "text": "Which line?"
+          "text": "Which one? Point to it."
         },
         {
           "b": "speech",
           "who": "Fabrication",
-          "text": "It goes out here, and then there's no next sheet."
+          "text": "Comes out here, you should pick it up on the next sheet, but there's no next sheet."
         },
         {
           "b": "speech",
           "who": "Design",
-          "text": "Have you been looking at the old drawings? That line's gone. Let me see what you brought."
+          "text": "Were you looking at the old ones alongside these? That line's gone now. Let's see what you've got."
         },
         {
           "b": "cue",
@@ -86,22 +86,22 @@
         {
           "b": "speech",
           "who": "Design",
-          "text": "With this one, the design is the list of what we took out. The deletion table's on the front sheet. You can't go taking that one first."
+          "text": "You've taken the front sheet off. The design for this thing is a list of what we left out. Front sheet's the deletion table."
         },
         {
           "b": "speech",
           "who": "Fabrication",
-          "text": "I thought the front sheet was just the approvals."
+          "text": "Isn't that for getting signatures?"
         },
         {
           "b": "speech",
           "who": "Design",
-          "text": "Turn it over. Here, three lines on the communications side. It's not that there's nothing left to connect to. We changed it so it doesn't connect. Don't even make the holes."
+          "text": "Turn it over. See those three communications lines crossed out? Don't connect them. Don't even drill the holes in the enclosure."
         },
         {
           "b": "speech",
           "who": "Fabrication",
-          "text": "We've already drilled the enclosures."
+          "text": "I drilled them."
         },
         {
           "b": "cue",
@@ -110,37 +110,37 @@
         {
           "b": "speech",
           "who": "Design",
-          "text": "How many?"
+          "text": "…How many did you drill?"
         },
         {
           "b": "speech",
           "who": "Fabrication",
-          "text": "Today's. Two."
+          "text": "Both of today's."
         },
         {
           "b": "speech",
           "who": "Design",
-          "text": "Set them aside for now. I'll find out how to plug them and let you know. And don't drill any more."
+          "text": "Set those two aside. I'll see about a way to plug them and let you know. No more drilling."
         },
         {
           "b": "speech",
           "who": "Camera",
-          "text": "I'm going to get the deletion table too. Your hand, just for a second."
+          "text": "Could you lift your hand a second? I'll get the table at the front too."
         },
         {
           "b": "speech",
           "who": "Fabrication",
-          "text": "So this is gone too? Where it does the updates."
+          "text": "Wait, then the part for updates too—"
         },
         {
           "b": "speech",
           "who": "Design",
-          "text": "No. That line's crossed out too."
+          "text": "That's crossed out too."
         },
         {
           "b": "speech",
           "who": "Fabrication",
-          "text": "Make the crossed-out parts darker, would you? When we copy it, the lines underneath come back."
+          "text": "Could you make the marks a bit darker where you've deleted things? Look. Make a copy and what's underneath comes right back."
         }
       ]
     },
@@ -161,27 +161,27 @@
         {
           "b": "speech",
           "who": "Person handing over",
-          "text": "This side's the only one I changed. The one behind it is still as it was."
+          "text": "I only changed the front one. Left the back—"
         },
         {
           "b": "speech",
           "who": "Receiver",
-          "text": "I did press it."
+          "text": "I pressed it."
         },
         {
           "b": "speech",
           "who": "Person handing over",
-          "text": "I saw. Give it a minute."
+          "text": "Yes, I saw."
         },
         {
           "b": "speech",
           "who": "Receiver",
-          "text": "I don't think it went in."
+          "text": "Don't think it took. I'll do it again—"
         },
         {
           "b": "speech",
           "who": "Person handing over",
-          "text": "Just once. If you press it twice I don't know what I'm supposed to be looking at."
+          "text": "No, hold on. Press it twice and even I don't know which one to watch."
         },
         {
           "b": "cue",
@@ -190,7 +190,7 @@
         {
           "b": "speech",
           "who": "Person handing over",
-          "text": "Now. See, the needle's up to here."
+          "text": "Now. See the needle come up to here?"
         },
         {
           "b": "speech",
@@ -200,7 +200,7 @@
         {
           "b": "speech",
           "who": "Person handing over",
-          "text": "I pressed it twice too, my first day. That's why I've got that taped up."
+          "text": "I pressed it twice my first day too. That's why I put a note up here."
         },
         {
           "b": "speech",
@@ -210,12 +210,12 @@
         {
           "b": "speech",
           "who": "Person handing over",
-          "text": "Inside the door."
+          "text": "Inside of the door."
         },
         {
           "b": "speech",
           "who": "Receiver",
-          "text": "You can't see it when the door's open."
+          "text": "How am I going to see that when I open the door to come in?"
         },
         {
           "b": "cue",
@@ -224,12 +224,12 @@
         {
           "b": "speech",
           "who": "Person handing over",
-          "text": "Can you see it here?"
+          "text": "Here, then?"
         },
         {
           "b": "speech",
           "who": "Receiver",
-          "text": "My hand's in the way. Up a little."
+          "text": "Put your hand on it and it's hidden again. Just this much higher."
         }
       ]
     },
@@ -270,37 +270,37 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "The same number appears twice on this morning's sheet."
+          "text": "I took this number down this morning and here it is again."
         },
         {
           "b": "speech",
           "who": "Inspector",
-          "text": "I sent it back once. The door wouldn't close."
+          "text": "We brought it back. Door wouldn't close."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "But the operating test had been done?"
+          "text": "I thought it passed inspection—"
         },
         {
           "b": "speech",
           "who": "Inspector",
-          "text": "With the door open, sure. Then I closed it and the wires caught. Look here. See the mark?"
+          "text": "We did that with the door open. Close it and it pinches the wire here. See the mark?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "So it was rewound?"
+          "text": "So, rewound… is that what I should write?"
         },
         {
           "b": "speech",
           "who": "Inspector",
-          "text": "That'd be a winding. This is a wire bundle. All I did was move where it's tied."
+          "text": "You rewind a winding. This is a bundle. All we did was move the tie over this way."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I wrote that down wrong."
+          "text": "The tie. Got the last one wrong, then."
         },
         {
           "b": "cue",
@@ -309,17 +309,17 @@
         {
           "b": "speech",
           "who": "Inspector",
-          "text": "If this had gone out in the morning, it would've been back by tonight. That's what the haulers hate most. Carrying the same number in again."
+          "text": "Sent this out in the morning, it'd be back by evening. That's what the people hauling them hate most. Bringing back the same number they took away that morning."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Do returns come here?"
+          "text": "Do they all come back here?"
         },
         {
           "b": "speech",
           "who": "Inspector",
-          "text": "The ones we sent out do. I don't know about anybody else's."
+          "text": "Ones we sent out come back here. I don't know about other places."
         },
         {
           "b": "speech",
@@ -369,7 +369,7 @@
         {
           "b": "speech",
           "who": "Trainee",
-          "text": "Could we go again from here?"
+          "text": "Could you show me that again?"
         },
         {
           "b": "speech",
@@ -379,22 +379,22 @@
         {
           "b": "speech",
           "who": "Trainee",
-          "text": "No. You switched hands before that."
+          "text": "Before you got there. When you switched hands."
         },
         {
           "b": "speech",
           "who": "Instructor",
-          "text": "Did I?"
+          "text": "I switched hands?"
         },
         {
           "b": "speech",
           "who": "Camera",
-          "text": "You passed it from your right to your left. Right at the edge of the picture."
+          "text": "Yes. Right to left. Caught a bit of it at the edge of the frame."
         },
         {
           "b": "speech",
           "who": "Instructor",
-          "text": "Then I've got to unwind it. Hang on."
+          "text": "I'll have to unwind this to get back that far. One minute."
         },
         {
           "b": "cue",
@@ -403,27 +403,27 @@
         {
           "b": "speech",
           "who": "Trainee",
-          "text": "Should I hold the end you're pulling?"
+          "text": "If I hold this part you're pulling here for you—"
         },
         {
           "b": "speech",
           "who": "Instructor",
-          "text": "No, let go. What we need on here is one person doing it alone."
+          "text": "Let go. We need to film how you do it alone."
         },
         {
           "b": "speech",
           "who": "Camera",
-          "text": "Could you keep your hands in the middle of the bench, please?"
+          "text": "Could you just bring that hand into the middle of the bench—"
         },
         {
           "b": "speech",
           "who": "Instructor",
-          "text": "My arm catches if I do it like that."
+          "text": "Then my arm catches here."
         },
         {
           "b": "speech",
           "who": "Camera",
-          "text": "I'll move, then."
+          "text": "Does it? I'll move, then."
         },
         {
           "b": "cue",
@@ -432,22 +432,22 @@
         {
           "b": "speech",
           "who": "Camera",
-          "text": "Whenever you're ready."
+          "text": "Ready. Go ahead."
         },
         {
           "b": "speech",
           "who": "Instructor",
-          "text": "Okay, I've got it here. And here's where I pass it."
+          "text": "Right, got hold of it, see? Now's when you pass it over."
         },
         {
           "b": "speech",
           "who": "Trainee",
-          "text": "Oh. You're not switching hands. You're letting go on this side."
+          "text": "Oh, I was holding on with that hand the whole time. You let go here."
         },
         {
           "b": "speech",
           "who": "Instructor",
-          "text": "Right. If you don't let go, it tangles. You try it now."
+          "text": "Keep hold of it and it tangles. Here, give it a try."
         },
         {
           "b": "cue",
@@ -472,7 +472,7 @@
       "blocks": [
         {
           "b": "notice",
-          "text": "■ Standard Series Replication Package: First Distribution\n\nGoing to: 3 neighboring corridors · 2 remote corridors.\nContents: set of drawings · 1 set of jigs and tools · training videos · 2 sample units.\n\nRecipients will first reply with the number of boxes and the drawing revision number.\nDamaged or missing items will be marked in the matching box on the packing list.\nWhere a task cannot be made out in the training videos, recipients may give the section number and request a new recording.\n\nProduction start dates in each corridor are not part of this confirmation of receipt."
+          "text": "■ First distribution of standard series replication packages\n\nRecipients: 3 adjacent corridors · 2 remote corridors\nContents: drawing set · 1 set of jigs and tools · training video · 2 sample units\n\nImmediately upon receipt, report the number of boxes and the drawing revision number. Omit the production start date.\nMark damaged or missing items on the packing list.\nWhen requesting a new recording, give the numbers of the video segments in which the task cannot be identified."
         }
       ]
     },
@@ -514,27 +514,27 @@
         {
           "b": "speech",
           "who": "Inspector",
-          "text": "Get the lid in the picture too, please."
+          "text": "Don't cut this lid out of the shot."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "With the screws laid out on it, you mean."
+          "text": "The one you're keeping the screws in?"
         },
         {
           "b": "speech",
           "who": "Inspector",
-          "text": "Right. Otherwise you close it up and never know there was one left over."
+          "text": "Yes. You could leave one in there, close the door and never know."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Are they all there now?"
+          "text": "How many are there now?"
         },
         {
           "b": "speech",
           "who": "Inspector",
-          "text": "Count them."
+          "text": "Try counting."
         },
         {
           "b": "cue",
@@ -543,12 +543,12 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "There's one under the door."
+          "text": "There's one more here under the door."
         },
         {
           "b": "speech",
           "who": "Inspector",
-          "text": "I must have put it there before. Just a second."
+          "text": "Oh, I took that one out and set it there. Hang on—"
         },
         {
           "b": "cue",
@@ -557,17 +557,17 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Got it."
+          "text": "Okay, got the shot."
         },
         {
           "b": "speech",
           "who": "Inspector",
-          "text": "Did you get the inside?"
+          "text": "Can you see all the way inside?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Let me check."
+          "text": "Let's see."
         },
         {
           "b": "cue",
@@ -576,7 +576,7 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "My shadow's across it. One more, please."
+          "text": "I got in the way. My shadow did. One more, please."
         }
       ]
     },
@@ -600,27 +600,27 @@
         {
           "b": "speech",
           "who": "Instructor",
-          "text": "What did you forget to do before you started?"
+          "text": "Anything you forgot to do?"
         },
         {
           "b": "speech",
           "who": "Trainee",
-          "text": "I didn't write my name."
+          "text": "Oh, name."
         },
         {
           "b": "speech",
           "who": "Instructor",
-          "text": "Besides your name."
+          "text": "Name, and what else?"
         },
         {
           "b": "speech",
           "who": "Trainee",
-          "text": "I checked that it's isolated. I marked it here."
+          "text": "I checked the power was disconnected. Ticked it off here."
         },
         {
           "b": "speech",
           "who": "Instructor",
-          "text": "Then put your gloves on. You took them off a minute ago."
+          "text": "Who's going to put on those gloves you took off earlier?"
         },
         {
           "b": "cue",
@@ -629,12 +629,12 @@
         {
           "b": "speech",
           "who": "Trainee",
-          "text": "Is today another one that won't turn on?"
+          "text": "Is this another one that won't turn on today?"
         },
         {
           "b": "speech",
           "who": "Instructor",
-          "text": "Write down the symptom first. You haven't tried turning it on yet."
+          "text": "What are you writing already? Try switching it on and write down the symptoms first."
         },
         {
           "b": "cue",
@@ -643,12 +643,12 @@
         {
           "b": "speech",
           "who": "Trainee",
-          "text": "I changed this part and checked it."
+          "text": "I changed this here and checked that it works."
         },
         {
           "b": "speech",
           "who": "Instructor",
-          "text": "And the ledger?"
+          "text": "Let's see the ledger."
         },
         {
           "b": "speech",
@@ -658,7 +658,7 @@
         {
           "b": "speech",
           "who": "Instructor",
-          "text": "Read it to me."
+          "text": "Read it just as you wrote it."
         },
         {
           "b": "speech",
@@ -668,7 +668,7 @@
         {
           "b": "speech",
           "who": "Instructor",
-          "text": "Replaced what?"
+          "text": "So what did you replace?"
         },
         {
           "b": "speech",
@@ -682,7 +682,7 @@
         {
           "b": "speech",
           "who": "Trainee",
-          "text": "So I can do this by myself now, right?"
+          "text": "I can do it on my own now, right?"
         },
         {
           "b": "speech",
@@ -692,22 +692,22 @@
         {
           "b": "speech",
           "who": "Trainee",
-          "text": "Do we do the inside of the board next?"
+          "text": "So next time, inside the board too—"
         },
         {
           "b": "speech",
           "who": "Instructor",
-          "text": "Not here. If you can't find it in this table, you close it up and send it on."
+          "text": "We don't go that far here. Go through this whole chart and still can't find it, put the cover back on and send it along."
         },
         {
           "b": "speech",
           "who": "Trainee",
-          "text": "But then I haven't fixed anything."
+          "text": "What do I write if I haven't fixed anything?"
         },
         {
           "b": "speech",
           "who": "Instructor",
-          "text": "You can still write what you checked. How far you got. So whoever gets it doesn't have to start from scratch."
+          "text": "Write down how far you got. You want the person who gets it to do the same thing all over again from the beginning?"
         },
         {
           "b": "cue",
@@ -716,7 +716,7 @@
         {
           "b": "speech",
           "who": "Trainee",
-          "text": "Oh, that box is on the back too."
+          "text": "Oh, there's space to write on the back too."
         }
       ]
     },
@@ -751,7 +751,7 @@
         {
           "b": "ledger",
           "name": "First quarter failures and repairs",
-          "rows": "Failures received    17\nRepaired on site     16\nSent back             1",
+          "rows": "Failures reported    17\nRepaired on site     16\nSent back             1",
           "note": "Of the seventeen, sixteen were closed on site the day they were received.\n1 sent back: on-site checklist enclosed. Final cause box not filled in.\nIntake 11: returns box confirmed turned in."
         }
       ]
@@ -779,22 +779,22 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "You stayed on a few days after you finished."
+          "text": "Leaving today? How many days since you finished the course?"
         },
         {
           "b": "speech",
           "who": "Trainee",
-          "text": "There wasn't a ride till today. I just watched other people's practicals while I waited."
+          "text": "There's a ride today. Been watching the others work in the meantime."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And you did the whole six weeks, start to finish."
+          "text": "Even after finishing all six weeks—"
         },
         {
           "b": "speech",
           "who": "Trainee",
-          "text": "Yes. Mine are done. Could you press down on this for me?"
+          "text": "Yes. Finished all my own work. Could you push down hard right here?"
         },
         {
           "b": "cue",
@@ -803,17 +803,17 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I think it's the book that's keeping it from closing."
+          "text": "Is that the corner of a book catching—"
         },
         {
           "b": "speech",
           "who": "Trainee",
-          "text": "The book's at the very bottom. My laundry didn't dry all the way, so it's in an extra bag."
+          "text": "Books are flat on the bottom. Laundry didn't dry so I put another bag around it and now it's all…"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Are you taking a sample unit home as well?"
+          "text": "Will the sample fit too?"
         },
         {
           "b": "speech",
@@ -823,22 +823,22 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What were you going over again today?"
+          "text": "So what you watched today, will you take that back—"
         },
         {
           "b": "speech",
           "who": "Trainee",
-          "text": "Passing the wire. Different person, so it all went the other way around. Left-handed."
+          "text": "Glad I stayed to watch today. Passing the wire over, this person does it backward. Then I saw, left-handed."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Who will be learning it, where you're from?"
+          "text": "Who will you be teaching when you get back?"
         },
         {
           "b": "speech",
           "who": "Trainee",
-          "text": "I heard they've got somebody picked, but I'll have to get there and see. I don't know yet if they're left-handed too."
+          "text": "They've picked somebody, they said. But I won't know till I get there if that person's left-handed."
         },
         {
           "b": "cue",
@@ -847,7 +847,7 @@
         {
           "b": "speech",
           "who": "Trainee",
-          "text": "Just a second. I think that's my name."
+          "text": "Think they're calling me, one second."
         },
         {
           "b": "cue",
@@ -856,7 +856,7 @@
         {
           "b": "speech",
           "who": "Trainee",
-          "text": "It wasn't. Keep pressing, just like that, for a minute. I'll do this side first."
+          "text": "Wasn't me. Oh, keep pressing just a bit longer, please. Let me close this end first."
         },
         {
           "b": "cue",
@@ -901,42 +901,42 @@
         {
           "b": "speech",
           "who": "Student",
-          "text": "I put down normal here. Do I erase it?"
+          "text": "Should I erase where I put “normal”?"
         },
         {
           "b": "speech",
           "who": "Instructor",
-          "text": "What did you look at when you wrote it?"
+          "text": "Why normal?"
         },
         {
           "b": "speech",
           "who": "Student",
-          "text": "They said it was running up till yesterday."
+          "text": "They said it was working up till yesterday."
         },
         {
           "b": "speech",
           "who": "Instructor",
-          "text": "That goes under Reported. Under Checked, you write what you saw today."
+          "text": "Then put that under reported and what you saw today under verified."
         },
         {
           "b": "speech",
           "who": "Student",
-          "text": "I couldn't turn it on today."
+          "text": "Today I couldn't get it to turn on."
         },
         {
           "b": "speech",
           "who": "Instructor",
-          "text": "Then write that."
+          "text": "Write that."
         },
         {
           "b": "speech",
           "who": "Student",
-          "text": "That it's broken?"
+          "text": "Broken."
         },
         {
           "b": "speech",
           "who": "Instructor",
-          "text": "That you couldn't turn it on. You don't know if it's broken yet."
+          "text": "You said you couldn't turn it on. You don't know yet if it's broken."
         },
         {
           "b": "cue",
@@ -945,22 +945,22 @@
         {
           "b": "speech",
           "who": "Another student",
-          "text": "Mine doesn't have a series number."
+          "text": "There's no number on this one. Series number."
         },
         {
           "b": "speech",
           "who": "Instructor",
-          "text": "It isn't a standard one. The desks at the back have the old ones today."
+          "text": "Everything on the back tables today is old equipment. Not standard."
         },
         {
           "b": "speech",
           "who": "Another student",
-          "text": "What are these here for?"
+          "text": "Are we tested on these too?"
         },
         {
           "b": "speech",
           "who": "Instructor",
-          "text": "They come in, so somebody has to sort them. So nobody goes putting the same parts in them."
+          "text": "You need to be able to pick them out when they come in. Don't want you fitting the same part to those."
         },
         {
           "b": "cue",
@@ -998,7 +998,7 @@
         {
           "b": "ledger",
           "name": "Additional materials shipped",
-          "rows": "Material                     Action\nCopy of deletion table       Deletion lines darkened\nWinding video 07:12–08:03    Version with workbench moved, added\nMaintenance intake slip      Copied on both sides, back included\n\nRecipients                   5 recipients of first package\nShipped                      5\nReceipt of this shipment     Not yet counted",
+          "rows": "Material                     Action\nCopy of deletion table       Line density adjusted\nWinding video 07:12–08:03    Version with workbench moved, added\nMaintenance intake slip      Copied on both sides, back included\n\nRecipients                   5 recipients of first package\nShipped                      5\nReceipt of this shipment     Not yet counted",
           "note": "No functional change to existing drawings.\nEarlier section of winding video not deleted. Kept alongside."
         }
       ]
@@ -1023,17 +1023,17 @@
         {
           "b": "speech",
           "who": "Packing",
-          "text": "Whose is this?"
+          "text": "Are we sending this too?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "That's a collection copy. I'll be taking it with me."
+          "text": "No. That's my copy for the collection. I'm taking it with me."
         },
         {
           "b": "speech",
           "who": "Packing",
-          "text": "Could you move it over here, then? It'll get mixed in with what's going out."
+          "text": "Could you move it out of the way, then? Keeps getting mixed in with these."
         },
         {
           "b": "cue",
@@ -1042,7 +1042,7 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "The back is blank."
+          "text": "Oh, the back of this—"
         },
         {
           "b": "speech",
@@ -1052,12 +1052,12 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "This one sheet."
+          "text": "Just this one sheet's blank on the back."
         },
         {
           "b": "speech",
           "who": "Packing",
-          "text": "Oh, hold on. That's from when the machine jammed. It got mixed in."
+          "text": "Must've got one from when it jammed earlier. Wait a minute."
         },
         {
           "b": "cue",
@@ -1066,17 +1066,17 @@
         {
           "b": "speech",
           "who": "Packing",
-          "text": "Here, swap it for this."
+          "text": "Here, swap it for this one."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like the blank one as well, please."
+          "text": "Give me that one too, please. The one with the blank back."
         },
         {
           "b": "speech",
           "who": "Packing",
-          "text": "What for?"
+          "text": "What do you want that for—"
         },
         {
           "b": "cue",
@@ -1085,12 +1085,12 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'll tuck it in here."
+          "text": "I'll tuck it in here with this one."
         },
         {
           "b": "speech",
           "who": "Packing",
-          "text": "Then write blank on the outside. Or I'll end up sending it out again."
+          "text": "Then please write “blank” on the outside. Somebody'll try to send it off again."
         },
         {
           "b": "cue",

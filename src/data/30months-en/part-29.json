@@ -20,7 +20,7 @@
       "blocks": [
         {
           "b": "ledger",
-          "name": "Standard motors · day's final",
+          "name": "Standard motors · end of day",
           "rows": "Assembled                   14 units\nPassed inspection           12 units\nAwaiting reinspection        2 units\nDelivered and signed for    12 units",
           "note": "The 2 for reinspection: noise to be measured again. Not included in units delivered.\nNo recovered housings used.\nNameplate stamp, numeral 7: faulty stroke. 3 nameplates affected, replaced before fitting."
         }
@@ -101,32 +101,32 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What is it you're working on now?"
+          "text": "Are those the recovery routes you're working out?"
         },
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "Two sheets, every morning. Recovery routes and parts routes. Right now I'm fixing the afternoon one."
+          "text": "I do two sheets in the morning. Recovery's underneath. Parts on top. Trying to decide if I need to drop a line this afternoon."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Did something come up?"
+          "text": "Where are you short?"
         },
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "This one didn't show. The driver, not the truck. I called already. Took the kid to the clinic, they said."
+          "text": "This one hasn't come in."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Will someone else go instead?"
+          "text": "The truck?"
         },
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "Here by one, it goes the way it is. Not here, this line comes off. Don't write on there, please. There's carbon underneath, it all goes through."
+          "text": "No, the driver. Called to say they'd taken the kid to the clinic. Here by one and I can just send them out from here. Otherwise I'll have to drop it. Oh, don't write on there!"
         },
         {
           "b": "cue",
@@ -140,37 +140,37 @@
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "You're fine. Nothing on it yet."
+          "text": "Let's see. Didn't come through. Write with that underneath and the carbon paper picks up every word."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Are you running the company again?"
+          "text": "I didn't realize you were running the company again."
         },
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "Not the company, no. The trucks here, a few of us split up the dispatching. They gave me a desk to make up the sheets at, that's all. There's no money coming in under my name."
+          "text": "Oh, I'm not running the company again. We split the dispatching here and they gave me a seat to do the sheets, that's all. Nothing coming in under my name."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Are you still driving yourself as well?"
+          "text": "So as for driving now—"
         },
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "One run, afternoons. Just looking at sheets, my back gets worse. I need something to get out and walk for."
+          "text": "One run every afternoon. Try sitting here stuck to this thing making up these sheets. At least if I go out I get to walk a little. Worse on my back in here."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Is it the same truck?"
+          "text": "Still driving the same truck?"
         },
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "3172. Got to look at one of the front wheels on this one today. Made a bit of a noise coming in. When we're back, I'll look."
+          "text": "Three one seven two. Oh, I need to take a look at her today. One of the front wheels made a bit of noise coming in. I'll look when I get back."
         },
         {
           "b": "cue",
@@ -179,7 +179,7 @@
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "Yeah. All done? Did you eat? …Eat first, then come. If I send you straight out from here you won't get anything till tonight. Ten minutes late is okay."
+          "text": "Yeah, all done? …Had anything to eat? Hey, eat before you come. You go straight back out from here and you won't get anything till tonight. Uh-huh. Ten minutes late's fine."
         },
         {
           "b": "cue",
@@ -188,37 +188,37 @@
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "Guess that line stays on."
+          "text": "There. Can leave that line on."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Do you always keep the spare line blank?"
+          "text": "And this one's blank? Spare."
         },
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "The driver's name, I leave that blank. There's a truck there, one. Used it yesterday, actually. One had a coolant leak and we moved the load across."
+          "text": "I leave the name off there. There's a truck, one. Used it just yesterday. Coolant leak, they said, so we moved the whole load over to this one."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Onto the spare."
+          "text": "Does that take long?"
         },
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "Yeah. Getting the straps off and on again took longer than the load did. It's more strap than load."
+          "text": "Moving it takes no time. It's undoing all the straps and tying them all over again. (laughs) More straps than cargo."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Do you run into any of the drivers from before, here?"
+          "text": "Do any of your old drivers come here too?"
         },
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "Some faces I know. Somebody said \"Boss\" and I turned my head, and it wasn't me they wanted. Next office over's got another one who used to have a company, turns out."
+          "text": "I get faces I know. Somebody yelled “Boss!” and I turned around and it wasn't me they wanted. Turns out somebody in the office next door used to run a company too."
         },
         {
           "b": "silence",
@@ -227,12 +227,12 @@
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "Me, I told them it's just Oh. When there's a rush on, call me something long and I won't hear it."
+          "text": "Just call me Oh, I said. Things get hectic here, anything long and I won't hear you."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "May I ask a little more?"
+          "text": "Could I ask one more?"
         },
         {
           "b": "speech",
@@ -242,12 +242,12 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "The day you first took on dispatch—"
+          "text": "The first day you took on dispatch—"
         },
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "Hang on. Why's that truck coming in. That one went out this morning."
+          "text": "Hang on. What's that one doing coming back in? Went out this morning."
         },
         {
           "b": "cue",
@@ -256,7 +256,7 @@
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "Hey, you. Not there, come on in further. You're blocking the one behind."
+          "text": "Hey, you! Stop there and the one behind you can't get out! Pull on in, further in!"
         },
         {
           "b": "cue",
@@ -314,7 +314,7 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Last photo opened on the phone. Third railing post lined up with the right edge. Back a little. Here."
+          "text": "Got the last one open on my phone. Third post on the railing needs to come right to the edge there… back a little more."
         },
         {
           "b": "cue",
@@ -323,12 +323,12 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Ship, green. Ship's name in the earlier photo, can't be read even enlarged. Today's name, no angle on it either."
+          "text": "Here. Green ship today. Can't see the name at this angle. Enlarged the previous one too, can't read it."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Where the pallets were stacked. White line on the ground, visible. Wet mark runs out past the line."
+          "text": "White line on the ground where the pallets were. Wet patch extends past the line."
         },
         {
           "b": "silence",
@@ -337,7 +337,7 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Only the right-hand crane moving. One box coming down. Before it touches the ground, someone takes hold of the line."
+          "text": "Of the two cranes only the one on the right is moving. A box coming down. Somebody takes hold of the line before it touches the ground."
         },
         {
           "b": "cue",
@@ -346,7 +346,7 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Recording stops here. Three photos, same position. Kept together."
+          "text": "That's it for sound. File the three photos from the same spot together."
         },
         {
           "b": "cue",
@@ -375,22 +375,22 @@
         {
           "b": "speech",
           "who": "Assembly",
-          "text": "There's paper under your foot. You're standing on it."
+          "text": "Lift your foot a second. That's paper."
         },
         {
           "b": "speech",
           "who": "Wiring",
-          "text": "Oh. Is this our drawing?"
+          "text": "Hey, isn't that our drawing?"
         },
         {
           "b": "speech",
           "who": "Assembly",
-          "text": "Look at the date, left-hand end."
+          "text": "Date on the far left."
         },
         {
           "b": "speech",
           "who": "Wiring",
-          "text": "It's not. This came in with the packing."
+          "text": "No, it's the one that came in the packaging over there."
         },
         {
           "b": "cue",
@@ -399,27 +399,27 @@
         {
           "b": "speech",
           "who": "Assembly",
-          "text": "Where'd the gray wire go?"
+          "text": "Where'd you put the gray one here?"
         },
         {
           "b": "speech",
           "who": "Wiring",
-          "text": "Here. It's white on the drawing."
+          "text": "Plugged it in. That's the white one on the drawing, right?"
         },
         {
           "b": "speech",
           "who": "Assembly",
-          "text": "Don't put the power on. Terminal numbers first."
+          "text": "Don't power up yet. What terminal number?"
         },
         {
           "b": "speech",
           "who": "Wiring",
-          "text": "16. And 16 at the other end."
+          "text": "16. Other end's 16 too."
         },
         {
           "b": "speech",
           "who": "Assembly",
-          "text": "Hand me the revision sheet. The one stuck in the back."
+          "text": "There's a sheet tucked in the back. Check the revision table."
         },
         {
           "b": "cue",
@@ -428,22 +428,22 @@
         {
           "b": "speech",
           "who": "Wiring",
-          "text": "Insulation color changed. Number stays."
+          "text": "Here we are. Insulation color changed. Number unchanged."
         },
         {
           "b": "speech",
           "who": "Assembly",
-          "text": "Put a line through where it says white. Don't get rid of it, write the change next to it."
+          "text": "Then put a single line through “white” there. Don't erase it, write next to it."
         },
         {
           "b": "speech",
           "who": "Wiring",
-          "text": "The next crew's going to use this too. Should I print a new one?"
+          "text": "Should I print another one for the next team?"
         },
         {
           "b": "speech",
           "who": "Assembly",
-          "text": "Take this one with the corrections and print that. And put the date at the bottom."
+          "text": "Put the date at the bottom and print the one you just corrected."
         },
         {
           "b": "cue",
@@ -475,22 +475,22 @@
         {
           "b": "speech",
           "who": "Wiring",
-          "text": "Is that light supposed to blink?"
+          "text": "Hey, why's that flashing?"
         },
         {
           "b": "speech",
           "who": "Assembly",
-          "text": "Till it settles down. …Look now."
+          "text": "Only does it at first. Give it a minute… how is it?"
         },
         {
           "b": "speech",
           "who": "Wiring",
-          "text": "It stopped."
+          "text": "Stopped."
         },
         {
           "b": "speech",
           "who": "Assembly",
-          "text": "Twenty-one minutes. Put it in the start-up box. And don't write it on your lunchbox."
+          "text": "Twenty-one minutes. Don't write on your lunch box, put it under startup there."
         },
         {
           "b": "cue",
@@ -528,37 +528,37 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Is the class over?"
+          "text": "All done with class?"
         },
         {
           "b": "speech",
           "who": "Jung Hye-won",
-          "text": "Break time. Pass me that sheet, would you. Under your arm."
+          "text": "We're on a break. There under your arm, just a second."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Was I on it?"
+          "text": "Am I leaning on something?"
         },
         {
           "b": "speech",
           "who": "Jung Hye-won",
-          "text": "No. It's got the answers on it. That's why it's face down."
+          "text": "It's got the answer on it. Going to turn it over."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What kind of exercise is it?"
+          "text": "What's the question?"
         },
         {
           "b": "speech",
           "who": "Jung Hye-won",
-          "text": "Pressure goes up, you choose where to look first. There's no machine hooked up to it. Just the screen and the handles."
+          "text": "Pressure's rising. Where do you look first? All we've got set up is the screen and the handles. No machine hooked up."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Is it all right if they turn the wrong one?"
+          "text": "So even if you turn this the wrong way—"
         },
         {
           "b": "speech",
@@ -572,22 +572,22 @@
         {
           "b": "speech",
           "who": "Trainee",
-          "text": "Excuse me, handle 4 won't turn."
+          "text": "Number four won't turn, ma'am."
         },
         {
           "b": "speech",
           "who": "Jung Hye-won",
-          "text": "Don't force it. That one's locked. It's not supposed to turn."
+          "text": "Oh, don't force it. I locked that one."
         },
         {
           "b": "speech",
           "who": "Trainee",
-          "text": "I thought it was broken."
+          "text": "I thought it was broken—"
         },
         {
           "b": "speech",
           "who": "Jung Hye-won",
-          "text": "Broken or not, that's part of the question. Go take another look at the gauge in front."
+          "text": "Well, whether it's broken or not was part of the question and now I've gone and told you. Go take another look at the gauge out front."
         },
         {
           "b": "cue",
@@ -596,22 +596,32 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Do you cover why it's locked, in class?"
+          "text": "Now they know you locked it."
         },
         {
           "b": "speech",
           "who": "Jung Hye-won",
-          "text": "Yes. By tomorrow that kid'll be asking me to lock one. They set each other problems."
+          "text": "Come tomorrow that one'll want to try locking it. They set each other questions."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "When you were learning, was there practice like this?"
+          "text": "Did you do that too when you were learning?"
         },
         {
           "b": "speech",
           "who": "Jung Hye-won",
-          "text": "I was standing in front of the real one. So scared of getting it wrong, somebody'd call me from right beside me and I wouldn't hear. That kid came in here just now holding a towel. Washing up, and remembered the handle that won't turn, I guess."
+          "text": "Me, I stood in front of the real thing. Couldn't hear a word even if somebody called right beside me. So afraid I'd turn it wrong. Did you see what that kid just came in holding?"
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "A towel?"
+        },
+        {
+          "b": "speech",
+          "who": "Jung Hye-won",
+          "text": "Yes. Must've been washing up and remembered that handle wouldn't turn."
         },
         {
           "b": "silence",
@@ -620,37 +630,37 @@
         {
           "b": "speech",
           "who": "Jung Hye-won",
-          "text": "Watch, on the way back in. Wet hands, you have to tell them, dry those first. That's no different here."
+          "text": "When that one comes back in later I'll have to look at the hands first. Still wet, dry them before you take hold. Same goes even on a practice rig."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Which class is this now?"
+          "text": "How many classes have you taught now?"
         },
         {
           "b": "speech",
           "who": "Jung Hye-won",
-          "text": "Here, the next one's Class 7, they tell me. Other instructors had the ones before. The people I was put with, I barely learned their names."
+          "text": "They tell me the next one's the seventh, but other teachers took the early ones. I've barely learned the names of the kids I've got."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What do they find difficult?"
+          "text": "Where do they get stuck most?"
         },
         {
           "b": "speech",
           "who": "Jung Hye-won",
-          "text": "Once it's wrong, the hand comes off. Straight back, like that. Then they look at my face. Look at where your hand was, I tell them."
+          "text": "Say “wrong” and that hand's gone. Need them to leave it right there so we can look together and see where they went wrong, but the hand's back here already and they're looking at my face."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Have you asked them why they do that?"
+          "text": "Did you ask why?"
         },
         {
           "b": "speech",
           "who": "Jung Hye-won",
-          "text": "Scared of getting yelled at, they say. So I said, when did I ever yell at you. And they tell me, your eyebrows go up. Well, I went and looked in a mirror."
+          "text": "Afraid of getting told off, they say. When did I ever tell you off, I said, and they said, your eyebrows go up like this, ma'am. Would you believe I went and looked in the mirror?"
         },
         {
           "b": "cue",
@@ -664,27 +674,27 @@
         {
           "b": "speech",
           "who": "Jung Hye-won",
-          "text": "They go up. So now I try and say something first. You stopped, that's fine. Now let's see where you stopped. Like that."
+          "text": "They do. So these days I get in first. Good, you stopped. Now let's see where you stopped."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Did you get the teaching equipment together yourself?"
+          "text": "Where'd you get this handle?"
         },
         {
           "b": "speech",
           "who": "Jung Hye-won",
-          "text": "This handle I got off the maintenance crew. Nothing behind it, so it's light. I hung some weights on. That one over there's still light. Somebody who learned on that one went out to a site and couldn't believe it, I hear. Got a sore wrist moving it."
+          "text": "Got it off the maintenance crew and hung a weight here. It's not connected to anything inside so it just spins otherwise. That one over there is still light. The kid who trained on it got quite a shock out in the field, I hear. Said just moving it this far made the wrist ache."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Will you be changing it?"
+          "text": "Will you add more weight to that one too?"
         },
         {
           "b": "speech",
           "who": "Jung Hye-won",
-          "text": "Yes. The textbook doesn't say what they weigh, I found out. So I put a box in. Handle weight."
+          "text": "Yes. Spent ages looking for the weight in the course book. Not there. So I made a space to put down the weight of the handle."
         },
         {
           "b": "cue",
@@ -693,7 +703,7 @@
         {
           "b": "speech",
           "who": "Jung Hye-won",
-          "text": "That sheet from before, I'll have it back now. Could you see the answers?"
+          "text": "Now can I have that sheet from earlier, please? Did you see the answer?"
         },
         {
           "b": "speech",
@@ -724,8 +734,8 @@
         {
           "b": "ledger",
           "name": "Process training",
-          "rows": "Classes completed         6\nPersons completed       141\nPlaces in next class     32\nEnrollment              Open",
-          "note": "Those who completed an earlier class not registered twice.\nPractice rig handle load checklist: to be submitted once unit 2 has been corrected.\n4 weights borrowed from another department to go back to the maintenance crew after the training ends."
+          "rows": "Classes completed         6\nGraduates       141\nPlaces in next class     32\nEnrollment              Open",
+          "note": "Graduates of previous classes may not re-enroll.\nPractice rig handle load checklist: to be submitted once unit 2 has been corrected.\n4 weights borrowed from another department to go back to the maintenance crew after the training ends."
         }
       ]
     },
@@ -746,32 +756,32 @@
         {
           "b": "speech",
           "who": "Repair desk",
-          "text": "What's your number?"
+          "text": "What number?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "17. I'm late, aren't I."
+          "text": "Seventeen. Oh, and you're closing up."
         },
         {
           "b": "speech",
           "who": "Repair desk",
-          "text": "17's all done. Are you taking it?"
+          "text": "Still time. Seventeen's all done. Taking it now?"
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "Is it heavy?"
+          "text": "Is it very heavy?"
         },
         {
           "b": "speech",
           "who": "Repair desk",
-          "text": "It's got a different motor, so a little more than it was."
+          "text": "Changed the motor so it's a little heavier than before."
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "Then I'll borrow a cart and come back tomorrow. I'll just see if it works today."
+          "text": "I'll just see it run today and borrow a cart and come back tomorrow."
         },
         {
           "b": "cue",
@@ -785,27 +795,27 @@
         {
           "b": "speech",
           "who": "Repair desk",
-          "text": "I lined up the shaft too. That wobble's gone."
+          "text": "Aligned the shaft too. Doesn't shake now."
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "When we ran it at home, it shook right through to next door. At first the neighbor would bang on the wall. Later on they'd just sit and wait it out with us."
+          "text": "Whenever it got to shaking they'd pound on the wall next door. In the end they just sat there shaking along with us."
         },
         {
           "b": "speech",
           "who": "Repair desk",
-          "text": "You need to look at what it's standing on, too. Don't go wedging bits of wood under it."
+          "text": "Check the base when you get home. Don't go wedging bits of wood under it."
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "How did you know about the wood?"
+          "text": "How'd you know about that?"
         },
         {
           "b": "speech",
           "who": "Repair desk",
-          "text": "It came in stuck to the bottom. Here. I took it off."
+          "text": "Came in stuck right to the bottom. Took it off for you."
         },
         {
           "b": "cue",
@@ -814,17 +824,17 @@
         {
           "b": "speech",
           "who": "Resident",
-          "text": "I'll take that."
+          "text": "Oh, I'll take this with me today."
         },
         {
           "b": "speech",
           "who": "Repair desk",
-          "text": "Not if you're going to wedge it under there again."
+          "text": "Not giving it back if you're going to stick it under there again."
         },
         {
           "b": "speech",
           "who": "Resident",
-          "text": "No, no. It's what I used to keep the door from closing. Originally."
+          "text": "No, this is actually supposed to hold the door open."
         },
         {
           "b": "cue",
@@ -908,62 +918,62 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Are you moving those racks over there?"
+          "text": "Are you clearing off those shelves?"
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "Well, they're empty. And the floor's cracked underneath. Every time a truck goes by, it bangs."
+          "text": "Moving them because they're empty. Floor's cracked underneath. Clunk clunk every time a truck comes in."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "You couldn't move them before?"
+          "text": "Up to now—"
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "They were packed with motors. We'd ship a load out and more came in. This time they've been empty for days, so we figured we'd start with the floor."
+          "text": "Load up a batch of motors to go out, turn around and it'd be full again right up to there. Been empty a few days now so we thought we'd take the chance to pull the floor up."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Is there less to ship out now?"
+          "text": "Less coming in, then."
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "There's less coming in to us. What other places get, I couldn't tell you. When we send a truck off empty, the driver calls us first. Is this really all you've got, they say."
+          "text": "Less coming to us. Don't know about anywhere else. Send out an empty truck these days and the drivers actually call you up. Is this right, this is all there is?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I understand the route has gone to every other week."
+          "text": "Every other week now, I heard."
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "So we brought in whatever can't get wet. It's going to be sitting here an extra week."
+          "text": "That's why we've moved everything that can't get wet inside already. Has to sit an extra week."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Are the people who work here moving as well?"
+          "text": "Are people moving too?"
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "Three went to the reconditioning plant. They went in our vests, so then I had to go over there and get the vests back."
+          "text": "Three of ours went to the reconditioning plant. Went off wearing their vests and all so I had to go over and get one back."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "The vests?"
+          "text": "A vest?"
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "The storeroom key was clipped inside one of them, in the inner pocket. We sent it off and nobody knew. They hadn't noticed over there either. Every pocket had a fistful of sawdust in it."
+          "text": "Sent it off without realizing the warehouse key was clipped inside this pocket. One who wore it didn't know either. Handful of sawdust in every pocket."
         },
         {
           "b": "cue",
@@ -987,22 +997,22 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Do they find putting things together very different from taking them apart?"
+          "text": "Are they finding the assembly work manageable over there?"
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "One of the kids, quick hands, got chewed out at first, I heard. Tightening things the way you'd loosen them. Here, if it wouldn't come loose, we cut it off. Over there the screws are new, so you can't be doing that."
+          "text": "Fastest pair of hands we had got told off. Tightened things the way we used to undo them. Here if it wouldn't come loose we just cut it off. Over there the screws are new."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And now?"
+          "text": "Are they getting used to it now?"
         },
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "I don't know. All I got yesterday was the vests. At the door."
+          "text": "Couldn't say. Yesterday I just picked up the vest at the door."
         },
         {
           "b": "silence",
@@ -1011,7 +1021,7 @@
         {
           "b": "speech",
           "who": "Crew chief",
-          "text": "When you leave, don't go around the back. We're taking the floor up there."
+          "text": "Don't go out the back when you leave. We're taking that floor up now."
         },
         {
           "b": "speech",
@@ -1051,7 +1061,7 @@
       "kind": "record",
       "id": "0482",
       "type": "LG",
-      "source": "Mine ore-out weighing ledger · first shipment",
+      "source": "Mine weighbridge ledger · first shipment",
       "time": "Day 801 17:00",
       "provenance": "Collected Day 802 09:00 · C-2",
       "preservation": "full",
@@ -1090,7 +1100,7 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Front truck moved, then stopped. Driver down, locking one of the rear doors again."
+          "text": "First truck starts out and stops. Driver gets down and latches just one side of the rear door again."
         },
         {
           "b": "silence",
@@ -1099,7 +1109,7 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Second truck, chalk on a box in the back. Reads: empty box. Which plant's, not visible."
+          "text": "Second truck, “empty boxes” in chalk on the back. Can't see the factory name from here."
         },
         {
           "b": "cue",
@@ -1108,12 +1118,12 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "One more truck behind. Not coming to the exit. Stops beside the garage."
+          "text": "One more behind. Thought it was coming this way but it stops beside the garage."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "First truck out. In the booth window, only a hand showing. Turns over one sheet of paper."
+          "text": "First truck's out. One hand visible inside the window. Turns a sheet over."
         },
         {
           "b": "cue",
@@ -1122,12 +1132,12 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Asked to clear the way. Moved back. License plates blocked from here."
+          "text": "Asked to move so I came back here. License plates blocked from here."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "No more photos from this position."
+          "text": "No more photos from here."
         },
         {
           "b": "cue",
@@ -1181,17 +1191,17 @@
         {
           "b": "speech",
           "who": "Staff 2",
-          "text": "Repairs to the warehouse roof. The materials are here, but we'll need the vehicles moved out on the day of the work."
+          "text": "Roofing materials are in. Day we do the warehouse side we'll need you to move all the trucks out—"
         },
         {
           "b": "speech",
           "who": "Chair",
-          "text": "Which bays?"
+          "text": "Starting with which ones?"
         },
         {
           "b": "speech",
           "who": "Staff 2",
-          "text": "Second and third. The sheet only says third."
+          "text": "Second and third. I only saw the third listed, we need the second too."
         },
         {
           "b": "cue",
@@ -1200,17 +1210,17 @@
         {
           "b": "speech",
           "who": "Chair",
-          "text": "Add second. And if it rains?"
+          "text": "Add the second. If it rains?"
         },
         {
           "b": "speech",
           "who": "Staff 2",
-          "text": "We put it off to the next dry day. Please get the goods inside first."
+          "text": "Next dry day. Get the goods inside first, please."
         },
         {
           "b": "speech",
           "who": "Chair",
-          "text": "Pass that on to whoever's in charge. Moving on, the key to the training room."
+          "text": "Tell the person in charge that. Training room key—"
         },
         {
           "b": "cue",

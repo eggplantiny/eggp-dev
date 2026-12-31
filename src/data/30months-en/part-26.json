@@ -43,39 +43,39 @@
           "b": "post",
           "ts": "20:00",
           "who": "A",
-          "text": "I was going through a drawer and the vehicle registration turned up. The paper they gave us at the counter back then. It was laminated. My father did that. With paper, he said, whichever one lasts wins"
+          "text": "found the vehicle registration certificate they gave us at the counter back then in a drawer. even laminated. Dad did that. he used to say whoever still has the paperwork wins"
         },
         {
           "b": "post",
           "ts": "20:11",
           "who": "B",
-          "text": "We don't know where ours is. We've moved house twice since then. I wrote the intake number in a notebook, but now I'm looking for the notebook too"
+          "text": "we've moved twice and I don't know where that paper is. wrote the receipt number in a notebook and now I'm looking for the notebook"
         },
         {
           "b": "post",
           "ts": "20:19",
           "who": "C",
-          "text": "I still haven't taken mine out. What comes to mind first is the faces of the people who stood in line with me the day I got it"
+          "text": "still can't bring myself to take mine out. first thing I see is the faces of the people in line with me that day"
         },
         {
           "b": "post",
           "ts": "20:24",
           "who": "A",
-          "text": "Let's leave that be. Just the paper today",
+          "text": "could we maybe leave that part out. let's just talk about the paper today",
           "re": "C"
         },
         {
           "b": "post",
           "ts": "20:33",
           "who": "C",
-          "text": "All right. Just the paper. Laminating it was a good thing to do",
+          "text": "yes. good thing he laminated it",
           "re": "A"
         },
         {
           "b": "post",
           "ts": "20:47",
           "who": "B",
-          "text": "Found the notebook. The intake number is there. I'm going tomorrow. I had no idea it would take this long to find papers from the second house in the third house"
+          "text": "found it receipt number still there. going tomorrow. this is our third place why am I only finding the papers from the second one now"
         }
       ]
     },
@@ -116,32 +116,32 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to start with the asset you applied for."
+          "text": "Which vehicle did you file for?"
         },
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "One trailer. That kid was in the company's name. 4208. That number still comes right out."
+          "text": "Four two oh eight. (laughs) See? Comes right out, don't even have to look. Trailer registered to the company."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "And the company's other vehicles?"
+          "text": "Just the one application?"
         },
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "There were six. Two of them are still out running routes, I hear. I went by the numbers, and those are kids I know. If it's running, what would I stop it for? Didn't apply. One was scrap already, back then. The rest, dunno. I don't know, so 4208's the only one I put in for."
+          "text": "There were six others. Two still out on runs, they tell me. I said read me the numbers, sure enough I know those two. What would I stop a working truck for? Another one was scrap even back then. The rest I don't know."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Was there a reason you chose that one?"
+          "text": "And four two oh eight—"
         },
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "That kid's twelve years old. Every time it went in for work, I went with it. I'd send the driver home and stay there myself and wait. Every estimate on that one, I've read it."
+          "text": "Twelve years old, this one. Every time she went in for service I'd go along. I'd send the driver home and stay with her myself. Every estimate they ever wrote for her came through me."
         },
         {
           "b": "cue",
@@ -150,17 +150,17 @@
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "Here's the registration. The counter said hand it in, so I handed it in. That day, this was the paper that took my truck away. Now it's the paper that finds it for me, they say. It's the same paper."
+          "text": "See? Number right here. Last time they gave me this one sheet and took the truck. Now give them the sheet back and they'll track her down for me."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What did they say at the counter?"
+          "text": "So you filed?"
         },
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "They'd look for it. Said the history's all in the ledger. A week, they told me, and then three days later I get a call."
+          "text": "Sure did. It'll all be in the ledger, they said, we'll get back to you in a week. Got a call in three days."
         },
         {
           "b": "speech",
@@ -170,17 +170,41 @@
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "No. That's the funny thing. It wasn't the counter, it was a pumping station. Pumping Station 3. Whoever looks after the machines there, calling me direct. The counter had passed the inquiry along. The drive unit off 4208 is sitting inside their Pump 2, I'm told. I got the date they took it apart, too, but I didn't write it down. The rolling end went there, and the hydraulic end went to maintenance stock."
+          "text": "Would you believe a pumping station?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Did that person say anything else?"
+          "text": "A pumping station?"
         },
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "Want to hear it, they said. So I said sure, let me hear it. Must have held the phone right up to the pump. And there's this hum, going around. I listened to that and I said, this one's bringing up water. That's fine, then."
+          "text": "Pumping Station 3. Somebody who looks after the machinery there. That's where the counter sent the inquiry. Was it four two oh eight? Yes, I said, have you got her there? Says her drive unit's in their number two pump. Even read me the date they took her apart but that I didn't write down."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "What about the hydraulics?"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Those went into maintenance stock. Halfway through all this I hear, want to have a listen? I said sure, let me hear. Must've held the phone right up to it."
+        },
+        {
+          "b": "silence",
+          "sec": 3
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "Running with this low mmmm. Listened a good while and I said,"
+        },
+        {
+          "b": "speech",
+          "who": "Oh Mi-young",
+          "text": "She's pumping water. That's all right, then."
         },
         {
           "b": "silence",
@@ -188,38 +212,33 @@
         },
         {
           "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "And your claim for compensation—"
+        },
+        {
+          "b": "speech",
           "who": "Oh Mi-young",
-          "text": "If a truck's standing still, it dies. Going around, that's living. I know where it's alive now, so that's that."
+          "text": "Oh, I put that in. If they're paying I'll take it. I just wanted so badly to know where she'd got to."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Did you file the papers for compensation?"
+          "text": "Did you hear who decided to dismantle it?"
         },
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "I did. If they pay, I'll take it. But it wasn't the money I wanted to know about, it was where the kid is. And now I know."
+          "text": "No idea. Even at the counter they said the space for the name was empty. You do the records, you see if you can find that one out. I know where she is now."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Did the counter tell you anything about the decision to dispose of it?"
+          "text": "And the one you've got parked outside—"
         },
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "Who did it, you mean? Dunno. The counter doesn't know either. The name box in the ledger is blank, they said. So for me, it's a paper with no name on it that cut up a truck. But that's not my job. Finding names is for you people who keep the records. I just need to know where my trucks are."
-        },
-        {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "And the truck you drive now?"
-        },
-        {
-          "b": "speech",
-          "who": "Oh Mi-young",
-          "text": "3172. This one's in my name, so there's none of that return business. My truck from start to finish. Already been out today, before light. Recovery route. I changed all four tires last time, so it's been quiet lately."
+          "text": "Three one seven two. That's in my own name, what's to get back? Did a recovery run at dawn today too. Changed all four tires, you'd be amazed how quiet she is these days."
         },
         {
           "b": "cue",
@@ -228,7 +247,7 @@
         {
           "b": "speech",
           "who": "Oh Mi-young",
-          "text": "We done? I've got an afternoon run. No pictures of me. The truck's right outside. Take one of the truck."
+          "text": "Can I go now? Got my afternoon run. Oh, don't photograph me. Go on out and get the truck."
         }
       ]
     },
@@ -245,7 +264,7 @@
         {
           "b": "ledger",
           "name": "Vehicle history (trailer · registration no. V-1183)",
-          "rows": "Day 41     Registered · company name → regional dispatch fleet\nDay 88     Assigned to southern route\nMonth 6    Recovery route only\nMonth 11   Disposal decision · dismantled · stripped for parts   Approved by:\nMonth 11   Drive assembly → Pumping Station 3, Pump 2 · hydraulic assembly → maintenance stock",
+          "rows": "Day 41     Registered · in company name → regional dispatch fleet\nDay 88     Assigned to southern route\nMonth 6    Recovery route only\nMonth 11   Disposal decision · dismantled · stripped for parts   Approved by:\nMonth 11   Drive assembly → Pumping Station 3, Pump 2 · hydraulic assembly → maintenance stock",
           "note": "Signature box, disposal decision row: no entry.\nTransfer record for decision log: none.\nReply to inquiry: equipment staff, Pumping Station 3 → applicant, notified directly (counter record)."
         }
       ]
@@ -283,17 +302,17 @@
         {
           "b": "speech",
           "who": "Shift leader",
-          "text": "Look at this for me. Supplementary documents. It wants my work record from when I got qualified. What work record, back then? There wasn't even a sign-in sheet. You just showed up."
+          "text": "Hey, what am I supposed to attach here? Employment records at time of qualification. Who had a sign-in sheet back then? They said come in, you came in."
         },
         {
           "b": "speech",
           "who": "Lim Se-ah",
-          "text": "They won't take it without the attachment?"
+          "text": "Won't they take your supporting documents without that?"
         },
         {
           "b": "speech",
           "who": "Shift leader",
-          "text": "Don't know. There's a box, so something has to go in it. If you haven't got one, say you haven't got one."
+          "text": "I don't know. Better at least put down that I haven't got—"
         },
         {
           "b": "cue",
@@ -311,7 +330,7 @@
         {
           "b": "speech",
           "who": "Lim Se-ah",
-          "text": "The procedure says turn the first one and wait thirty seconds. Item 4. You just went straight to the second."
+          "text": "Did you just turn the second one too? Item 4 says count thirty seconds after the first—"
         },
         {
           "b": "speech",
@@ -326,17 +345,17 @@
         {
           "b": "speech",
           "who": "Shift leader",
-          "text": "I counted by hand. When you turn the first one, there's something you feel in your hand. If it's there, you don't have to wait the thirty seconds. If it isn't, you wait."
+          "text": "Counted with my hand. Turn it like this and there's something comes through here. Once you feel it you can take hold of the next one. Thirty seconds is what you wait if you don't feel it."
         },
         {
           "b": "speech",
           "who": "Lim Se-ah",
-          "text": "What do you feel in your hand?"
+          "text": "What comes through?"
         },
         {
           "b": "speech",
           "who": "Shift leader",
-          "text": "…Not in words. Do it and you'll know."
+          "text": "…You have to try it to know."
         },
         {
           "b": "silence",
@@ -345,7 +364,7 @@
         {
           "b": "speech",
           "who": "Lim Se-ah",
-          "text": "I'll write it down. Item 4, counted by hand. I'll ask you again tomorrow."
+          "text": "Then item four, count by hand. I'll write that much down and ask you again tomorrow."
         },
         {
           "b": "cue",
@@ -354,7 +373,7 @@
         {
           "b": "speech",
           "who": "Shift leader",
-          "text": "Write it. It's good to write things down. I didn't write down one thing back then. So now I've got nothing to attach."
+          "text": "Yeah, write it down. If I'd written one line like that back then I'd have something to attach to this."
         },
         {
           "b": "silence",
@@ -363,12 +382,12 @@
         {
           "b": "speech",
           "who": "Lim Se-ah",
-          "text": "There's no box on this form for the qualification. There's just one for the signature."
+          "text": "But there's nowhere here to put a qualification. Just a signature."
         },
         {
           "b": "speech",
           "who": "Shift leader",
-          "text": "The signature I can do. What I haven't got is a signature from whoever qualified me. That one was probably doing forms like this back then, too, twenty at a time."
+          "text": "That I can do myself. What's missing is the signature of the one who qualified me. Must've been going through twenty of these a day too."
         },
         {
           "b": "cue",
@@ -377,12 +396,12 @@
         {
           "b": "speech",
           "who": "Lim Se-ah",
-          "text": "What time should I put down for the second handle?"
+          "text": "What time do I put down for when you turned the second one? Hour and minute?"
         },
         {
           "b": "speech",
           "who": "Shift leader",
-          "text": "22:13. Get that one exact."
+          "text": "Twenty-two thirteen. Get that one exact."
         }
       ]
     },
@@ -405,57 +424,57 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask about a day at the intake counter."
+          "text": "When you open at nine, what's the first thing—"
         },
         {
           "b": "speech",
           "who": "Intake clerk",
-          "text": "I open up at nine, I take the envelopes, I stamp them, I hand out the receipts. My hands are doing what they did for twenty-two years at the post office. It's the envelopes that are different."
+          "text": "Take the envelope, stamp it, give them a receipt. My hands do exactly the same things. Twenty-two years at the post office."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How are they different?"
+          "text": "Are the envelopes similar too?"
         },
         {
           "b": "speech",
           "who": "Intake clerk",
-          "text": "At the post office, the envelope says where it's going. Here I'm the one who writes where it's going. Review. That's the only difference."
+          "text": "There they'd come with everything written on them. Where to send it. Here I write it. “Review.” Just those two characters."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "What kind of people come in?"
+          "text": "People bringing in proof of qualifications and people saying they're invalid, they hand them in at the same place?"
         },
         {
           "b": "speech",
           "who": "Intake clerk",
-          "text": "Two kinds. The ones who come to keep a qualification, and the ones who come to question one. But standing at the counter, you can't tell them apart. They're all holding on tight to the envelope, and they're all a little worn out. You can't go by how thick it is, either."
+          "text": "Yes. You'd think I could tell by looking now but I can't. They all hold the envelope just like this. All look a little worn out. Even with a thick one I can't tell which side they're on."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Is there anything you check when you take one in?"
+          "text": "What do you check when you take it?"
         },
         {
           "b": "speech",
           "who": "Intake clerk",
-          "text": "The signature box. If it isn't signed, I send it back. I don't look at anything else. Taking it in isn't judging it. It's stamping it. \"Received.\" That stamp's gotten awfully heavy lately. Because I know the paper's going to go and sit somewhere for months."
+          "text": "Did they sign. If they haven't I have to hand it back. Rest of it I leave alone, just put the received stamp on. Feels awfully heavy these days. Once I bring it down, how many months is that envelope going to sit there?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "How many have there been so far?"
+          "text": "How many are there now?"
         },
         {
           "b": "speech",
           "who": "Intake clerk",
-          "text": "Thirty-seven. That's thirty-seven claims. The supplementary documents I count separately. Not one has gotten all the way through a hearing. They're backed up. So every receipt I give out, I say the same thing. It'll take a long time. And some people are actually relieved to hear it. The ones who are afraid of getting an answer right away. On both sides."
+          "text": "Thirty-seven. Oh, just the ones claiming invalidity. Supporting documents are separate. Not a single hearing concluded yet. So I always tell them when I give them the receipt, this will take a long time. Funny thing. Some can't go home easy till they've heard that. Afraid they'll get an answer right away. Both sides."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Is there a day that has stayed with you?"
+          "text": "Do any come together?"
         },
         {
           "b": "silence",
@@ -464,17 +483,26 @@
         {
           "b": "speech",
           "who": "Intake clerk",
-          "text": "Two people who knew each other came in on the same day. One to keep, one to question. They ran into each other right here in front of the counter, and they said hello. How have you been. Is your kid getting big. And then they each handed in an envelope and they each went home. I put the same stamp on both of them. When I got off that day I didn't take the bus. I walked."
+          "text": "They didn't come together. One came in and then another and right here they said hello, how've you been, has the little one grown much? They knew each other. One came to keep a qualification, one to say it wasn't valid. Finished saying hello, handed in their envelopes separately and left."
         },
         {
-          "b": "speech",
-          "who": "Yoon Jae-kyung",
-          "text": "What is the counter next to yours?"
+          "b": "silence",
+          "sec": 3
         },
         {
           "b": "speech",
           "who": "Intake clerk",
-          "text": "That went in last week. Roster maintenance. The first stage of reconstitution, they're calling it, but I don't do the stamping over there. It's the same people going back and forth, though. Mondays over there, Thursdays over here."
+          "text": "I stamped them twice with this one here. That day I walked all the way home instead of taking the bus."
+        },
+        {
+          "b": "speech",
+          "who": "Yoon Jae-kyung",
+          "text": "There's another stamp next to it."
+        },
+        {
+          "b": "speech",
+          "who": "Intake clerk",
+          "text": "I don't use that one. Came in last week. Updating the rolls, first stage of reconstitution, they said. Same people come in though. Over there Monday and over here Thursday."
         }
       ]
     },
@@ -495,37 +523,37 @@
         {
           "b": "speech",
           "who": "Counter clerk",
-          "text": "For the reason box, you can just put this. The wording's posted right here. The previous notice contained the phrase final settlement. Most people go with that."
+          "text": "For the grounds you can copy what's posted here. “Previous notice contained the words ‘final settlement.’” A lot of people put that."
         },
         {
           "b": "speech",
           "who": "Yoon Hae-won",
-          "text": "It had that phrase in it?"
+          "text": "Where did it say that?"
         },
         {
           "b": "speech",
           "who": "Counter clerk",
-          "text": "Yes. It's on the notice form."
+          "text": "On the notice form."
         },
         {
           "b": "speech",
           "who": "Yoon Hae-won",
-          "text": "I got that notice twice. It had the phrase in it both times."
+          "text": "I got two of them. Laid them out side by side and read them. Wasn't there. Either time."
         },
         {
           "b": "speech",
           "who": "Counter clerk",
-          "text": "Then it applies both times."
+          "text": "Then you can write your own grounds."
         },
         {
           "b": "speech",
           "who": "Yoon Hae-won",
-          "text": "There's only one box, though."
+          "text": "I did say it was the last place. I did. Do I put down both times here?"
         },
         {
           "b": "speech",
           "who": "Counter clerk",
-          "text": "There's one box. It doesn't ask how many times."
+          "text": "There's just one box there. They don't ask how many times."
         },
         {
           "b": "silence",
@@ -534,17 +562,22 @@
         {
           "b": "speech",
           "who": "Yoon Hae-won",
-          "text": "Then I'll put it in the margin. Two times. Can't I do that?"
+          "text": "What if I write it the way you've got it up there and put “twice” next to it? Like this?"
         },
         {
           "b": "speech",
           "who": "Counter clerk",
-          "text": "They might not read the margin. Or they might."
+          "text": "They might not read the margin."
         },
         {
           "b": "speech",
           "who": "Yoon Hae-won",
-          "text": "I'll put it down."
+          "text": "They might, though?"
+        },
+        {
+          "b": "speech",
+          "who": "Counter clerk",
+          "text": "Yes."
         },
         {
           "b": "cue",
@@ -553,27 +586,27 @@
         {
           "b": "speech",
           "who": "Yoon Hae-won",
-          "text": "Once I turn this in, where's next?"
+          "text": "Where does it go now?"
         },
         {
           "b": "speech",
           "who": "Counter clerk",
-          "text": "It goes to review. The notice comes by mail."
+          "text": "Goes for review. You'll get a notice by mail."
         },
         {
           "b": "speech",
           "who": "Yoon Hae-won",
-          "text": "The address the mail comes to is my third house. Where do I write that?"
+          "text": "The house where I get my mail is already my third house. Where do I put that?"
         },
         {
           "b": "speech",
           "who": "Counter clerk",
-          "text": "Your current address, in the address box."
+          "text": "Address goes under current address."
         },
         {
           "b": "speech",
           "who": "Yoon Hae-won",
-          "text": "Current address. Right. Do you know what goes into forty kilos? The kid's blanket is four kilos. The second time we moved, I took the blanket out. Which box does that go in?"
+          "text": "Current address. …Forty kilos and my kid's quilt weighs four. Do you know how many times I weighed everything else so I wouldn't have to leave it out the second time either? Which box does that go in?"
         },
         {
           "b": "speech",
@@ -583,7 +616,7 @@
         {
           "b": "speech",
           "who": "Yoon Hae-won",
-          "text": "No. I know. I was only asking."
+          "text": "I know. I was asking."
         },
         {
           "b": "cue",
@@ -597,7 +630,7 @@
         {
           "b": "speech",
           "who": "Yoon Hae-won",
-          "text": "If a third notice comes, write that it's the third. Not in the margin. In a box."
+          "text": "Excuse me. If a third notice comes, please put on it that it's the third. Not on the side like this. In a box."
         },
         {
           "b": "speech",
@@ -671,12 +704,12 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "People holding envelopes, eleven. People looking at phones, three. Both, two."
+          "text": "Eleven people holding envelopes. Three looking at phones. Counted two in both groups."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Next seat. Envelope opened and closed, twice. Paper still in it. Photographed the hands only."
+          "text": "Next to me, opening it again. Same sheet still in there. Second time. Photographed just the hands."
         },
         {
           "b": "silence",
@@ -685,17 +718,17 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Number called. One person stands up. The next one over stands up too, then sits."
+          "text": "Number called, one gets up, person next to them starts getting up too and sits back down."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "One person with a phone. On the screen, a text, death notice. Reads it, closes it, touches the envelope. Number called, stands up."
+          "text": "Death notice on a phone screen. Closes it and touches the envelope. That person's being called now."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Same bench. One envelope, one phone."
+          "text": "One envelope, one phone on the same seat."
         },
         {
           "b": "silence",
@@ -704,7 +737,7 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Today's material. History ledger, one copy. Signature box empty. Folded separately."
+          "text": "Copies of the history ledger I got today. Folded just the pages missing signatures."
         },
         {
           "b": "speech",
@@ -772,12 +805,12 @@
         {
           "b": "speech",
           "who": "Speaker 1",
-          "text": "…I know there was no screening when I was qualified. There was nobody to do the screening. I stood in that spot, and I know how many bolts I've tightened since. That I did write down."
+          "text": "…Yes, I did the work without an assessment. Nobody there to assess me. If you want to know how many bolts I've stood there and tightened since then, I wrote it down so—"
         },
         {
           "b": "speech",
           "who": "Speaker 2",
-          "text": "This isn't about bolts. I was going through that same course. I'd gotten as far as a date for the practical, and it was canceled. I brought the notice. It says they'll contact me when there's a new date."
+          "text": "I was on my way there too. Had a date for my practical and then I got a cancellation. Said they'd contact me as soon as they set a new date. Here. As for the bolts, that was you who did that, what can I—"
         },
         {
           "b": "cue",
@@ -786,22 +819,22 @@
         {
           "b": "speech",
           "who": "Speaker 1",
-          "text": "…I don't know about that. They said they were short of people, so I went in."
+          "text": "…I don't know about that either. I went in because they were short."
         },
         {
           "b": "speech",
           "who": "Speaker 2",
-          "text": "I'm not asking for that person's work to be erased. Is my intake number still on file?"
+          "text": "I'm not asking you to erase all the work that person did. Do I still have a receipt number?"
         },
         {
           "b": "speech",
           "who": "Chair",
-          "text": "Is there a number on the notice you submitted?"
+          "text": "Is there a number on the notice you just submitted?"
         },
         {
           "b": "speech",
           "who": "Speaker 2",
-          "text": "On the back."
+          "text": "On the back. Turn one page."
         },
         {
           "b": "cue",
@@ -849,22 +882,22 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "I'd like to ask about your days at the moment."
+          "text": "There are two desks here but the computer—"
         },
         {
           "b": "speech",
           "who": "Administrative clerk",
-          "text": "Mondays and Tuesdays are hearing prep. Finding records, getting in touch with the parties, setting dates. From Wednesday I'm back at my own desk. Equipment paperwork. Parts requests, maintenance schedules, the overhaul ledger. I've got two desks. One computer."
+          "text": "Just one. Mondays and Tuesdays I'm over there getting ready for hearings. Look up records, contact both sides, set dates. Wednesday on I'm here. This was my desk to begin with. Parts requests, maintenance schedule, overhaul ledger."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Do the two jobs conflict?"
+          "text": "When the schedules clash?"
         },
         {
           "b": "speech",
           "who": "Administrative clerk",
-          "text": "The hours do. I'm digging for hearing records and an equipment request slides a day, or something's urgent with the equipment and a hearing date slides. Because it takes a person to write either one. Twenty-three of us, writing in two places."
+          "text": "One side slips. Go looking for one more thing for a hearing and a parts request goes up a day late. Something urgent here and I can't set a hearing date. Twenty-three of us working both desks like me."
         },
         {
           "b": "speech",
@@ -878,7 +911,7 @@
         {
           "b": "speech",
           "who": "Administrative clerk",
-          "text": "I've never been asked that before. Everybody asks who decided. Nobody asks what was cut off."
+          "text": "Everyone asks who decided. You're the first to ask what got cut off."
         },
         {
           "b": "silence",
@@ -887,47 +920,47 @@
         {
           "b": "speech",
           "who": "Administrative clerk",
-          "text": "The hands that write. There were decisions, and no hands to write them down. The people who did the writing had all been sent off somewhere else. Like I am now."
+          "text": "People to write it down. The decisions got made. Everybody who used to write them down got called away to something else then. The way I go back and forth now."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Could the same thing happen now?"
+          "text": "So even now—"
         },
         {
           "b": "speech",
           "who": "Administrative clerk",
-          "text": "Last Tuesday I stuck a maintenance request in a drawer. The phone was ringing. I came in Wednesday and the drawer wouldn't close, and that's how I found it."
+          "text": "Last Tuesday I took a call and put a maintenance request in this drawer. Next day I came in and sat here and the drawer wouldn't shut. Looked to see what was wrong and there it was, caught in the drawer."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Did you put the request through?"
+          "text": "Did you send that one up?"
         },
         {
           "b": "speech",
           "who": "Administrative clerk",
-          "text": "That one I did. Whether there are others, I don't know."
+          "text": "That one, yes. …But how do I know if there are others?"
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Do you look at the records from back then?"
+          "text": "You see the paperwork from back then yourself too, right?"
         },
         {
           "b": "speech",
           "who": "Administrative clerk",
-          "text": "Every day. With the papers from back then, even the handwriting's different. It's rushed. They skipped boxes, signatures are missing, the dates are all filled in together at the end. At first I thought, how sloppy. Now I see that writing and the first thing I wonder is how many sheets a day that hand was doing."
+          "text": "Every day. You can tell right away. Whole runs of boxes skipped, no signatures, dates filled in all at once later. At first I thought it was pathetic. These days when I see writing running away like that I wonder how many pages that person wrote that day."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "The blank boxes are becoming a problem at the hearings."
+          "text": "At the hearing, over that one missing signature—"
         },
         {
           "b": "speech",
           "who": "Administrative clerk",
-          "text": "Yes. Wherever one signature got left out back then, twenty sheets get attached to it now. I'm the one who writes the twenty. And on Wednesday I write parts requests with the same hand."
+          "text": "Now we write twenty pages and attach them. I do that and come over Wednesday and write up the parts requests here."
         }
       ]
     },
@@ -962,17 +995,17 @@
         {
           "b": "speech",
           "who": "Ha Jin-ju",
-          "text": "The tag's got the original vehicle number on it. 4208. Do I write that down?"
+          "text": "Four two oh eight. Number of the truck this used to be on. Do I put it down?"
         },
         {
           "b": "speech",
           "who": "Stock clerk",
-          "text": "If there's a box for it, you write it. Has the checkout ledger got a box for original number?"
+          "text": "Is there a space for the original number in the issue log?"
         },
         {
           "b": "speech",
           "who": "Ha Jin-ju",
-          "text": "It does. I'll fill it in."
+          "text": "Yes. I'll put it down, then."
         },
         {
           "b": "cue",
@@ -981,17 +1014,17 @@
         {
           "b": "speech",
           "who": "Stock clerk",
-          "text": "Somebody was asking about that number just last week. The counter sent over an inquiry. Do we still have this pump?"
+          "text": "I looked that number up last week too. Counter sent an inquiry asking if we had this pump."
         },
         {
           "b": "speech",
           "who": "Ha Jin-ju",
-          "text": "Did you say we do?"
+          "text": "What did you tell them?"
         },
         {
           "b": "speech",
           "who": "Stock clerk",
-          "text": "Sure I did. We did. It goes out today and then we don't."
+          "text": "Said yes. From today I'll have to say no."
         },
         {
           "b": "silence",
@@ -1015,7 +1048,7 @@
         {
           "b": "speech",
           "who": "Stock clerk",
-          "text": "It used to be, if the seal blew, they'd just swap out the whole pump."
+          "text": "Used to be we'd replace the whole thing then."
         },
         {
           "b": "speech",
@@ -1029,7 +1062,7 @@
         {
           "b": "speech",
           "who": "Stock clerk",
-          "text": "Those are heavy. Want a hand?"
+          "text": "That's heavy, let me help—"
         },
         {
           "b": "speech",
@@ -1094,12 +1127,12 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Sound of turning from inside. Door closed. Machine not visible."
+          "text": "Door shut. Something's running in there but I can't see it from here."
         },
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "The ledger says Pump 2. Can't tell by the sound."
+          "text": "Ledger says number two. I don't know if that's number two I hear."
         },
         {
           "b": "silence",
@@ -1108,7 +1141,7 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Copy of the history ledger. The fold runs through the signature box."
+          "text": "History ledger. Of all places I folded it here."
         },
         {
           "b": "cue",
@@ -1117,7 +1150,7 @@
         {
           "b": "speech",
           "who": "Yoon Jae-kyung",
-          "text": "Unfolded, still empty. Original not looked up yet."
+          "text": "Signature box. Still empty unfolded. Haven't been able to look up the original yet."
         },
         {
           "b": "silence",
