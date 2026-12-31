@@ -361,4 +361,15 @@ By the way, besides starting that experiment yesterday, I somehow acquired anoth
 
 I’m starting to wonder if I can really blame my chronic lack of time on my lack of ability.
 
+Just going by how much has changed for me this year, I have a feeling the changes ahead of us are going to come pretty fast.
+
+For all I know, this might be the last time we get to spend an ordinary end of the year in the world we’ve always taken for granted.
+
+<figure class="essay-illustration" id="year-end">
+  <img src="/essays/media/so-what-should-i-do-with-it/year-end.webp" alt="A person and a small robot sit beside a window, looking out over a snow-covered neighborhood and the changing city beyond on New Year's Eve." width="1536" height="1024" loading="lazy" decoding="async">
+  <figcaption>How much longer will the world we’ve taken for granted look this familiar?</figcaption>
+</figure>
+
+And that’s the thought I’m closing out 2026 with.
+
 December 31, 2026.

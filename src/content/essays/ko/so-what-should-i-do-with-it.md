@@ -361,4 +361,15 @@ Manifesto를 개발하지 않았다면 Gabe의 연구를 찾아보고 논문을 
 
 이쯤 되니 시간이 부족했던 게 정말 내 능력의 문제였는지에 대해서는 다시 한번 생각해 봐야 할 것 같다.
 
+올해 내가 경험한 변화만 생각해 봐도 앞으로 우리가 마주하게 될 변화는 상당히 급격하게 다가올 것 같다.
+
+어쩌면 우리가 지금까지 당연하게 여겨왔던 세상에서 보내는 평범한 연말은 이번이 마지막일지도 모르겠다.
+
+<figure class="essay-illustration" id="year-end">
+  <img src="/essays/media/so-what-should-i-do-with-it/year-end.webp" alt="사람과 작은 로봇이 함께 창가에 앉아 눈 내린 동네와 멀리 변화하는 도시의 연말 풍경을 바라보고 있다." width="1536" height="1024" loading="lazy" decoding="async">
+  <figcaption>우리가 당연하게 여겨왔던 세상은 언제까지 지금처럼 익숙한 모습일까?</figcaption>
+</figure>
+
+그런 생각을 하며 2026년을 마무리한다.
+
 <p>2026. 12. 31.</p>
